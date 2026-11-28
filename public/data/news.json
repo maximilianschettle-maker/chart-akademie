@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-11-28T20:24:10.207Z",
+ "lastUpdated": "2026-11-28T21:24:06.603Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/11/26/world/americas/brazil-recruiting-russia-army.html",
+   "titel": "Lured by High Salaries, Some Brazilians Were Duped Into Fighting for Russia",
+   "link": "https://www.nytimes.com/2026/11/26/world/americas/brazil-recruiting-russia-army.html",
+   "quelle": "NYT World",
+   "zeit": "2026-11-28T21:06:13.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Dozens of Brazilians were sent to the front lines with little training, and the high salaries they were promised, they say, turned out to be illusory.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
    "titel": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
@@ -1023,17 +1034,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Trotz Sicherheitsbedenken wegen des Iran-Kriegs veranstaltet die Formel 1 ihre letzten beiden Saisonrennen im Nahen Osten. Die Meinungen, ob man dort fahren sollte, gehen auseinander und spalten auch das Fahrerlager.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/eu-haushalt-zwei-politisch-heikle-vorschlaege-koennten-einen-ausweg-bieten/100271886.html",
-   "titel": "EU-Gipfel: Verhandlungen über EU-Haushalt: Zwei politisch heikle Vorschläge könnten einen Ausweg bieten",
-   "link": "https://www.handelsblatt.com/politik/international/eu-haushalt-zwei-politisch-heikle-vorschlaege-koennten-einen-ausweg-bieten/100271886.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-26T14:27:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die Regierungschefs wollen in Europas Sicherheit und Wettbewerbsfähigkeit investieren, ohne die nationalen Haushalte zu belasten. Wer zahlt für die Unabhängigkeit des Kontinents?",
    "sprache": "de"
   }
  ],
