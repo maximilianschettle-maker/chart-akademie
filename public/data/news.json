@@ -1,7 +1,31 @@
 {
  "version": 1,
- "lastUpdated": "2026-11-29T05:24:11.375Z",
+ "lastUpdated": "2026-11-29T06:24:12.988Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/taiwan-wahlen-122.html",
+   "titel": "Kommunalwahlen in Taiwan: Regierungspartei gewinnt dazu - scheitert aber in Taipeh",
+   "link": "https://www.tagesschau.de/ausland/asien/taiwan-wahlen-122.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-11-29T06:12:08.000Z",
+   "kategorie": "politik",
+   "maerkte": [
+    "halbleiter"
+   ],
+   "text": "Zugewinne für die Regierungspartei - doch der größte Erfolg blieb ihr verwehrt. Bei den Kommunalwahlen in Taiwan konnte sie den Bürgermeisterposten in Taipeh nicht zurückgewinnen. Genau beobachtet wurde die Wahl in Peking. Von C. Kober.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/spanien-parlamentswahl-116.html",
+   "titel": "Was die Wahl in Spanien entscheiden könnte",
+   "link": "https://www.tagesschau.de/ausland/europa/spanien-parlamentswahl-116.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-11-29T06:04:05.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die Parlamentswahl in Spanien scheint ein knappes Rennen zu werden. Wirtschaftswachstum, Wohnungsnot, Zugunglücke und Migration: Vier Themen, die die Wahl heute entscheiden könnten. Von Sebastian Kisters.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
    "titel": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
@@ -1005,36 +1029,10 @@
    "maerkte": [],
    "text": "Die \"Respekt-Rente\" ist der nächste Versuch der Regierung, die Rente zu reformieren. Auch sie wird wohl zerredet, weil die Koalitionäre lieber übereinander statt miteinander sprechen. Das macht auf Dauer ziemlich schlechte Laune, meint Geor",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/crx209kwk4kzo",
-   "titel": "Nine injured, three critically, after Bangkok oil refinery explosion",
-   "link": "https://www.bbc.co.uk/news/articles/crx209kwk4kzo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-11-26T16:21:19.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "Black smoke could be seen across Bangkok's skyline after the blast, as officials urged residents to leave the area.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/unternehmen/rheinmetall-mitarbeiter-in-kuwait-durch-drohnenangriff-getoetet-a-c745dda3-d0ef-41cf-825e-3ee0e047e575",
-   "titel": "Rheinmetall-Mitarbeiter in Kuwait durch Drohnenangriff getötet",
-   "link": "https://www.spiegel.de/wirtschaft/unternehmen/rheinmetall-mitarbeiter-in-kuwait-durch-drohnenangriff-getoetet-a-c745dda3-d0ef-41cf-825e-3ee0e047e575#ref=rss",
-   "quelle": "Spiegel Wirtschaft",
-   "zeit": "2026-11-26T15:31:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "In Kuwait sind zwei Italiener getötet worden. Aus Rom heißt es, sie seien Mitarbeiter des deutschen Rüstungsunternehmens Rheinmetall gewesen.",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 12,
+  "tagesschau": 14,
   "DW": 8,
   "Spiegel Wirtschaft": 5,
   "FAZ Wirtschaft": 5,
