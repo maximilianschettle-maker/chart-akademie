@@ -1,16 +1,38 @@
 {
  "version": 1,
- "lastUpdated": "2026-11-29T21:24:10.646Z",
+ "lastUpdated": "2026-11-29T22:24:08.483Z",
  "eintraege": [
   {
    "id": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results",
-   "titel": "Live Updates: Right-Wing Bloc’s Lead Grows in Spanish Election",
+   "titel": "Live Updates: Right-Wing Bloc Wins Spanish Election, Defeating Sánchez",
    "link": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results",
    "quelle": "NYT World",
-   "zeit": "2026-11-29T21:15:38.000Z",
+   "zeit": "2026-11-29T22:16:48.000Z",
    "kategorie": "politik",
    "maerkte": [],
-   "text": "With more than 70 percent of votes counted, far-right ministers are on track to join a Spanish government for the first time since the country’s dictatorship ended in the 1970s.",
+   "text": "Prime Minister Pedro Sánchez, Europe’s most prominent left-wing leader, lost Spain’s election on Sunday. The result could also usher far-right ministers into the government for the first time in decades.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/parlamentswahlen-rechtsruck-in-spanien-konservative-und-vox-vor-regierungsmehrheit/100273445.html",
+   "titel": "Parlamentswahlen: Rechtsruck in Spanien – Konservative und Vox vor Regierungsmehrheit",
+   "link": "https://www.handelsblatt.com/politik/international/parlamentswahlen-rechtsruck-in-spanien-konservative-und-vox-vor-regierungsmehrheit/100273445.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-11-29T22:02:22.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Ein Streit um Mieterschutz und der Fall einer 87-Jährigen führten in Spanien zu einer Neuwahl des Parlaments. Nun könnte die extreme Rechte erstmals seit Diktatur-Ende wieder Regierungsmacht erlangen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o",
+   "titel": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+   "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-11-29T21:25:49.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
    "sprache": "en"
   },
   {
@@ -1004,28 +1026,6 @@
    "maerkte": [],
    "text": "Die Debatte über die \"Rente mit 63\" wird zunehmend unübersichtlich: Welche Vorschläge werden aktuell diskutiert? Was deutet auf Bewegung innerhalb der Koalition hin? Und warum ist das Thema so umstritten? Ein Überblick.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/bundestag-haushalt-rentenreform-schweitzer-100.html",
-   "titel": "Streit um Rentenreform: Arbeitsminister Schweitzer optimistisch",
-   "link": "https://www.tagesschau.de/inland/bundestag-haushalt-rentenreform-schweitzer-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-11-27T11:07:08.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die Koalition ringt weiter um die Rentenreform. Arbeitsminister Schweitzer ist optimistisch, dass es bald zu einer Einigung kommt. Es lägen gute Vorschläge auf dem Tisch, sagte er im Bundestag. Dort wurde der Etat seines Ministeriums debatt",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cq4gnj2ldkyzo",
-   "titel": "Uganda to withdraw troops from DR Congo town amid diplomatic row",
-   "link": "https://www.bbc.co.uk/news/articles/cq4gnj2ldkyzo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-11-27T10:39:31.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The Ugandan army is helping the Congolese military fight an Islamist militant group in the east of the country.",
-   "sprache": "en"
   }
  ],
  "quellen": {
@@ -1034,8 +1034,8 @@
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 3,
   "Handelsblatt": 6,
-  "BBC World": 5,
-  "NYT World": 17,
+  "BBC World": 6,
+  "NYT World": 16,
   "EIA Today in Energy": 0
  }
 }
