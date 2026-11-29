@@ -1,7 +1,42 @@
 {
  "version": 1,
- "lastUpdated": "2026-11-29T10:37:08.518Z",
+ "lastUpdated": "2026-11-29T11:24:08.264Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-krieg-wie-ein-ehepaar-mit-dem-rad-aus-der-frontstadt-oleschky-floh/100273263.html",
+   "titel": "Ukraine-Krieg: Wie ein Ehepaar mit dem Fahrrad aus der Frontstadt Oleschky floh",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-wie-ein-ehepaar-mit-dem-rad-aus-der-frontstadt-oleschky-floh/100273263.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-11-29T11:16:27.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Russland und die Ukraine haben kürzlich Hunderte Einwohner aus der Südukraine evakuiert. Das Ehepaar Krjutschkow hatte die Heimat schon verlassen. Über das Leben unter russischer Besetzung.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/oel-opec-plus-will-foerderziele-im-ersten-quartal-unveraendert-lassen/100273527.html",
+   "titel": "Öl: Opec plus will Förderziele im ersten Quartal unverändert lassen",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/oel-opec-plus-will-foerderziele-im-ersten-quartal-unveraendert-lassen/100273527.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-11-29T10:46:32.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "Die Mitglieder des Öl-Kartells beraten an diesem Sonntag über die künftigen Fördermengen. Ein großer Test steht der Allianz im kommenden Jahr bevor, falls die Preise weiter fallen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html",
+   "titel": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
+   "link": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-11-29T10:36:45.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Der Satellitendienst Starlink von SpaceEx-Chef Musk wird auch von Kriegsparteien genutzt. Nun berichtet die Washington Post, dass ausgerechnet Iran das Netz für Angriffe auf US-Truppen genutzt haben soll.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
    "titel": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
@@ -26,13 +61,13 @@
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo",
-   "titel": "Israeli leadership rivals begin talks to break election deadlock",
+   "titel": "Israeli leadership rivals hold talks to break election deadlock",
    "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
    "quelle": "BBC World",
    "zeit": "2026-11-29T09:15:55.000Z",
    "kategorie": "politik",
    "maerkte": [],
-   "text": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot are meeting after the former proposed a unity government.",
+   "text": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot have met after the former proposed a unity government.",
    "sprache": "en"
   },
   {
@@ -89,6 +124,17 @@
    "maerkte": [],
    "text": "US-Militär beschießt Frachter im Golf von Oman +++ Netanjahu bietet Eisenkot abwechselnde Regierungsführung an +++ Siedlerangriffe im Westjordanland +++ Der Newsblog.",
    "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/videos/cke8905v712no",
+   "titel": "Why Spain's election is so important",
+   "link": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-11-29T08:41:47.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power.",
+   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/unternehmen/industrie/autohersteller-lies-attackiert-vw-im-tarifstreit-keine-art-des-umgangs/100273514.html",
@@ -497,7 +543,7 @@
    "maerkte": [
     "oel"
    ],
-   "text": "Malawi leidet unter einer extremen Treibstoffkrise. Die fragile Wirtschaft hängt vom Tabakexport ab - zu schwachen Deviseneinnahmen kommt die Lage an der Straße von Hormus hinzu. Die Krise wirkt sich auf alle Lebensbereiche aus. Von C. Hauc",
+   "text": "Malawi leidet unter einer extremen Treibstoffkrise. Die fragile Wirtschaft hängt vom Tabakexport ab - zu schwachen Deviseneinnahmen kommt die Situation an der Straße von Hormus hinzu. Die Krise wirkt sich auf alle Lebensbereiche aus. Von C.",
    "sprache": "de"
   },
   {
@@ -975,62 +1021,16 @@
    "maerkte": [],
    "text": "Evidence from a British police officer helped convict Ali Kololo over a 2011 attack in the Kenyan resort of Lamu.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c9gklryvj24do",
-   "titel": "Diesel tanker carrying up to 7,000 tonnes capsizes near Ibiza, killing one",
-   "link": "https://www.bbc.co.uk/news/articles/c9gklryvj24do?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-11-26T22:01:22.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "The possible environmental damage is still being assessed by Spain's sea rescue service.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/eu-haushaltsgipfel-abgebrochen-merz-bleibt-zuversichtlich-201721642.html",
-   "titel": "Ohne Einigung: Gipfel zum EU-Haushalt vorzeitig beendet",
-   "link": "https://www.faz.net/aktuell/wirtschaft/eu-haushaltsgipfel-abgebrochen-merz-bleibt-zuversichtlich-201721642.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-11-26T21:42:26.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die Spitzen der EU-Staaten brechen ihre Verhandlungen über den nächsten EU-Haushalt vorzeitig ab. Bundeskanzler Merz glaubt dennoch an eine Einigung vor Jahresende.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/11/26/world/canada/doug-ford-gun-home-invasion-toronto.html",
-   "titel": "Ontario Premier Says He’d Use a Gun to Protect His Family",
-   "link": "https://www.nytimes.com/2026/11/26/world/canada/doug-ford-gun-home-invasion-toronto.html",
-   "quelle": "NYT World",
-   "zeit": "2026-11-26T21:36:16.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Recent home invasions have stirred unease in Toronto. On Thursday, the premier of Ontario said he would fire a gun in self-defense ‘in a heartbeat.’",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/terrorverdacht-regierung-wertet-anschlagsplaene-als-gefaehrliche-eskalation/100273126.html",
-   "titel": "Terrorverdacht: Synagogen im Visier – Regierung wertet Anschlagspläne als „gefährliche Eskalation“",
-   "link": "https://www.handelsblatt.com/politik/deutschland/terrorverdacht-regierung-wertet-anschlagsplaene-als-gefaehrliche-eskalation/100273126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-26T21:34:03.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Mutmaßliche Anschlagspläne einer proiranischen Terrorgruppe alarmieren die Bundesregierung. Die Grünen warnen vor einer zunehmenden Gefahr durch das iranische Regime.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 14,
-  "DW": 7,
+  "tagesschau": 15,
+  "DW": 6,
   "Spiegel Wirtschaft": 4,
-  "FAZ Wirtschaft": 5,
-  "Handelsblatt": 7,
-  "BBC World": 7,
-  "NYT World": 16,
+  "FAZ Wirtschaft": 4,
+  "Handelsblatt": 8,
+  "BBC World": 6,
+  "NYT World": 15,
   "EIA Today in Energy": 0
  }
 }
