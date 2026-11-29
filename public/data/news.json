@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-11-29T10:24:09.336Z",
+ "lastUpdated": "2026-11-29T10:37:08.518Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
+   "titel": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
+   "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
+   "quelle": "NYT World",
+   "zeit": "2026-11-29T10:30:36.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "After eight years in power, Pedro Sánchez, Spain’s left-wing prime minister, faces a strong challenge from a conservative and far-right bloc.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.dw.com/de/ringen-um-regierungsbildung-in-israel-netanjahu-macht-angebot/a-80089649",
+   "titel": "Ringen um Regierungsbildung in Israel: Netanjahu macht Angebot",
+   "link": "https://www.dw.com/de/ringen-um-regierungsbildung-in-israel-netanjahu-macht-angebot/a-80089649?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-11-29T10:26:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Ex-Militärchef Gadi Eisenkot versucht weiter, eine neue Regierung in Israel zu bilden. Eine arabische Partei geht jetzt einen Schritt auf ihn zu. Auch Dauer-Premier Benjamin Netanjahu verhandelt.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo",
    "titel": "Israeli leadership rivals begin talks to break election deadlock",
@@ -148,17 +170,6 @@
    "maerkte": [],
    "text": "Die Parlamentswahl in Spanien scheint ein knappes Rennen zu werden. Wirtschaftswachstum, Wohnungsnot, Zugunglücke und Migration: Vier Themen, die die Wahl heute entscheiden könnten. Von Sebastian Kisters.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
-   "titel": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
-   "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
-   "quelle": "NYT World",
-   "zeit": "2026-11-29T05:01:05.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "After eight years in power, Pedro Sánchez, Spain’s left-wing prime minister, faces a strong challenge from a conservative and far-right bloc.",
-   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/inland/innenpolitik/colonia-dignidad-csu-bayern-100.html",
@@ -1010,22 +1021,11 @@
    "maerkte": [],
    "text": "Mutmaßliche Anschlagspläne einer proiranischen Terrorgruppe alarmieren die Bundesregierung. Die Grünen warnen vor einer zunehmenden Gefahr durch das iranische Regime.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/synagogen-im-visier-regierung-wertet-anschlagsplaene-als-gefaehrliche-eskalation/100273126.html",
-   "titel": "Synagogen im Visier: Regierung wertet Anschlagspläne als „gefährliche Eskalation“",
-   "link": "https://www.handelsblatt.com/politik/deutschland/synagogen-im-visier-regierung-wertet-anschlagsplaene-als-gefaehrliche-eskalation/100273126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-26T21:34:03.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Mutmaßliche Anschlagspläne einer proiranischen Terrorgruppe alarmieren die Bundesregierung. Die Grünen warnen vor einer zunehmenden Gefahr durch das iranische Regime.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 14,
-  "DW": 6,
+  "DW": 7,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 5,
   "Handelsblatt": 7,
