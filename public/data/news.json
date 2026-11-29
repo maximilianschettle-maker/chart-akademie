@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-11-29T16:24:10.565Z",
+ "lastUpdated": "2026-11-29T17:24:09.717Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-spd-bundestagsfraktion-plant-anti-afd-protest-in-magdeburg/100273560.html",
+   "titel": "Sachsen-Anhalt: SPD-Bundestagsfraktion plant Anti-AfD-Protest in Magdeburg",
+   "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-spd-bundestagsfraktion-plant-anti-afd-protest-in-magdeburg/100273560.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-11-29T16:32:21.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "In Sachsen-Anhalt tritt der AfD-Politiker Siegmund am 8. Dezember zur Wahl als Regierungschef an. Die SPD-Bundestagsabgeordneten wollen dagegen ein Zeichen setzen – nicht zum ersten Mal.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
    "titel": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
@@ -1012,25 +1023,14 @@
    "maerkte": [],
    "text": "Europe correspondent Nick Beake speaks to one couple kept apart by high rents in Valencia.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo",
-   "titel": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security",
-   "link": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-11-27T06:04:51.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Despite the strikes, markets and restaurants in Riyadh remain busy as residents express trust in the government to protect them.",
-   "sprache": "en"
   }
  ],
  "quellen": {
   "tagesschau": 16,
   "DW": 6,
   "Spiegel Wirtschaft": 4,
-  "FAZ Wirtschaft": 3,
-  "Handelsblatt": 6,
+  "FAZ Wirtschaft": 2,
+  "Handelsblatt": 7,
   "BBC World": 5,
   "NYT World": 16,
   "EIA Today in Energy": 0
