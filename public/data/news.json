@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-11-29T04:24:11.603Z",
+ "lastUpdated": "2026-11-29T05:24:11.375Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
+   "titel": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
+   "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
+   "quelle": "NYT World",
+   "zeit": "2026-11-29T05:01:05.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "After eight years in power, Pedro Sánchez, Spain’s left-wing prime minister, faces a strong challenge from a conservative and far-right bloc.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/innenpolitik/colonia-dignidad-csu-bayern-100.html",
+   "titel": "Colonia Dignidad - ein Sekten-Straftäter in der CSU?",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/colonia-dignidad-csu-bayern-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-11-29T04:30:53.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Der Arzt der Sekte Colonia Dignidad war Mitglied der CSU. Unklar ist, ob der in Chile rechtskräftig verurteilte Straftäter es auch heute noch ist. Sein Fall wirft ein Licht auf die Beziehung der CSU unter Strauß zu der Sekte. Von K. Becker ",
+   "sprache": "de"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo",
    "titel": "Israeli leadership rivals to hold critical talks to break election deadlock",
@@ -32,7 +54,7 @@
    "zeit": "2026-11-29T01:43:27.000Z",
    "kategorie": "politik",
    "maerkte": [],
-   "text": "In Israel wird um eine Regierung gerungen. Nun hat Ministerpräsident Netanjahu seinem Rivalen Eisenkot angeboten, dass er bei einer Rotation als Erster das Amt des Regierungschefs übernehmen könne. Heute wollen sich die beiden Politiker tre",
+   "text": "In Israel wird um eine Regierung gerungen. Nun hat Ministerpräsident Netanjahu seinem Rivalen Eisenkot angeboten, dass dieser bei einer Rotation als Erster das Amt des Regierungschefs übernehmen könne. Heute wollen sich die beiden Politiker",
    "sprache": "de"
   },
   {
@@ -1009,32 +1031,10 @@
    ],
    "text": "In Kuwait sind zwei Italiener getötet worden. Aus Rom heißt es, sie seien Mitarbeiter des deutschen Rüstungsunternehmens Rheinmetall gewesen.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/ig-metall-und-arbeitgeber-einigen-sich-in-tarifstreit-a-152b7f28-1470-44a8-9958-c6fe9db5d584",
-   "titel": "IG Metall und Arbeitgeber einigen sich in Tarifstreit",
-   "link": "https://www.spiegel.de/wirtschaft/ig-metall-und-arbeitgeber-einigen-sich-in-tarifstreit-a-152b7f28-1470-44a8-9958-c6fe9db5d584#ref=rss",
-   "quelle": "Spiegel Wirtschaft",
-   "zeit": "2026-11-26T15:28:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Im Tarifkonflikt in der deutschen Metall- und Elektroindustrie haben die Vertreter von Arbeitgebern und Arbeitnehmern eine Vereinbarung getroffen. Die Tarifrunde war dieses Mal besonders schwierig.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/11/26/world/americas/brazil-soldier-ukraine-war.html",
-   "titel": "Brazilian Duped Into Fighting for Russia: ‘War Is Hell’",
-   "link": "https://www.nytimes.com/2026/11/26/world/americas/brazil-soldier-ukraine-war.html",
-   "quelle": "NYT World",
-   "zeit": "2026-11-26T15:27:03.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Dozens of Brazilians have joined the Russian army, some say lured by a pair of recruiters promising money and adventure. Here is one soldier’s story.",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 11,
+  "tagesschau": 12,
   "DW": 8,
   "Spiegel Wirtschaft": 5,
   "FAZ Wirtschaft": 5,
