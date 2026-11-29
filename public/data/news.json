@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-11-29T00:24:09.838Z",
+ "lastUpdated": "2026-11-29T02:24:13.969Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-100.html",
+   "titel": "Israel: Netanjahu verhandelt mit Eisenkot über Koalition",
+   "link": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-11-29T01:43:27.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "In Israel wird um eine Regierung gerungen. Nun hat Ministerpräsident Netanjahu seinem Rivalen Eisenkot angeboten, dass er bei einer Rotation als Erster das Amt des Regierungschefs übernehmen könne. Heute wollen sich die beiden Politiker tre",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-umweltminister-schneider-plaediert-fuer-umbau-des-rheins-faz-200452404.html",
+   "titel": "Business-Ticker: Lies attackiert Volkswagen im Tarifstreit",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-umweltminister-schneider-plaediert-fuer-umbau-des-rheins-faz-200452404.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-11-29T01:37:58.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Das Verhalten von VW sei „keine Art des Umgangs“, klagt Niedersachsens Ministerpräsident +++ OpenAI reicht Gegenklage gegen Apple ein +++ Weiteres Urteil gegen Benko +++ alle Neuigkeiten im Unternehmen-Liveblog",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/11/26/world/americas/brazil-recruiting-russia-army.html",
    "titel": "Lured by High Salaries, Some Brazilians Were Duped Into Fighting for Russia",
@@ -1013,35 +1035,13 @@
    ],
    "text": "Nachlassende Zollsorgen bescheren der deutschen Börse Gewinne. Der Leitindex schafft es wieder über die Marke von 25.000 Punkten. Anleger greifen bei zuletzt stark gefallenen Aktien zu.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/grand-prix-von-katar-warum-ignoriert-die-formel-1-die-reisewarnung/a-80061664",
-   "titel": "Grand Prix von Katar: Warum ignoriert die Formel 1 die Reisewarnung?",
-   "link": "https://www.dw.com/de/grand-prix-von-katar-warum-ignoriert-die-formel-1-die-reisewarnung/a-80061664?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-11-26T14:37:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Trotz Sicherheitsbedenken wegen des Iran-Kriegs veranstaltet die Formel 1 ihre letzten beiden Saisonrennen im Nahen Osten. Die Meinungen, ob man dort fahren sollte, gehen auseinander und spalten auch das Fahrerlager.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/formel-1-in-katar-warum-findet-das-rennen-trotz-reisewarnung-statt/a-80061664",
-   "titel": "Formel 1 in Katar: Warum findet das Rennen trotz Reisewarnung statt?",
-   "link": "https://www.dw.com/de/formel-1-in-katar-warum-findet-das-rennen-trotz-reisewarnung-statt/a-80061664?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-11-26T14:37:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Trotz Sicherheitsbedenken wegen des Iran-Kriegs veranstaltet die Formel 1 ihre letzten beiden Saisonrennen im Nahen Osten. Die Meinungen, ob man dort fahren sollte, gehen auseinander und spalten auch das Fahrerlager.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 11,
   "DW": 8,
   "Spiegel Wirtschaft": 4,
-  "FAZ Wirtschaft": 4,
+  "FAZ Wirtschaft": 5,
   "Handelsblatt": 7,
   "BBC World": 6,
   "NYT World": 16,
