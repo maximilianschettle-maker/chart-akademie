@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-11-29T15:24:10.346Z",
+ "lastUpdated": "2026-11-29T16:24:10.565Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
+   "titel": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
+   "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
+   "quelle": "NYT World",
+   "zeit": "2026-11-29T15:47:28.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "After eight years in power, Pedro Sánchez, Spain’s left-wing prime minister, faces a strong challenge from a conservative and far-right bloc.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-102.html",
+   "titel": "Keine Einigung zwischen Netanjahu und Eisenkot über Regierungsbildung",
+   "link": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-102.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-11-29T15:44:41.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "In Israel stocken die Bemühungen um eine Einheitsregierung: Oppositionsführer Eisenkot und der geschäftsführenden Premier Netanjahu haben ihre Gespräche ohne Einigung beendet. Ein geplantes weiteres Treffen wurde abgesagt.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-146.html",
    "titel": "Russischer Angriffskrieg fordert Todesopfer auf beiden Seiten",
@@ -26,7 +48,7 @@
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo",
-   "titel": "Switzerland votes to ease strict arms export rules, exit polls suggest",
+   "titel": "Switzerland votes to ease strict arms export rules",
    "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
    "quelle": "BBC World",
    "zeit": "2026-11-29T14:09:46.000Z",
@@ -34,7 +56,7 @@
    "maerkte": [
     "ruestung"
    ],
-   "text": "The move would allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+   "text": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
    "sprache": "en"
   },
   {
@@ -128,17 +150,6 @@
    "maerkte": [],
    "text": "Der Satellitendienst Starlink von SpaceEx-Chef Musk wird auch von Kriegsparteien genutzt. Nun berichtet die Washington Post, dass ausgerechnet Iran das Netz für Angriffe auf US-Truppen genutzt haben soll.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
-   "titel": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
-   "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
-   "quelle": "NYT World",
-   "zeit": "2026-11-29T10:30:37.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "After eight years in power, Pedro Sánchez, Spain’s left-wing prime minister, faces a strong challenge from a conservative and far-right bloc.",
-   "sprache": "en"
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo",
@@ -1012,27 +1023,16 @@
    "maerkte": [],
    "text": "Despite the strikes, markets and restaurants in Riyadh remain busy as residents express trust in the government to protect them.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/ckr5gr4g8gn5o",
-   "titel": "Leaders clash in final Spain election debate as housing dominates run-in",
-   "link": "https://www.bbc.co.uk/news/articles/ckr5gr4g8gn5o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-11-27T06:03:39.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "The struggle many face in buying a home has been the biggest issue of a bitter campaign.",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 15,
+  "tagesschau": 16,
   "DW": 6,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 3,
   "Handelsblatt": 6,
   "BBC World": 5,
-  "NYT World": 17,
+  "NYT World": 16,
   "EIA Today in Energy": 0
  }
 }
