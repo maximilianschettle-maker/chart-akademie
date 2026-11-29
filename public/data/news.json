@@ -1,7 +1,31 @@
 {
  "version": 1,
- "lastUpdated": "2026-11-29T06:24:12.988Z",
+ "lastUpdated": "2026-11-29T07:24:10.996Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo",
+   "titel": "Israeli leadership rivals to hold critical talks to break election deadlock",
+   "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-11-29T07:19:21.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/selenskyj-angriff-auf-kriegsschiff-in-libyen-nicht-abgesprochen/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Selenskyj: Angriff auf Kriegsschiff in Libyen nicht abgesprochen",
+   "link": "https://www.handelsblatt.com/politik/international/selenskyj-angriff-auf-kriegsschiff-in-libyen-nicht-abgesprochen/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-11-29T07:08:04.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "Saab erhält von Ukraine Radar-Auftrag über 450 Millionen Euro +++ Russland fängt nach eigenen Angaben Hunderte Drohnen ab +++ Neun Tote bei Angriffen in Ukraine gemeldet +++ Der Newsblog.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/asien/taiwan-wahlen-122.html",
    "titel": "Kommunalwahlen in Taiwan: Regierungspartei gewinnt dazu - scheitert aber in Taipeh",
@@ -47,17 +71,6 @@
    "maerkte": [],
    "text": "Der Arzt der Sekte Colonia Dignidad war Mitglied der CSU. Unklar ist, ob der in Chile rechtskräftig verurteilte Straftäter es auch heute noch ist. Sein Fall wirft ein Licht auf die Beziehung der CSU unter Strauß zu der Sekte. Von K. Becker ",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo",
-   "titel": "Israeli leadership rivals to hold critical talks to break election deadlock",
-   "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-11-29T04:12:53.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
-   "sprache": "en"
   },
   {
    "id": "https://www.spiegel.de/wirtschaft/unternehmen/niedersachsen-ministerpraesident-olaf-lies-attackiert-vw-im-tarifstreit-a-375a7cc4-7263-474c-bfab-fe73106ba850",
@@ -157,19 +170,6 @@
    "maerkte": [],
    "text": "The aid group condemned the attack on a medical facility, which Israel said was a targeted strike that killed security guards it called Hamas operatives.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/selenskyj-angriff-auf-kriegsschiff-in-libyen-nicht-abgesprochen/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Selenskyj: Angriff auf Kriegsschiff in Libyen nicht abgesprochen",
-   "link": "https://www.handelsblatt.com/politik/international/selenskyj-angriff-auf-kriegsschiff-in-libyen-nicht-abgesprochen/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-28T17:22:18.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "eurusd"
-   ],
-   "text": "Saab erhält von Ukraine Radar-Auftrag über 450 Millionen Euro +++ Russland meldet Angriffe auf Energieanlagen im Raum Kiew +++ Neun Tote bei Angriffen in Ukraine gemeldet +++ Der Newsblog.",
-   "sprache": "de"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/luftwaffenstuetzpunkt-usa-wehrten-offenbar-drohnen-an-britischer-militaerbasis-ab/100273458.html",
@@ -1034,8 +1034,8 @@
  "quellen": {
   "tagesschau": 14,
   "DW": 8,
-  "Spiegel Wirtschaft": 5,
-  "FAZ Wirtschaft": 5,
+  "Spiegel Wirtschaft": 4,
+  "FAZ Wirtschaft": 6,
   "Handelsblatt": 7,
   "BBC World": 6,
   "NYT World": 16,
