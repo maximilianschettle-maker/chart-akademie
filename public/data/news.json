@@ -1,7 +1,53 @@
 {
  "version": 1,
- "lastUpdated": "2026-11-29T13:24:12.666Z",
+ "lastUpdated": "2026-11-29T14:24:11.135Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-146.html",
+   "titel": "Russischer Angriffskrieg fordert Todesopfer auf beiden Seiten",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-146.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-11-29T14:22:26.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Russland hat erneut mehrere Regionen in der Ukraine angegriffen, mindestens drei Zivilisten wurden getötet. Die Ukraine griff laut Kreml mehrere Regionen in Russland mit Drohnen an - vor allem die um die Hauptstadt Moskau.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/schweizer-stimmen-f%C3%BCr-mehr-waffenexporte-und-b%C3%B6llerverbot/a-80090147",
+   "titel": "Schweizer stimmen für mehr Waffenexporte und Böllerverbot",
+   "link": "https://www.dw.com/de/schweizer-stimmen-für-mehr-waffenexporte-und-böllerverbot/a-80090147?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-11-29T14:13:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Bei einer Volksabstimmung in der Schweiz hat sich eine knappe Mehrheit für die Lockerung von Waffenexporten ausgesprochen. In einem weiteren Referendum gab es ein Ja zum Verbot von privatem Feuerwerk.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo",
+   "titel": "Switzerland votes to ease strict arms export rules, exit polls suggest",
+   "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-11-29T14:09:46.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "ruestung"
+   ],
+   "text": "The move would allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/iran-krieg-gespraech-zwischen-eisenkot-und-netanjahu-abgebrochen/100136895.html",
+   "titel": "+++ Iran-Krieg +++: Gespräch zwischen Eisenkot und Netanjahu abgebrochen",
+   "link": "https://www.handelsblatt.com/politik/international/iran-krieg-gespraech-zwischen-eisenkot-und-netanjahu-abgebrochen/100136895.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-11-29T13:44:39.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "US-Militär beschießt Frachter im Golf von Oman +++ Netanjahu bietet Eisenkot abwechselnde Regierungsführung an +++ Siedlerangriffe im Westjordanland +++ Der Newsblog.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/unternehmen/industrie/ruestung-deutsche-firmen-wollen-billig-marschflugkoerper-auf-den-markt-bringen/100271611.html",
    "titel": "Kriegswaffen: Rusty Dagger, Maelstrom oder Black Cap: Deutsche Rüstungsunternehmen setzen auf Billig-Marschflugkörper",
@@ -977,61 +1023,15 @@
    "maerkte": [],
    "text": "The struggle many face in buying a home has been the biggest issue of a bitter campaign.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/eu-haushalt-das-scheitern-des-sondergipfels-wirft-zweifel-auf-accg-201721661.html",
-   "titel": "EU-Budget: Dann war es den sparsamen Staaten um Deutschland zu viel",
-   "link": "https://www.faz.net/aktuell/wirtschaft/eu-haushalt-das-scheitern-des-sondergipfels-wirft-zweifel-auf-accg-201721661.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-11-27T05:17:23.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Mit einer Einigung auf den EU-Haushalt auf dem Sondergipfel hatte kaum jemand gerechnet. Wie der gescheitert ist, wirft aber Fragen auf.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/ozeanien/neuseeland-parlamentswahl-106.html",
-   "titel": "Neuseeland: Konservative verlieren Mehrheit - Labour hat auch keine",
-   "link": "https://www.tagesschau.de/ausland/ozeanien/neuseeland-parlamentswahl-106.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-11-27T05:09:05.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Nach der Wahl zeichnete sich ein sehr knappes Rennen ab. Nun ist klar: Neuseelands rechtsgerichtete Regierungskoalition unter Premier Luxon hat keine Mehrheit mehr. Jetzt spielt eine neue Partei die entscheidende Rolle.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c670278qk879o",
-   "titel": "New Zealand's ruling coalition falls short of parliamentary majority by one seat",
-   "link": "https://www.bbc.co.uk/news/articles/c670278qk879o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-11-27T03:28:15.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "The right-leaning ruling bloc led by the National Party has fallen short of the majority needed to govern.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/technik/it-internet/nvidia-chef-jensen-huang-und-der-offenbarungseid-des-silicon-valley/100248894.html",
-   "titel": "Nvidia: Nvidia ist nur der Anfang – Sechs Warnsignale, warum das Silicon Valley in der Krise steckt",
-   "link": "https://www.handelsblatt.com/technik/it-internet/nvidia-chef-jensen-huang-und-der-offenbarungseid-des-silicon-valley/100248894.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-27T03:00:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "halbleiter"
-   ],
-   "text": "Der Huang-Skandal zeigt die Abhängigkeiten der Tech-Industrie – von dem Chipkonzern, aber auch von Donald Trump. Und das sind nur zwei der Risiken, mit denen die wertvollsten Firmen der Welt kämpfen.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 15,
-  "DW": 6,
+  "DW": 7,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 4,
   "Handelsblatt": 8,
-  "BBC World": 5,
+  "BBC World": 6,
   "NYT World": 17,
   "EIA Today in Energy": 0
  }
