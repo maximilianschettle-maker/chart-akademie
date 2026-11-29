@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-11-29T11:24:08.264Z",
+ "lastUpdated": "2026-11-29T12:24:13.213Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html",
+   "titel": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
+   "link": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html",
+   "quelle": "NYT World",
+   "zeit": "2026-11-29T12:02:03.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The kingdom has sought support from several allies in its intensifying renewed fight with the Yemeni militia, which Iran backs.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-krieg-wie-ein-ehepaar-mit-dem-rad-aus-der-frontstadt-oleschky-floh/100273263.html",
    "titel": "Ukraine-Krieg: Wie ein Ehepaar mit dem Fahrrad aus der Frontstadt Oleschky floh",
@@ -230,7 +241,7 @@
   },
   {
    "id": "https://www.spiegel.de/wirtschaft/unternehmen/niedersachsen-ministerpraesident-olaf-lies-attackiert-vw-im-tarifstreit-a-375a7cc4-7263-474c-bfab-fe73106ba850",
-   "titel": "Niedersachsen: Ministerpräsident Olaf Lies attackiert VW im Tarifstreit",
+   "titel": "VW: Ministerpräsident Olaf Lies attackiert Volkswagen im Tarifstreit",
    "link": "https://www.spiegel.de/wirtschaft/unternehmen/niedersachsen-ministerpraesident-olaf-lies-attackiert-vw-im-tarifstreit-a-375a7cc4-7263-474c-bfab-fe73106ba850#ref=rss",
    "quelle": "Spiegel Wirtschaft",
    "zeit": "2026-11-29T03:57:00.000Z",
@@ -1010,17 +1021,6 @@
    "maerkte": [],
    "text": "Milorad Dodik war über mehr als 20 Jahre der mächtige Mann in der serbisch dominierten Republika Srpska. 2025 musste er nach internationalem Druck zurücktreten. Nun macht er seinen Sohn zum Regierungschef. Von Oliver Soos.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cqvg2nlr8kd8o",
-   "titel": "Met Police ruined my life, says Kenyan man wrongly convicted over attack on UK couple",
-   "link": "https://www.bbc.co.uk/news/articles/cqvg2nlr8kd8o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-11-27T00:48:11.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Evidence from a British police officer helped convict Ali Kololo over a 2011 attack in the Kenyan resort of Lamu.",
-   "sprache": "en"
   }
  ],
  "quellen": {
@@ -1030,7 +1030,7 @@
   "FAZ Wirtschaft": 4,
   "Handelsblatt": 8,
   "BBC World": 6,
-  "NYT World": 15,
+  "NYT World": 16,
   "EIA Today in Energy": 0
  }
 }
