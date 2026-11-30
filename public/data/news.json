@@ -1,7 +1,84 @@
 {
  "version": 1,
- "lastUpdated": "2026-11-30T09:24:11.301Z",
+ "lastUpdated": "2026-11-30T10:24:19.645Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-deutsche-isar-aerospace-will-100-meter-hohe-rakete-bauen/100272343.html",
+   "titel": "Raumfahrt: Isar Aerospace weitet Produktion massiv aus – und will eine 100 Meter große Rakete bauen",
+   "link": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-deutsche-isar-aerospace-will-100-meter-hohe-rakete-bauen/100272343.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-11-30T10:16:36.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Das Start-up eröffnet am Montag ein Werk bei München und erhöht wohl direkt die Kapazitäten: Die hohe Nachfrage sorgt für Wachstum. Zudem gibt es eine spektakuläre Neuentwicklung.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
+   "titel": "With Gaza Cease-Fire Stalled, Trump Convenes Board of Peace",
+   "link": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
+   "quelle": "NYT World",
+   "zeit": "2026-11-30T10:05:13.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "President Trump’s aides have voiced increasing frustration over delays in his peace plan for Gaza, and have pressed Benjamin Netanyahu to move ahead with the truce.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/11/30/world/europe/world-war-3-iran-ukraine-nuclear-trump.html",
+   "titel": "Are We Closer Than We Think to World War III?",
+   "link": "https://www.nytimes.com/2026/11/30/world/europe/world-war-3-iran-ukraine-nuclear-trump.html",
+   "quelle": "NYT World",
+   "zeit": "2026-11-30T10:00:31.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "In a world increasingly at war, the danger is rising that regional conflicts could merge, pitting great powers directly against one another.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/hanks-welt/friedrich-merz-und-die-schuldenbremse-der-kanzler-und-sein-wortbruch-accg-201715619.html",
+   "titel": "Hanks Welt: Merz' entsetzliche Glaubwürdigkeitslücke",
+   "link": "https://www.faz.net/aktuell/wirtschaft/hanks-welt/friedrich-merz-und-die-schuldenbremse-der-kanzler-und-sein-wortbruch-accg-201715619.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-11-30T09:59:56.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Der Bundeskanzler hat schon vor seiner Wahl Versprechen gebrochen. Das wäre verzeihbar, hätte der Wortbruch eine Verbesserung gebracht. Aber die Bilanz ist verheerend.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/protest-gegen-siegmund-wahl-in-sachsen-anhalt-100.html",
+   "titel": "Sachsen-Anhalt: SPD, Linke und Grüne planen Protest gegen Siegmund-Wahl",
+   "link": "https://www.tagesschau.de/inland/protest-gegen-siegmund-wahl-in-sachsen-anhalt-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-11-30T09:45:51.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Am 8. Dezember könnte in Sachsen-Anhalt der erste AfD-Ministerpräsident gewählt werden. Die Bundestagsfraktionen von SPD, Linke und Grünen wollen vor Ort protestieren. Linke-Kandidatin von Angern hofft weiter auf eine überparteiliche Lösung",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/konservative-und-ultrarechte-gewinnen-wahl-in-spanien/a-80094844",
+   "titel": "Konservative und Ultrarechte gewinnen Wahl in Spanien",
+   "link": "https://www.dw.com/de/konservative-und-ultrarechte-gewinnen-wahl-in-spanien/a-80094844?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-11-30T09:44:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "In Spanien hat das rechte Lager aus der konservativen PP und der ultrarechten Vox-Partei die vorgezogene Parlamentswahl klar gewonnen. Die Ära des sozialistischen Regierungschefs Pedro Sánchez ist zu Ende.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-was-berlin-aus-dem-scheitern-von-pedro-sanchez-lernen-kann/100273550.html",
+   "titel": "Kommentar: Was Berlin aus dem Scheitern von Pedro Sánchez lernen kann",
+   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-was-berlin-aus-dem-scheitern-von-pedro-sanchez-lernen-kann/100273550.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-11-30T09:31:49.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die rechtsnationalistische Vox ist der Schlüssel für eine rechte Mehrheit in Spanien. Das ist brandgefährlich, aber ein Machtwechsel in Madrid war dringend nötig.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/europa/spanien-portraet-feijoo-100.html",
    "titel": "Alberto Núñez Feijóo: Der Anti-Sánchez",
@@ -32,7 +109,7 @@
    "zeit": "2026-11-30T08:31:00.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Die Angriffe der Trump-Regierung auf Hochschulen in den USA gefällt vielen AfD-Politikern in Deutschland. Es zeigt: Wissenschaft und Populismus sind nicht die besten Freunde. Und dafür gibt es gute Gründe.",
+   "text": "Die Angriffe der Trump-Regierung auf Hochschulen in den USA gefallen vielen AfD-Politikern in Deutschland. Das zeigt: Wissenschaft und Populismus sind nicht die besten Freunde. Und dafür gibt es gute Gründe.",
    "sprache": "de"
   },
   {
@@ -935,97 +1012,14 @@
    "maerkte": [],
    "text": "Zwei Männer wurden bei einem israelischen Luftangriff auf eine Klinik im Gazastreifen getötet. Deutschlands Umweltminister plädiert für Umbau des Rheins. Der DW-Nachrichtenüberblick.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o",
-   "titel": "Eight killed in Peruvian military helicopter crash",
-   "link": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-11-28T04:19:16.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "aktien"
-   ],
-   "text": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/afrika/malawi-treibstoffkrise-100.html",
-   "titel": "Treibstoffkrise in Malawi: Kaum Geld - und dann der Iran-Krieg",
-   "link": "https://www.tagesschau.de/ausland/afrika/malawi-treibstoffkrise-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-11-28T03:34:41.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "Malawi leidet unter einer extremen Treibstoffkrise. Die fragile Wirtschaft hängt vom Tabakexport ab - zu schwachen Deviseneinnahmen kommt die Situation an der Straße von Hormus hinzu. Die Krise wirkt sich auf alle Lebensbereiche aus. Von C.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/asien/iran-usa-frachter-beschuss-golf-oman-100.html",
-   "titel": "US-Militär beschießt Frachter im Golf von Oman",
-   "link": "https://www.tagesschau.de/ausland/asien/iran-usa-frachter-beschuss-golf-oman-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-11-28T03:27:38.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Im Golf von Oman hat das US-Militär nach eigenen Angaben ein Handelsschiff beschossen. Die Besatzung habe versucht, die US-Blockade iranischer Häfen zu durchbrechen. Das Schiff sei manövrierunfähig, die Crew unverletzt.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/11/27/world/europe/russia-ai-journey-conference.html",
-   "titel": "Russia’s Big Ambitions for A.I. Are Undercut by Constraints of War",
-   "link": "https://www.nytimes.com/2026/11/27/world/europe/russia-ai-journey-conference.html",
-   "quelle": "NYT World",
-   "zeit": "2026-11-27T21:41:12.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Russian officials see artificial intelligence as a way to solve the country’s pressing problems. But Russia’s technological development has been held back.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/11/27/world/africa/johannesburg-mayor-zille-mashaba-anc.html",
-   "titel": "Johannesburg Lawmakers Snub Helen Zille in Mayoral Election",
-   "link": "https://www.nytimes.com/2026/11/27/world/africa/johannesburg-mayor-zille-mashaba-anc.html",
-   "quelle": "NYT World",
-   "zeit": "2026-11-27T20:51:21.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "The selection of Herman Mashaba to lead South Africa’s wealthiest city was a blow to Helen Zille, the candidate whose party won the most votes in the election.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cvrlgz6g0ekgo",
-   "titel": "Capsized tanker carrying 7,000 tonnes of diesel to be towed away from Ibiza",
-   "link": "https://www.bbc.co.uk/news/articles/cvrlgz6g0ekgo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-11-27T20:34:45.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "There are fears of a major oil spillage off Ibiza but the ship's fuel tanks are so far intact.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/ki-ex-us-arbeitsminister-robert-reich-will-die-macht-der-techmilliardaere-brechen-a-36aa8aa5-d8a0-4cd8-91a2-88d3fa5ed2e0",
-   "titel": "KI: Ex-US-Arbeitsminister Robert Reich will die Macht der Techmilliardäre brechen",
-   "link": "https://www.spiegel.de/wirtschaft/ki-ex-us-arbeitsminister-robert-reich-will-die-macht-der-techmilliardaere-brechen-a-36aa8aa5-d8a0-4cd8-91a2-88d3fa5ed2e0#ref=rss",
-   "quelle": "Spiegel Wirtschaft",
-   "zeit": "2026-11-27T19:28:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Robert Reich gilt als Vordenker der Demokratischen Partei und war Arbeitsminister unter Bill Clinton. Er hat einen Vorschlag, wie die Macht der KI-Milliardäre zu brechen wäre.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 16,
-  "DW": 6,
+  "DW": 7,
   "Spiegel Wirtschaft": 3,
-  "FAZ Wirtschaft": 3,
-  "Handelsblatt": 7,
+  "FAZ Wirtschaft": 4,
+  "Handelsblatt": 6,
   "BBC World": 4,
   "NYT World": 15,
   "EIA Today in Energy": 0
