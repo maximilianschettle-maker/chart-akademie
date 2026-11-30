@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-11-30T11:24:10.896Z",
+ "lastUpdated": "2026-11-30T11:49:58.806Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
+   "titel": "Spain’s Far Right Weighs Joining Coalition as Sánchez Quits as Socialist Chief",
+   "link": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
+   "quelle": "NYT World",
+   "zeit": "2026-11-30T11:32:21.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Vox, a far-right party, made large gains in the general election, helping to defeat Prime Minister Pedro Sánchez, who resigned as leader of the left-wing Socialist Party.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.dw.com/de/israel-billigt-internationale-friedenstruppe-im-gazastreifen/a-80096120",
+   "titel": "Israel billigt internationale Friedenstruppe im Gazastreifen",
+   "link": "https://www.dw.com/de/israel-billigt-internationale-friedenstruppe-im-gazastreifen/a-80096120?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-11-30T11:27:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Aufgabe der Stabilisierungstruppe soll darin bestehen, die islamistische Terrororganisation Hamas zu entwaffnen. Israel kündigte zudem an, mutmaßliche Angriffe auf Journalisten im Westjordanland zu untersuchen.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/spanien-sanchez-tritt-nach-wahlniederlage-zurueck/100273733.html",
    "titel": "Spanien: Sánchez tritt nach Wahlniederlage zurück",
@@ -124,17 +146,6 @@
    "maerkte": [],
    "text": "Bereits zum zweiten Mal ist Alberto Núñez Feijóo mit der PP Spaniens stärkste Kraft geworden - und dieses Mal reichen die Stimmen für eine Regierungsbildung. Der Galizier will vieles anders machen als Amtsinhaber Sánchez. Von J. Macher.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
-   "titel": "Spain’s Far Right Expected to Offer Clues About Joining New Government",
-   "link": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
-   "quelle": "NYT World",
-   "zeit": "2026-11-30T09:07:34.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Vox, a far-right party, made large gains in the general election and could either join a coalition or support the mainstream conservative candidate to become prime minister.",
-   "sprache": "en"
   },
   {
    "id": "https://www.dw.com/de/bauchgef%C3%BChl-statt-beweis-warum-populismus-die-wissenschaft-bedroht/a-80033377",
@@ -1003,26 +1014,15 @@
    "maerkte": [],
    "text": "Der Vorschlag des Arbeitsministers zur Reform der Rente liegt auf dem Tisch - und der Gegenwind aus der Union ist recht rau. Dem Koalitionspartner stößt auf, dass die \"Rente mit 63\" im Kern erhalten bleibt. Doch nicht nur das.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/asien/gaza-israel-angriff-hamas-aerzte-ohne-grenzen-100.html",
-   "titel": "Mitarbeiter von Ärzte ohne Grenzen im Gazastreifen getötet",
-   "link": "https://www.tagesschau.de/ausland/asien/gaza-israel-angriff-hamas-aerzte-ohne-grenzen-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-11-28T09:58:16.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Israel wirft der Hamas im Gazastreifen immer wieder vor, sich als humanitäre Helfer auszugeben. Nun hat das Militär bei einem Angriff zwei Wachleute von Ärzte ohne Grenzen getötet. Die Hilfsorganisation zeigt sich empört.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 16,
-  "DW": 7,
+  "DW": 8,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 5,
   "Handelsblatt": 6,
-  "BBC World": 4,
+  "BBC World": 3,
   "NYT World": 15,
   "EIA Today in Energy": 0
  }
