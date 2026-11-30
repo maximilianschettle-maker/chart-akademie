@@ -1,17 +1,90 @@
 {
  "version": 1,
- "lastUpdated": "2026-11-30T11:49:58.806Z",
+ "lastUpdated": "2026-11-30T13:24:13.514Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/hormus-seeminen-drohne-zerstoert-100.html",
+   "titel": "USA melden Zerstörung von iranischer Seeedrohne",
+   "link": "https://www.tagesschau.de/ausland/asien/hormus-seeminen-drohne-zerstoert-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-11-30T13:22:46.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "Die Straße von Hormus ist im Iran-Krieg zum zentralen Konfliktpunkt zwischen Iran und den USA geworden. Jetzt meldet das US-Militär einen Erfolg im Kampf gegen iranische Seeminen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-raffinerie-konzern-dangote-legt-groessten-boersengang-afrikas-hin-faz-200452404.html",
+   "titel": "Business-Ticker: Nigerianischer Raffinerie-Konzern Dangote legt größten Börsengang Afrikas hin",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-raffinerie-konzern-dangote-legt-groessten-boersengang-afrikas-hin-faz-200452404.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-11-30T13:14:33.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "oel",
+    "aktien"
+   ],
+   "text": "Clariant kauft in USA zu und bekommt neuen Großaktionär +++ Ministerpräsident Lies attackiert Volkswagen im Tarifstreit +++ OpenAI reicht Gegenklage gegen Apple ein +++ alle Neuigkeiten im Unternehmen-Liveblog",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
    "titel": "Spain’s Far Right Weighs Joining Coalition as Sánchez Quits as Socialist Chief",
    "link": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
    "quelle": "NYT World",
-   "zeit": "2026-11-30T11:32:21.000Z",
+   "zeit": "2026-11-30T13:10:10.000Z",
    "kategorie": "politik",
    "maerkte": [],
    "text": "Vox, a far-right party, made large gains in the general election, helping to defeat Prime Minister Pedro Sánchez, who resigned as leader of the left-wing Socialist Party.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/istgh-duterte-100.html",
+   "titel": "Prozess in Den Haag: Duterte plädiert auf nicht schuldig",
+   "link": "https://www.tagesschau.de/ausland/asien/istgh-duterte-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-11-30T12:51:07.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Der philippinische Ex-Präsident Duterte muss sich in Den Haag wegen seines \"Kriegs gegen Drogen\" verantworten. Ihm werden Verbrechen gegen die Menschlichkeit vorgeworfen. Zum Prozessauftakt plädierte er auf nicht schuldig.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/nvidia-superchips-in-shanghai-schmuggelroute-fuehrte-ueber-malaysia-accg-201729486.html",
+   "titel": "Schmuggel-Skandal: Wie kamen Nvidias Superchips ins Shanghaier Rechenzentrum?",
+   "link": "https://www.faz.net/aktuell/wirtschaft/nvidia-superchips-in-shanghai-schmuggelroute-fuehrte-ueber-malaysia-accg-201729486.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-11-30T12:48:46.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "halbleiter"
+   ],
+   "text": "Erstmals in der Nvidia-Affäre werden die besten Chips des US-Herstellers in China entdeckt – an allen Sanktionsregeln der amerikanischen Regierung vorbei. Die Schmuggelspur führt nach Südostasien.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go",
+   "titel": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
+   "link": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-11-30T12:45:13.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The move follows days of disruption to digital payments through banks and payment platforms.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/spanien-sanchez-ruecktritt-100.html",
+   "titel": "Nach Wahlniederlage in Spanien: Sánchez tritt als Parteichef zurück",
+   "link": "https://www.tagesschau.de/ausland/europa/spanien-sanchez-ruecktritt-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-11-30T12:28:48.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Der abgewählte spanische Ministerpräsident Sánchez zieht Konsequenzen aus der Wahlniederlage: Er tritt als Vorsitzender der Sozialistischen Partei zurück und verzichtet auch auf sein Abgeordnetenmandat.",
+   "sprache": "de"
   },
   {
    "id": "https://www.dw.com/de/israel-billigt-internationale-friedenstruppe-im-gazastreifen/a-80096120",
@@ -144,7 +217,7 @@
    "zeit": "2026-11-30T09:16:27.000Z",
    "kategorie": "politik",
    "maerkte": [],
-   "text": "Bereits zum zweiten Mal ist Alberto Núñez Feijóo mit der PP Spaniens stärkste Kraft geworden - und dieses Mal reichen die Stimmen für eine Regierungsbildung. Der Galizier will vieles anders machen als Amtsinhaber Sánchez. Von J. Macher.",
+   "text": "Bereits zum zweiten Mal ist Alberto Núñez Feijóo mit der PP Spaniens stärkste Kraft geworden - und dieses Mal reichen die Stimmen für eine Regierungsbildung. Der Galicier will vieles anders machen als Amtsinhaber Sánchez. Von J. Macher.",
    "sprache": "de"
   },
   {
@@ -948,82 +1021,16 @@
    ],
    "text": "Die Wahl am Sonntag dürfte eine Zäsur markieren. Ein Bündnis rechter Parteien wird wohl die nächste Regierung stellen. Das hätte Folgen für Spaniens Wirtschaft und für Europa.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-bietet-waffenruhe-im-schwarzen-meer-an/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Russland stellt Atom-U-Boot mit Hyperschallraketen in Dienst",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-bietet-waffenruhe-im-schwarzen-meer-an/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-28T15:09:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Russland meldet Angriffe auf Energieanlagen im Raum Kiew +++ Neun Tote bei Angriffen in Ukraine gemeldet +++ Selenskyj: Angriff auf Schiff in Libyen war nicht abgesprochen +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/wahl-in-spanien-vox-plant-radikale-kuerzungen-nach-milei-vorbild-accg-201722436.html",
-   "titel": "Wahl in Spanien: Vox plant radikale Kürzungen nach Milei-Vorbild",
-   "link": "https://www.faz.net/aktuell/wirtschaft/wahl-in-spanien-vox-plant-radikale-kuerzungen-nach-milei-vorbild-accg-201722436.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-11-28T14:36:14.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Gewinnt die spanische Rechte am Sonntag die Wahl? Dann könnte dem Wachstumsmotor Europas ein wirtschaftspolitischer Kurswechsel bevorstehen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/wahl-in-spanien-kuerzungen-und-ende-der-energiewende-accg-201722436.html",
-   "titel": "Wahl in Spanien: Kürzung statt Wachstum?",
-   "link": "https://www.faz.net/aktuell/wirtschaft/wahl-in-spanien-kuerzungen-und-ende-der-energiewende-accg-201722436.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-11-28T14:36:14.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Gewinnt die spanische Rechte am Sonntag die Wahl? Dann könnte dem Wachstumsmotor Europas ein wirtschaftspolitischer Kurswechsel bevorstehen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/russland-rosstat-datenleak-hacker-100.html",
-   "titel": "Datenleak zeigt Ausmaß russischer Verluste im Krieg gegen die Ukraine",
-   "link": "https://www.tagesschau.de/ausland/europa/russland-rosstat-datenleak-hacker-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-11-28T12:16:17.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Russland hält die offiziellen Zahlen zu seinen Verlusten im Ukraine-Krieg unter Verschluss. Nun liefert ein Hackerangriff auf die Statistikbehörde Einblicke - und gibt Hinweise auf Hunderttausende getötete russische Soldaten. Von L. Becker.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o",
-   "titel": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-   "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-11-28T10:34:58.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/rentenplaene-reaktionen-102.html",
-   "titel": "Kritik aus der Union an Rentenplänen von Arbeitsminister Schweitzer",
-   "link": "https://www.tagesschau.de/inland/rentenplaene-reaktionen-102.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-11-28T10:11:40.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Der Vorschlag des Arbeitsministers zur Reform der Rente liegt auf dem Tisch - und der Gegenwind aus der Union ist recht rau. Dem Koalitionspartner stößt auf, dass die \"Rente mit 63\" im Kern erhalten bleibt. Doch nicht nur das.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 16,
+  "tagesschau": 15,
   "DW": 8,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 5,
   "Handelsblatt": 6,
   "BBC World": 3,
-  "NYT World": 15,
+  "NYT World": 14,
   "EIA Today in Energy": 0
  }
 }
