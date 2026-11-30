@@ -1,7 +1,51 @@
 {
  "version": 1,
- "lastUpdated": "2026-11-30T20:24:11.947Z",
+ "lastUpdated": "2026-11-30T21:24:08.169Z",
  "eintraege": [
+  {
+   "id": "https://www.spiegel.de/wirtschaft/soziales/schwarz-rot-xxl-gesetzespaket-ein-energie-durchbruch-chaotisch-kommuniziert-a-3819963e-36bc-4ab4-9093-c99af470559d",
+   "titel": "Schwarz-Rot: XXL-Gesetzespaket - ein Energie-Durchbruch, chaotisch kommuniziert",
+   "link": "https://www.spiegel.de/wirtschaft/soziales/schwarz-rot-xxl-gesetzespaket-ein-energie-durchbruch-chaotisch-kommuniziert-a-3819963e-36bc-4ab4-9093-c99af470559d#ref=rss",
+   "quelle": "Spiegel Wirtschaft",
+   "zeit": "2026-11-30T21:11:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die Koalition hat sich nach Monaten auf ein großes Energiepaket geeinigt. Wirtschaftsministerin Reiche muss einige Niederlagen hinnehmen. Der nächste Streit steht bereits bevor. Da geht es ums Tanken.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html",
+   "titel": "Lebanon Arrests Former Syrian General Accused of Chemical Weapons Attacks",
+   "link": "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html",
+   "quelle": "NYT World",
+   "zeit": "2026-11-30T21:00:58.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The general, Bassam al-Hassan, fled Syria after the regime of Bashar al-Assad collapsed, and he has also been tied to the 2012 disappearance of an American journalist.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html",
+   "titel": "Amid Israel-Hezbollah Conflict, How Life Goes On in Lebanon",
+   "link": "https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html",
+   "quelle": "NYT World",
+   "zeit": "2026-11-30T20:32:26.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The country’s people are known for enduring through hardship and turmoil, but many are exhausted by the suffering and dread of daily life after another year of conflict.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/11/30/world/spain-election-europe-right.html",
+   "titel": "Another Step Toward a Changed Europe?",
+   "link": "https://www.nytimes.com/2026/11/30/world/spain-election-europe-right.html",
+   "quelle": "NYT World",
+   "zeit": "2026-11-30T20:32:17.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "A strong showing by the far right in Spain this weekend could be the first in a wave of elections that ultimately remakes the E.U.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/eeg-reform-friendly-fire-in-der-energiepolitik-201732141.html",
    "titel": "Erneuerbares-Energien-Gesetz: Friendly fire in der Energiepolitik",
@@ -33,17 +77,6 @@
    "kategorie": "politik",
    "maerkte": [],
    "text": "A coalition of parties on the center left won more votes in the general elections in September, but disagreements doomed their chances of taking power.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html",
-   "titel": "Lebanon Arrests Former Syrian General Accused of Chemical Weapons Attacks",
-   "link": "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html",
-   "quelle": "NYT World",
-   "zeit": "2026-11-30T19:28:35.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The general, Bassam al-Hassan, fled Syria after the regime of Bashar al-Assad collapsed, and he has also been tied to the 2012 disappearance of an American journalist.",
    "sprache": "en"
   },
   {
@@ -103,7 +136,7 @@
   },
   {
    "id": "https://www.spiegel.de/wirtschaft/berlin-koalition-verhandelt-weiter-ueber-details-bei-oekostrom-und-netzpaket-a-e006542e-428b-4958-be27-e61ee9c126d0",
-   "titel": "Berlin: Koalition verhandelt weiter über Details bei Ökostrom und Netzpaket",
+   "titel": "CDU/CSU und SPD: Koalition verhandelt weiter über Details bei Ökostrom und Netzpaket",
    "link": "https://www.spiegel.de/wirtschaft/berlin-koalition-verhandelt-weiter-ueber-details-bei-oekostrom-und-netzpaket-a-e006542e-428b-4958-be27-e61ee9c126d0#ref=rss",
    "quelle": "Spiegel Wirtschaft",
    "zeit": "2026-11-30T17:23:00.000Z",
@@ -140,9 +173,9 @@
    "link": "https://www.tagesschau.de/inland/innenpolitik/rente-spd-union-100.html",
    "quelle": "tagesschau",
    "zeit": "2026-11-30T17:00:15.000Z",
-   "kategorie": "politik",
+   "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Im Rentenstreit vertrauen sich die Koalitionspartner kaum noch - nicht mal auf Zahlen können sie sich einigen. Am Abend berät Arbeitsminister Schweitzer mit führenden Unionsvertretern im Kanzleramt. Von Jan-Peter Bartels.",
+   "text": "Im Rentenstreit vertrauen sich die Koalitionspartner kaum noch - nicht mal auf Zahlen können sie sich einigen. Für den Abend war ein Treffen von Arbeitsminister Schweitzer mit führenden Unionsvertretern im Kanzleramt angesetzt. Von J.-P. Ba",
    "sprache": "de"
   },
   {
@@ -428,17 +461,6 @@
    "maerkte": [],
    "text": "Der spanische Ministerpräsident zieht sich von der Parteispitze der Sozialisten zurück. Auch seinen Sitz im Parlament will er nach dem Sieg des rechten Blocks nicht wieder einnehmen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html",
-   "titel": "Amid Israel-Hezbollah Conflict, How Life Goes On in Lebanon",
-   "link": "https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html",
-   "quelle": "NYT World",
-   "zeit": "2026-11-30T11:12:41.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The country’s people are known for enduring through hardship and turmoil, but many are exhausted by the suffering and dread of daily life after another year of conflict.",
-   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/ausland/europa/internationaler-strafgerichtshof-umgang-sanktionen-100.html",
@@ -989,40 +1011,16 @@
    "maerkte": [],
    "text": "The kingdom has sought support from several allies in its intensifying renewed fight with the Yemeni militia, which Iran backs.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-krieg-wie-ein-ehepaar-mit-dem-rad-aus-der-frontstadt-oleschky-floh/100273263.html",
-   "titel": "Ukraine-Krieg: Wie ein Ehepaar mit dem Fahrrad aus der Frontstadt Oleschky floh",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-wie-ein-ehepaar-mit-dem-rad-aus-der-frontstadt-oleschky-floh/100273263.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-29T11:16:27.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Russland und die Ukraine haben kürzlich Hunderte Einwohner aus der Südukraine evakuiert. Das Ehepaar Krjutschkow hatte die Heimat schon verlassen. Über das Leben unter russischer Besetzung.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/oel-opec-plus-will-foerderziele-im-ersten-quartal-unveraendert-lassen/100273527.html",
-   "titel": "Öl: Opec plus will Förderziele im ersten Quartal unverändert lassen",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/oel-opec-plus-will-foerderziele-im-ersten-quartal-unveraendert-lassen/100273527.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-29T10:46:32.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "Die Mitglieder des Öl-Kartells beraten an diesem Sonntag über die künftigen Fördermengen. Ein großer Test steht der Allianz im kommenden Jahr bevor, falls die Preise weiter fallen.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 14,
   "DW": 6,
-  "Spiegel Wirtschaft": 2,
+  "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 5,
   "Handelsblatt": 8,
   "BBC World": 10,
-  "NYT World": 16,
+  "NYT World": 15,
   "EIA Today in Energy": 0
  }
 }
