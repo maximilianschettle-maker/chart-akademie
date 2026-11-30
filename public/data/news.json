@@ -1,10 +1,43 @@
 {
  "version": 1,
- "lastUpdated": "2026-11-30T10:24:19.645Z",
+ "lastUpdated": "2026-11-30T11:24:10.896Z",
  "eintraege": [
   {
+   "id": "https://www.handelsblatt.com/politik/international/spanien-sanchez-tritt-nach-wahlniederlage-zurueck/100273733.html",
+   "titel": "Spanien: Sánchez tritt nach Wahlniederlage zurück",
+   "link": "https://www.handelsblatt.com/politik/international/spanien-sanchez-tritt-nach-wahlniederlage-zurueck/100273733.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-11-30T11:16:36.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Der spanische Ministerpräsident zieht sich von der Parteispitze der Sozialisten zurück. Auch seinen Sitz im Parlament will er nach dem Sieg des rechten Blocks nicht wieder einnehmen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/internationaler-strafgerichtshof-umgang-sanktionen-100.html",
+   "titel": "Internationaler Strafgerichtshof: Recht sprechen unter Sanktionsdruck",
+   "link": "https://www.tagesschau.de/ausland/europa/internationaler-strafgerichtshof-umgang-sanktionen-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-11-30T11:05:38.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Die USA lassen keinen Zweifel daran - sie wollen den Internationalen Strafgerichtshof \"zerlegen\". Eines ihrer Mittel sind Sanktionen gegen das Gericht und gegen die Richter. Was bedeutet das für sie - und kann die EU sie schützen? Von J.-M.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
+   "titel": "With Gaza Cease-Fire Stalled, Trump Convenes Board of Peace",
+   "link": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
+   "quelle": "NYT World",
+   "zeit": "2026-11-30T10:39:45.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "President Trump’s aides have voiced increasing frustration over delays in his peace plan for Gaza, and have pressed Prime Minister Benjamin Netanyahu of Israel to move ahead with the truce.",
+   "sprache": "en"
+  },
+  {
    "id": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-deutsche-isar-aerospace-will-100-meter-hohe-rakete-bauen/100272343.html",
-   "titel": "Raumfahrt: Isar Aerospace weitet Produktion massiv aus – und will eine 100 Meter große Rakete bauen",
+   "titel": "Raumfahrt: Isar Aerospace weitet Produktion massiv aus – und die neue Rakete wird so groß wie die „New Glenn“",
    "link": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-deutsche-isar-aerospace-will-100-meter-hohe-rakete-bauen/100272343.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-11-30T10:16:36.000Z",
@@ -14,22 +47,24 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
-   "titel": "With Gaza Cease-Fire Stalled, Trump Convenes Board of Peace",
-   "link": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
-   "quelle": "NYT World",
-   "zeit": "2026-11-30T10:05:13.000Z",
+   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/red-cat-uebernimmt-steyr-motors-droht-europa-ein-ruestungsengpass-accg-201715267.html",
+   "titel": "Rüstungsindustrie: Wenn der Antrieb zum Engpass wird",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/red-cat-uebernimmt-steyr-motors-droht-europa-ein-ruestungsengpass-accg-201715267.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-11-30T10:09:58.000Z",
    "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "President Trump’s aides have voiced increasing frustration over delays in his peace plan for Gaza, and have pressed Benjamin Netanyahu to move ahead with the truce.",
-   "sprache": "en"
+   "maerkte": [
+    "ruestung"
+   ],
+   "text": "Der US-Drohnenhersteller Red Cat will Steyr Motors aus Österreich, weil dessen leichte Antriebe unbemannte Systeme antreiben. Ein Schlüsselteil der europäischen Drohnenindustrie droht abzuwandern.",
+   "sprache": "de"
   },
   {
    "id": "https://www.nytimes.com/2026/11/30/world/europe/world-war-3-iran-ukraine-nuclear-trump.html",
    "titel": "Are We Closer Than We Think to World War III?",
    "link": "https://www.nytimes.com/2026/11/30/world/europe/world-war-3-iran-ukraine-nuclear-trump.html",
    "quelle": "NYT World",
-   "zeit": "2026-11-30T10:00:31.000Z",
+   "zeit": "2026-11-30T10:00:32.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "In a world increasingly at war, the danger is rising that regional conflicts could merge, pitting great powers directly against one another.",
@@ -259,7 +294,7 @@
   },
   {
    "id": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
-   "titel": "Pedro Sánchez Loses Re-Election in Spain to Conservatives",
+   "titel": "Pedro Sánchez Loses Re-election in Spain to Conservatives",
    "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
    "quelle": "NYT World",
    "zeit": "2026-11-30T00:35:26.000Z",
@@ -979,46 +1014,13 @@
    "maerkte": [],
    "text": "Israel wirft der Hamas im Gazastreifen immer wieder vor, sich als humanitäre Helfer auszugeben. Nun hat das Militär bei einem Angriff zwei Wachleute von Ärzte ohne Grenzen getötet. Die Hilfsorganisation zeigt sich empört.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-umweltminister-plaediert-fuer-umbau-des-rheins/100137034.html",
-   "titel": "+++ Bundespolitik +++: Umweltminister plädiert für Umbau des Rheins",
-   "link": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-umweltminister-plaediert-fuer-umbau-des-rheins/100137034.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-28T09:54:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Reaktionen auf Rentenentwurf +++ Bundestag verabschiedet Haushaltsbegleitgesetz für 2027 +++ Klingbeil warnt Koalition vor Blockade bei Einkommensteuerentlastung +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/spanien-vor-der-wahl-rechte-vox-distanziert-sich-von-trump/100268861.html",
-   "titel": "Spanien: „Die Linken wissen nicht, wie sie reagieren sollen“ – Spaniens Rechte probiert neuen Kurs",
-   "link": "https://www.handelsblatt.com/politik/international/spanien-vor-der-wahl-rechte-vox-distanziert-sich-von-trump/100268861.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-28T09:52:19.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Nach der Wahl am Sonntag könnte Vox in die spanische Regierung einziehen. Die Partei setzte sich einst gegen Separatisten ein und hofierte Trump. Jetzt ist die Strategie eine andere.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/news-kompakt-t%C3%B6dlicher-angriff-auf-gaza-helfer/a-80083580",
-   "titel": "News kompakt: Tödlicher Angriff auf Gaza-Helfer",
-   "link": "https://www.dw.com/de/news-kompakt-tödlicher-angriff-auf-gaza-helfer/a-80083580?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-11-28T08:32:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Zwei Männer wurden bei einem israelischen Luftangriff auf eine Klinik im Gazastreifen getötet. Deutschlands Umweltminister plädiert für Umbau des Rheins. Der DW-Nachrichtenüberblick.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 16,
   "DW": 7,
   "Spiegel Wirtschaft": 3,
-  "FAZ Wirtschaft": 4,
+  "FAZ Wirtschaft": 5,
   "Handelsblatt": 6,
   "BBC World": 4,
   "NYT World": 15,
