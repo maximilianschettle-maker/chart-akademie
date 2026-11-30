@@ -1,7 +1,97 @@
 {
  "version": 1,
- "lastUpdated": "2026-11-30T15:24:11.623Z",
+ "lastUpdated": "2026-11-30T16:24:09.192Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/international/spanien-machtpoker-in-madrid-wie-viel-einfluss-bekommt-vox/100273746.html",
+   "titel": "Spanien: Machtpoker in Madrid – wie viel Einfluss bekommt Vox?",
+   "link": "https://www.handelsblatt.com/politik/international/spanien-machtpoker-in-madrid-wie-viel-einfluss-bekommt-vox/100273746.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-11-30T16:18:59.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die Konservativen gewinnen die Wahl, brauchen aber die rechtspopulistische Vox. Um die aus der Regierung zu halten, schlägt eine Regionalpartei ein ungewöhnliches Manöver vor.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/energie-koalition-einigt-sich-bei-oekostrom-und-netzpaket/100273843.html",
+   "titel": "Energie: Koalition einigt sich bei Ökostrom und Netzpaket",
+   "link": "https://www.handelsblatt.com/politik/deutschland/energie-koalition-einigt-sich-bei-oekostrom-und-netzpaket/100273843.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-11-30T16:11:13.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die Union und die SPD erzielen eine Einigung bei der EEG‑Novelle und bringen ein Netzpaket auf den Weg. Auch die Einspeisevergütung für kleine Solaranlagen soll bleiben.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/koalition-sagt-hubertus-heil-die-wahrheit-poker-um-die-rentenmilliarden/100273704.html",
+   "titel": "Koalition: Sagt Hubertus Heil die Wahrheit? Poker um die Rentenmilliarden",
+   "link": "https://www.handelsblatt.com/politik/deutschland/koalition-sagt-hubertus-heil-die-wahrheit-poker-um-die-rentenmilliarden/100273704.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-11-30T15:53:46.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Der Ex-Arbeitsminister äußert sich in einer Talkshow zur Finanzwirkung der geplanten Rentenreform. Doch ehemalige Mitglieder der Alterssicherungskommission widersprechen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-anthropic-verzoegert-ki-modell-um-mindestens-sechs-wochen-faz-200452404.html",
+   "titel": "Business-Ticker: Anthropic verzögert KI-Modell um „mindestens sechs Wochen“",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-anthropic-verzoegert-ki-modell-um-mindestens-sechs-wochen-faz-200452404.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-11-30T15:52:55.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "aktien"
+   ],
+   "text": "Sicherheitsverkehrungen sollen verbessert werden +++ Dangote legt größten Börsengang Afrikas hin +++ Clariant kauft in USA zu +++ Ministerpräsident Lies attackiert Volkswagen im Tarifstreit +++ alle Neuigkeiten im Unternehmen-Liveblog",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
+   "titel": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
+   "link": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
+   "quelle": "NYT World",
+   "zeit": "2026-11-30T15:48:08.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo",
+   "titel": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss",
+   "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-11-30T15:46:43.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o",
+   "titel": "Court rejects Sarkozy appeal in Libya campaign financing case",
+   "link": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-11-30T15:42:06.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "The former French president was convicted of attempting to secure money from Libya for an election campaign.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c65y1pjx4nrqo",
+   "titel": "Spain's likely new leader looks to his right as coalition looms",
+   "link": "https://www.bbc.co.uk/news/articles/c65y1pjx4nrqo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-11-30T15:36:37.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Ties between the two forces must now intensify in order to form a new government - but their past relationship has been bumpy.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.spiegel.de/wirtschaft/berlin-koalition-einigt-sich-bei-eeg-novelle-und-netzpaket-a-e006542e-428b-4958-be27-e61ee9c126d0",
    "titel": "Berlin: Koalition einigt sich bei EEG-Novelle und Netzpaket",
@@ -10,7 +100,7 @@
    "zeit": "2026-11-30T15:18:00.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "»Gerade noch rechtzeitig«: Union und SPD haben sich auf Vorschläge zur sogenannten EEG-Novelle und zum Netzpaket einigen können. Über beide Gesetzentwürfe war länger gestritten worden.",
+   "text": "»Gerade noch rechtzeitig«: Union und SPD haben sich auf Vorschläge zur sogenannten EEG-Novelle und zum Netzpaket verständigt. Über beide Gesetzentwürfe war länger gestritten worden.",
    "sprache": "de"
   },
   {
@@ -48,13 +138,13 @@
   },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/koalition-einigt-sich-auf-eeg-reform-201731398.html",
-   "titel": "Streit um Erneuerbare: Koalition einigt sich auf EEG-Reform",
+   "titel": "Streit um Erneuerbare: Koalition einigt sich auf EEG-Reform – und auch wieder nicht",
    "link": "https://www.faz.net/aktuell/wirtschaft/koalition-einigt-sich-auf-eeg-reform-201731398.html",
    "quelle": "FAZ Wirtschaft",
    "zeit": "2026-11-30T14:38:29.000Z",
    "kategorie": "politik",
    "maerkte": [],
-   "text": "Der Streit zwischen Union und SPD ist beendet. Die Einspeisevergütung für kleinere Anlagen wird nicht abgeschafft – die Koalition einigt sich auf das Erneuerbare-Energien-Gesetz EEG und das sogenannte Netzpaket. Das erfuhr die F.A.Z. aus be",
+   "text": "Erst hieß es, der Streit zwischen Union und SPD sei beendet. Die Einspeisevergütung für kleinere Anlagen werde nicht abgeschafft, die Koalition habe sich auf das Erneuerbare-Energien-Gesetz EEG und das sogenannte Netzpaket geeinigt. Dann ab",
    "sprache": "de"
   },
   {
@@ -925,96 +1015,6 @@
    ],
    "text": "Saab erhält von Ukraine Radar-Auftrag über 450 Millionen Euro +++ Russland fängt nach eigenen Angaben Hunderte Drohnen ab +++ Neun Tote bei Angriffen in Ukraine gemeldet +++ Der Newsblog.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/asien/taiwan-wahlen-122.html",
-   "titel": "Kommunalwahlen in Taiwan: Regierungspartei gewinnt dazu - scheitert aber in Taipeh",
-   "link": "https://www.tagesschau.de/ausland/asien/taiwan-wahlen-122.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-11-29T06:12:08.000Z",
-   "kategorie": "politik",
-   "maerkte": [
-    "halbleiter"
-   ],
-   "text": "Zugewinne für die Regierungspartei - doch der größte Erfolg blieb ihr verwehrt. Bei den Kommunalwahlen in Taiwan konnte sie den Bürgermeisterposten in Taipeh nicht zurückgewinnen. Genau beobachtet wurde die Wahl in Peking. Von C. Kober.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/spanien-parlamentswahl-116.html",
-   "titel": "Was die Wahl in Spanien entscheiden könnte",
-   "link": "https://www.tagesschau.de/ausland/europa/spanien-parlamentswahl-116.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-11-29T06:04:05.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die Parlamentswahl in Spanien scheint ein knappes Rennen zu werden. Wirtschaftswachstum, Wohnungsnot, Zugunglücke und Migration: Vier Themen, die die Wahl heute entscheiden könnten. Von Sebastian Kisters.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/innenpolitik/colonia-dignidad-csu-bayern-100.html",
-   "titel": "Colonia Dignidad - ein Sekten-Straftäter in der CSU?",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/colonia-dignidad-csu-bayern-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-11-29T04:30:53.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Der Arzt der Sekte Colonia Dignidad war Mitglied der CSU. Unklar ist, ob der in Chile rechtskräftig verurteilte Straftäter es auch heute noch ist. Sein Fall wirft ein Licht auf die Beziehung der CSU unter Strauß zu der Sekte. Von K. Becker ",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/unternehmen/niedersachsen-ministerpraesident-olaf-lies-attackiert-vw-im-tarifstreit-a-375a7cc4-7263-474c-bfab-fe73106ba850",
-   "titel": "VW: Ministerpräsident Olaf Lies attackiert Volkswagen im Tarifstreit",
-   "link": "https://www.spiegel.de/wirtschaft/unternehmen/niedersachsen-ministerpraesident-olaf-lies-attackiert-vw-im-tarifstreit-a-375a7cc4-7263-474c-bfab-fe73106ba850#ref=rss",
-   "quelle": "Spiegel Wirtschaft",
-   "zeit": "2026-11-29T03:57:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Niedersachsen hält ein Fünftel der Stimmrechte bei Volkswagen. Entsprechend genießen die Worte des Ministerpräsidenten einiges Gewicht. Und was Olaf Lies nun in Richtung Wolfsburg loswurde, hat es in sich.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-umweltminister-schneider-plaediert-fuer-umbau-des-rheins-faz-200452404.html",
-   "titel": "Business-Ticker: Lies attackiert Volkswagen im Tarifstreit",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-umweltminister-schneider-plaediert-fuer-umbau-des-rheins-faz-200452404.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-11-29T01:37:58.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Das Verhalten von VW sei „keine Art des Umgangs“, klagt Niedersachsens Ministerpräsident +++ OpenAI reicht Gegenklage gegen Apple ein +++ Weiteres Urteil gegen Benko +++ alle Neuigkeiten im Unternehmen-Liveblog",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo",
-   "titel": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-   "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-11-28T23:14:55.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/11/26/world/americas/brazil-recruiting-russia-army.html",
-   "titel": "Lured by High Salaries, Some Brazilians Were Duped Into Fighting for Russia",
-   "link": "https://www.nytimes.com/2026/11/26/world/americas/brazil-recruiting-russia-army.html",
-   "quelle": "NYT World",
-   "zeit": "2026-11-28T21:06:13.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Dozens of Brazilians were sent to the front lines with little training, and the high salaries they were promised, they say, turned out to be illusory.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
-   "titel": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
-   "link": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
-   "quelle": "NYT World",
-   "zeit": "2026-11-28T20:20:42.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.",
-   "sprache": "en"
   }
  ],
  "quellen": {
@@ -1023,7 +1023,7 @@
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 6,
   "Handelsblatt": 7,
-  "BBC World": 5,
+  "BBC World": 8,
   "NYT World": 14,
   "EIA Today in Energy": 0
  }
