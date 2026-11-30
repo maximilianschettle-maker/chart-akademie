@@ -1,7 +1,51 @@
 {
  "version": 1,
- "lastUpdated": "2026-11-30T08:24:06.178Z",
+ "lastUpdated": "2026-11-30T09:24:11.301Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/spanien-portraet-feijoo-100.html",
+   "titel": "Alberto Núñez Feijóo: Der Anti-Sánchez",
+   "link": "https://www.tagesschau.de/ausland/europa/spanien-portraet-feijoo-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-11-30T09:16:27.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Bereits zum zweiten Mal ist Alberto Núñez Feijóo mit der PP Spaniens stärkste Kraft geworden - und dieses Mal reichen die Stimmen für eine Regierungsbildung. Der Galizier will vieles anders machen als Amtsinhaber Sánchez. Von J. Macher.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
+   "titel": "Spain’s Far Right Expected to Offer Clues About Joining New Government",
+   "link": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
+   "quelle": "NYT World",
+   "zeit": "2026-11-30T09:07:34.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Vox, a far-right party, made large gains in the general election and could either join a coalition or support the mainstream conservative candidate to become prime minister.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.dw.com/de/bauchgef%C3%BChl-statt-beweis-warum-populismus-die-wissenschaft-bedroht/a-80033377",
+   "titel": "Bauchgefühl statt Beweis: Warum Populismus die Wissenschaft bedroht",
+   "link": "https://www.dw.com/de/bauchgefühl-statt-beweis-warum-populismus-die-wissenschaft-bedroht/a-80033377?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-11-30T08:31:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Angriffe der Trump-Regierung auf Hochschulen in den USA gefällt vielen AfD-Politikern in Deutschland. Es zeigt: Wissenschaft und Populismus sind nicht die besten Freunde. Und dafür gibt es gute Gründe.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/myanmar-luftangriffe-tote-100.html",
+   "titel": "Myanmars Militär fliegt Luftangriffe auf zivile Ziele - viele Tote",
+   "link": "https://www.tagesschau.de/ausland/asien/myanmar-luftangriffe-tote-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-11-30T08:23:44.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Das Militär in Myanmar greift im Konflikt mit Rebellen immer wieder auch zivile Ziele an. In den vergangenen Tagen sollen unter anderem eine Hochzeit und ein Gottesdienst getroffen worden sein. Von 70 Toten ist die Rede - darunter auch Kind",
+   "sprache": "de"
+  },
   {
    "id": "https://www.dw.com/de/rechtes-lager-gewinnt-bei-parlamentswahl-in-spanien-absolute-mehrheit-news-kompakt-das-wichtigste-kurz-gefasst/a-80094083",
    "titel": "Rechtes Lager gewinnt bei Parlamentswahl in Spanien absolute Mehrheit - News kompakt: Das Wichtigste kurz gefasst",
@@ -974,59 +1018,15 @@
    "maerkte": [],
    "text": "Robert Reich gilt als Vordenker der Demokratischen Partei und war Arbeitsminister unter Bill Clinton. Er hat einen Vorschlag, wie die Macht der KI-Milliardäre zu brechen wäre.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o",
-   "titel": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-   "link": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-11-27T18:42:50.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Ukraine settles in for another devastating winter as the questions persists: how will it all end?",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo",
-   "titel": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-   "link": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-11-27T18:00:40.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/oelfeld-rosebank-spaltet-labour-rebellion-gegen-andy-burnham-201723867.html",
-   "titel": "Großbritannien: Streit um das Ölfeld Rosebank wird zur Zerreißprobe für Labour",
-   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/oelfeld-rosebank-spaltet-labour-rebellion-gegen-andy-burnham-201723867.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-11-27T17:35:03.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die britische Regierungspartei ist tief gespalten in der Frage, ob das große Ölfeld Rosebank genehmigt werden soll. Klimaschützer kämpfen gegen Gewerkschaften. Den Haushalten droht im Januar ein Energiepreisschock.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/russland-warnungen-vor-eu-sanktionen-gegen-gerhard-schroeder-und-manager/100273308.html",
-   "titel": "EU-Sanktionen: Wirtschaft warnt vor „Lex Schröder“ gegen Altkanzler und andere Manager in Russland",
-   "link": "https://www.handelsblatt.com/politik/deutschland/russland-warnungen-vor-eu-sanktionen-gegen-gerhard-schroeder-und-manager/100273308.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-27T16:59:43.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "EU-Kommissionspräsidentin von der Leyen will EU-Bürgern sämtliche Führungsjobs in Russland verbieten. Wirtschaftsverbände sind alarmiert, die Bundesregierung ist gespalten.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 14,
+  "tagesschau": 16,
   "DW": 6,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 3,
-  "Handelsblatt": 8,
-  "BBC World": 5,
+  "Handelsblatt": 7,
+  "BBC World": 4,
   "NYT World": 15,
   "EIA Today in Energy": 0
  }
