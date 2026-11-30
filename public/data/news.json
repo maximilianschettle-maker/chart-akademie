@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-11-29T23:24:10.562Z",
+ "lastUpdated": "2026-11-30T00:24:13.587Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
+   "titel": "Pedro Sánchez Loses Re-Election in Spain to Conservatives",
+   "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
+   "quelle": "NYT World",
+   "zeit": "2026-11-29T23:56:59.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "The loss by Prime Minister Pedro Sánchez on Sunday may let far-right politicians into the Spanish government for the first time in decades.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/europa/eilmeldung-sanchez-wahlniederlage-parlamentswahl-spanien-100.html",
    "titel": "Spaniens Ministerpräsident Sánchez räumt Wahlniederlage ein",
@@ -594,7 +605,7 @@
    "titel": "A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election",
    "link": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
    "quelle": "NYT World",
-   "zeit": "2026-11-28T15:39:19.000Z",
+   "zeit": "2026-11-28T15:39:20.000Z",
    "kategorie": "politik",
    "maerkte": [
     "halbleiter"
@@ -1013,23 +1024,10 @@
    "maerkte": [],
    "text": "Krieg, Dürre und Budgetkürzungen bei Hilfsorganisationen. Die UN sehen fünf Länder auf eine gefährliche Hungerkrise zusteuern und warnen vor den Auswirkungen. Die Welt müsse nun schnell handeln. Von Tilman Kleinjung.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-rheinmetall-mitarbeiter-durch-drohnenangriff-in-kuwait-getoetet-faz-200452404.html",
-   "titel": "Business-Ticker: Rheinmetall-Mitarbeiter durch Drohnenangriff in Kuwait getötet",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-rheinmetall-mitarbeiter-durch-drohnenangriff-in-kuwait-getoetet-faz-200452404.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-11-27T11:12:53.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "IG-Metall über Industrietarifabschluss: „Volkswagen sollte sich daran ein Beispiel nehmen“ +++ Ramona Pop verlässt Verbraucherzentrale Bundesverband +++ alle Neuigkeiten im Unternehmen-Liveblog",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 15,
+  "tagesschau": 14,
   "DW": 5,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 3,
