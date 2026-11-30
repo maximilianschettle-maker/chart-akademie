@@ -1,7 +1,51 @@
 {
  "version": 1,
- "lastUpdated": "2026-11-30T02:24:12.674Z",
+ "lastUpdated": "2026-11-30T03:24:19.655Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/israel-billigt-friedenstruppe-gazastreifen-100.html",
+   "titel": "Israel billigt Entsendung einer Friedenstruppe nach Gaza",
+   "link": "https://www.tagesschau.de/ausland/asien/israel-billigt-friedenstruppe-gazastreifen-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-11-30T03:13:22.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "US-Präsident Trump und sein \"Friedensrat\" wollen mithilfe internationaler Truppen die Waffenruhe im Gazastreifen absichern. Nun hat Israel erstmals der Stationierung einer Stabilisierungstruppe zugestimmt.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/klimaneutralitaet-wohin-mit-dem-co-die-akzeptanz-fuer-speicherung-ist-ausbaufaehig/100272806.html",
+   "titel": "Klimaneutralität: Wohin mit dem CO₂? Die Akzeptanz für Speicherung ist ausbaufähig",
+   "link": "https://www.handelsblatt.com/politik/deutschland/klimaneutralitaet-wohin-mit-dem-co-die-akzeptanz-fuer-speicherung-ist-ausbaufaehig/100272806.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-11-30T03:00:52.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Für einige Industriebranchen ist es unverzichtbar, Kohlendioxid zu speichern. Doch eine aktuelle Umfrage zeigt: Die Akzeptanz dafür ist gering. Einige Bundesländer gehen in die Offensive.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/neuwahl-das-sind-die-fuenf-lehren-aus-der-wahl-in-spanien/100272721.html",
+   "titel": "Neuwahl: Spanien rückt nach rechts: Das sind die fünf Lehren aus der Wahl in Spanien",
+   "link": "https://www.handelsblatt.com/politik/international/neuwahl-das-sind-die-fuenf-lehren-aus-der-wahl-in-spanien/100272721.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-11-30T03:00:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die Konservativen gewinnen die Wahl, brauchen aber die Rechtspopulisten für eine Mehrheit im Parlament. Die fünf wichtigsten Erkenntnisse.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo",
+   "titel": "Watch: Questions remain as People's Party claims victory in Spain's election",
+   "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-11-30T02:40:09.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
    "titel": "Pedro Sánchez Loses Re-Election in Spain to Conservatives",
@@ -45,6 +89,17 @@
    "maerkte": [],
    "text": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/thueringens-innenminister-wirft-bsw-und-afd-pakt-gegen-demokratie-vor/100273564.html",
+   "titel": "Sachsen-Anhalt: „Handlanger des Kremls“ – Thüringens Innenminister wirft BSW und AfD Pakt gegen die Demokratie vor",
+   "link": "https://www.handelsblatt.com/politik/deutschland/thueringens-innenminister-wirft-bsw-und-afd-pakt-gegen-demokratie-vor/100273564.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-11-29T22:38:37.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Das BSW billigt die Zusammenarbeit mit der AfD in Sachsen-Anhalt. Thüringens Innenminister Georg Maier sieht darin einen Angriff auf den demokratischen Grundkonsens der Bundesrepublik.",
+   "sprache": "de"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/parlamentswahlen-rechtsruck-in-spanien-konservative-und-vox-vor-regierungsmehrheit/100273445.html",
@@ -963,67 +1018,6 @@
    "maerkte": [],
    "text": "Internationale Lieferungen, alte Kriegsbestände und gestohlene Waffenarsenale: Kleinwaffen befeuern Konflikte in Afrika. Regierungen versuchen, ihre Verbreitung einzudämmen – doch die Kontrolle bleibt schwierig.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/service/bundeshaushalt-2027-diese-vier-grafiken-zeigen-wohin-ihr-steuergeld-fliesst-a-a443d60d-a93e-4300-bae9-f4bcd3d9c995",
-   "titel": "Bundeshaushalt 2027: Diese Grafiken zeigen, wohin Ihr Steuergeld fließt",
-   "link": "https://www.spiegel.de/wirtschaft/service/bundeshaushalt-2027-diese-vier-grafiken-zeigen-wohin-ihr-steuergeld-fliesst-a-a443d60d-a93e-4300-bae9-f4bcd3d9c995#ref=rss",
-   "quelle": "Spiegel Wirtschaft",
-   "zeit": "2026-11-27T14:07:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [
-    "anleihen"
-   ],
-   "text": "Der Haushalt 2027 ist beschlossen, es ist der größte in der Geschichte der Bundesrepublik. Sehen Sie hier, wo der Staat wie viel Geld ausgibt – und wo die Tücken für die Zukunft liegen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/11/27/world/asia/puma-shen-taiwan-election-china.html",
-   "titel": "Puma Shen, Critic of China, Could be the Next Mayor of Taipei",
-   "link": "https://www.nytimes.com/2026/11/27/world/asia/puma-shen-taiwan-election-china.html",
-   "quelle": "NYT World",
-   "zeit": "2026-11-27T13:33:49.000Z",
-   "kategorie": "handel",
-   "maerkte": [
-    "halbleiter"
-   ],
-   "text": "Puma Shen, who has been sanctioned by China for his efforts to prepare civilians for an invasion, could become Taiwan’s next political star if he wins.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/afd-weidel-bremst-nord-stream-initiative-ihrer-partei-mit-russland/100273238.html",
-   "titel": "AfD: Weidel bremst Nord-Stream-Initiative ihrer Partei mit Russland",
-   "link": "https://www.handelsblatt.com/politik/deutschland/afd-weidel-bremst-nord-stream-initiative-ihrer-partei-mit-russland/100273238.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-27T12:58:06.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "gas"
-   ],
-   "text": "Außenpolitiker der AfD planen einen Energiegipfel mit Russland und den USA, um wieder Gas über die Nord-Stream-Pipelines zu beziehen. Parteichefin Weidel warnt vor „Schattendiplomatie“.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/eu-gipfel-mit-merz-und-macron-scheitern-nach-plan-201722832.html",
-   "titel": "EU-Haushalt: Zu denken gibt, wie dieser Gipfel gescheitert ist",
-   "link": "https://www.faz.net/aktuell/wirtschaft/eu-gipfel-mit-merz-und-macron-scheitern-nach-plan-201722832.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-11-27T12:36:57.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Der abgebrochene Sondergipfel zum EU-Haushalt ist kein Drama. Ob sich die Staaten bis zum Jahresende einigen, ist leider nicht ausgemacht.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/usa-hacker-dringen-offenbar-in-cloud-plattform-der-us-luftwaffe-ein/100273299.html",
-   "titel": "USA: Hacker dringen offenbar in zentrale Cloud-Plattform der US-Luftwaffe ein",
-   "link": "https://www.handelsblatt.com/politik/international/usa-hacker-dringen-offenbar-in-cloud-plattform-der-us-luftwaffe-ein/100273299.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-27T12:10:43.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Ein Angriff auf das System „Cloud One“ könnte sensible Militärdaten gefährden. Die Ermittler ziehen das Cyber Command hinzu. Das Ausmaß des möglichen Datenabflusses ist unklar.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1031,8 +1025,8 @@
   "DW": 5,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 3,
-  "Handelsblatt": 6,
-  "BBC World": 7,
+  "Handelsblatt": 7,
+  "BBC World": 8,
   "NYT World": 15,
   "EIA Today in Energy": 0
  }
