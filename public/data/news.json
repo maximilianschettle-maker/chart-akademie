@@ -1,7 +1,40 @@
 {
  "version": 1,
- "lastUpdated": "2026-11-30T06:24:11.281Z",
+ "lastUpdated": "2026-11-30T07:24:10.431Z",
  "eintraege": [
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-clariant-kauft-in-usa-zu-und-bekommt-neuen-grossaktionaer-faz-200452404.html",
+   "titel": "Business-Ticker: Clariant kauft in USA zu und bekommt neuen Großaktionär",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-clariant-kauft-in-usa-zu-und-bekommt-neuen-grossaktionaer-faz-200452404.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-11-30T06:46:25.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Ministerpräsident Lies attackiert Volkswagen im Tarifstreit +++ OpenAI reicht Gegenklage gegen Apple ein +++ Weiteres Urteil gegen Benko +++ alle Neuigkeiten im Unternehmen-Liveblog",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/israel-handelsblatt-korrespondent-von-israelischen-siedlern-attackiert/100273639.html",
+   "titel": "Israel: Handelsblatt-Korrespondent von israelischen Siedlern attackiert",
+   "link": "https://www.handelsblatt.com/politik/international/israel-handelsblatt-korrespondent-von-israelischen-siedlern-attackiert/100273639.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-11-30T06:41:52.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Leonardo Kahn wurde mit einem Schlagstock angegriffen und verletzt. Eine Spiegel-Kollegin begleitete ihn, auch sie wurde von den Schlägern getroffen. Israel verurteilt die Tat.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/neuwahl-das-sind-die-fuenf-lehren-aus-der-wahl-in-spanien/100272721.html",
+   "titel": "Neuwahl: Spanien rückt nach rechts: Das sind die fünf Lehren aus der Wahl in Spanien",
+   "link": "https://www.handelsblatt.com/politik/international/neuwahl-das-sind-die-fuenf-lehren-aus-der-wahl-in-spanien/100272721.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-11-30T06:29:45.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die Konservativen gewinnen die Wahl, brauchen aber die Rechtspopulisten für eine Mehrheit im Parlament. Die fünf wichtigsten Erkenntnisse.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo",
    "titel": "Spain's far right eyeing role in power for first time in 51 years",
@@ -90,17 +123,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Für einige Industriebranchen ist es unverzichtbar, Kohlendioxid zu speichern. Doch eine aktuelle Umfrage zeigt: Die Akzeptanz dafür ist gering. Einige Bundesländer gehen in die Offensive.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/neuwahl-das-sind-die-fuenf-lehren-aus-der-wahl-in-spanien/100272721.html",
-   "titel": "Neuwahl: Spanien rückt nach rechts: Das sind die fünf Lehren aus der Wahl in Spanien",
-   "link": "https://www.handelsblatt.com/politik/international/neuwahl-das-sind-die-fuenf-lehren-aus-der-wahl-in-spanien/100272721.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-30T03:00:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die Konservativen gewinnen die Wahl, brauchen aber die Rechtspopulisten für eine Mehrheit im Parlament. Die fünf wichtigsten Erkenntnisse.",
    "sprache": "de"
   },
   {
@@ -996,28 +1018,6 @@
    "maerkte": [],
    "text": "Seit Monaten ringt die Koalition um einen Kompromiss bei der Rente. Arbeitsminister Schweitzer hat nun einen ersten Entwurf vorgelegt. Einer der Punkte: Die \"Rente mit 63\" soll im Kern bestehen bleiben. Von Jan-Peter Bartels und Tim Aßmann.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/kommentar/rentenplaene-schweitzer-100.html",
-   "titel": "Kommentar zu Schweitzers Rentenplänen: Die politische Irrfahrt geht weiter",
-   "link": "https://www.tagesschau.de/kommentar/rentenplaene-schweitzer-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-11-27T16:26:55.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die \"Rente mit 63\" ist eine Umverteilung von unten nach oben, meint Dagmar Pepping. Arbeitsminister Schweitzer hätte ihr ein Ende setzen müssen. Stattdessen geht die Irrfahrt weiter - und der Streit in der Koalition wohl ebenso.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/rente-mit-63-schweitzer-will-abschlagsfreie-fruehrente-einschraenken-201724330.html",
-   "titel": "RentenGesetzentwurf: Schweitzer will „Rente mit 65“ statt „Rente mit 63“",
-   "link": "https://www.faz.net/aktuell/wirtschaft/rente-mit-63-schweitzer-will-abschlagsfreie-fruehrente-einschraenken-201724330.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-11-27T16:23:17.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Der Arbeitsminister will die abschlagsfreie Frührente einschränken. Der Koalitionspartner CDU zeigt sich von dem Gesetzentwurf überrascht.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1026,7 +1026,7 @@
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 3,
   "Handelsblatt": 9,
-  "BBC World": 8,
+  "BBC World": 7,
   "NYT World": 15,
   "EIA Today in Energy": 0
  }
