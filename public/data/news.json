@@ -1,7 +1,40 @@
 {
  "version": 1,
- "lastUpdated": "2026-11-30T18:24:37.909Z",
+ "lastUpdated": "2026-11-30T19:24:21.367Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/spanien-wahl-152.html",
+   "titel": "Niederlage für Sánchez: Spanien hat den \"Überlebenskünstler\" abgewählt",
+   "link": "https://www.tagesschau.de/ausland/europa/spanien-wahl-152.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-11-30T19:22:09.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die Sozialdemokraten haben die Wahl in Spanien verloren, Parteichef Sánchez ist zurückgetreten. Mit ihm geht der letzte sozialdemokratische Regierungschef eines größeren EU-Landes. Fünf Erkenntnisse zum Wahlausgang. Von S. Kisters.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/11/30/world/europe/sweden-election-ulf-kristersson.html",
+   "titel": "In Another Blow to Europe’s Left, Sweden Forms a Center-Right Government",
+   "link": "https://www.nytimes.com/2026/11/30/world/europe/sweden-election-ulf-kristersson.html",
+   "quelle": "NYT World",
+   "zeit": "2026-11-30T19:15:10.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "A coalition of parties on the center left won more votes in the general elections in September, but disagreements doomed their chances of taking power.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/energie-einigung-der-koalition-bei-oekostrom-und-netzpaket-rueckt-naeher/100273843.html",
+   "titel": "Energie: Einigung der Koalition bei Ökostrom und Netzpaket rückt näher – Solar-Förderung soll bleiben",
+   "link": "https://www.handelsblatt.com/politik/deutschland/energie-einigung-der-koalition-bei-oekostrom-und-netzpaket-rueckt-naeher/100273843.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-11-30T18:37:43.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Union und die SPD stehen kurz vor einer Einigung bei der EEG‑Novelle und beim Netzanschlusspaket. Die Einspeisevergütung für kleine Solaranlagen soll bleiben – aber nur für eine Übergangsfrist.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-krieg-merz-und-meloni-warnen-kiew-vor-raeumlicher-ausweitung-des-kriegs/100273252.html",
    "titel": "Kanzler in Rom: Merz und Meloni warnen Ukraine vor räumlicher Ausweitung des Kriegs",
@@ -199,7 +232,7 @@
    "zeit": "2026-11-30T14:38:29.000Z",
    "kategorie": "politik",
    "maerkte": [],
-   "text": "Erst hieß es, der Streit zwischen Union und SPD sei beendet. Die Einspeisevergütung für kleinere Anlagen etwa werde nicht abgeschafft. Dann kam nach F.A.Z.-Informationen eine Intervention von ganz oben.",
+   "text": "Erst hieß es, der Fraktionsstreit sei beendet. Dann kam nach F.A.Z.-Informationen aber Druck von oben, weil die Finanzierung nicht stehe. Klar scheint zumindest, dass die Einspeisevergütung für kleine Solaranlagen bleibt. Allerdings nur für",
    "sprache": "de"
   },
   {
@@ -980,49 +1013,16 @@
    "maerkte": [],
    "text": "Polls project that Spain’s right-wing opposition is likely to win a national election on Sunday. That makes Mr. Feijóo, a mainstream conservative, the favorite to lead the next government.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-100.html",
-   "titel": "Israel: Netanjahu verhandelt mit Eisenkot über Koalition",
-   "link": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-11-29T08:45:10.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "In Israel wird um eine Regierung gerungen. Nun hat Ministerpräsident Netanjahu seinem Rivalen Eisenkot angeboten, dass dieser bei einer Rotation als Erster das Amt des Regierungschefs übernehmen könne. Beide führen derzeit Gespräche.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/iran-krieg-eisenkot-und-netanjahu-sprechen-ueber-einheitsregierung/100136895.html",
-   "titel": "+++ Iran-Krieg +++: Eisenkot und Netanjahu sprechen über Einheitsregierung",
-   "link": "https://www.handelsblatt.com/politik/international/iran-krieg-eisenkot-und-netanjahu-sprechen-ueber-einheitsregierung/100136895.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-29T08:42:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "US-Militär beschießt Frachter im Golf von Oman +++ Netanjahu bietet Eisenkot abwechselnde Regierungsführung an +++ Siedlerangriffe im Westjordanland +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/videos/cke8905v712no",
-   "titel": "Why Spain's election is so important",
-   "link": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-11-29T08:41:47.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Millions of Spaniards have voted in an election that could see the far-right return to power.",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 13,
+  "tagesschau": 14,
   "DW": 6,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 5,
   "Handelsblatt": 9,
   "BBC World": 8,
-  "NYT World": 14,
+  "NYT World": 15,
   "EIA Today in Energy": 0
  }
 }
