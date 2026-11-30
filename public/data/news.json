@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-11-30T07:24:10.431Z",
+ "lastUpdated": "2026-11-30T08:24:06.178Z",
  "eintraege": [
+  {
+   "id": "https://www.dw.com/de/rechtes-lager-gewinnt-bei-parlamentswahl-in-spanien-absolute-mehrheit-news-kompakt-das-wichtigste-kurz-gefasst/a-80094083",
+   "titel": "Rechtes Lager gewinnt bei Parlamentswahl in Spanien absolute Mehrheit - News kompakt: Das Wichtigste kurz gefasst",
+   "link": "https://www.dw.com/de/rechtes-lager-gewinnt-bei-parlamentswahl-in-spanien-absolute-mehrheit-news-kompakt-das-wichtigste-kurz-gefasst/a-80094083?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-11-30T07:59:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "In Spanien gibt es nach der Parlamentswahl einen Machtwechsel, in Albanien kommt es wieder zu Gewalt bei Protesten und in Israel ist die Regierungsbildung immer noch offen. Der DW-Nachrichtenüberblick.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-clariant-kauft-in-usa-zu-und-bekommt-neuen-grossaktionaer-faz-200452404.html",
    "titel": "Business-Ticker: Clariant kauft in USA zu und bekommt neuen Großaktionär",
@@ -21,12 +32,12 @@
    "zeit": "2026-11-30T06:41:52.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Leonardo Kahn wurde mit einem Schlagstock angegriffen und verletzt. Eine Spiegel-Kollegin begleitete ihn, auch sie wurde von den Schlägern getroffen. Israel verurteilt die Tat.",
+   "text": "Léonardo Kahn wurde mit einem Schlagstock angegriffen und verletzt. Eine Spiegel-Kollegin begleitete ihn, auch sie wurde von den Schlägern getroffen. Israel verurteilt die Tat.",
    "sprache": "de"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/neuwahl-das-sind-die-fuenf-lehren-aus-der-wahl-in-spanien/100272721.html",
-   "titel": "Neuwahl: Spanien rückt nach rechts: Das sind die fünf Lehren aus der Wahl in Spanien",
+   "titel": "Neuwahl: Spanien rückt nach rechts: Das sind die fünf Lehren aus der Wahl",
    "link": "https://www.handelsblatt.com/politik/international/neuwahl-das-sind-die-fuenf-lehren-aus-der-wahl-in-spanien/100272721.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-11-30T06:29:45.000Z",
@@ -171,7 +182,7 @@
   },
   {
    "id": "https://www.handelsblatt.com/politik/deutschland/thueringens-innenminister-wirft-bsw-und-afd-pakt-gegen-demokratie-vor/100273564.html",
-   "titel": "Sachsen-Anhalt: „Handlanger des Kremls“ – Thüringens Innenminister wirft BSW und AfD Pakt gegen die Demokratie vor",
+   "titel": "Sachsen-Anhalt: „Handlanger des Kremls“ – Thüringens Innenminister wirft BSW und AfD Pakt gegen Demokratie vor",
    "link": "https://www.handelsblatt.com/politik/deutschland/thueringens-innenminister-wirft-bsw-und-afd-pakt-gegen-demokratie-vor/100273564.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-11-29T22:38:37.000Z",
@@ -1007,26 +1018,15 @@
    "maerkte": [],
    "text": "EU-Kommissionspräsidentin von der Leyen will EU-Bürgern sämtliche Führungsjobs in Russland verbieten. Wirtschaftsverbände sind alarmiert, die Bundesregierung ist gespalten.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/innenpolitik/rentenreform-entwurf-arbeitsministerium-100.html",
-   "titel": "Das plant Arbeitsminister Schweitzer für die Rente",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/rentenreform-entwurf-arbeitsministerium-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-11-27T16:30:51.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Seit Monaten ringt die Koalition um einen Kompromiss bei der Rente. Arbeitsminister Schweitzer hat nun einen ersten Entwurf vorgelegt. Einer der Punkte: Die \"Rente mit 63\" soll im Kern bestehen bleiben. Von Jan-Peter Bartels und Tim Aßmann.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 15,
-  "DW": 5,
+  "tagesschau": 14,
+  "DW": 6,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 3,
-  "Handelsblatt": 9,
-  "BBC World": 7,
+  "Handelsblatt": 8,
+  "BBC World": 5,
   "NYT World": 15,
   "EIA Today in Energy": 0
  }
