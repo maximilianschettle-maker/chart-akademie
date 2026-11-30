@@ -1,17 +1,94 @@
 {
  "version": 1,
- "lastUpdated": "2026-11-30T14:24:11.719Z",
+ "lastUpdated": "2026-11-30T15:24:11.623Z",
  "eintraege": [
   {
+   "id": "https://www.spiegel.de/wirtschaft/berlin-koalition-einigt-sich-bei-eeg-novelle-und-netzpaket-a-e006542e-428b-4958-be27-e61ee9c126d0",
+   "titel": "Berlin: Koalition einigt sich bei EEG-Novelle und Netzpaket",
+   "link": "https://www.spiegel.de/wirtschaft/berlin-koalition-einigt-sich-bei-eeg-novelle-und-netzpaket-a-e006542e-428b-4958-be27-e61ee9c126d0#ref=rss",
+   "quelle": "Spiegel Wirtschaft",
+   "zeit": "2026-11-30T15:18:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "»Gerade noch rechtzeitig«: Union und SPD haben sich auf Vorschläge zur sogenannten EEG-Novelle und zum Netzpaket einigen können. Über beide Gesetzentwürfe war länger gestritten worden.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/comdirect-das-null-kunden-problem-der-einstigen-vorzeigebank/100273751.html",
+   "titel": "Commerzbank-Tochter: Das Null-Kunden-Problem der einstigen Vorzeigebank Comdirect",
+   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/comdirect-das-null-kunden-problem-der-einstigen-vorzeigebank/100273751.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-11-30T14:55:29.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Onlinebank Comdirect war mal ein Vorbild. Jetzt zeigt ein vertrauliches Dokument, woran die Commerzbank-Tochter krankt.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-deutsche-isar-aerospace-will-101-meter-hohe-rakete-bauen/100272343.html",
+   "titel": "Raumfahrt: Isar Aerospace will neue Rakete bauen – so groß wie die „New Glenn“",
+   "link": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-deutsche-isar-aerospace-will-101-meter-hohe-rakete-bauen/100272343.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-11-30T14:47:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Das Start-up eröffnet am Montag ein Werk bei München und erhöht wohl direkt die Kapazitäten: Die hohe Nachfrage sorgt für Wachstum. Zudem gibt es eine spektakuläre Neuentwicklung.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/isar-aerospace-startet-serienproduktion-und-kuendigt-schwerlastrakete-an-201730802.html",
+   "titel": "Isar Aerospace: Eine 100 Meter hohe Rakete für schwere Lasten",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/isar-aerospace-startet-serienproduktion-und-kuendigt-schwerlastrakete-an-201730802.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-11-30T14:46:07.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Isar Aerospace startet die Serienproduktion in Parsdorf. Das Start-up will Europas Weltraumhoffnungen erfüllen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/koalition-einigt-sich-auf-eeg-reform-201731398.html",
+   "titel": "Streit um Erneuerbare: Koalition einigt sich auf EEG-Reform",
+   "link": "https://www.faz.net/aktuell/wirtschaft/koalition-einigt-sich-auf-eeg-reform-201731398.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-11-30T14:38:29.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Der Streit zwischen Union und SPD ist beendet. Die Einspeisevergütung für kleinere Anlagen wird nicht abgeschafft – die Koalition einigt sich auf das Erneuerbare-Energien-Gesetz EEG und das sogenannte Netzpaket. Das erfuhr die F.A.Z. aus be",
+   "sprache": "de"
+  },
+  {
    "id": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
-   "titel": "Spain’s Far Right Weighs Joining Coalition as Sánchez Quits as Socialist Chief",
+   "titel": "Spain’s Far Right Weighs Joining Coalition, and Sánchez Quits as Socialist Chief",
    "link": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
    "quelle": "NYT World",
-   "zeit": "2026-11-30T14:16:17.000Z",
+   "zeit": "2026-11-30T14:29:09.000Z",
    "kategorie": "politik",
    "maerkte": [],
    "text": "Vox, a far-right party, made large gains in the general election, helping to defeat Prime Minister Pedro Sánchez, who resigned as leader of the left-wing Socialist Party.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro",
+   "titel": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
+   "link": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-11-30T14:28:39.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Banning reports about the impact of attacks on critical infrastructure was unlikely to be effective, critics say.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/rohstoffe-kongo-stoppt-kobaltexporte-und-will-so-die-preise-treiben/100273774.html",
+   "titel": "Rohstoffe: Kongo stoppt Kobaltexporte – und will so die Preise treiben",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/rohstoffe-kongo-stoppt-kobaltexporte-und-will-so-die-preise-treiben/100273774.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-11-30T14:17:30.000Z",
+   "kategorie": "energie",
+   "maerkte": [],
+   "text": "Kobalt wird vor allem in Akkus für E-Autos, Smartphones und Laptops eingesetzt. Die Demokratische Republik Kongo, der mit Abstand größte Produzent, setzt nun alle Exporte aus – mit Folgen.",
+   "sprache": "de"
   },
   {
    "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-merz-sollte-bei-der-rente-zugreifen-bevor-schwesig-uebernimmt/100273661.html",
@@ -98,6 +175,17 @@
    "sprache": "de"
   },
   {
+   "id": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo",
+   "titel": "Russian tourist killed in South Africa hippo attack",
+   "link": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-11-30T12:09:09.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The woman's husband witnessed the attack but he was unharmed, an official tells the BBC.",
+   "sprache": "en"
+  },
+  {
    "id": "https://www.dw.com/de/israel-billigt-internationale-friedenstruppe-im-gazastreifen/a-80096120",
    "titel": "Israel billigt internationale Friedenstruppe im Gazastreifen",
    "link": "https://www.dw.com/de/israel-billigt-internationale-friedenstruppe-im-gazastreifen/a-80096120?maca=de-rss-de-all-1119-xml-mrss",
@@ -151,17 +239,6 @@
    "maerkte": [],
    "text": "President Trump’s aides have voiced increasing frustration over delays in his peace plan for Gaza, and have pressed Prime Minister Benjamin Netanyahu of Israel to move ahead with the truce.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-deutsche-isar-aerospace-will-101-meter-hohe-rakete-bauen/100272343.html",
-   "titel": "Raumfahrt: Isar Aerospace will neue Rakete bauen – so groß wie die „New Glenn“",
-   "link": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-deutsche-isar-aerospace-will-101-meter-hohe-rakete-bauen/100272343.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-30T10:16:36.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Das Start-up eröffnet am Montag ein Werk bei München und erhöht wohl direkt die Kapazitäten: Die hohe Nachfrage sorgt für Wachstum. Zudem gibt es eine spektakuläre Neuentwicklung.",
-   "sprache": "de"
   },
   {
    "id": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-deutsche-isar-aerospace-will-100-meter-hohe-rakete-bauen/100272343.html",
@@ -938,94 +1015,15 @@
    "maerkte": [],
    "text": "A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krieg-angriffe-110.html",
-   "titel": "Krieg gegen die Ukraine: Mehrere Tote bei russischen Angriffen",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krieg-angriffe-110.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-11-28T18:08:12.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Bei russischen Angriffen in der Ukraine sind mindestens acht Menschen getötet worden. Auch Russland meldet zwei Tote in den besetzten Gebieten - und mehr als 1.200 abgefangene ukrainische Drohnen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/iran-krieg-netanjahu-bietet-eisenkot-abwechselnde-regierungsfuehrung-an/100136895.html",
-   "titel": "+++ Iran-Krieg +++: Netanjahu bietet Eisenkot abwechselnde Regierungsführung an",
-   "link": "https://www.handelsblatt.com/politik/international/iran-krieg-netanjahu-bietet-eisenkot-abwechselnde-regierungsfuehrung-an/100136895.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-28T18:08:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "US-Militär beschießt Frachter im Golf von Oman +++ Netanjahu bietet Eisenkot abwechselnde Regierungsführung an +++ Siedlerangriffe im Westjordanland +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
-   "titel": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
-   "link": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
-   "quelle": "NYT World",
-   "zeit": "2026-11-28T17:58:43.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The aid group condemned the attack on a medical facility, which Israel said was a targeted strike that killed security guards it called Hamas operatives.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/luftwaffenstuetzpunkt-usa-wehrten-offenbar-drohnen-an-britischer-militaerbasis-ab/100273458.html",
-   "titel": "Luftwaffenstützpunkt: USA wehrten offenbar Drohnen an britischer Militärbasis ab",
-   "link": "https://www.handelsblatt.com/politik/international/luftwaffenstuetzpunkt-usa-wehrten-offenbar-drohnen-an-britischer-militaerbasis-ab/100273458.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-28T17:11:54.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Drohnen sollen nahe einem Luftwaffenstützpunkt in Großbritannien gesichtet worden sein. Medien berichten, dass sie abgewehrt, aber nicht sichergestellt wurden. Eine wichtige Frage bleibt damit offen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cm752q30q5leo",
-   "titel": "Dozens killed in Myanmar military strikes on wedding venue and school",
-   "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-11-28T16:53:20.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/video/world/europe/100000010915175/why-russia-is-erasing-stalins-crimes.html",
-   "titel": "Why Russia Is Erasing Stalin’s Crimes",
-   "link": "https://www.nytimes.com/video/world/europe/100000010915175/why-russia-is-erasing-stalins-crimes.html",
-   "quelle": "NYT World",
-   "zeit": "2026-11-28T16:28:07.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Across Russia, memorials to victims of Joseph Stalin’s repressive regime are being quietly dismantled as more and more critics of the war in Ukraine are jailed. Our Moscow correspondent Valerie Hopkins takes us to one example of this erasur",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/streit-falklandinseln-100.html",
-   "titel": "Ölförderung vor Falklandinseln: Seegerichtshof weist Antrag Argentiniens ab",
-   "link": "https://www.tagesschau.de/ausland/amerika/streit-falklandinseln-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-11-28T15:45:16.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "Seit Jahrzehnten beanspruchen Briten und Argentinier die Kontrolle über die Falklandinseln im Südatlantik. Argentinien wollte nun ein britisches Ölprojekt vor der Küste der Inselgruppe gerichtlich stoppen - ohne Erfolg.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 15,
-  "DW": 7,
-  "Spiegel Wirtschaft": 2,
-  "FAZ Wirtschaft": 4,
-  "Handelsblatt": 6,
-  "BBC World": 3,
+  "tagesschau": 13,
+  "DW": 6,
+  "Spiegel Wirtschaft": 3,
+  "FAZ Wirtschaft": 6,
+  "Handelsblatt": 7,
+  "BBC World": 5,
   "NYT World": 14,
   "EIA Today in Energy": 0
  }
