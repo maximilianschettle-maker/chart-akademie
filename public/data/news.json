@@ -1,10 +1,32 @@
 {
  "version": 1,
- "lastUpdated": "2026-11-30T13:24:13.514Z",
+ "lastUpdated": "2026-11-30T14:24:11.719Z",
  "eintraege": [
   {
+   "id": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
+   "titel": "Spain’s Far Right Weighs Joining Coalition as Sánchez Quits as Socialist Chief",
+   "link": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
+   "quelle": "NYT World",
+   "zeit": "2026-11-30T14:16:17.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Vox, a far-right party, made large gains in the general election, helping to defeat Prime Minister Pedro Sánchez, who resigned as leader of the left-wing Socialist Party.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-merz-sollte-bei-der-rente-zugreifen-bevor-schwesig-uebernimmt/100273661.html",
+   "titel": "Kommentar: Merz sollte bei der Rente zugreifen, bevor Schwesig die SPD übernimmt",
+   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-merz-sollte-bei-der-rente-zugreifen-bevor-schwesig-uebernimmt/100273661.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-11-30T13:39:35.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die Kritik der Union an Schweitzers Rentenplänen ist berechtigt. Doch mit Manuela Schwesig als neue Parteichefin wird im Koalitionsausschuss jeder Kompromiss schlechter.",
+   "sprache": "de"
+  },
+  {
    "id": "https://www.tagesschau.de/ausland/asien/hormus-seeminen-drohne-zerstoert-100.html",
-   "titel": "USA melden Zerstörung von iranischer Seeedrohne",
+   "titel": "USA melden Zerstörung von iranischer Seedrohne",
    "link": "https://www.tagesschau.de/ausland/asien/hormus-seeminen-drohne-zerstoert-100.html",
    "quelle": "tagesschau",
    "zeit": "2026-11-30T13:22:46.000Z",
@@ -28,17 +50,6 @@
    ],
    "text": "Clariant kauft in USA zu und bekommt neuen Großaktionär +++ Ministerpräsident Lies attackiert Volkswagen im Tarifstreit +++ OpenAI reicht Gegenklage gegen Apple ein +++ alle Neuigkeiten im Unternehmen-Liveblog",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
-   "titel": "Spain’s Far Right Weighs Joining Coalition as Sánchez Quits as Socialist Chief",
-   "link": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
-   "quelle": "NYT World",
-   "zeit": "2026-11-30T13:10:10.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Vox, a far-right party, made large gains in the general election, helping to defeat Prime Minister Pedro Sánchez, who resigned as leader of the left-wing Socialist Party.",
-   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/ausland/asien/istgh-duterte-100.html",
@@ -109,6 +120,17 @@
    "sprache": "de"
   },
   {
+   "id": "https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html",
+   "titel": "Amid Israel-Hezbollah Conflict, How Life Goes On in Lebanon",
+   "link": "https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html",
+   "quelle": "NYT World",
+   "zeit": "2026-11-30T11:12:41.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The country’s people are known for enduring through hardship and turmoil, but many are exhausted by the suffering and dread of daily life after another year of conflict.",
+   "sprache": "en"
+  },
+  {
    "id": "https://www.tagesschau.de/ausland/europa/internationaler-strafgerichtshof-umgang-sanktionen-100.html",
    "titel": "Internationaler Strafgerichtshof: Recht sprechen unter Sanktionsdruck",
    "link": "https://www.tagesschau.de/ausland/europa/internationaler-strafgerichtshof-umgang-sanktionen-100.html",
@@ -129,6 +151,17 @@
    "maerkte": [],
    "text": "President Trump’s aides have voiced increasing frustration over delays in his peace plan for Gaza, and have pressed Prime Minister Benjamin Netanyahu of Israel to move ahead with the truce.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-deutsche-isar-aerospace-will-101-meter-hohe-rakete-bauen/100272343.html",
+   "titel": "Raumfahrt: Isar Aerospace will neue Rakete bauen – so groß wie die „New Glenn“",
+   "link": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-deutsche-isar-aerospace-will-101-meter-hohe-rakete-bauen/100272343.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-11-30T10:16:36.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Das Start-up eröffnet am Montag ein Werk bei München und erhöht wohl direkt die Kapazitäten: Die hohe Nachfrage sorgt für Wachstum. Zudem gibt es eine spektakuläre Neuentwicklung.",
+   "sprache": "de"
   },
   {
    "id": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-deutsche-isar-aerospace-will-100-meter-hohe-rakete-bauen/100272343.html",
@@ -984,50 +1017,13 @@
    ],
    "text": "Seit Jahrzehnten beanspruchen Briten und Argentinier die Kontrolle über die Falklandinseln im Südatlantik. Argentinien wollte nun ein britisches Ölprojekt vor der Küste der Inselgruppe gerichtlich stoppen - ohne Erfolg.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
-   "titel": "A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election",
-   "link": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
-   "quelle": "NYT World",
-   "zeit": "2026-11-28T15:39:20.000Z",
-   "kategorie": "politik",
-   "maerkte": [
-    "halbleiter"
-   ],
-   "text": "The result in the capital was part of broader local elections and will probably bring a sigh of relief in China, which claims the island as its territory.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/drohnensichtung-flugverkehr-am-airport-koelnbonn-gestoppt-100.html",
-   "titel": "Flugverkehr am Airport Köln/Bonn nach Drohnensichtung zeitweise gestoppt",
-   "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/drohnensichtung-flugverkehr-am-airport-koelnbonn-gestoppt-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-11-28T15:35:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Am Airport Köln/Bonn ist am späten Abend der Flugverkehr vorübergehend eingestellt worden. Anlass war eine gesichtete Drohne. Warum sie dort unterwegs war, ist unklar. Mittlerweile können die Flugzeuge wieder starten und landen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/neuwahl-was-ein-rechtsruck-fuer-spaniens-wachstumsmodell-bedeuten-wuerde/100270892.html",
-   "titel": "Neuwahl: Weniger Wachstum und steigendes Defizit? – Was ein Rechtsruck in Spanien bedeuten würde",
-   "link": "https://www.handelsblatt.com/politik/international/neuwahl-was-ein-rechtsruck-fuer-spaniens-wachstumsmodell-bedeuten-wuerde/100270892.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-28T15:34:25.000Z",
-   "kategorie": "politik",
-   "maerkte": [
-    "anleihen"
-   ],
-   "text": "Die Wahl am Sonntag dürfte eine Zäsur markieren. Ein Bündnis rechter Parteien wird wohl die nächste Regierung stellen. Das hätte Folgen für Spaniens Wirtschaft und für Europa.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 15,
-  "DW": 8,
-  "Spiegel Wirtschaft": 3,
-  "FAZ Wirtschaft": 5,
+  "DW": 7,
+  "Spiegel Wirtschaft": 2,
+  "FAZ Wirtschaft": 4,
   "Handelsblatt": 6,
   "BBC World": 3,
   "NYT World": 14,
