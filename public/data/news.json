@@ -1,7 +1,51 @@
 {
  "version": 1,
- "lastUpdated": "2026-11-30T16:24:09.192Z",
+ "lastUpdated": "2026-11-30T17:24:09.899Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/koalition-sagt-hubertus-heil-die-wahrheit-poker-um-die-rentenmilliarden/100273704.html",
+   "titel": "Koalition: Sagt Hubertus Heil die Wahrheit? Poker um die Rentenmilliarden",
+   "link": "https://www.handelsblatt.com/politik/deutschland/koalition-sagt-hubertus-heil-die-wahrheit-poker-um-die-rentenmilliarden/100273704.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-11-30T17:22:58.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Der Ex-Arbeitsminister äußert sich in einer Talkshow zur Finanzwirkung der geplanten Rentenreform. Doch ehemalige Mitglieder der Alterssicherungskommission widersprechen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/meinung/gastbeitraege/gastkommentar-die-chefin-steht-weiterhin-schlechter-da-als-ihre-angestellte/100273343.html",
+   "titel": "Gastkommentar: Die Chefin steht weiterhin schlechter da als ihre Angestellte",
+   "link": "https://www.handelsblatt.com/meinung/gastbeitraege/gastkommentar-die-chefin-steht-weiterhin-schlechter-da-als-ihre-angestellte/100273343.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-11-30T17:04:05.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die Koalition versprach Mutterschutz für Selbstständige, im Gesetzentwurf fehlt er. Auch beim Elterngeld droht Gründerinnen ein Nachteil. Die Regierung muss nachbessern.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/innenpolitik/rente-spd-union-100.html",
+   "titel": "Die Rente wird zur Vertrauensfrage",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/rente-spd-union-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-11-30T17:00:15.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Im Rentenstreit trauen sich die Koalitionspartner kaum noch - nicht mal auf Zahlen können sie sich einigen. Die Ersten in der Union fordern, das Kanzleramt solle den Entwurf von Arbeitsminister Schweitzer einfach zurückweisen. Von Jan-Peter",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/energie-koalition-einigt-sich-bei-oekostrom-und-netzpaket/100273843.html",
+   "titel": "Energie: Koalition einigt sich bei Ökostrom und Netzpaket – Einspeisevergütung für kleine Solaranlagen bleibt",
+   "link": "https://www.handelsblatt.com/politik/deutschland/energie-koalition-einigt-sich-bei-oekostrom-und-netzpaket/100273843.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-11-30T16:36:26.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Union und die SPD erzielen eine Einigung bei der EEG‑Novelle und bringen ein Netzpaket auf den Weg. Neue Photovoltaik-Anlagen auf Hausdächern werden weiter gefördert – aber nur für eine Übergangsfrist.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/spanien-machtpoker-in-madrid-wie-viel-einfluss-bekommt-vox/100273746.html",
    "titel": "Spanien: Machtpoker in Madrid – wie viel Einfluss bekommt Vox?",
@@ -11,28 +55,6 @@
    "kategorie": "politik",
    "maerkte": [],
    "text": "Die Konservativen gewinnen die Wahl, brauchen aber die rechtspopulistische Vox. Um die aus der Regierung zu halten, schlägt eine Regionalpartei ein ungewöhnliches Manöver vor.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/energie-koalition-einigt-sich-bei-oekostrom-und-netzpaket/100273843.html",
-   "titel": "Energie: Koalition einigt sich bei Ökostrom und Netzpaket",
-   "link": "https://www.handelsblatt.com/politik/deutschland/energie-koalition-einigt-sich-bei-oekostrom-und-netzpaket/100273843.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-30T16:11:13.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die Union und die SPD erzielen eine Einigung bei der EEG‑Novelle und bringen ein Netzpaket auf den Weg. Auch die Einspeisevergütung für kleine Solaranlagen soll bleiben.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/koalition-sagt-hubertus-heil-die-wahrheit-poker-um-die-rentenmilliarden/100273704.html",
-   "titel": "Koalition: Sagt Hubertus Heil die Wahrheit? Poker um die Rentenmilliarden",
-   "link": "https://www.handelsblatt.com/politik/deutschland/koalition-sagt-hubertus-heil-die-wahrheit-poker-um-die-rentenmilliarden/100273704.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-30T15:53:46.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Der Ex-Arbeitsminister äußert sich in einer Talkshow zur Finanzwirkung der geplanten Rentenreform. Doch ehemalige Mitglieder der Alterssicherungskommission widersprechen.",
    "sprache": "de"
   },
   {
@@ -144,7 +166,7 @@
    "zeit": "2026-11-30T14:38:29.000Z",
    "kategorie": "politik",
    "maerkte": [],
-   "text": "Erst hieß es, der Streit zwischen Union und SPD sei beendet. Die Einspeisevergütung für kleinere Anlagen werde nicht abgeschafft, die Koalition habe sich auf das Erneuerbare-Energien-Gesetz EEG und das sogenannte Netzpaket geeinigt. Dann ab",
+   "text": "Erst hieß es, der Streit zwischen Union und SPD sei beendet. Die Einspeisevergütung für kleinere Anlagen etwa werde nicht abgeschafft. Dann kam nach F.A.Z.-Informationen eine Intervention von ganz oben.",
    "sprache": "de"
   },
   {
@@ -991,38 +1013,14 @@
    "maerkte": [],
    "text": "Der Autohersteller importiert zerlegte Autos nach Indien und montierte sie dort, um Zölle zu sparen. Die indischen Behörden halten das für „irreführend“ – und fordern enorme Nachzahlungen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo",
-   "titel": "Israeli leadership rivals to hold critical talks to break election deadlock",
-   "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-11-29T07:19:21.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/selenskyj-angriff-auf-kriegsschiff-in-libyen-nicht-abgesprochen/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Selenskyj: Angriff auf Kriegsschiff in Libyen nicht abgesprochen",
-   "link": "https://www.handelsblatt.com/politik/international/selenskyj-angriff-auf-kriegsschiff-in-libyen-nicht-abgesprochen/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-29T07:08:04.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "eurusd"
-   ],
-   "text": "Saab erhält von Ukraine Radar-Auftrag über 450 Millionen Euro +++ Russland fängt nach eigenen Angaben Hunderte Drohnen ab +++ Neun Tote bei Angriffen in Ukraine gemeldet +++ Der Newsblog.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 13,
+  "tagesschau": 14,
   "DW": 6,
   "Spiegel Wirtschaft": 3,
-  "FAZ Wirtschaft": 6,
-  "Handelsblatt": 7,
+  "FAZ Wirtschaft": 5,
+  "Handelsblatt": 8,
   "BBC World": 8,
   "NYT World": 14,
   "EIA Today in Energy": 0
