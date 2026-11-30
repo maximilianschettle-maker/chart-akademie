@@ -1,13 +1,13 @@
 {
  "version": 1,
- "lastUpdated": "2026-11-30T00:24:13.587Z",
+ "lastUpdated": "2026-11-30T01:24:06.593Z",
  "eintraege": [
   {
    "id": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
    "titel": "Pedro Sánchez Loses Re-Election in Spain to Conservatives",
    "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
    "quelle": "NYT World",
-   "zeit": "2026-11-29T23:56:59.000Z",
+   "zeit": "2026-11-30T00:35:26.000Z",
    "kategorie": "politik",
    "maerkte": [],
    "text": "The loss by Prime Minister Pedro Sánchez on Sunday may let far-right politicians into the Spanish government for the first time in decades.",
@@ -33,6 +33,17 @@
    "kategorie": "politik",
    "maerkte": [],
    "text": "Prime Minister Pedro Sánchez, one of Europe’s most prominent left-wing leaders, lost Spain’s election on Sunday. The result could also usher far-right ministers into the government for the first time in decades.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o",
+   "titel": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+   "link": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-11-29T23:19:35.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
    "sprache": "en"
   },
   {
@@ -1013,17 +1024,6 @@
    "maerkte": [],
    "text": "Ein Angriff auf das System „Cloud One“ könnte sensible Militärdaten gefährden. Die Ermittler ziehen das Cyber Command hinzu. Das Ausmaß des möglichen Datenabflusses ist unklar.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/afrika/vereinte-nationen-hunger-hotspots-100.html",
-   "titel": "UN sieht fünf \"Hunger-Hotspots\": Ernährungskrisen verschärfen sich",
-   "link": "https://www.tagesschau.de/ausland/afrika/vereinte-nationen-hunger-hotspots-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-11-27T12:09:57.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Krieg, Dürre und Budgetkürzungen bei Hilfsorganisationen. Die UN sehen fünf Länder auf eine gefährliche Hungerkrise zusteuern und warnen vor den Auswirkungen. Die Welt müsse nun schnell handeln. Von Tilman Kleinjung.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1032,7 +1032,7 @@
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 3,
   "Handelsblatt": 6,
-  "BBC World": 6,
+  "BBC World": 7,
   "NYT World": 16,
   "EIA Today in Energy": 0
  }
