@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-01T18:24:15.829Z",
+ "lastUpdated": "2026-12-01T19:24:12.767Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
+   "titel": "Israeli Extremists Attack 2 Churches in West Bank",
+   "link": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-01T19:04:24.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The buildings were vandalized and set on fire, local officials said. The U.S. ambassador said “Israeli terrorists” were behind the attacks, and called on Israel to arrest the perpetrators.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-bericht-amazon-cloud-chef-unternehmen-sollten-trotz-ki-auf-berufseinsteiger-setzen-faz-200452404.html",
+   "titel": "Business-Ticker: Amazon-Cloud-Chef: Unternehmen sollten trotz KI auf Berufseinsteiger setzen",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-bericht-amazon-cloud-chef-unternehmen-sollten-trotz-ki-auf-berufseinsteiger-setzen-faz-200452404.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-01T19:02:11.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Ohne neue Mitarbeiter gebe es keine „frischen Ideen“ +++ US-Raketenabwehr: SpaceX scheidet bei Software-Auftrag offenbar aus +++ LVMH tauscht Chef seiner größten Marke Louis Vuitton aus +++ alle Neuigkeiten im Unternehmen-Liveblog",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/asien/siedler-angriffe-westjordanland-100.html",
    "titel": "Militante israelische Siedler greifen Kirchen im Westjordanland an",
@@ -159,17 +181,6 @@
    "maerkte": [],
    "text": "AfD-Kandidat Siegmund will am 8. Dezember Ministerpräsident von Sachsen-Anhalt werden. Um das zu verhindern, suchen die anderen Parteien überparteiliche Gegenkandidaten - bisher vergeblich. Die Unsicherheit wächst, vor allem in der CDU.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
-   "titel": "Israeli Extremists Attack 2 Churches in West Bank",
-   "link": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-01T15:04:58.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The buildings were vandalized and set on fire, local officials said. The U.S. ambassador said “Israeli terrorists” were behind the attacks, and called on Israel to arrest the perpetrators.",
-   "sprache": "en"
   },
   {
    "id": "https://www.spiegel.de/wirtschaft/unternehmen/iwf-empfiehlt-europaeern-gelockerten-kuendigungsschutz-a-5fe90e8b-1758-469c-bae4-1d6f777bd4a8",
@@ -994,24 +1005,10 @@
    ],
    "text": "Die Straße von Hormus ist im Iran-Krieg zum zentralen Konfliktpunkt zwischen Iran und den USA geworden. Jetzt meldet das US-Militär einen Erfolg im Kampf gegen iranische Seeminen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-raffinerie-konzern-dangote-legt-groessten-boersengang-afrikas-hin-faz-200452404.html",
-   "titel": "Business-Ticker: Nigerianischer Raffinerie-Konzern Dangote legt größten Börsengang Afrikas hin",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-raffinerie-konzern-dangote-legt-groessten-boersengang-afrikas-hin-faz-200452404.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-11-30T13:14:33.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "oel",
-    "aktien"
-   ],
-   "text": "Clariant kauft in USA zu und bekommt neuen Großaktionär +++ Ministerpräsident Lies attackiert Volkswagen im Tarifstreit +++ OpenAI reicht Gegenklage gegen Apple ein +++ alle Neuigkeiten im Unternehmen-Liveblog",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 12,
+  "tagesschau": 11,
   "DW": 8,
   "Spiegel Wirtschaft": 6,
   "FAZ Wirtschaft": 5,
