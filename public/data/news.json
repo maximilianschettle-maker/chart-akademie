@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-01T03:24:12.130Z",
+ "lastUpdated": "2026-12-01T04:24:11.492Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/us-gericht-stoppt-militraerhinrichtung-von-attentaeter-100.html",
+   "titel": "US-Gericht stoppt Militärhinrichtung von Attentäter vorerst",
+   "link": "https://www.tagesschau.de/ausland/amerika/us-gericht-stoppt-militraerhinrichtung-von-attentaeter-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-01T03:54:28.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "US-Verteidigungsminister Hegseth wollte die Hinrichtung des Attentäters Hasan live übertragen, er hatte 2009 13 Menschen auf einem Militärstützpunkt getötet. Jetzt hat ein Gericht den Vollzug der Todesstrafe vorerst gestoppt.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/unternehmen/dienstleister/verteidigung-schutz-der-produktion-firmen-sollen-selbst-drohnen-abschiessen/100270310.html",
    "titel": "Verteidigung: Schutz der Produktion – Firmen sollen selbst Drohnen abschießen",
@@ -998,25 +1009,14 @@
    ],
    "text": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/iran-krieg-gespraech-zwischen-eisenkot-und-netanjahu-abgebrochen/100136895.html",
-   "titel": "+++ Iran-Krieg +++: Gespräch zwischen Eisenkot und Netanjahu abgebrochen",
-   "link": "https://www.handelsblatt.com/politik/international/iran-krieg-gespraech-zwischen-eisenkot-und-netanjahu-abgebrochen/100136895.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-29T13:44:39.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "US-Militär beschießt Frachter im Golf von Oman +++ Netanjahu bietet Eisenkot abwechselnde Regierungsführung an +++ Siedlerangriffe im Westjordanland +++ Der Newsblog.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 15,
+  "tagesschau": 14,
   "DW": 6,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 6,
-  "Handelsblatt": 7,
+  "Handelsblatt": 6,
   "BBC World": 11,
   "NYT World": 14,
   "EIA Today in Energy": 0
