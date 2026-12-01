@@ -17,7 +17,7 @@ import { fmtKurs } from '../aktien/engine/format'
 import { fmtR } from '../engine/format'
 import type { Richtung, Zeichnung } from '../types'
 import { richtungAus, RICHTUNG_TEXT, type Richtung3, type RichtungErgebnis } from '../engine/richtung'
-import { findeZonen, vergleicheZonen, type Zone, type ZonenVergleich } from '../engine/zonen'
+import { findeZonen, vergleicheZonen, ZONEN_TYP_NAME, type Band, type BewerteteZone, type Prioritaet, type Treffer, type ZonenVergleich } from '../engine/zonen'
 import { letzterAtr } from '../engine/indikatoren/atr'
 import { rundePreis } from '../engine/format'
 import { ladeReplay, neueRunde, type ReplayDaten, type Runde } from './daten'
@@ -50,6 +50,24 @@ function datumText(unixSek: number): string {
 
 const BEWERTUNG_FARBE: Record<string, string> = { sauber: 'text-long', richtig: 'text-long', 'mit Abstrichen': 'text-akzent', falsch: 'text-short', verpasst: 'text-short' }
 
+/** Zonen-Boxen im Chart: je höher die Priorität, desto kräftiger */
+const PRIO_BOX: Record<Prioritaet, { fuellung: string; rand: string }> = {
+  hoch: { fuellung: 'rgba(34,197,94,0.2)', rand: 'rgba(34,197,94,0.9)' },
+  mittel: { fuellung: 'rgba(34,197,94,0.11)', rand: 'rgba(34,197,94,0.55)' },
+  niedrig: { fuellung: 'rgba(34,197,94,0.05)', rand: 'rgba(34,197,94,0.3)' },
+}
+const PRIO_CHIP: Record<Prioritaet, string> = { hoch: 'bg-akzent text-nacht', mittel: 'bg-nacht text-akzent', niedrig: 'bg-nacht text-gedimmt' }
+const LAGE_TEXT: Record<Treffer['lage'], string> = {
+  passt: '',
+  'zu-breit': 'Band zu breit',
+  'zu-schmal': 'Band zu schmal',
+  'zu-hoch': 'Band liegt zu hoch',
+  'zu-tief': 'Band liegt zu tief',
+}
+const komma = (x: number, stellen = 1) => x.toFixed(stellen).replace('.', ',')
+const bandVon = (b: Band) => Math.min(b.preisVon, b.preisBis)
+const bandBis = (b: Band) => Math.max(b.preisVon, b.preisBis)
+
 export function TopDownPage() {
   const schmal = useSchmal()
   const tracker = useTracker()
@@ -66,7 +84,7 @@ export function TopDownPage() {
   const [richtung, setRichtung] = useState<RichtungErgebnis | null>(null)
   const [zeichnungen, setZeichnungen] = useState<Zeichnung[]>([])
   const [modus, setModus] = useState<'zone' | 'aus'>('zone')
-  const [zonen, setZonen] = useState<Zone[]>([])
+  const [zonen, setZonen] = useState<BewerteteZone[]>([])
   const [vergleich, setVergleich] = useState<ZonenVergleich | null>(null)
   /** Zone, die gerade erklärt wird (Marker im Stundenchart, Text darunter) */
   const [erklaertId, setErklaertId] = useState<string | null>(null)
@@ -133,10 +151,9 @@ export function TopDownPage() {
 
   const zonenPruefen = () => {
     if (!runde) return
-    const z = findeZonen(runde.stunde)
-    const atr = letzterAtr(runde.stunde, runde.stunde.length - 1, 14)
+    const z = findeZonen(runde.stunde, undefined, richtung?.richtung)
     const baender = zeichnungen.flatMap((x) => (x.typ === 'zone' ? [{ preisVon: x.preisVon, preisBis: x.preisBis }] : []))
-    const v = vergleicheZonen(z, baender, 0.3 * atr)
+    const v = vergleicheZonen(z, baender)
     setZonen(z)
     setVergleich(v)
     setSchritt('zonenAufgeloest')
@@ -149,6 +166,8 @@ export function TopDownPage() {
       richtungRichtig: wahl === richtung?.richtung,
       zonenGetroffen: v.getroffen.length,
       zonenWichtig: z.filter((x) => x.wichtig).length,
+      zonenPunkte: v.punkte,
+      zonenPunkteMax: v.punkteMax,
       zonenUeberfluessig: v.ueberfluessig.length,
     })
   }
@@ -283,7 +302,7 @@ export function TopDownPage() {
   const tagKerzen = useMemo(() => runde?.tag.slice(-150) ?? [], [runde])
   const stundeKerzen = useMemo(() => runde?.stunde ?? [], [runde])
   const zonenBoxen = (zeitVon: number, zeitBis: number): ChartBox[] =>
-    wichtigeZonen.map((z) => ({ id: z.id, zeitVon, zeitBis, preisVon: z.von, preisBis: z.bis, fuellung: 'rgba(34,197,94,0.12)', rand: 'rgba(34,197,94,0.6)' }))
+    wichtigeZonen.map((z) => ({ id: z.id, zeitVon, zeitBis, preisVon: z.von, preisBis: z.bis, ...PRIO_BOX[z.prioritaet] }))
   const erklaert = useMemo(() => zonen.find((z) => z.id === erklaertId) ?? null, [zonen, erklaertId])
   const boxenStunde = useMemo((): ChartBox[] => {
     if (!runde || zonen.length === 0) return []
@@ -301,7 +320,7 @@ export function TopDownPage() {
     stundenChartRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
   }
   /** Knopf „Warum?“ hinter einer Zone der Auflösung */
-  const warum = (zone: Zone) => (
+  const warum = (zone: BewerteteZone) => (
     <button
       type="button"
       onClick={() => erklaeren(zone.id)}
@@ -335,6 +354,50 @@ export function TopDownPage() {
     if (simulation?.exitIndex !== null && simulation?.exitIndex !== undefined && simulation.ausgang !== 'offen' && simulation.ausgang !== 'nicht gefüllt') m.push({ time: replay.kerzen[simulation.exitIndex].time, art: 'exit', gewinn: (simulation.r ?? 0) > 0, text: simulation.ausgang === 'ziel' ? 'Ziel' : 'Stop', oben: entscheidung.typ === 'trade' && entscheidung.trade.richtung === 'long' })
     return m
   }, [replay, entscheidung, simulation])
+
+  // ── Auflösung der Zonen ─────────────────────────────────────────────────────
+  const atrStunde = useMemo(() => (runde ? letzterAtr(runde.stunde, runde.stunde.length - 1, 14) : 0), [runde])
+  const kursStunde = runde?.stunde[runde.stunde.length - 1]?.close ?? 0
+  const w = runde?.waehrung ?? ''
+  const spanne = (von: number, bis: number) => `${fmtKurs(von, w)} – ${fmtKurs(bis, w)}`
+  const abstandText = (z: BewerteteZone) => (z.seite === 'am-kurs' ? 'am Kurs' : `${fmtKurs(z.abstand, w)} ${z.seite === 'ueber' ? 'über' : 'unter'} dem Kurs (${komma(z.abstandAtr)} ATR)`)
+  const trefferVon = (id: string) => vergleich?.getroffen.find((t) => t.zone.id === id) ?? null
+  /** Die wichtigste Lücke: zuerst die nächste Zone auf der Einstiegsseite, sonst die nächste auf der anderen */
+  const fehltAmKurs = useMemo(() => {
+    const naechste = (vergleich?.verfehlt ?? []).filter((z) => z.naechste)
+    return naechste.find((z) => z.rolle === 'einstieg') ?? naechste[0] ?? null
+  }, [vergleich])
+  const zuBreit = (vergleich?.getroffen ?? []).some((t) => t.lage === 'zu-breit')
+  /** Eine wichtige Zone der Auflösung: Typ, Priorität, Rolle, Abstand – und welches Band sie getroffen hat */
+  const zonenZeile = (zone: BewerteteZone) => {
+    const t = trefferVon(zone.id)
+    return (
+      <li key={zone.id} className="rounded-lg bg-nacht/60 p-2">
+        <div className="flex flex-wrap items-center gap-x-1.5 gap-y-1">
+          {t ? <Check className={`h-3.5 w-3.5 shrink-0 ${t.stufe === 'voll' ? 'text-long' : 'text-akzent'}`} /> : <X className="h-3.5 w-3.5 shrink-0 text-short" />}
+          <span className="font-semibold tabular-nums text-white">{spanne(zone.von, zone.bis)}</span>
+          <span className="rounded bg-flaeche px-1.5 py-0.5 text-[11px] font-semibold text-schrift">{ZONEN_TYP_NAME[zone.typ]}</span>
+          <span className={`rounded px-1.5 py-0.5 text-[11px] font-semibold ${PRIO_CHIP[zone.prioritaet]}`}>Priorität {zone.prioritaet}</span>
+          <span className="rounded bg-flaeche px-1.5 py-0.5 text-[11px] text-gedimmt">{zone.rolle === 'einstieg' ? 'Einstieg' : 'Ziel'}</span>
+          {warum(zone)}
+        </div>
+        <p className="mt-1 text-gedimmt">
+          {abstandText(zone)} · {zone.gruende.join(' · ')}
+        </p>
+        <p className="mt-0.5 text-schrift">{zone.text}</p>
+        {t ? (
+          <p className={`mt-0.5 ${t.stufe === 'voll' ? 'text-long' : 'text-akzent'}`}>
+            Dein Band {spanne(bandVon(t.band), bandBis(t.band))}: {t.stufe === 'voll' ? 'getroffen' : 'teilweise getroffen'}
+            {t.ueberNachbar ? ` – es liegt auf der Nachbarzone ${spanne(t.ueberNachbar.von, t.ueberNachbar.bis)} im selben Bereich` : ` · deckt ${Math.round(t.deckung * 100)} % der Zone`}
+            {atrStunde > 0 && ` · Breite ${komma(t.bandBreite / atrStunde)} ATR (Zone ${komma(zone.breiteAtr)} ATR)`}
+            {!t.ueberNachbar && LAGE_TEXT[t.lage] && ` · ${LAGE_TEXT[t.lage]}`}
+          </p>
+        ) : (
+          <p className="mt-0.5 text-short">Fehlt bei dir.</p>
+        )}
+      </li>
+    )
+  }
 
   const anzahlBaender = zeichnungen.filter((z) => z.typ === 'zone').length
   const richtigeRichtung = wahl !== null && wahl === richtung?.richtung
@@ -417,8 +480,16 @@ export function TopDownPage() {
               {(schritt === 'zonen' || schritt === 'zonenAufgeloest') && (
                 <>
                   <p className="mt-0.5 text-xs text-gedimmt">
-                    Bänder an markanten Hochs und Tiefs, Range-Kanten und Ausgangspunkten starker Bewegungen. Zone = zwei Tipps in den Chart (obere und untere Kante).
+                    Bänder an gebrochenen Kanten (Rollenwechsel), markanten Hochs und Tiefs, Range-Kanten und der Basis starker Bewegungen. Zone = zwei Tipps in den Chart (obere und untere Kante).
                   </p>
+                  {schritt === 'zonen' && (
+                    <ol className="mt-2 list-decimal space-y-0.5 rounded-lg border border-rand bg-nacht/60 py-2 pl-7 pr-3 text-xs text-schrift" data-test="zonen-regeln">
+                      <li>Beim aktuellen Kurs anfangen und nach außen arbeiten.</li>
+                      <li>Höchstens 2–3 Zonen pro Seite.</li>
+                      <li>Vom Docht bis zum Körper der Wendekerze – schmal zeichnen, breite Bänder kosten Punkte.</li>
+                      <li>Frisch schlägt oft getestet, oft getestet schlägt alt.</li>
+                    </ol>
+                  )}
                   {schritt === 'zonen' && (
                     <div className="mt-2 flex flex-wrap items-center gap-1.5">
                       <button type="button" className={chip(modus === 'zone')} onClick={() => setModus(modus === 'zone' ? 'aus' : 'zone')} aria-pressed={modus === 'zone'}>
@@ -466,57 +537,61 @@ export function TopDownPage() {
               )}
               {vergleich && (
                 <div className="mt-3 space-y-3 text-sm">
-                  <div className="grid grid-cols-3 gap-2">
-                    <Kachel titel="Getroffen" wert={`${vergleich.getroffen.length} / ${wichtigeZonen.length}`} farbe={vergleich.quote >= 0.6 ? 'text-long' : vergleich.quote >= 0.3 ? 'text-akzent' : 'text-short'} hinweis="wichtige Zonen" />
+                  <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
+                    <Kachel titel="Punkte" wert={`${komma(vergleich.punkte)} / ${vergleich.punkteMax}`} farbe={vergleich.quote >= 0.6 ? 'text-long' : vergleich.quote >= 0.3 ? 'text-akzent' : 'text-short'} hinweis="nach Priorität" />
+                    <Kachel
+                      titel="Getroffen"
+                      wert={`${vergleich.getroffen.length} / ${wichtigeZonen.length}`}
+                      farbe={vergleich.getroffen.length ? 'text-long' : 'text-short'}
+                      hinweis={vergleich.getroffen.some((t) => t.stufe === 'teilweise') ? `${vergleich.getroffen.filter((t) => t.stufe === 'teilweise').length} davon teilweise` : 'wichtige Zonen'}
+                    />
                     <Kachel titel="Verfehlt" wert={String(vergleich.verfehlt.length)} farbe={vergleich.verfehlt.length ? 'text-short' : 'text-long'} />
                     <Kachel titel="Ohne Zone" wert={String(vergleich.ueberfluessig.length)} farbe={vergleich.ueberfluessig.length ? 'text-akzent' : 'text-long'} hinweis="deine Bänder" />
                   </div>
                   {schritt === 'zonenAufgeloest' && (
                     <>
+                      {fehltAmKurs && (
+                        <p className="rounded-lg border border-short/40 bg-short/10 p-2 text-xs text-schrift" data-test="zonen-hinweis">
+                          Die Zone direkt {fehltAmKurs.seite === 'ueber' ? 'über' : 'unter'} dem Kurs ({spanne(fehltAmKurs.von, fehltAmKurs.bis)}) fehlt. Fang beim aktuellen Kurs an und arbeite dich nach außen.
+                        </p>
+                      )}
+                      {zuBreit && (
+                        <p className="rounded-lg border border-akzent/40 bg-akzent/10 p-2 text-xs text-schrift">
+                          Mindestens ein Band ist deutlich breiter als die Zone und zählt deshalb nur halb. Zeichne vom Docht bis zum Körper der Wendekerze.
+                        </p>
+                      )}
                       <p className="text-xs text-gedimmt">
-                        Grüne Boxen im Chart: die wichtigen Zonen der Erkennung. Deine Bänder bleiben sichtbar. „Warum?“ zeigt, woraus eine Zone entstanden ist und wo der Kurs an ihr gedreht hat oder durchgelaufen ist.
+                        Grüne Boxen im Chart: die wichtigen Zonen, je kräftiger, desto höher die Priorität. Wichtig sind je Seite die drei nächsten brauchbaren Zonen. Punkte: Priorität hoch 3, mittel 2, niedrig 1; teilweise getroffen zählt halb. „Warum?“ erklärt
+                        Typ und Kontakte einer Zone.
                       </p>
-                      {vergleich.getroffen.length > 0 && (
+                      <ul className="space-y-1.5 text-xs" data-test="zonen-aufloesung">
+                        {wichtigeZonen.filter((z) => z.seite === 'ueber').map(zonenZeile)}
+                        <li className="flex items-center gap-2 text-[11px] font-semibold text-akzent">
+                          <span className="h-px flex-1 bg-akzent/40" />
+                          Kurs {fmtKurs(kursStunde, w)}
+                          {richtung ? ` · Tageschart: ${RICHTUNG_TEXT[richtung.richtung]}` : ''}
+                          <span className="h-px flex-1 bg-akzent/40" />
+                        </li>
+                        {wichtigeZonen.filter((z) => z.seite === 'unter').map(zonenZeile)}
+                      </ul>
+                      {(vergleich.nebensaechlich.length > 0 || vergleich.doppelt.length > 0 || vergleich.ueberfluessig.length > 0) && (
                         <div>
-                          <div className="text-xs font-semibold text-long">Getroffen</div>
-                          <ul className="mt-1 space-y-1 text-xs text-schrift">
-                            {vergleich.getroffen.map(({ zone }) => (
-                              <li key={zone.id}>
-                                <Check className="mr-1 inline h-3.5 w-3.5 text-long" />
-                                {fmtKurs(zone.von, runde.waehrung)} – {fmtKurs(zone.bis, runde.waehrung)}: {zone.text}
-                                {warum(zone)}
-                              </li>
-                            ))}
-                          </ul>
-                        </div>
-                      )}
-                      {vergleich.verfehlt.length > 0 && (
-                        <div>
-                          <div className="text-xs font-semibold text-short">Fehlt bei dir</div>
-                          <ul className="mt-1 space-y-1 text-xs text-schrift">
-                            {vergleich.verfehlt.map((zone) => (
-                              <li key={zone.id}>
-                                <X className="mr-1 inline h-3.5 w-3.5 text-short" />
-                                {fmtKurs(zone.von, runde.waehrung)} – {fmtKurs(zone.bis, runde.waehrung)}: {zone.text}
-                                {warum(zone)}
-                              </li>
-                            ))}
-                          </ul>
-                        </div>
-                      )}
-                      {(vergleich.nebensaechlich.length > 0 || vergleich.ueberfluessig.length > 0) && (
-                        <div>
-                          <div className="text-xs font-semibold text-akzent">Unwichtig oder ohne Zone</div>
+                          <div className="text-xs font-semibold text-akzent">Deine übrigen Bänder</div>
                           <ul className="mt-1 space-y-1 text-xs text-schrift">
                             {vergleich.nebensaechlich.map(({ zone, band }, i) => (
                               <li key={`n${i}`}>
-                                {fmtKurs(Math.min(band.preisVon, band.preisBis), runde.waehrung)} – {fmtKurs(Math.max(band.preisVon, band.preisBis), runde.waehrung)}: trifft nur eine schwache Zone ({zone.text})
+                                {spanne(bandVon(band), bandBis(band))}: trifft nur eine Zone ohne Gewicht ({spanne(zone.von, zone.bis)}, {abstandText(zone)}) – {zone.gruende.join(' · ')}
                                 {warum(zone)}
+                              </li>
+                            ))}
+                            {vergleich.doppelt.map(({ zone, band }, i) => (
+                              <li key={`d${i}`}>
+                                {spanne(bandVon(band), bandBis(band))}: liegt auf der Zone {spanne(zone.von, zone.bis)}, die schon ein anderes Band von dir trifft – ein Band je Zone reicht.
                               </li>
                             ))}
                             {vergleich.ueberfluessig.map((band, i) => (
                               <li key={`u${i}`}>
-                                {fmtKurs(Math.min(band.preisVon, band.preisBis), runde.waehrung)} – {fmtKurs(Math.max(band.preisVon, band.preisBis), runde.waehrung)}: dort hat die Erkennung nichts – welche Hochs oder Tiefs stützen das Band?
+                                {spanne(bandVon(band), bandBis(band))}: trifft keine Zone – berühren allein reicht nicht. Welche Hochs oder Tiefs stützen das Band?
                               </li>
                             ))}
                           </ul>

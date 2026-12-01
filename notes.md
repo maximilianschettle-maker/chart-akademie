@@ -318,3 +318,11 @@ Auftrag in fünf Schritten: 1 Analyse, 2 Zonen einzeichnen, 3 Alarme, 4 Zonen-Ch
 - **Top-Down-Übung:** „13× angelaufen“ zählte jede Berührung, auch Durchläufe. Jetzt `kontakte()` in `src/engine/zonen.ts`: je Kontakt gehalten, abgewiesen, durchgelaufen oder offen; Text „4× gedreht, 5× durchlaufen“. Durchläufe schwächen die Stärke, nur Punkte im Band zählen. Knopf „Warum?“ je Zone (`src/topdown/ZonenErklaerung.tsx`, `zonenMarker.ts`): Herkunft, Kontakte mit Datum, Fazit, Marker im Chart.
 - **Geprüft:** Playwright 390 px (`ca-smoke/smoke-zonen.mjs`, `smoke-zonen3.mjs`, `smoke-topdown.mjs`), `e2e-alarm.mjs` gegen lokalen Worker mit echten Yahoo-Kursen.
 - **Offen:** `npm.cmd run worker:deploy` (bis dahin zeigt die Zonen-Seite „Abgleich fehlgeschlagen“ und es gibt keine Alarme); echter Push-Test (Bitcoin-Zone 1 % unter Kurs, dann „Nähert sich ab“ auf 3 %); Handy-Test; Schritt 4 (Score: Reaktionen, Alter der letzten Reaktion, runde Marke, Breite, Warnung ab mehr als 5 Zonen je Markt, danach KI-Feedback – `kontakte()` ist dafür wiederverwendbar); Schritt 5 (Journal-Entwurf aus `ZonenStatus.alarme`).
+
+## Stand 2026-12-01 — Top-Down Schritt 2: Zonentypen, Priorität und strengere Treffer-Logik (518 Tests grün)
+
+- Anlass: Beispielrunde SOLUSDT 1h vom 01.11.2026 (Kurs 94,61, Tagesrichtung abwärts) – jetzt Fixture in `src/engine/fixtures/` und Testfall.
+- `engine/zonen.ts`: `findeZonen(kerzen, opt, richtung)` liefert `BewerteteZone` mit Typ (Rollenwechsel, Range-Kante, Hoch/Tief, Basis), „verbraucht“ (durchlaufen ≥ gedreht), Priorität, Rolle (Einstieg/Ziel) und Abstand in Punkten und ATR. Wichtig sind je Seite die drei nächsten brauchbaren Zonen; dicht benachbarte Zonen zählen als ein Bereich.
+- Treffer: IoU statt Berührung (voll ab 0,4, teilweise ab 0,1 = halber Punkt), ein Band je Zone, Punkte nach Priorität (hoch 3, mittel 2, niedrig 1). Store: `zonenPunkte`/`zonenPunkteMax`, alte Runden bleiben lesbar.
+- Auflösung: Liste nach Preis mit Kurs-Trennlinie, je Zone Typ/Priorität/Rolle/Abstand und zugeordnetes Band; Hinweis, wenn die nächste Zone am Kurs fehlt; Regel-Box im Zeichenschritt; „Warum?“ erklärt zuerst den Typ.
+- Offen: Auflösung im Browser und auf dem Handy ansehen (nicht visuell geprüft); Zwischenschritt „Wendepunkte antippen“; Frage, ob ferne Rollenwechsel trotz Drei-je-Seite-Grenze in die Musterlösung sollen.

@@ -10,6 +10,9 @@ export interface TopDownRunde {
   /** getroffene wichtige Zonen / wichtige Zonen */
   zonenGetroffen: number
   zonenWichtig: number
+  /** gewichtete Punkte (Priorität × voll/teilweise) und Maximum; fehlen bei Runden vor der neuen Treffer-Logik */
+  zonenPunkte?: number
+  zonenPunkteMax?: number
   /** Bänder ohne Zone */
   zonenUeberfluessig: number
   /** Teil 2: Replay-Entscheidung (fehlt, wenn die Runde vor dem Replay beendet wurde) */
@@ -41,8 +44,9 @@ export const useTopDownStore = create<TopDownState>()(
 export function topDownStatistik(runden: TopDownRunde[]): { runden: number; richtungQuote: number; zonenQuote: number; replayRunden: number; replayQuote: number } {
   if (runden.length === 0) return { runden: 0, richtungQuote: 0, zonenQuote: 0, replayRunden: 0, replayQuote: 0 }
   const richtung = runden.filter((r) => r.richtungRichtig).length / runden.length
-  const wichtig = runden.reduce((s, r) => s + r.zonenWichtig, 0)
-  const getroffen = runden.reduce((s, r) => s + r.zonenGetroffen, 0)
+  // neue Runden zählen in gewichteten Punkten, alte in getroffen / wichtig
+  const wichtig = runden.reduce((s, r) => s + (r.zonenPunkteMax ?? r.zonenWichtig), 0)
+  const getroffen = runden.reduce((s, r) => s + (r.zonenPunkteMax !== undefined ? (r.zonenPunkte ?? 0) : r.zonenGetroffen), 0)
   const mitReplay = runden.filter((r) => r.replay)
   const gut = mitReplay.filter((r) => r.replay!.bewertung === 'sauber' || r.replay!.bewertung === 'richtig').length
   return { runden: runden.length, richtungQuote: richtung, zonenQuote: wichtig ? getroffen / wichtig : 0, replayRunden: mitReplay.length, replayQuote: mitReplay.length ? gut / mitReplay.length : 0 }

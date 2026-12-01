@@ -1,10 +1,10 @@
 import { ArrowDown, ArrowUp, Minus, Square, X } from 'lucide-react'
 import { fmtKurs } from '../aktien/engine/format'
-import { KONTAKT_LUECKE, zonenFazit, type Herkunft, type Kontakt, type Zone } from '../engine/zonen'
+import { KONTAKT_LUECKE, ZONEN_TYP_NAME, zonenFazit, type BewerteteZone, type Herkunft, type Kontakt } from '../engine/zonen'
 
-// Erklärung einer erkannten Zone in der Top-Down-Übung: woraus sie gebildet wurde, was der Kurs an ihr
-// gemacht hat (gedreht oder durchgelaufen, mit Datum) und wie sie einzuordnen ist. Dieselben Kontakte
-// stehen als Marker im Chart (zonenMarker.ts).
+// Erklärung einer erkannten Zone in der Top-Down-Übung: welcher Typ sie ist und was das bedeutet, woraus
+// sie gebildet wurde, was der Kurs an ihr gemacht hat (gedreht oder durchgelaufen, mit Datum) und wie sie
+// einzuordnen ist. Dieselben Kontakte stehen als Marker im Chart (zonenMarker.ts).
 
 function zeit(unixSek: number): string {
   return new Date(unixSek * 1000).toLocaleString('de-DE', { timeZone: 'Europe/Berlin', day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' })
@@ -30,8 +30,28 @@ function liste(h: Herkunft[]): string {
   return (h.length > max ? 'zuletzt ' : '') + t.join(', ')
 }
 
+/** Was der Zonentyp bedeutet – der didaktische Kern der Erklärung */
+function typSaetze(z: BewerteteZone, waehrung: string): string[] {
+  const rw = z.rollenwechsel
+  if (z.typ === 'rollenwechsel' && rw) {
+    const warSupport = rw.vorher === 'unterstuetzung'
+    const kante = warSupport ? `${fmtKurs(z.von, waehrung)} und ${fmtKurs(rw.phase.hoch, waehrung)}` : `${fmtKurs(rw.phase.tief, waehrung)} und ${fmtKurs(z.bis, waehrung)}`
+    return [
+      `Die Zone hat ${rw.vorherReaktionen}× als ${warSupport ? 'Unterstützung gehalten' : 'Widerstand abgewiesen'} und wurde am ${zeit(rw.bruchTime)} nach ${warSupport ? 'unten' : 'oben'} gebrochen.`,
+      `Davor lief der Kurs ${rw.phase.kerzen} Kerzen zwischen ${kante} – die Zone war die ${warSupport ? 'Unterkante' : 'Oberkante'} dieses Bereichs.`,
+      warSupport
+        ? 'Wer dort gekauft hat, sitzt jetzt im Verlust und verkauft, wenn der Kurs zurückkommt. Aus Unterstützung wird Widerstand – eine der wichtigsten Zonen für einen Short-Pullback.'
+        : 'Wer dort verkauft hat, sitzt jetzt im Verlust und kauft zurück, wenn der Kurs zurückkommt. Aus Widerstand wird Unterstützung – eine der wichtigsten Zonen für einen Long-Pullback.',
+      rw.retests ? `Seit dem Bruch ${rw.retests}× von der neuen Seite getestet.` : 'Seit dem Bruch noch nicht getestet – der erste Test ist der sauberste.',
+    ]
+  }
+  if (z.typ === 'range-kante') return ['Rand der Seitwärtsphase am Chartende. In der Range dreht der Kurs an den Kanten; bricht er aus, wird die Kante zum Kandidaten für einen Rollenwechsel.']
+  if (z.typ === 'basis') return ['Hier begann eine starke Bewegung, und der Kurs ist seither kaum zurückgekommen. Dort können noch offene Orders liegen – ein Kandidat, aber noch kein bewährtes Level.']
+  return ['Hier hat der Kurs mehrfach gedreht. Je öfter er dreht und je seltener er durchläuft, desto verlässlicher ist das Level.']
+}
+
 /** Sätze zur Herkunft: Hochs, Tiefs, Impulse, Range-Kante */
-function herkunftSaetze(z: Zone): string[] {
+function herkunftSaetze(z: BewerteteZone): string[] {
   const hochs = z.herkunft.filter((h) => h.art === 'hoch')
   const tiefs = z.herkunft.filter((h) => h.art === 'tief')
   const impulse = z.herkunft.filter((h) => h.art === 'impuls')
@@ -45,27 +65,42 @@ function herkunftSaetze(z: Zone): string[] {
   return out
 }
 
-export function ZonenErklaerung({ zone, waehrung, onZu }: { zone: Zone; waehrung: string; onZu: () => void }) {
-  const lage = zone.art === 'widerstand' ? 'über' : zone.art === 'unterstuetzung' ? 'unter' : null
+export function ZonenErklaerung({ zone, waehrung, onZu }: { zone: BewerteteZone; waehrung: string; onZu: () => void }) {
+  const lage = zone.seite === 'ueber' ? 'über' : zone.seite === 'unter' ? 'unter' : null
   return (
     <div className="rounded-lg border border-akzent/40 bg-nacht p-3 text-xs text-schrift" data-test="zonen-erklaerung">
       <div className="flex items-start justify-between gap-2">
         <p className="text-sm font-semibold text-white">
-          {fmtKurs(zone.von, waehrung)} – {fmtKurs(zone.bis, waehrung)}
+          {fmtKurs(zone.von, waehrung)} – {fmtKurs(zone.bis, waehrung)} · {ZONEN_TYP_NAME[zone.typ]}
         </p>
         <button type="button" onClick={onZu} className="tipp -mr-1 -mt-1 inline-flex items-center justify-center rounded-md text-gedimmt hover:text-white" aria-label="Erklärung schließen">
           <X className="h-4 w-4" />
         </button>
       </div>
 
-      <p className="mt-2 font-semibold text-white">Warum hier?</p>
+      <p className="mt-2 font-semibold text-white">Was für eine Zone ist das?</p>
+      <ul className="mt-1 space-y-1">
+        {typSaetze(zone, waehrung).map((s, i) => (
+          <li key={i}>{s}</li>
+        ))}
+        {zone.verbraucht && (
+          <li className="text-short">
+            Verbraucht: Der Kurs ist hier {zone.durchlaeufe}× durchgelaufen und hat nur {zone.reaktionen}× gedreht. Jeder Durchlauf holt Orders ab – die Zone trägt kaum noch.
+          </li>
+        )}
+      </ul>
+
+      <p className="mt-3 font-semibold text-white">{zone.wichtig ? `Priorität ${zone.prioritaet}` : 'Nicht unter den wichtigen Zonen'}</p>
+      <p className="mt-1">{zone.gruende.join(' · ')}</p>
+
+      <p className="mt-3 font-semibold text-white">Woraus sie gebildet wurde</p>
       <ul className="mt-1 space-y-1">
         {herkunftSaetze(zone).map((s, i) => (
           <li key={i}>{s}</li>
         ))}
-        {lage && (
+        {lage && zone.typ !== 'rollenwechsel' && (
           <li className="text-gedimmt">
-            Das Band liegt {lage} dem aktuellen Kurs, deshalb heißt es {zone.art === 'widerstand' ? 'Widerstand' : 'Unterstützung'} – auch wenn es früher von der anderen Seite gewirkt hat.
+            Das Band liegt {lage} dem aktuellen Kurs, deshalb heißt es {zone.seite === 'ueber' ? 'Widerstand' : 'Unterstützung'} – auch wenn es früher von der anderen Seite gewirkt hat.
           </li>
         )}
       </ul>
@@ -88,7 +123,7 @@ export function ZonenErklaerung({ zone, waehrung, onZu }: { zone: Zone; waehrung
         </ol>
       )}
 
-      <p className="mt-3 rounded-md bg-flaeche px-2 py-1.5 text-schrift">{zonenFazit(zone)}</p>
+      {zone.typ !== 'rollenwechsel' && <p className="mt-3 rounded-md bg-flaeche px-2 py-1.5 text-schrift">{zonenFazit(zone)}</p>}
       <p className="mt-2 text-gedimmt">
         Im Chart: grüner Pfeil = gehalten, roter Pfeil = abgewiesen, graues Quadrat = durchgelaufen. Für ältere Kontakte den Chart nach rechts schieben. Ein neuer Kontakt zählt erst, wenn der Kurs mindestens {KONTAKT_LUECKE} Kerzen Abstand zur Zone hatte.
       </p>
