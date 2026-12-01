@@ -1,10 +1,54 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-01T15:24:23.389Z",
+ "lastUpdated": "2026-12-01T16:24:14.156Z",
  "eintraege": [
   {
+   "id": "https://www.tagesschau.de/ausland/asien/un-israel-libanon-kriegsverbrechen-100.html",
+   "titel": "UN-Bericht wirft Israel Kriegsverbrechen im Libanon vor",
+   "link": "https://www.tagesschau.de/ausland/asien/un-israel-libanon-kriegsverbrechen-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-01T16:14:20.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Ein UN-Bericht wirft Israel Kriegsverbrechen im Libanon vor. Die Vorwürfe umfassen Massenvertreibungen und Drohnenangriffe auf Zivilisten. Israel dementiert und nennt den Bericht ein \"Loblied auf die Hisbollah\".",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo",
+   "titel": "Russia strikes key Ukrainian bridge in major daytime attack",
+   "link": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-01T15:58:01.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Five people were killed in Kyiv and more than 50 injured as Moscow fired ballistic and cruise missiles at Ukraine.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
+   "titel": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
+   "link": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-01T15:54:06.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Hackers apparently using “A.I.-enabled tools” have been compromising online government services and sites for several weeks, the government said.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo",
+   "titel": "Spain's vote-winner vows to govern but not cling to power at all costs",
+   "link": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-01T15:36:57.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "The conservatives won Sunday's elections but cannot form a majority without the support of anti-immigration party Vox.",
+   "sprache": "en"
+  },
+  {
    "id": "https://www.handelsblatt.com/politik/international/dnipro-bruecke-zerstoert-ausmass-wird-noch-ermittelt/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Dnipro-Brücke zerstört – Ausmaß wird noch ermittelt",
+   "titel": "+++ Ukraine-Krieg +++: Russen zerstören bei massivem Raketenschlag wichtige Dnipro-Brücke – Selenskyj warnt vor weiteren Angriffen",
    "link": "https://www.handelsblatt.com/politik/international/dnipro-bruecke-zerstoert-ausmass-wird-noch-ermittelt/27982126.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-01T15:19:00.000Z",
@@ -14,17 +58,6 @@
    ],
    "text": "Pistorius in Litauen: russische Bedrohung nimmt jeden Tag zu +++ Nato-Chef mahnt Ukraine zur Rücksicht auf Partner +++ Britische Botschafter-Residenz in Kiew beschädigt +++ Der Newsblog.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
-   "titel": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
-   "link": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-01T15:16:45.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Hackers apparently using “A.I.-enabled tools” have been compromising online government services and sites for several weeks, the government said.",
-   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-regierungschef-100.html",
@@ -587,7 +620,7 @@
    "titel": "Amid Israel-Hezbollah Conflict, How Life Goes On in Lebanon",
    "link": "https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html",
    "quelle": "NYT World",
-   "zeit": "2026-11-30T20:32:26.000Z",
+   "zeit": "2026-11-30T20:32:27.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The country’s people are known for enduring through hardship and turmoil, but many are exhausted by the suffering and dread of daily life after another year of conflict.",
@@ -975,39 +1008,6 @@
    "maerkte": [],
    "text": "The woman's husband witnessed the attack but he was unharmed, an official tells the BBC.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.dw.com/de/israel-billigt-internationale-friedenstruppe-im-gazastreifen/a-80096120",
-   "titel": "Israel billigt internationale Friedenstruppe im Gazastreifen",
-   "link": "https://www.dw.com/de/israel-billigt-internationale-friedenstruppe-im-gazastreifen/a-80096120?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-11-30T11:27:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die Aufgabe der Stabilisierungstruppe soll darin bestehen, die islamistische Terrororganisation Hamas zu entwaffnen. Israel kündigte zudem an, mutmaßliche Angriffe auf Journalisten im Westjordanland zu untersuchen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/spanien-sanchez-tritt-nach-wahlniederlage-zurueck/100273733.html",
-   "titel": "Spanien: Sánchez tritt nach Wahlniederlage zurück",
-   "link": "https://www.handelsblatt.com/politik/international/spanien-sanchez-tritt-nach-wahlniederlage-zurueck/100273733.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-30T11:16:36.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Der spanische Ministerpräsident zieht sich von der Parteispitze der Sozialisten zurück. Auch seinen Sitz im Parlament will er nach dem Sieg des rechten Blocks nicht wieder einnehmen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/internationaler-strafgerichtshof-umgang-sanktionen-100.html",
-   "titel": "Internationaler Strafgerichtshof: Recht sprechen unter Sanktionsdruck",
-   "link": "https://www.tagesschau.de/ausland/europa/internationaler-strafgerichtshof-umgang-sanktionen-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-11-30T11:05:38.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Die USA lassen keinen Zweifel daran - sie wollen den Internationalen Strafgerichtshof \"zerlegen\". Eines ihrer Mittel sind Sanktionen gegen das Gericht und gegen die Richter. Was bedeutet das für sie - und kann die EU sie schützen? Von J.-M.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1016,8 +1016,8 @@
   "Spiegel Wirtschaft": 6,
   "FAZ Wirtschaft": 5,
   "Handelsblatt": 4,
-  "BBC World": 8,
-  "NYT World": 19,
+  "BBC World": 9,
+  "NYT World": 18,
   "EIA Today in Energy": 1
  }
 }
