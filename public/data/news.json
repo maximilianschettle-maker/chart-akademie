@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-01T08:24:11.670Z",
+ "lastUpdated": "2026-12-01T09:24:14.660Z",
  "eintraege": [
+  {
+   "id": "https://www.dw.com/de/kanada-meldet-mutma%C3%9Flich-ki-gest%C3%BCtzte-cyberangriffe/a-80103193",
+   "titel": "Kanada meldet mutmaßlich KI-gestützte Cyberangriffe",
+   "link": "https://www.dw.com/de/kanada-meldet-mutmaßlich-ki-gestützte-cyberangriffe/a-80103193?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-01T09:01:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die kanadische Regierung ist nach eigenen Angaben das Ziel von Cyberangriffen geworden, die mit Hilfe von Künstlicher Intelligenz ausgeführt wurden. Welches Ausmaß die Attacken hatten, ist noch unklar.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.dw.com/de/news-kompakt-macron-warnt-usa-vor-eingriff-in-den-wahlkampf/a-80102782",
    "titel": "News kompakt: Macron warnt USA vor Eingriff in den Wahlkampf",
@@ -11,6 +22,17 @@
    "kategorie": "politik",
    "maerkte": [],
    "text": "Frankreichs Präsident Macron fordert US-Präsident Trump auf, die Selbstbestimmung seines Landes zu respektieren. Kanadas Regierung ist mutmaßlich Ziel KI-gestützter Cyberangriffe geworden. Der DW-Nachrichtenüberblick.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-wie-die-afd-erstmals-an-die-macht-kommen-will/100272927.html",
+   "titel": "Ministerpräsidenten-Wahl: Wie die AfD in Sachsen-Anhalt erstmals an die Macht kommen will",
+   "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-wie-die-afd-erstmals-an-die-macht-kommen-will/100272927.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-01T07:50:44.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Anfang Dezember will Ulrich Siegmund erster AfD-Ministerpräsident Deutschlands werden – auch mit Stimmen anderer Parteien. Was bei der Wahl und danach auf dem Spiel steht.",
    "sprache": "de"
   },
   {
@@ -224,7 +246,7 @@
   },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/eeg-reform-friendly-fire-in-der-energiepolitik-201732141.html",
-   "titel": "Erneuerbares-Energien-Gesetz: Friendly fire in der Energiepolitik",
+   "titel": "Erneuerbares-Energien-Gesetz: „Friendly fire“ in der Energiepolitik",
    "link": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/eeg-reform-friendly-fire-in-der-energiepolitik-201732141.html",
    "quelle": "FAZ Wirtschaft",
    "zeit": "2026-11-30T19:58:02.000Z",
@@ -982,36 +1004,14 @@
    "maerkte": [],
    "text": "SpaceX bestreitet, dass iranische Streitkräfte Starlink für Angriffe auf US-Truppen genutzt haben. Das Unternehmen sagte, ein Bericht der „Washington Post“ über zwei Fälle sei „offenkundig falsch“.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/spanien-wahl-150.html",
-   "titel": "Wahl in Spanien: Umfragen deuten auf Sieg der Opposition hin",
-   "link": "https://www.tagesschau.de/ausland/europa/spanien-wahl-150.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-11-29T20:29:30.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die Wahllokale in Spanien sind geschlossen. Verlässliche Prognosen wie in Deutschland gibt es dort nicht. Umfragen deuten aber auf einen Machtwechsel hin. Die konservative PP könnte demnach regieren - wenn sie mit einem rechten Partner koal",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/parlamentswahlen-rechtsbuendnis-in-spanien-laut-prognosen-vorn/100273445.html",
-   "titel": "Parlamentswahlen: Rechtsbündnis in Spanien laut Prognosen vorn",
-   "link": "https://www.handelsblatt.com/politik/international/parlamentswahlen-rechtsbuendnis-in-spanien-laut-prognosen-vorn/100273445.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-29T19:35:12.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Ein Streit um Mieterschutz und der Fall einer 87-Jährigen führten in Spanien zu einer Neuwahl des Parlaments. Nun könnte die extreme Rechte erstmals seit Diktatur-Ende wieder Regierungsmacht erlangen.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 12,
-  "DW": 6,
+  "tagesschau": 11,
+  "DW": 7,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 5,
-  "Handelsblatt": 4,
+  "Handelsblatt": 3,
   "BBC World": 8,
   "NYT World": 15,
   "EIA Today in Energy": 0
