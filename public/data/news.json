@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-01T06:24:12.035Z",
+ "lastUpdated": "2026-12-01T07:24:11.259Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-die-spanien-wahl-koennte-eine-rechtsnationale-welle-ausloesen/100273901.html",
+   "titel": "Kommentar: Die Spanien-Wahl könnte eine rechtsnationale Welle in Europa auslösen",
+   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-die-spanien-wahl-koennte-eine-rechtsnationale-welle-ausloesen/100273901.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-01T06:58:06.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Das Land wird zum Testfall für die verbreitete These: Lasst sie nur regieren, sie werden sich entzaubern. Das könnte ein Fehlkalül sein – zum Schaden Europas.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/hiv-russland-100.html",
+   "titel": "HIV in Russland: Immer mehr Infizierte - keine Aufklärung",
+   "link": "https://www.tagesschau.de/ausland/asien/hiv-russland-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-01T06:48:04.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "In Russland steigt die Zahl der HIV-Infizierten. Mehr als 1,2 Millionen Menschen leben mit dem Virus. Ein Grund ist der Krieg gegen die Ukraine. Viele Soldaten haben HIV - und Aufklärung gibt es nicht. Von Lilia Becker.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o",
    "titel": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
@@ -981,28 +1003,6 @@
    "kategorie": "politik",
    "maerkte": [],
    "text": "Prime Minister Pedro Sánchez, a staunch critic of President Trump, faces an uphill task to overcome a right-wing challenge in the national election on Sunday.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-cybersecurity-wo-grenzenlose-naivitaet-auf-grenzenlose-risiken-trifft/100273544.html",
-   "titel": "Kommentar: Cybersecurity – wo grenzenlose Naivität auf grenzenlose Risiken trifft",
-   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-cybersecurity-wo-grenzenlose-naivitaet-auf-grenzenlose-risiken-trifft/100273544.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-29T18:31:01.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Von SAP bis zur Fifa: Die Vorfälle in der IT-Sicherheit häufen sich. Trotzdem tun viele Unternehmen zu wenig. Da die Prävention vernachlässigt wird, braucht es Kontrolle und Sanktionen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
-   "titel": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
-   "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
-   "quelle": "NYT World",
-   "zeit": "2026-11-29T18:18:40.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "After eight years in power, Pedro Sánchez, Spain’s left-wing prime minister, faces a strong challenge from a conservative and far-right bloc.",
    "sprache": "en"
   }
  ],
