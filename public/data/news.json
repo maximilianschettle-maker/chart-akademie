@@ -1,7 +1,62 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-01T09:24:14.660Z",
+ "lastUpdated": "2026-12-01T10:24:14.341Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-wie-die-koalition-die-energiewende-verstolpert/100274028.html",
+   "titel": "Kommentar: Wie die Koalition die Energiewende verstolpert",
+   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-wie-die-koalition-die-energiewende-verstolpert/100274028.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-01T10:23:06.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Union und SPD verzögern energiepolitische Weichenstellungen. Dabei müssten sie jetzt schnell für Klarheit sorgen. Perfekte Lösungen wird es ohnehin nicht geben.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with-strikes-on-distant-russian-ships.html",
+   "titel": "Ukraine Tests Limits of Law With Strikes on Distant Russian Ships",
+   "link": "https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with-strikes-on-distant-russian-ships.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-01T10:12:30.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Allies have expressed concern as attacks in the Mediterranean and Baltic Seas have risked affecting European countries.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo",
+   "titel": "US judge pauses planned firing squad execution of Fort Hood attacker",
+   "link": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-01T09:58:55.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Nidal Hasan was scheduled to be executed Thursday for the 2009 attack in which he killed 13 unarmed soldiers.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/isar-aerospace-wie-das-muenchner-start-up-europas-raumfahrt-souveraenitaet-staerken-will-201729884.html",
+   "titel": "Isar Aerospace: Deutscher Hoffnungsträger im Weltraum",
+   "link": "https://www.faz.net/aktuell/wirtschaft/isar-aerospace-wie-das-muenchner-start-up-europas-raumfahrt-souveraenitaet-staerken-will-201729884.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-01T09:57:23.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Das Münchner Raumfahrt-Start-up Isar Aerospace will zu Europas Souveränität beitragen. Dazu müssen die Raketen abheben – Vorstandschef Daniel Metzler darf es aber nicht.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.spiegel.de/wirtschaft/ford-beendet-autoproduktion-in-koeln-a-e5fd05ba-5415-4bd7-95ef-632a65bd12c2",
+   "titel": "Ford beendet Autoproduktion in Köln",
+   "link": "https://www.spiegel.de/wirtschaft/ford-beendet-autoproduktion-in-koeln-a-e5fd05ba-5415-4bd7-95ef-632a65bd12c2#ref=rss",
+   "quelle": "Spiegel Wirtschaft",
+   "zeit": "2026-12-01T09:46:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Einst war Ford der größte Arbeitgeber in Köln. Die Zeiten sind längst vorbei. Nun hat der US-Konzern angekündigt, die Fahrzeugfertigung dort komplett einzustellen. Mitte 2028 soll Schluss sein.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.dw.com/de/kanada-meldet-mutma%C3%9Flich-ki-gest%C3%BCtzte-cyberangriffe/a-80103193",
    "titel": "Kanada meldet mutmaßlich KI-gestützte Cyberangriffe",
@@ -188,17 +243,6 @@
    "maerkte": [],
    "text": "Im Rentenstreit vertrauen sich die Koalitionspartner kaum noch - nicht mal auf Zahlen können sie sich einigen. Arbeitsminister Schweitzer hatte einen Kompromiss vorgeschlagen, doch damit für Ärger gesorgt. Von J.-P. Bartels.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo",
-   "titel": "US judge pauses planned firing squad execution of Fort Hood attacker",
-   "link": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-01T00:21:48.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Nidal Hasan was scheduled to be executed 3 December for the 2009 attack, during which he shot and killed 13 unarmed soldiers and injured dozens of others.",
-   "sprache": "en"
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/ck0531v1551yo",
@@ -960,60 +1004,16 @@
    "maerkte": [],
    "text": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/thueringens-innenminister-wirft-bsw-und-afd-pakt-gegen-demokratie-vor/100273564.html",
-   "titel": "Sachsen-Anhalt: „Handlanger des Kremls“ – Thüringens Innenminister wirft BSW und AfD Pakt gegen Demokratie vor",
-   "link": "https://www.handelsblatt.com/politik/deutschland/thueringens-innenminister-wirft-bsw-und-afd-pakt-gegen-demokratie-vor/100273564.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-29T22:38:37.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Das BSW billigt die Zusammenarbeit mit der AfD in Sachsen-Anhalt. Thüringens Innenminister Georg Maier sieht darin einen Angriff auf den demokratischen Grundkonsens der Bundesrepublik.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/parlamentswahlen-rechtsruck-in-spanien-konservative-und-vox-vor-regierungsmehrheit/100273445.html",
-   "titel": "Parlamentswahlen: Rechtsruck in Spanien – Konservative und Vox vor Regierungsmehrheit",
-   "link": "https://www.handelsblatt.com/politik/international/parlamentswahlen-rechtsruck-in-spanien-konservative-und-vox-vor-regierungsmehrheit/100273445.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-29T22:02:22.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Ein Streit um Mieterschutz und der Fall einer 87-Jährigen führten in Spanien zu einer Neuwahl des Parlaments. Nun könnte die extreme Rechte erstmals seit Diktatur-Ende wieder Regierungsmacht erlangen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o",
-   "titel": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-   "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-11-29T21:25:49.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/satelliten-dienst-spacex-weist-bericht-ueber-iranische-starlink-nutzung-zurueck/100273569.html",
-   "titel": "Satelliten-Dienst: SpaceX weist Bericht über iranische Starlink-Nutzung zurück",
-   "link": "https://www.handelsblatt.com/politik/international/satelliten-dienst-spacex-weist-bericht-ueber-iranische-starlink-nutzung-zurueck/100273569.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-29T21:08:39.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "SpaceX bestreitet, dass iranische Streitkräfte Starlink für Angriffe auf US-Truppen genutzt haben. Das Unternehmen sagte, ein Bericht der „Washington Post“ über zwei Fälle sei „offenkundig falsch“.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 11,
+  "tagesschau": 10,
   "DW": 7,
-  "Spiegel Wirtschaft": 3,
+  "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 5,
-  "Handelsblatt": 3,
+  "Handelsblatt": 4,
   "BBC World": 8,
-  "NYT World": 15,
+  "NYT World": 16,
   "EIA Today in Energy": 0
  }
 }
