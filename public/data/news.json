@@ -1,7 +1,66 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-01T13:24:13.283Z",
+ "lastUpdated": "2026-12-01T14:24:16.352Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-rente-mit-63-einigung-100.html",
+   "titel": "Regierungskreise: Koalition wohl einig bei Frührente",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-rente-mit-63-einigung-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-01T14:12:44.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die schwarz-rote Regierungskoalition scheint sich bei der abschlagsfreien Frührente einig zu sein. Deren Bezugsdauer soll bis 2047 schrittweise halbiert werden. Arbeitslosen- und Krankzeiten werden weiterhin angerechnet.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/wichtige-bruecke-ueber-dnipro-in-kiew-zerstoert-hauptstadt-erstmals-geteilt/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Wichtige Brücke über Dnipro bei Kiew zerstört – Hauptstadt erstmals geteilt",
+   "link": "https://www.handelsblatt.com/politik/international/wichtige-bruecke-ueber-dnipro-in-kiew-zerstoert-hauptstadt-erstmals-geteilt/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-01T14:03:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Auch britische Botschafter-Residenz in Kiew beschädigt +++ Vier Tote bei russischen Angriffen auf Kiew +++ Vermisste Krim-Kinder: Gericht fordert Aufklärung von Moskau ++++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.eia.gov/todayinenergy/detail.php",
+   "titel": "Hawaii imports fuel to supplement its lone oil refinery",
+   "link": "https://www.eia.gov/todayinenergy/detail.php?id=68545",
+   "quelle": "EIA Today in Energy",
+   "zeit": "2026-12-01T14:00:00.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "Hawaii has limited in-state refining capacity and is geographically isolated, making it reliant on maritime movements to import crude oil and transportation fuels, particularly jet fuel. Marine movements aren't just critical for supplying t",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cmn907005893o",
+   "titel": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+   "link": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-01T13:46:27.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.spiegel.de/wirtschaft/christine-lagarde-soll-praesidentin-des-weltwirtschaftsforums-werden-a-a730a82f-3603-48ad-b14c-6249108eb38d",
+   "titel": "Christine Lagarde soll Präsidentin des Weltwirtschaftsforums werden",
+   "link": "https://www.spiegel.de/wirtschaft/christine-lagarde-soll-praesidentin-des-weltwirtschaftsforums-werden-a-a730a82f-3603-48ad-b14c-6249108eb38d#ref=rss",
+   "quelle": "Spiegel Wirtschaft",
+   "zeit": "2026-12-01T13:46:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "Die EZB-Chefin Christine Lagarde soll Berichten zufolge künftig das Weltwirtschaftsforum leiten. Vor der Wahl am Freitag könnte das Forum seine Amtszeitregeln anpassen.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-kiew-108.html",
    "titel": "Krieg gegen die Ukraine: Russland greift massiv Brücken an",
@@ -14,22 +73,11 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.bbc.co.uk/news/articles/cmn907005893o",
-   "titel": "Israeli extremists set fire to churches in West Bank, drawing outrage",
-   "link": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-01T13:10:07.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
    "titel": "Will Israel Get a New Prime Minister, or Will There Be New Strikes on Iran?",
    "link": "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-01T12:53:26.000Z",
+   "zeit": "2026-12-01T12:53:27.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Prime Minister Benjamin Netanyahu is trying to push for a new attack on Iran. Gadi Eisenkot is trying to oust Mr. Netanyahu before he can.",
@@ -181,6 +229,17 @@
    "sprache": "en"
   },
   {
+   "id": "https://www.faz.net/aktuell/wirtschaft/isar-aerospace-muenchner-start-up-ist-deutschlands-weltraum-hoffnungstraeger-201729884.html",
+   "titel": "Isar Aerospace: Deutscher Hoffnungsträger im Weltraum",
+   "link": "https://www.faz.net/aktuell/wirtschaft/isar-aerospace-muenchner-start-up-ist-deutschlands-weltraum-hoffnungstraeger-201729884.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-01T09:57:23.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Das Münchner Raumfahrt-Start-up Isar Aerospace will zu Europas Souveränität beitragen. Dazu müssen die Raketen abheben – Vorstandschef Daniel Metzler darf es aber nicht.",
+   "sprache": "de"
+  },
+  {
    "id": "https://www.faz.net/aktuell/wirtschaft/isar-aerospace-wie-das-muenchner-start-up-europas-raumfahrt-souveraenitaet-staerken-will-201729884.html",
    "titel": "Isar Aerospace: Deutscher Hoffnungsträger im Weltraum",
    "link": "https://www.faz.net/aktuell/wirtschaft/isar-aerospace-wie-das-muenchner-start-up-europas-raumfahrt-souveraenitaet-staerken-will-201729884.html",
@@ -189,6 +248,17 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Das Münchner Raumfahrt-Start-up Isar Aerospace will zu Europas Souveränität beitragen. Dazu müssen die Raketen abheben – Vorstandschef Daniel Metzler darf es aber nicht.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.spiegel.de/wirtschaft/ford-beendet-autoproduktion-in-koeln-rund-2300-arbeitsplaetze-betroffen-a-e5fd05ba-5415-4bd7-95ef-632a65bd12c2",
+   "titel": "Ford beendet Autoproduktion in Köln - rund ‌2300 Arbeitsplätze ​betroffen",
+   "link": "https://www.spiegel.de/wirtschaft/ford-beendet-autoproduktion-in-koeln-rund-2300-arbeitsplaetze-betroffen-a-e5fd05ba-5415-4bd7-95ef-632a65bd12c2#ref=rss",
+   "quelle": "Spiegel Wirtschaft",
+   "zeit": "2026-12-01T09:46:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Einst war Ford der größte Arbeitgeber in Köln. Die Zeiten sind längst vorbei. Nun hat der US-Konzern angekündigt, die Fahrzeugfertigung dort komplett einzustellen. Mitte 2028 soll Schluss sein.",
    "sprache": "de"
   },
   {
@@ -938,82 +1008,16 @@
    "maerkte": [],
    "text": "Bereits zum zweiten Mal ist Alberto Núñez Feijóo mit der PP Spaniens stärkste Kraft geworden - und dieses Mal reichen die Stimmen für eine Regierungsbildung. Der Galicier will vieles anders machen als Amtsinhaber Sánchez. Von J. Macher.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/bauchgef%C3%BChl-statt-beweis-warum-populismus-die-wissenschaft-bedroht/a-80033377",
-   "titel": "Bauchgefühl statt Beweis: Warum Populismus die Wissenschaft bedroht",
-   "link": "https://www.dw.com/de/bauchgefühl-statt-beweis-warum-populismus-die-wissenschaft-bedroht/a-80033377?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-11-30T08:31:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die Angriffe der Trump-Regierung auf Hochschulen in den USA gefallen vielen AfD-Politikern in Deutschland. Das zeigt: Wissenschaft und Populismus sind nicht die besten Freunde. Und dafür gibt es gute Gründe.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/asien/myanmar-luftangriffe-tote-100.html",
-   "titel": "Myanmars Militär fliegt Luftangriffe auf zivile Ziele - viele Tote",
-   "link": "https://www.tagesschau.de/ausland/asien/myanmar-luftangriffe-tote-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-11-30T08:23:44.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Das Militär in Myanmar greift im Konflikt mit Rebellen immer wieder auch zivile Ziele an. In den vergangenen Tagen sollen unter anderem eine Hochzeit und ein Gottesdienst getroffen worden sein. Von 70 Toten ist die Rede - darunter auch Kind",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/rechtes-lager-gewinnt-bei-parlamentswahl-in-spanien-absolute-mehrheit-news-kompakt-das-wichtigste-kurz-gefasst/a-80094083",
-   "titel": "Rechtes Lager gewinnt bei Parlamentswahl in Spanien absolute Mehrheit - News kompakt: Das Wichtigste kurz gefasst",
-   "link": "https://www.dw.com/de/rechtes-lager-gewinnt-bei-parlamentswahl-in-spanien-absolute-mehrheit-news-kompakt-das-wichtigste-kurz-gefasst/a-80094083?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-11-30T07:59:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "In Spanien gibt es nach der Parlamentswahl einen Machtwechsel, in Albanien kommt es wieder zu Gewalt bei Protesten und in Israel ist die Regierungsbildung immer noch offen. Der DW-Nachrichtenüberblick.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-clariant-kauft-in-usa-zu-und-bekommt-neuen-grossaktionaer-faz-200452404.html",
-   "titel": "Business-Ticker: Clariant kauft in USA zu und bekommt neuen Großaktionär",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-clariant-kauft-in-usa-zu-und-bekommt-neuen-grossaktionaer-faz-200452404.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-11-30T06:46:25.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Ministerpräsident Lies attackiert Volkswagen im Tarifstreit +++ OpenAI reicht Gegenklage gegen Apple ein +++ Weiteres Urteil gegen Benko +++ alle Neuigkeiten im Unternehmen-Liveblog",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/israel-handelsblatt-korrespondent-von-israelischen-siedlern-attackiert/100273639.html",
-   "titel": "Israel: Handelsblatt-Korrespondent von israelischen Siedlern attackiert",
-   "link": "https://www.handelsblatt.com/politik/international/israel-handelsblatt-korrespondent-von-israelischen-siedlern-attackiert/100273639.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-30T06:41:52.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Léonardo Kahn wurde mit einem Schlagstock angegriffen und verletzt. Eine Spiegel-Kollegin begleitete ihn, auch sie wurde von den Schlägern getroffen. Israel verurteilt die Tat.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/neuwahl-das-sind-die-fuenf-lehren-aus-der-wahl-in-spanien/100272721.html",
-   "titel": "Neuwahl: Spanien rückt nach rechts: Das sind die fünf Lehren aus der Wahl",
-   "link": "https://www.handelsblatt.com/politik/international/neuwahl-das-sind-die-fuenf-lehren-aus-der-wahl-in-spanien/100272721.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-30T06:29:45.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die Konservativen gewinnen die Wahl, brauchen aber die Rechtspopulisten für eine Mehrheit im Parlament. Die fünf wichtigsten Erkenntnisse.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 9,
+  "tagesschau": 10,
   "DW": 8,
-  "Spiegel Wirtschaft": 4,
-  "FAZ Wirtschaft": 5,
+  "Spiegel Wirtschaft": 5,
+  "FAZ Wirtschaft": 4,
   "Handelsblatt": 3,
   "BBC World": 8,
-  "NYT World": 19,
-  "EIA Today in Energy": 0
+  "NYT World": 18,
+  "EIA Today in Energy": 1
  }
 }
