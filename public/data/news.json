@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-01T02:24:15.255Z",
+ "lastUpdated": "2026-12-01T03:24:12.130Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/unternehmen/dienstleister/verteidigung-schutz-der-produktion-firmen-sollen-selbst-drohnen-abschiessen/100270310.html",
+   "titel": "Verteidigung: Schutz der Produktion – Firmen sollen selbst Drohnen abschießen",
+   "link": "https://www.handelsblatt.com/unternehmen/dienstleister/verteidigung-schutz-der-produktion-firmen-sollen-selbst-drohnen-abschiessen/100270310.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-01T03:01:09.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Unternehmen der kritischen Infrastruktur sollen laut Innenministerium selbst Drohnen abwehren. Eine Umfrage zeigt: Betroffene Firmen bereiten sich darauf vor. Aber ist das eine gute Idee?",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
+   "titel": "Spain’s Far Right Weighs Joining Coalition, and Sánchez Quits as Socialist Chief",
+   "link": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-01T02:55:10.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Vox, a far-right party, made large gains in the general election, helping to defeat Prime Minister Pedro Sánchez, who resigned as leader of the left-wing Socialist Party.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.tagesschau.de/inland/innenpolitik/schweigen-nach-rentengespraechen-im-kanzleramt-100.html",
    "titel": "Schweigen nach Rentengesprächen im Kanzleramt",
@@ -32,18 +54,7 @@
    "zeit": "2026-12-01T00:21:48.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Nidal Hasan has admitted to the 2009 attack, during which he fatally shot 13 unarmed soldiers and injured dozens of others.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
-   "titel": "Spain’s Far Right Weighs Joining Coalition, and Sánchez Quits as Socialist Chief",
-   "link": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
-   "quelle": "NYT World",
-   "zeit": "2026-11-30T22:51:09.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Vox, a far-right party, made large gains in the general election, helping to defeat Prime Minister Pedro Sánchez, who resigned as leader of the left-wing Socialist Party.",
+   "text": "Nidal Hasan was scheduled to be executed 3 December for the 2009 attack, during which he shot and killed 13 unarmed soldiers and injured dozens of others.",
    "sprache": "en"
   },
   {
@@ -998,19 +1009,6 @@
    "maerkte": [],
    "text": "US-Militär beschießt Frachter im Golf von Oman +++ Netanjahu bietet Eisenkot abwechselnde Regierungsführung an +++ Siedlerangriffe im Westjordanland +++ Der Newsblog.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/unternehmen/industrie/ruestung-deutsche-firmen-wollen-billig-marschflugkoerper-auf-den-markt-bringen/100271611.html",
-   "titel": "Kriegswaffen: Rusty Dagger, Maelstrom oder Black Cap: Deutsche Rüstungsunternehmen setzen auf Billig-Marschflugkörper",
-   "link": "https://www.handelsblatt.com/unternehmen/industrie/ruestung-deutsche-firmen-wollen-billig-marschflugkoerper-auf-den-markt-bringen/100271611.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-29T13:11:55.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "Schnell produzierte Abstandswaffen dominieren den Krieg um die Ukraine. Europas Industrie hat den Einstieg verschlafen. Nun drängen Hersteller wie MBDA, Helsing und Rheinmetall ins Geschäft.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1018,8 +1016,8 @@
   "DW": 6,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 6,
-  "Handelsblatt": 8,
-  "BBC World": 12,
+  "Handelsblatt": 7,
+  "BBC World": 11,
   "NYT World": 14,
   "EIA Today in Energy": 0
  }
