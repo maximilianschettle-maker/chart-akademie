@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-01T22:24:10.058Z",
+ "lastUpdated": "2026-12-01T23:24:17.642Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
+   "titel": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
+   "link": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-01T23:16:48.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Hackers apparently using “A.I.-enabled tools” have been compromising online government services and sites for several weeks, the government said.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.spiegel.de/wirtschaft/soziales/rente-was-der-kompromiss-zur-abschlagsfreien-rente-bedeutet-a-543041e2-5916-46fa-89df-cb51370f1502",
    "titel": "Rente: Was der Kompromiss zur abschlagsfreien Rente bedeutet",
@@ -191,17 +202,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Five people were killed in Kyiv and more than 50 injured as Moscow fired ballistic and cruise missiles at Ukraine.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
-   "titel": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
-   "link": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-01T15:54:06.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Hackers apparently using “A.I.-enabled tools” have been compromising online government services and sites for several weeks, the government said.",
    "sprache": "en"
   },
   {
