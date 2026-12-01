@@ -1,7 +1,130 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-01T14:24:16.352Z",
+ "lastUpdated": "2026-12-01T15:24:23.389Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/international/dnipro-bruecke-zerstoert-ausmass-wird-noch-ermittelt/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Dnipro-Brücke zerstört – Ausmaß wird noch ermittelt",
+   "link": "https://www.handelsblatt.com/politik/international/dnipro-bruecke-zerstoert-ausmass-wird-noch-ermittelt/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-01T15:19:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "ruestung"
+   ],
+   "text": "Pistorius in Litauen: russische Bedrohung nimmt jeden Tag zu +++ Nato-Chef mahnt Ukraine zur Rücksicht auf Partner +++ Britische Botschafter-Residenz in Kiew beschädigt +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
+   "titel": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
+   "link": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-01T15:16:45.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Hackers apparently using “A.I.-enabled tools” have been compromising online government services and sites for several weeks, the government said.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-regierungschef-100.html",
+   "titel": "Wahl des Regierungschefs: Überparteiliche Kandidaten in Sachsen-Anhalt gesucht",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-regierungschef-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-01T15:07:16.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "AfD-Kandidat Siegmund will am 8. Dezember Ministerpräsident von Sachsen-Anhalt werden. Um das zu verhindern, suchen die anderen Parteien überparteiliche Gegenkandidaten - bisher vergeblich. Die Unsicherheit wächst, vor allem in der CDU.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
+   "titel": "Israeli Extremists Attack 2 Churches in West Bank",
+   "link": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-01T15:04:58.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The buildings were vandalized and set on fire, local officials said. The U.S. ambassador said “Israeli terrorists” were behind the attacks, and called on Israel to arrest the perpetrators.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.spiegel.de/wirtschaft/unternehmen/iwf-empfiehlt-europaeern-gelockerten-kuendigungsschutz-a-5fe90e8b-1758-469c-bae4-1d6f777bd4a8",
+   "titel": "IWF empfiehlt Europäern gelockerten Kündigungsschutz",
+   "link": "https://www.spiegel.de/wirtschaft/unternehmen/iwf-empfiehlt-europaeern-gelockerten-kuendigungsschutz-a-5fe90e8b-1758-469c-bae4-1d6f777bd4a8#ref=rss",
+   "quelle": "Spiegel Wirtschaft",
+   "zeit": "2026-12-01T15:03:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Leichter feuern, schneller wachsen: Der Internationale Währungsfonds plädiert dafür, Entlassungen und Insolvenzen in Europa zu erleichtern. Es nütze nichts, um verlorene Jobs zu kämpfen – auch nicht in der Autoindustrie.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/rente-union-und-spd-einigen-sich-auf-kompromiss-bei-rente-mit-63/100274052.html",
+   "titel": "Rente: Union und SPD einigen sich auf Kompromiss bei „Rente mit 63“",
+   "link": "https://www.handelsblatt.com/politik/deutschland/rente-union-und-spd-einigen-sich-auf-kompromiss-bei-rente-mit-63/100274052.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-01T14:54:51.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Bis zuletzt waren mehrere Punkte der Rentenreform zwischen den Koalitionären umstritten. Nun gibt es nach Handelsblatt-Informationen einen Durchbruch.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/nordkoreas-machthaber-kim-zu-staatsbesuch-in-china/a-80107143",
+   "titel": "Nordkoreas Machthaber Kim zu Staatsbesuch in China",
+   "link": "https://www.dw.com/de/nordkoreas-machthaber-kim-zu-staatsbesuch-in-china/a-80107143?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-01T14:52:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Es war nicht das erste Mal, dass der nordkoreanische Machthaber Kim Jong Un in Peking empfangen wurde. Mit der Einstufung als Staatsbesuch will China die Verbundenheit beider Staaten diesmal aber besonders herausstellen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
+   "titel": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
+   "link": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-01T14:51:50.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. A vote, and a transfer of power, could come within days.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html",
+   "titel": "Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says",
+   "link": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-01T14:33:04.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "A United Nations report suggests that in Israel’s conflict with the militant group Hezbollah, both sides may have acted unlawfully. Israel denounced the claims against it.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/trauerspiel-in-der-energiepolitik-union-laesst-katherina-reiche-im-regen-stehen-201734075.html",
+   "titel": "Solar und Biogas: Trauerspiel in der Energiepolitik",
+   "link": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/trauerspiel-in-der-energiepolitik-union-laesst-katherina-reiche-im-regen-stehen-201734075.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-01T14:27:42.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Ob Rente oder EEG: Die Koalition schlittert von einem Desaster zum nächsten. Hätte die Union noch ordnungspolitische Werte, müsste sie Katherina Reiche stützen, statt sie im Regen stehen zu lassen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-koeln-zahlt-mit-dem-ford-aus-den-preis-fuer-die-deutsche-politik/100274045.html",
+   "titel": "Kommentar: Köln zahlt mit dem Ford-Aus den Preis für die deutsche Politik",
+   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-koeln-zahlt-mit-dem-ford-aus-den-preis-fuer-die-deutsche-politik/100274045.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-01T14:27:28.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Der Abschied war angesichts der Arbeitskosten absehbar – doch er zeigt, woran es dem Standort Deutschland fehlt: Klarheit, Vision und Durchhaltevermögen. Dabei ginge es auch anders.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-rente-mit-63-einigung-100.html",
    "titel": "Regierungskreise: Koalition wohl einig bei Frührente",
@@ -11,6 +134,17 @@
    "kategorie": "politik",
    "maerkte": [],
    "text": "Die schwarz-rote Regierungskoalition scheint sich bei der abschlagsfreien Frührente einig zu sein. Deren Bezugsdauer soll bis 2047 schrittweise halbiert werden. Arbeitslosen- und Krankzeiten werden weiterhin angerechnet.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/unternehmen/industrie/autowerk-ford-in-koeln-ende-nach-fast-100-jahren/100274100.html",
+   "titel": "Ford: Taunus, Fiesta und wilder Streik – Bilder aus fast 100 Jahren Ford-Produktion in Köln",
+   "link": "https://www.handelsblatt.com/unternehmen/industrie/autowerk-ford-in-koeln-ende-nach-fast-100-jahren/100274100.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-01T14:11:02.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Jahrzehntelang war der US-Autobauer der größte Arbeitgeber der Stadt, doch 2028 ist Schluss. Das Kölner Ford-Werk hat Geschichte geschrieben – am Band und außerhalb.",
    "sprache": "de"
   },
   {
@@ -95,17 +229,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
-   "titel": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
-   "link": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-01T12:24:50.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Hackers apparently using “A.I.-enabled tools” have been compromising online government services and sites for several weeks, the government said.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.dw.com/de/israelische-siedler-attackieren-kirchen-im-westjordanland/a-80104425",
    "titel": "Israelische Siedler attackieren Kirchen im Westjordanland",
    "link": "https://www.dw.com/de/israelische-siedler-attackieren-kirchen-im-westjordanland/a-80104425?maca=de-rss-de-all-1119-xml-mrss",
@@ -130,17 +253,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
-   "titel": "Israeli Extremists Attack 2 Palestinian Churches in West Bank",
-   "link": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-01T11:57:09.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The buildings were vandalized and set on fire, local officials said. The U.S. ambassador said “Israeli terrorists” were behind the attacks, and called on Israel to arrest the perpetrators.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.handelsblatt.com/politik/international/brasilien-grossbanker-soll-unter-praesident-lula-die-staatsfinanzen-sanieren/100273513.html",
    "titel": "Brasilien: Ein ehemaliger Großbankchef als Haushaltssanierer: Lulas Coup überzeugt Investoren",
    "link": "https://www.handelsblatt.com/politik/international/brasilien-grossbanker-soll-unter-praesident-lula-die-staatsfinanzen-sanieren/100273513.html",
@@ -161,17 +273,6 @@
    "maerkte": [],
    "text": "Prime Minister Benjamin Netanyahu is trying to push for a new attack on Iran. Gadi Eisenkot is trying to oust Mr. Netanyahu before he can.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/rente-union-und-spd-einigen-sich-auf-kompromiss-bei-rente-mit-63/100274052.html",
-   "titel": "Rente: Union und SPD einigen sich auf Kompromiss bei „Rente mit 63“",
-   "link": "https://www.handelsblatt.com/politik/deutschland/rente-union-und-spd-einigen-sich-auf-kompromiss-bei-rente-mit-63/100274052.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-01T11:16:59.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Bis zuletzt waren mehrere Punkte der Rentenreform zwischen den Koalitionären umstritten. Nun gibt es nach Handelsblatt-Informationen einen Durchbruch.",
-   "sprache": "de"
   },
   {
    "id": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
@@ -907,117 +1008,16 @@
    "maerkte": [],
    "text": "Die USA lassen keinen Zweifel daran - sie wollen den Internationalen Strafgerichtshof \"zerlegen\". Eines ihrer Mittel sind Sanktionen gegen das Gericht und gegen die Richter. Was bedeutet das für sie - und kann die EU sie schützen? Von J.-M.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
-   "titel": "With Gaza Cease-Fire Stalled, Trump Convenes Board of Peace",
-   "link": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
-   "quelle": "NYT World",
-   "zeit": "2026-11-30T10:39:45.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "President Trump’s aides have voiced increasing frustration over delays in his peace plan for Gaza, and have pressed Prime Minister Benjamin Netanyahu of Israel to move ahead with the truce.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-deutsche-isar-aerospace-will-100-meter-hohe-rakete-bauen/100272343.html",
-   "titel": "Raumfahrt: Isar Aerospace weitet Produktion massiv aus – und die neue Rakete wird so groß wie die „New Glenn“",
-   "link": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-deutsche-isar-aerospace-will-100-meter-hohe-rakete-bauen/100272343.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-30T10:16:36.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Das Start-up eröffnet am Montag ein Werk bei München und erhöht wohl direkt die Kapazitäten: Die hohe Nachfrage sorgt für Wachstum. Zudem gibt es eine spektakuläre Neuentwicklung.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/red-cat-uebernimmt-steyr-motors-droht-europa-ein-ruestungsengpass-accg-201715267.html",
-   "titel": "Rüstungsindustrie: Wenn der Antrieb zum Engpass wird",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/red-cat-uebernimmt-steyr-motors-droht-europa-ein-ruestungsengpass-accg-201715267.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-11-30T10:09:58.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "Der US-Drohnenhersteller Red Cat will Steyr Motors aus Österreich, weil dessen leichte Antriebe unbemannte Systeme antreiben. Ein Schlüsselteil der europäischen Drohnenindustrie droht abzuwandern.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/11/30/world/europe/world-war-3-iran-ukraine-nuclear-trump.html",
-   "titel": "Are We Closer Than We Think to World War III?",
-   "link": "https://www.nytimes.com/2026/11/30/world/europe/world-war-3-iran-ukraine-nuclear-trump.html",
-   "quelle": "NYT World",
-   "zeit": "2026-11-30T10:00:32.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "In a world increasingly at war, the danger is rising that regional conflicts could merge, pitting great powers directly against one another.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/hanks-welt/friedrich-merz-und-die-schuldenbremse-der-kanzler-und-sein-wortbruch-accg-201715619.html",
-   "titel": "Hanks Welt: Merz' entsetzliche Glaubwürdigkeitslücke",
-   "link": "https://www.faz.net/aktuell/wirtschaft/hanks-welt/friedrich-merz-und-die-schuldenbremse-der-kanzler-und-sein-wortbruch-accg-201715619.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-11-30T09:59:56.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Der Bundeskanzler hat schon vor seiner Wahl Versprechen gebrochen. Das wäre verzeihbar, hätte der Wortbruch eine Verbesserung gebracht. Aber die Bilanz ist verheerend.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/protest-gegen-siegmund-wahl-in-sachsen-anhalt-100.html",
-   "titel": "Sachsen-Anhalt: SPD, Linke und Grüne planen Protest gegen Siegmund-Wahl",
-   "link": "https://www.tagesschau.de/inland/protest-gegen-siegmund-wahl-in-sachsen-anhalt-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-11-30T09:45:51.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Am 8. Dezember könnte in Sachsen-Anhalt der erste AfD-Ministerpräsident gewählt werden. Die Bundestagsfraktionen von SPD, Linke und Grünen wollen vor Ort protestieren. Linke-Kandidatin von Angern hofft weiter auf eine überparteiliche Lösung",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/konservative-und-ultrarechte-gewinnen-wahl-in-spanien/a-80094844",
-   "titel": "Konservative und Ultrarechte gewinnen Wahl in Spanien",
-   "link": "https://www.dw.com/de/konservative-und-ultrarechte-gewinnen-wahl-in-spanien/a-80094844?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-11-30T09:44:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "In Spanien hat das rechte Lager aus der konservativen PP und der ultrarechten Vox-Partei die vorgezogene Parlamentswahl klar gewonnen. Die Ära des sozialistischen Regierungschefs Pedro Sánchez ist zu Ende.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-was-berlin-aus-dem-scheitern-von-pedro-sanchez-lernen-kann/100273550.html",
-   "titel": "Kommentar: Was Berlin aus dem Scheitern von Pedro Sánchez lernen kann",
-   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-was-berlin-aus-dem-scheitern-von-pedro-sanchez-lernen-kann/100273550.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-30T09:31:49.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die rechtsnationalistische Vox ist der Schlüssel für eine rechte Mehrheit in Spanien. Das ist brandgefährlich, aber ein Machtwechsel in Madrid war dringend nötig.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/spanien-portraet-feijoo-100.html",
-   "titel": "Alberto Núñez Feijóo: Der Anti-Sánchez",
-   "link": "https://www.tagesschau.de/ausland/europa/spanien-portraet-feijoo-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-11-30T09:16:27.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Bereits zum zweiten Mal ist Alberto Núñez Feijóo mit der PP Spaniens stärkste Kraft geworden - und dieses Mal reichen die Stimmen für eine Regierungsbildung. Der Galicier will vieles anders machen als Amtsinhaber Sánchez. Von J. Macher.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 10,
+  "tagesschau": 11,
   "DW": 8,
-  "Spiegel Wirtschaft": 5,
-  "FAZ Wirtschaft": 4,
-  "Handelsblatt": 3,
+  "Spiegel Wirtschaft": 6,
+  "FAZ Wirtschaft": 5,
+  "Handelsblatt": 4,
   "BBC World": 8,
-  "NYT World": 18,
+  "NYT World": 19,
   "EIA Today in Energy": 1
  }
 }
