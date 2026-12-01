@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-01T07:24:11.259Z",
+ "lastUpdated": "2026-12-01T08:24:11.670Z",
  "eintraege": [
+  {
+   "id": "https://www.dw.com/de/news-kompakt-macron-warnt-usa-vor-eingriff-in-den-wahlkampf/a-80102782",
+   "titel": "News kompakt: Macron warnt USA vor Eingriff in den Wahlkampf",
+   "link": "https://www.dw.com/de/news-kompakt-macron-warnt-usa-vor-eingriff-in-den-wahlkampf/a-80102782?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-01T08:00:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Frankreichs Präsident Macron fordert US-Präsident Trump auf, die Selbstbestimmung seines Landes zu respektieren. Kanadas Regierung ist mutmaßlich Ziel KI-gestützter Cyberangriffe geworden. Der DW-Nachrichtenüberblick.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-die-spanien-wahl-koennte-eine-rechtsnationale-welle-ausloesen/100273901.html",
    "titel": "Kommentar: Die Spanien-Wahl könnte eine rechtsnationale Welle in Europa auslösen",
@@ -103,7 +114,7 @@
   },
   {
    "id": "https://www.tagesschau.de/ausland/amerika/us-gericht-stoppt-militraerhinrichtung-von-attentaeter-100.html",
-   "titel": "US-Gericht stoppt Militärhinrichtung von Attentäter vorerst",
+   "titel": "US-Gericht stoppt Militärhinrichtung von Attentäter Hasan vorerst",
    "link": "https://www.tagesschau.de/ausland/amerika/us-gericht-stoppt-militraerhinrichtung-von-attentaeter-100.html",
    "quelle": "tagesschau",
    "zeit": "2026-12-01T03:54:28.000Z",
@@ -114,7 +125,7 @@
   },
   {
    "id": "https://www.handelsblatt.com/unternehmen/dienstleister/verteidigung-schutz-der-produktion-firmen-sollen-selbst-drohnen-abschiessen/100270310.html",
-   "titel": "Verteidigung: Schutz der Produktion – Firmen sollen selbst Drohnen abschießen",
+   "titel": "Verteidigung: Chemiefabriken, Kraftwerke, Flughäfen – Firmen sollen selbst Drohnen abschießen",
    "link": "https://www.handelsblatt.com/unternehmen/dienstleister/verteidigung-schutz-der-produktion-firmen-sollen-selbst-drohnen-abschiessen/100270310.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-01T03:01:09.000Z",
@@ -320,6 +331,17 @@
    "maerkte": [],
    "text": "Der Ex-Arbeitsminister äußert sich in einer Talkshow zur Finanzwirkung der geplanten Rentenreform. Doch ehemalige Mitglieder der Alterssicherungskommission widersprechen.",
    "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/videos/c3ewv48g2lj4o",
+   "titel": "Who are Spain's People's Party and what do they stand for?",
+   "link": "https://www.bbc.co.uk/news/videos/c3ewv48g2lj4o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-11-30T17:08:12.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Spain's conservative People's Party (PP) leader Alberto Núñez Feijóo has won snap elections, opening the door to the far-right taking a share of power for the first time in more than half a century.",
+   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/meinung/gastbeitraege/gastkommentar-die-chefin-steht-weiterhin-schlechter-da-als-ihre-angestellte/100273343.html",
@@ -982,36 +1004,14 @@
    "maerkte": [],
    "text": "Ein Streit um Mieterschutz und der Fall einer 87-Jährigen führten in Spanien zu einer Neuwahl des Parlaments. Nun könnte die extreme Rechte erstmals seit Diktatur-Ende wieder Regierungsmacht erlangen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html",
-   "titel": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
-   "link": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-11-29T19:34:37.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Der Satellitendienst Starlink von SpaceEx-Chef Musk wird auch von Kriegsparteien genutzt. Nun berichtet die Washington Post, dass ausgerechnet Iran das Netz für Angriffe auf US-Truppen genutzt haben soll.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html",
-   "titel": "Spain’s Election Could Oust Sánchez, a Left-Wing Hero Abroad",
-   "link": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html",
-   "quelle": "NYT World",
-   "zeit": "2026-11-29T18:41:42.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Prime Minister Pedro Sánchez, a staunch critic of President Trump, faces an uphill task to overcome a right-wing challenge in the national election on Sunday.",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 13,
+  "tagesschau": 12,
   "DW": 6,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 5,
-  "Handelsblatt": 5,
+  "Handelsblatt": 4,
   "BBC World": 8,
   "NYT World": 15,
   "EIA Today in Energy": 0
