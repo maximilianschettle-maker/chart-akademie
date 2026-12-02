@@ -1,27 +1,16 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-02T21:24:11.503Z",
+ "lastUpdated": "2026-12-02T22:24:15.488Z",
  "eintraege": [
   {
    "id": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo",
-   "titel": "German embassy in Kyiv damaged as 24 killed in Russian attacks across Ukraine, officials say",
+   "titel": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
    "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
    "quelle": "BBC World",
-   "zeit": "2026-12-02T21:23:48.000Z",
+   "zeit": "2026-12-02T22:23:32.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
-   "titel": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
-   "link": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-02T21:08:29.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Firefighters were almost done taming the flames at the drone-struck opera house when another building nearby was gutted. And still the day was not over.",
    "sprache": "en"
   },
   {
@@ -29,10 +18,32 @@
    "titel": "The U.A.E. Quits Group Aiming to End Sudan’s War",
    "link": "https://www.nytimes.com/2026/12/02/world/africa/uae-sudan-war-mediating-saudi.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-02T21:07:28.000Z",
+   "zeit": "2026-12-02T21:31:22.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The decision could strengthen a bid by a former top Emirati diplomat to become the next Secretary General of the United Nations.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html",
+   "titel": "Russische Drohne schlägt vor deutscher Botschaft in Kiew ein",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-02T21:28:40.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Russland hat die Ukraine mit einer weiteren schweren Angriffswelle überzogen. In Kiew wurden mindestens acht Menschen getötet, eine Drohne schlug nahe der deutschen Botschaft ein. Auch in anderen Landesteilen kamen Menschen ums Leben.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+   "titel": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
+   "link": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-02T21:08:30.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Firefighters were almost done taming the flames at the drone-struck opera house when another building nearby was gutted. And still the day was not over.",
    "sprache": "en"
   },
   {
@@ -68,17 +79,6 @@
     "ruestung"
    ],
    "text": "Die Sorge vor einer Ausweitung von Russlands Krieg nimmt zu - darüber sind sich die NATO-Außenminister in Brüssel einig. Nicht aber in der Frage, ob russische Objekte schon im ukrainischen Luftraum mit NATO-Gerät abgeschossen werden sollten",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html",
-   "titel": "Russische Drohne schlägt vor deutscher Botschaft in Kiew ein",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-02T19:39:22.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Russland hat die Ukraine mit einer weiteren schweren Angriffswelle überzogen. In Kiew wurden mindestens acht Menschen getötet, eine Drohne schlug nahe der deutschen Botschaft ein. Auch in anderen Landesteilen kamen Menschen ums Leben.",
    "sprache": "de"
   },
   {
