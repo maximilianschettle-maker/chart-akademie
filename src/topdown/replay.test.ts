@@ -14,20 +14,21 @@ describe('Replay: Simulation', () => {
     expect(s).toMatchObject({ gefuellt: true, fillIndex: 1, ausgang: 'ziel', exitIndex: 2, r: 3.2 })
   })
 
-  it('Markt läuft schon durch den Einstieg → Fill am Open', () => {
+  it('Einstieg über dem Kurs ist ein Buy Stop: Fill am Einstieg, nicht am Open', () => {
     const s = simuliereTrade(kerzen, 0, { richtung: 'long', entry: 100.5, stop: 99, ziel: 110 })
     expect(s.fillIndex).toBe(1)
     expect(s.ausgang).toBe('offen')
-    expect(s.r).toBeCloseTo((105.5 - 100) / 1.5, 2)
+    expect(s.fillPreis).toBe(100.5)
+    expect(s.r).toBeCloseTo((105.5 - 100.5) / 1.5, 2)
   })
 
-  it('Stop vor Ziel in derselben Kerze, nicht gefüllt, Short', () => {
+  it('Stop vor Ziel in derselben Kerze, nicht ausgelöst, Short', () => {
     expect(simuliereTrade(kerzen, 0, { richtung: 'long', entry: 99.6, stop: 99.55, ziel: 102 }).ausgang).toBe('stop')
-    expect(simuliereTrade(kerzen, 0, { richtung: 'long', entry: 95, stop: 94, ziel: 100 }).ausgang).toBe('nicht gefüllt')
+    expect(simuliereTrade(kerzen, 0, { richtung: 'long', entry: 95, stop: 94, ziel: 100 }).ausgang).toBe('nicht ausgelöst')
     const s = simuliereTrade(kerzen, 0, { richtung: 'short', entry: 101.8, stop: 102.4, ziel: 95 })
     expect(s).toMatchObject({ gefuellt: true, fillIndex: 1, ausgang: 'stop' })
     expect(s.r).toBe(-1)
-    expect(simuliereTrade(kerzen, 0, { richtung: 'long', entry: 100, stop: 100, ziel: 101 }).ausgang).toBe('nicht gefüllt')
+    expect(simuliereTrade(kerzen, 0, { richtung: 'long', entry: 100, stop: 100, ziel: 101 }).ausgang).toBe('nicht ausgelöst')
   })
 })
 

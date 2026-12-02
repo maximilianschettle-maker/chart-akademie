@@ -62,6 +62,8 @@ export interface ChartMarker {
   /** nur hinweis: Farbe und Lage (oben = über der Kerze) */
   farbe?: string
   oben?: boolean
+  /** gesetzt → der Marker sitzt genau auf diesem Preis (Ausführungspreis) statt über/unter der Kerze */
+  preis?: number
 }
 
 /** Halbtransparente Box Preiszone × Zeitraum (z.B. Entry-Fenster) */
@@ -860,6 +862,20 @@ export function HandelsChart({
             color: m.farbe ?? '#3B82F6',
             text: beschriftet ? (m.text ?? '') : '',
             size: 0.7,
+          }
+        }
+        if (m.preis !== undefined) {
+          // auf dem Ausführungspreis: Einstiegspfeil mit der Spitze am Preis, Ausstieg als Kreis darauf
+          const exit = m.art === 'exit'
+          const long = m.art === 'long'
+          return {
+            time: m.time as UTCTimestamp,
+            position: exit ? ('atPriceMiddle' as const) : long ? ('atPriceBottom' as const) : ('atPriceTop' as const),
+            price: m.preis,
+            shape: exit ? ('circle' as const) : long ? ('arrowUp' as const) : ('arrowDown' as const),
+            color: exit ? (m.gewinn ? CHART_FARBEN.long : CHART_FARBEN.short) : long ? CHART_FARBEN.long : CHART_FARBEN.short,
+            text: beschriftet ? (m.text ?? '') : '',
+            ...(exit ? { size: 0.8 } : {}),
           }
         }
         if (m.art === 'exit') {

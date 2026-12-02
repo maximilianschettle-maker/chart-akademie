@@ -3,58 +3,13 @@ import type { Zone } from '../engine/zonen'
 import type { Richtung3 } from '../engine/richtung'
 import { erkenneImFenster } from '../engine/setupErkennung'
 import { strategieName } from '../content/strategien'
+import { SCHWELLEN } from '../engine/schwellen'
+import type { TradeWahl } from './ausfuehrung'
 
-// Top-Down, Teil 2 (4b): Replay an einer Zone. Reine Logik: Trade-Simulation (Fill, Stop/Ziel, R)
+// Top-Down, Teil 2 (4b): Replay an einer Zone. Reine Logik (die Order-Ausführung steht in ausfuehrung.ts)
 // und die Bewertung der Entscheidung – Trade mit fünf Kriterien, „Kein Trade“ gegen die Setup-Erkennung.
 
-export interface TradeWahl {
-  richtung: Richtung
-  entry: number
-  stop: number
-  ziel: number
-}
-
-export interface Simulation {
-  gefuellt: boolean
-  fillIndex: number | null
-  ausgang: 'ziel' | 'stop' | 'offen' | 'nicht gefüllt'
-  exitIndex: number | null
-  exitPreis: number | null
-  r: number | null
-}
-
-/** Limit-Fill ab der Kerze nach der Entscheidung, danach Stop vor Ziel bei Berührung in derselben Kerze */
-export function simuliereTrade(kerzen: Candle[], abIndex: number, t: TradeWahl): Simulation {
-  const risiko = Math.abs(t.entry - t.stop)
-  if (risiko <= 0) return { gefuellt: false, fillIndex: null, ausgang: 'nicht gefüllt', exitIndex: null, exitPreis: null, r: null }
-  const long = t.richtung === 'long'
-  let fillIndex: number | null = null
-  let fillPreis = t.entry
-  for (let i = abIndex + 1; i < kerzen.length; i++) {
-    const k = kerzen[i]
-    // Markt läuft schon durch den Einstieg → Fill am Open der nächsten Kerze
-    if (i === abIndex + 1 && (long ? k.open <= t.entry : k.open >= t.entry)) {
-      fillIndex = i
-      fillPreis = k.open
-      break
-    }
-    if (k.low <= t.entry && k.high >= t.entry) {
-      fillIndex = i
-      break
-    }
-  }
-  if (fillIndex === null) return { gefuellt: false, fillIndex: null, ausgang: 'nicht gefüllt', exitIndex: null, exitPreis: null, r: null }
-  const rVon = (preis: number) => Math.round(((long ? preis - fillPreis : fillPreis - preis) / risiko) * 100) / 100
-  for (let i = fillIndex; i < kerzen.length; i++) {
-    const k = kerzen[i]
-    const stopHit = long ? k.low <= t.stop : k.high >= t.stop
-    const zielHit = t.ziel > 0 && (long ? k.high >= t.ziel : k.low <= t.ziel)
-    if (stopHit) return { gefuellt: true, fillIndex, ausgang: 'stop', exitIndex: i, exitPreis: t.stop, r: rVon(t.stop) }
-    if (zielHit) return { gefuellt: true, fillIndex, ausgang: 'ziel', exitIndex: i, exitPreis: t.ziel, r: rVon(t.ziel) }
-  }
-  const letzte = kerzen[kerzen.length - 1]
-  return { gefuellt: true, fillIndex, ausgang: 'offen', exitIndex: kerzen.length - 1, exitPreis: letzte.close, r: rVon(letzte.close) }
-}
+export { simuliereTrade, type Simulation, type TradeWahl } from './ausfuehrung'
 
 export interface Kriterium {
   id: 'richtung' | 'zone' | 'bestaetigung' | 'stop' | 'crv'
@@ -73,6 +28,7 @@ export interface Entscheidungsbewertung {
   text: string
 }
 
+const S = SCHWELLEN.replay
 const fmt = (x: number) => x.toLocaleString('de-DE', { maximumFractionDigits: x >= 1000 ? 0 : 2 })
 
 /** Zone, an der ein Preis liegt (mit Toleranz) */
@@ -103,7 +59,7 @@ export interface BewertungsKontext {
 export function bewerteTrade(ctx: BewertungsKontext, t: TradeWahl): Entscheidungsbewertung {
   const long = t.richtung === 'long'
   const k = ctx.kerzen[Math.min(ctx.entscheidungIndex, ctx.kerzen.length - 1)]
-  const zone = zoneBei(ctx.zonen, t.entry, 0.3 * ctx.atr)
+  const zone = zoneBei(ctx.zonen, t.entry, S.zoneToleranzAtr * ctx.atr)
   const risiko = Math.abs(t.entry - t.stop)
   const crv = t.ziel > 0 && risiko > 0 ? Math.abs(t.ziel - t.entry) / risiko : 0
 
@@ -111,7 +67,7 @@ export function bewerteTrade(ctx: BewertungsKontext, t: TradeWahl): Entscheidung
   const bestaetigt = long ? k.close > k.open && (!zone || k.close > zone.von) : k.close < k.open && (!zone || k.close < zone.bis)
   const stopHinterZone = zone ? (long ? t.stop < zone.von : t.stop > zone.bis) : true
   const stopAtr = risiko / ctx.atr
-  const stopOk = stopHinterZone && stopAtr >= 0.8 && stopAtr <= 4
+  const stopOk = stopHinterZone && stopAtr >= S.stopMinAtr && stopAtr <= S.stopMaxAtr
 
   const kriterien: Kriterium[] = [
     {
@@ -136,13 +92,13 @@ export function bewerteTrade(ctx: BewertungsKontext, t: TradeWahl): Entscheidung
       id: 'stop',
       titel: 'Stop',
       ok: stopOk,
-      text: !stopHinterZone ? `Stop ${fmt(t.stop)} liegt vor der Zone – wird leicht abgeholt.` : stopAtr < 0.8 ? `Stop ${fmt(t.stop)} nur ${stopAtr.toFixed(1).replace('.', ',')} ATR entfernt – Rauschen.` : stopAtr > 4 ? `Stop ${fmt(t.stop)} ${stopAtr.toFixed(1).replace('.', ',')} ATR entfernt – zu weit, Position wird winzig.` : `Stop ${fmt(t.stop)} hinter der Struktur, ${stopAtr.toFixed(1).replace('.', ',')} ATR.`,
+      text: !stopHinterZone ? `Stop ${fmt(t.stop)} liegt vor der Zone – wird leicht abgeholt.` : stopAtr < S.stopMinAtr ? `Stop ${fmt(t.stop)} nur ${stopAtr.toFixed(1).replace('.', ',')} ATR entfernt – Rauschen.` : stopAtr > S.stopMaxAtr ? `Stop ${fmt(t.stop)} ${stopAtr.toFixed(1).replace('.', ',')} ATR entfernt – zu weit, Position wird winzig.` : `Stop ${fmt(t.stop)} hinter der Struktur, ${stopAtr.toFixed(1).replace('.', ',')} ATR.`,
     },
     {
       id: 'crv',
       titel: 'CRV',
-      ok: crv >= 1.5,
-      text: t.ziel > 0 ? `CRV ${crv.toFixed(2).replace('.', ',')} : 1${crv >= 1.5 ? '' : ' – unter 1,5'}.` : 'Kein Ziel gesetzt.',
+      ok: crv >= S.crvMin,
+      text: t.ziel > 0 ? `CRV ${crv.toFixed(2).replace('.', ',')} : 1${crv >= S.crvMin ? '' : ` – unter ${String(S.crvMin).replace('.', ',')}`}.` : 'Kein Ziel gesetzt.',
     },
   ]
   const okZahl = kriterien.filter((x) => x.ok).length

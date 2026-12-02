@@ -24,7 +24,8 @@ import { ladeReplay, neueRunde, type ReplayDaten, type Runde } from './daten'
 import { topDownStatistik, useTopDownStore } from './store'
 import { ZonenErklaerung } from './ZonenErklaerung'
 import { zonenMarker } from './zonenMarker'
-import { bewerteKeinTrade, bewerteTrade, simuliereTrade, type Entscheidungsbewertung, type Simulation, type TradeWahl } from './replay'
+import { bewerteKeinTrade, bewerteTrade, type Entscheidungsbewertung } from './replay'
+import { orderTypAus, orderTypHinweis, orderTypName, simuliereTrade, wahlFehler, type OrderTyp, type Simulation, type TradeWahl } from './ausfuehrung'
 
 // Top-Down-Übung: 1. Tageschart → Richtung, 2. Stundenchart → Zonen als Bänder, Vergleich mit der
 // Zonen-Erkennung, 3. Replay (15 min bei Krypto, sonst Stunde) an den Zonen: Setup? Einstieg/Stop/Ziel
@@ -97,6 +98,8 @@ export function TopDownPage() {
   const [tradeRichtung, setTradeRichtung] = useState<Richtung>('long')
   const [setupId, setSetupId] = useState(SETUPS[0].id)
   const [linien, setLinien] = useState<TradeWahl | null>(null)
+  /** Market: Einstieg sofort zum aktuellen Kurs statt als wartende Order an der Einstiegslinie */
+  const [market, setMarket] = useState(false)
   const [entscheidung, setEntscheidung] = useState<Entscheidung | null>(null)
   const [simulation, setSimulation] = useState<Simulation | null>(null)
   const [bewertung, setBewertung] = useState<Entscheidungsbewertung | null>(null)
@@ -123,6 +126,7 @@ export function TopDownPage() {
     setCursor(0)
     setLaufend(false)
     setLinien(null)
+    setMarket(false)
     setEntscheidung(null)
     entscheidungRef.current = null
     setSimulation(null)
@@ -200,7 +204,8 @@ export function TopDownPage() {
       setBewertung(b)
       setSimulation(sim)
       setSchritt('replayAufgeloest')
-      if (rundeAm !== null) replayErgaenzen(rundeAm, { entscheidung: e.typ, bewertung: b.bewertung, r: sim?.r ?? null, ...(e.typ === 'trade' ? { setupId: e.setupId } : {}) })
+      // „nicht ausgelöst“ ist neutral: kein R in der Statistik
+      if (rundeAm !== null) replayErgaenzen(rundeAm, { entscheidung: e.typ, bewertung: b.bewertung, r: sim?.gefuellt ? sim.r : null, ...(sim ? { ausgang: sim.ausgang, orderTyp: sim.typ } : {}), ...(e.typ === 'trade' ? { setupId: e.setupId } : {}) })
     },
     [replay, richtung, wichtigeZonen, atrReplay, rundeAm, replayErgaenzen],
   )
@@ -247,12 +252,12 @@ export function TopDownPage() {
           waehrung: runde.waehrung,
           richtung: tradeWahl.richtung,
           entryTime: k.time,
-          entryPreis: tradeWahl.entry,
+          entryPreis: simulation?.fillPreis ?? tradeWahl.entry,
           stopLoss: tradeWahl.stop,
           takeProfit: tradeWahl.ziel,
           strategieId: entscheidung.typ === 'trade' ? entscheidung.setupId : 'kein-setup',
           zeitrahmen: replay.intervall,
-          ...(simulation && simulation.exitIndex !== null && simulation.exitPreis !== null && simulation.ausgang !== 'nicht gefüllt'
+          ...(simulation && simulation.exitIndex !== null && simulation.exitPreis !== null && simulation.gefuellt
             ? { exitTime: replay.kerzen[simulation.exitIndex].time, exitPreis: simulation.exitPreis, exitGrund: simulation.ausgang === 'ziel' ? ('ziel' as const) : simulation.ausgang === 'stop' ? ('stop' as const) : ('manuell' as const) }
             : {}),
         },
@@ -291,6 +296,15 @@ export function TopDownPage() {
     if (!linien) return
     if (id === 'entry' || id === 'stop' || id === 'ziel') setLinien({ ...linien, [id]: rundePreis(preis) })
   }
+  /** Die Wahl, wie sie gesetzt würde: bei Market liegt der Einstieg auf dem aktuellen Kurs, sonst ergibt die Lage zum Kurs den Ordertyp */
+  const kursReplay = replay?.kerzen[cursor]?.close ?? 0
+  const wahlAktuell = useMemo((): (TradeWahl & { typ: OrderTyp }) | null => {
+    if (!linien) return null
+    if (market) return { ...linien, entry: kursReplay, typ: 'market' }
+    // gegen den gerundeten Kurs vergleichen: Eine Linie genau am Kurs ist ein Limit, kein Stop um einen Rundungscent
+    return { ...linien, typ: orderTypAus(linien.richtung, linien.entry, rundePreis(kursReplay)) }
+  }, [linien, market, kursReplay])
+  const wahlProblem = wahlAktuell ? wahlFehler(wahlAktuell) : null
   const entscheiden = (e: Entscheidung) => {
     entscheidungRef.current = e
     setEntscheidung(e)
@@ -337,21 +351,23 @@ export function TopDownPage() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [replay, zonen])
   const chartLinien = useMemo((): ChartLinie[] => {
-    const t = entscheidung?.typ === 'trade' ? entscheidung.trade : linien
+    const t = entscheidung?.typ === 'trade' ? entscheidung.trade : wahlAktuell
     if (!t) return []
     const ziehbar = !entscheidung
     const l: ChartLinie[] = [
-      { id: 'entry', preis: t.entry, farbe: '#F59E0B', titel: 'Einstieg', ziehbar, fest: true, imBlick: true },
+      { id: 'entry', preis: t.entry, farbe: '#F59E0B', titel: t.typ ? orderTypName(t.richtung, t.typ) : 'Einstieg', ziehbar: ziehbar && t.typ !== 'market', fest: true, imBlick: true },
       { id: 'stop', preis: t.stop, farbe: '#EF4444', titel: 'Stop', ziehbar, imBlick: true },
       { id: 'ziel', preis: t.ziel, farbe: '#22C55E', titel: 'Ziel', ziehbar, imBlick: true },
     ]
     return l
-  }, [linien, entscheidung])
+  }, [wahlAktuell, entscheidung])
   const marker = useMemo((): ChartMarker[] => {
     if (!replay || !entscheidung) return []
     const m: ChartMarker[] = [{ time: replay.kerzen[Math.min(entscheidung.index, replay.kerzen.length - 1)].time, art: 'hinweis', text: entscheidung.typ === 'trade' ? 'Entscheidung' : 'Kein Trade', oben: true }]
-    if (simulation?.fillIndex !== null && simulation?.fillIndex !== undefined && entscheidung.typ === 'trade') m.push({ time: replay.kerzen[simulation.fillIndex].time, art: entscheidung.trade.richtung, text: 'Fill' })
-    if (simulation?.exitIndex !== null && simulation?.exitIndex !== undefined && simulation.ausgang !== 'offen' && simulation.ausgang !== 'nicht gefüllt') m.push({ time: replay.kerzen[simulation.exitIndex].time, art: 'exit', gewinn: (simulation.r ?? 0) > 0, text: simulation.ausgang === 'ziel' ? 'Ziel' : 'Stop', oben: entscheidung.typ === 'trade' && entscheidung.trade.richtung === 'long' })
+    // Fill und Ausstieg sitzen genau auf dem Ausführungspreis, nicht über oder unter der Kerze
+    if (simulation && simulation.fillIndex !== null && simulation.fillPreis !== null && entscheidung.typ === 'trade') m.push({ time: replay.kerzen[simulation.fillIndex].time, art: entscheidung.trade.richtung, text: 'Fill', preis: simulation.fillPreis })
+    if (simulation && simulation.exitIndex !== null && simulation.exitPreis !== null && (simulation.ausgang === 'ziel' || simulation.ausgang === 'stop'))
+      m.push({ time: replay.kerzen[simulation.exitIndex].time, art: 'exit', gewinn: simulation.r > 0, text: simulation.ausgang === 'ziel' ? 'Ziel' : 'Stop', preis: simulation.exitPreis })
     return m
   }, [replay, entscheidung, simulation])
 
@@ -402,7 +418,7 @@ export function TopDownPage() {
   const anzahlBaender = zeichnungen.filter((z) => z.typ === 'zone').length
   const richtigeRichtung = wahl !== null && wahl === richtung?.richtung
   const chip = (aktiv: boolean, extra = '') => `tipp inline-flex items-center gap-1 rounded-md px-2.5 py-1.5 text-xs font-semibold ${aktiv ? 'bg-akzent text-nacht' : 'bg-nacht text-gedimmt hover:text-schrift'} ${extra}`
-  const crvAktuell = linien ? Math.abs(linien.ziel - linien.entry) / Math.max(1e-9, Math.abs(linien.entry - linien.stop)) : 0
+  const crvAktuell = wahlAktuell ? Math.abs(wahlAktuell.ziel - wahlAktuell.entry) / Math.max(1e-9, Math.abs(wahlAktuell.entry - wahlAktuell.stop)) : 0
 
   return (
     <div className="mx-auto max-w-3xl px-3 py-5 sm:px-4 sm:py-8">
@@ -680,18 +696,31 @@ export function TopDownPage() {
                     <button type="button" onClick={tradeVorbereiten} className={KNOPF}>
                       <Target className="h-3.5 w-3.5" /> {linien ? 'Linien neu setzen' : 'Trade vorbereiten'}
                     </button>
-                    <button type="button" onClick={() => linien && entscheiden({ typ: 'trade', trade: linien, index: cursor, setupId })} className={KNOPF_AKZENT} disabled={!linien}>
-                      Trade setzen
+                    <button type="button" onClick={() => setMarket((m) => !m)} className={chip(market)} aria-pressed={market} disabled={!linien} title="Sofort zum aktuellen Kurs einsteigen statt eine Order an die Einstiegslinie zu legen">
+                      Market
+                    </button>
+                    <button type="button" onClick={() => wahlAktuell && !wahlProblem && entscheiden({ typ: 'trade', trade: wahlAktuell, index: cursor, setupId })} className={KNOPF_AKZENT} disabled={!wahlAktuell || !!wahlProblem}>
+                      {wahlAktuell ? `${orderTypName(wahlAktuell.richtung, wahlAktuell.typ)} setzen` : 'Trade setzen'}
                     </button>
                     <button type="button" onClick={() => entscheiden({ typ: 'kein-trade', index: cursor })} className={KNOPF}>
                       <Ban className="h-3.5 w-3.5" /> Kein Trade
                     </button>
                   </div>
-                  {linien && (
-                    <p className="text-[11px] text-gedimmt">
-                      Einstieg {fmtKurs(linien.entry, runde.waehrung)} · Stop <span className="text-short">{fmtKurs(linien.stop, runde.waehrung)}</span> · Ziel <span className="text-long">{fmtKurs(linien.ziel, runde.waehrung)}</span> · CRV{' '}
-                      <span className={crvAktuell >= 1.5 ? 'text-long' : 'text-short'}>{crvAktuell.toFixed(2).replace('.', ',')} : 1</span> – Linien im Chart ziehbar.
-                    </p>
+                  {wahlAktuell && (
+                    <>
+                      <p className="rounded-lg border border-akzent/40 bg-akzent/10 px-2 py-1.5 text-xs text-schrift" data-test="ordertyp">
+                        <span className="font-semibold text-white">
+                          {orderTypName(wahlAktuell.richtung, wahlAktuell.typ)} bei {fmtKurs(wahlAktuell.entry, runde.waehrung)}
+                        </span>
+                        {' – '}
+                        {orderTypHinweis(wahlAktuell.richtung, wahlAktuell.typ)}. Aktueller Kurs {fmtKurs(kursReplay, runde.waehrung)}.
+                      </p>
+                      {wahlProblem && <p className="text-xs text-short">{wahlProblem}</p>}
+                      <p className="text-[11px] text-gedimmt">
+                        Stop <span className="text-short">{fmtKurs(wahlAktuell.stop, runde.waehrung)}</span> · Ziel <span className="text-long">{fmtKurs(wahlAktuell.ziel, runde.waehrung)}</span> · CRV{' '}
+                        <span className={crvAktuell >= 1.5 ? 'text-long' : 'text-short'}>{crvAktuell.toFixed(2).replace('.', ',')} : 1</span> – Linien im Chart ziehbar{market ? ' (Einstieg folgt dem Kurs)' : ''}.
+                      </p>
+                    </>
                   )}
                 </div>
               )}
@@ -721,9 +750,10 @@ export function TopDownPage() {
                   {simulation && (
                     <p className="text-xs text-gedimmt">
                       Ausgang:{' '}
-                      {simulation.ausgang === 'nicht gefüllt'
-                        ? 'Order wurde nie gefüllt.'
-                        : `${simulation.ausgang === 'ziel' ? 'Ziel erreicht' : simulation.ausgang === 'stop' ? 'Stop' : 'am Ende noch offen'}, ${simulation.r === null ? '' : fmtR(simulation.r)}`}{' '}
+                      {entscheidung?.typ === 'trade' && `${orderTypName(entscheidung.trade.richtung, simulation.typ)}: `}
+                      {simulation.ausgang === 'nicht ausgelöst'
+                        ? `nicht ausgelöst (0R) – der Kurs hat den Einstieg ${entscheidung?.typ === 'trade' ? fmtKurs(entscheidung.trade.entry, runde.waehrung) : ''} nie erreicht. Das ist kein Verlust.`
+                        : `Fill bei ${fmtKurs(simulation.fillPreis ?? 0, runde.waehrung)}, ${simulation.ausgang === 'ziel' ? 'Ziel erreicht' : simulation.ausgang === 'stop' ? 'Stop' : 'am Ende noch offen'} bei ${fmtKurs(simulation.exitPreis ?? 0, runde.waehrung)}, ${fmtR(simulation.r)}`}{' '}
                       – das Ergebnis ist Statistik, bewertet wird der Prozess.
                     </p>
                   )}

@@ -16,7 +16,7 @@ export interface TopDownRunde {
   /** Bänder ohne Zone */
   zonenUeberfluessig: number
   /** Teil 2: Replay-Entscheidung (fehlt, wenn die Runde vor dem Replay beendet wurde) */
-  replay?: { entscheidung: 'trade' | 'kein-trade'; bewertung: string; r: number | null; setupId?: string }
+  replay?: { entscheidung: 'trade' | 'kein-trade'; bewertung: string; r: number | null; setupId?: string; /** ziel, stop, offen, nicht ausgelöst (r = null) */ ausgang?: string; orderTyp?: string }
 }
 
 const MAX_RUNDEN = 200
