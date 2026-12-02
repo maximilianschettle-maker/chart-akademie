@@ -49,6 +49,8 @@ export const SCHWELLEN = {
     naeheAtr: 0.3,
     /** Auto-Pause, wenn die Order nach so vielen Kerzen noch nicht gefüllt ist */
     ungefuelltKerzen: 12,
+    /** Gültigkeit nach Kerzen: danach verfällt eine ungefüllte Order */
+    gueltigKerzen: 16,
     /** Teilverkauf: Anteil der Position */
     teilverkauf: 0.5,
     /** Einstieg näher als so viele ATR an einer wichtigen Zone = „an der Zone“ */

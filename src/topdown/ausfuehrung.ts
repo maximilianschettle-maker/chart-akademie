@@ -50,7 +50,7 @@ export function wahlFehler(t: TradeWahl): string | null {
   return null
 }
 
-export type EreignisArt = 'gesetzt' | 'gefuellt' | 'stop' | 'ziel' | 'ende'
+export type EreignisArt = 'gesetzt' | 'gefuellt' | 'stop' | 'ziel' | 'ende' | 'gestrichen' | 'verfallen' | 'order-geaendert' | 'stop-verschoben' | 'ziel-verschoben' | 'break-even' | 'teilverkauf' | 'geschlossen'
 
 export interface Ereignis {
   index: number
@@ -58,6 +58,16 @@ export interface Ereignis {
   art: EreignisArt
   preis?: number
   text: string
+  /** vom Nutzer ausgelöst (Management), nicht vom Markt */
+  eingriff?: boolean
+  /** Stop vom Kurs weg verschoben: das Risiko wurde größer */
+  riskanter?: boolean
+}
+
+/** Gültigkeit einer wartenden Order: verfällt nach so vielen Kerzen bzw. bei Schlusskurs jenseits der Zone */
+export interface Gueltigkeit {
+  kerzen?: number
+  zone?: { von: number; bis: number }
 }
 
 export interface Ausfuehrung {
@@ -71,12 +81,17 @@ export interface Ausfuehrung {
   status: 'wartet' | 'offen' | 'beendet'
   fillIndex: number | null
   fillPreis: number | null
+  /** |Fill − Stop| beim Fill: die Einheit für 1R */
+  risiko: number | null
   exitIndex: number | null
   protokoll: Ereignis[]
+  /** ohne Fill beendet: vom Nutzer gestrichen oder verfallen */
+  ohneFill?: 'gestrichen' | 'verfallen'
+  gueltigkeit?: Gueltigkeit
 }
 
 /** Order setzen (Market füllt sofort zum Schlusskurs der Entscheidungskerze). null, wenn die Wahl ungültig ist. */
-export function starteAusfuehrung(kerzen: Candle[], index: number, wahl: TradeWahl): Ausfuehrung | null {
+export function starteAusfuehrung(kerzen: Candle[], index: number, wahl: TradeWahl, gueltigkeit?: Gueltigkeit): Ausfuehrung | null {
   if (wahlFehler(wahl)) return null
   const k = kerzen[index]
   if (!k) return null
@@ -97,11 +112,12 @@ export function starteAusfuehrung(kerzen: Candle[], index: number, wahl: TradeWa
       status: 'offen',
       fillIndex: index,
       fillPreis: k.close,
+      risiko: Math.abs(k.close - wahl.stop),
       exitIndex: null,
       protokoll: [{ index, time: k.time, art: 'gefuellt', preis: k.close, text: `${name} ausgeführt` }],
     }
   }
-  return { broker: orderPlatzieren(leer, order), wahl, typ, gesetztIndex: index, index, status: 'wartet', fillIndex: null, fillPreis: null, exitIndex: null, protokoll: [{ index, time: k.time, art: 'gesetzt', preis: wahl.entry, text: `${name} gesetzt` }] }
+  return { broker: orderPlatzieren(leer, order), wahl, typ, gesetztIndex: index, index, status: 'wartet', fillIndex: null, fillPreis: null, risiko: null, exitIndex: null, ...(gueltigkeit ? { gueltigkeit } : {}), protokoll: [{ index, time: k.time, art: 'gesetzt', preis: wahl.entry, text: `${name} gesetzt` }] }
 }
 
 /** Eine weitere Kerze verarbeiten (index = zuletzt verarbeitete + 1) */
@@ -122,12 +138,13 @@ export function schrittAusfuehrung(a: Ausfuehrung, kerzen: Candle[], index: numb
     }
   }
   const protokoll = [...a.protokoll]
-  let { fillIndex, fillPreis, exitIndex } = a
+  let { fillIndex, fillPreis, exitIndex, risiko } = a
   let status: Ausfuehrung['status'] = a.status
   if (neuGefuellt) {
     fillIndex = index
     fillPreis = broker.position?.entryPreis ?? broker.trades[broker.trades.length - 1]?.entryPreis ?? a.wahl.entry
     status = 'offen'
+    risiko = Math.abs(fillPreis - order.stopLoss)
     const gap = Math.abs(fillPreis - a.wahl.entry) > 1e-9
     protokoll.push({ index, time: bar.time, art: 'gefuellt', preis: fillPreis, text: `${orderTypName(a.wahl.richtung, a.typ)} gefüllt${gap ? ' (Gap: zum Eröffnungskurs)' : ''}` })
   }
@@ -139,7 +156,23 @@ export function schrittAusfuehrung(a: Ausfuehrung, kerzen: Candle[], index: numb
     status = 'beendet'
     exitIndex = index
   }
-  return { ...a, broker, index, status, fillIndex, fillPreis, exitIndex, protokoll }
+  const weiter: Ausfuehrung = { ...a, broker, index, status, fillIndex, fillPreis, risiko, exitIndex, protokoll }
+  // Gültigkeit der noch wartenden Order
+  if (weiter.status === 'wartet' && a.gueltigkeit) {
+    const g = a.gueltigkeit
+    const long = a.wahl.richtung === 'long'
+    if (g.zone && (long ? bar.close < g.zone.von : bar.close > g.zone.bis)) return orderStreichen(weiter, kerzen, 'verfallen', 'Order verfallen: Schlusskurs ' + (long ? 'unter' : 'über') + ' der Zone')
+    if (g.kerzen && index - a.gesetztIndex >= g.kerzen) return orderStreichen(weiter, kerzen, 'verfallen', 'Order verfallen: nach ' + g.kerzen + ' Kerzen nicht gefüllt')
+  }
+  return weiter
+}
+
+/** Wartende Order streichen (Nutzer) bzw. verfallen lassen (Gültigkeit): Ergebnis 0R */
+export function orderStreichen(a: Ausfuehrung, kerzen: Candle[], grund: 'gestrichen' | 'verfallen' = 'gestrichen', text?: string): Ausfuehrung {
+  if (a.status !== 'wartet') return a
+  const index = Math.min(a.index, kerzen.length - 1)
+  const eintrag: Ereignis = { index, time: kerzen[index].time, art: grund, text: text ?? 'Order gestrichen', ...(grund === 'gestrichen' ? { eingriff: true } : {}) }
+  return { ...a, broker: { ...a.broker, offeneOrder: null }, status: 'beendet', ohneFill: grund, protokoll: [...a.protokoll, eintrag] }
 }
 
 /** Am Ende des Replays: offene Position zum letzten Schlusskurs bewerten, ungefüllte Order verfällt */
@@ -152,7 +185,7 @@ export function beendeAusfuehrung(a: Ausfuehrung, kerzen: Candle[]): Ausfuehrung
   return { ...a, broker, status: 'beendet', exitIndex: index, protokoll: [...a.protokoll, { index, time: k.time, art: 'ende', preis: k.close, text: 'Am Ende noch offen, zum Schlusskurs bewertet' }] }
 }
 
-export type Ausgang = 'ziel' | 'stop' | 'offen' | 'nicht ausgelöst'
+export type Ausgang = 'ziel' | 'stop' | 'offen' | 'nicht ausgelöst' | 'gestrichen' | 'verfallen' | 'geschlossen'
 
 export interface Simulation {
   typ: OrderTyp
@@ -167,6 +200,8 @@ export interface Simulation {
   /** wie weit lief der Trade maximal für bzw. gegen die Position, in R */
   mfeR: number | null
   maeR: number | null
+  /** Zahl der Eingriffe des Nutzers nach dem Setzen */
+  eingriffe: number
 }
 
 const runde2 = (x: number) => Math.round(x * 100) / 100
@@ -174,9 +209,10 @@ const runde2 = (x: number) => Math.round(x * 100) / 100
 /** Ergebnis einer (beendeten) Ausführung */
 export function ergebnisAus(a: Ausfuehrung): Simulation {
   const trades = a.broker.trades
-  if (a.fillIndex === null || trades.length === 0) return { typ: a.typ, gefuellt: false, fillIndex: null, fillPreis: null, ausgang: 'nicht ausgelöst', exitIndex: null, exitPreis: null, r: 0, mfeR: null, maeR: null }
+  const eingriffe = a.protokoll.filter((p) => p.eingriff).length
+  if (a.fillIndex === null || trades.length === 0) return { typ: a.typ, gefuellt: false, fillIndex: null, fillPreis: null, ausgang: a.ohneFill ?? 'nicht ausgelöst', exitIndex: null, exitPreis: null, r: 0, mfeR: null, maeR: null, eingriffe }
   const letzter = trades[trades.length - 1]
-  const ausgang: Ausgang = letzter.exitGrund === 'tp' ? 'ziel' : letzter.exitGrund === 'szenarioEnde' ? 'offen' : 'stop'
+  const ausgang: Ausgang = letzter.exitGrund === 'tp' ? 'ziel' : letzter.exitGrund === 'szenarioEnde' ? 'offen' : letzter.exitGrund === 'manuell' ? 'geschlossen' : 'stop'
   return {
     typ: a.typ,
     gefuellt: true,
@@ -188,13 +224,14 @@ export function ergebnisAus(a: Ausfuehrung): Simulation {
     r: runde2(trades.reduce((s, t) => s + t.rMultiple, 0)),
     mfeR: runde2(Math.max(...trades.map((t) => t.mfeR ?? 0))),
     maeR: runde2(Math.max(...trades.map((t) => t.maeR ?? 0))),
+    eingriffe,
   }
 }
 
 /** Order an Kerze `abIndex` setzen und ohne Eingriffe bis zum Ende laufen lassen */
 export function simuliereTrade(kerzen: Candle[], abIndex: number, t: TradeWahl): Simulation {
   let a = starteAusfuehrung(kerzen, abIndex, t)
-  if (!a) return { typ: t.typ ?? 'limit', gefuellt: false, fillIndex: null, fillPreis: null, ausgang: 'nicht ausgelöst', exitIndex: null, exitPreis: null, r: 0, mfeR: null, maeR: null }
+  if (!a) return { typ: t.typ ?? 'limit', gefuellt: false, fillIndex: null, fillPreis: null, ausgang: 'nicht ausgelöst', exitIndex: null, exitPreis: null, r: 0, mfeR: null, maeR: null, eingriffe: 0 }
   for (let i = abIndex + 1; i < kerzen.length && a.status !== 'beendet'; i++) a = schrittAusfuehrung(a, kerzen, i)
   return ergebnisAus(beendeAusfuehrung(a, kerzen))
 }
