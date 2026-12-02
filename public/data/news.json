@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-02T00:24:14.940Z",
+ "lastUpdated": "2026-12-02T01:24:15.738Z",
  "eintraege": [
+  {
+   "id": "https://www.spiegel.de/wirtschaft/warren-buffetts-weisheiten-eine-aktie-weiss-nicht-dass-sie-ihnen-gehoert-a-4aa27b63-a60f-45f0-8896-a50c31bf989a",
+   "titel": "Warren Buffetts Weisheiten: »Eine Aktie weiß nicht, dass sie Ihnen gehört«",
+   "link": "https://www.spiegel.de/wirtschaft/warren-buffetts-weisheiten-eine-aktie-weiss-nicht-dass-sie-ihnen-gehoert-a-4aa27b63-a60f-45f0-8896-a50c31bf989a#ref=rss",
+   "quelle": "Spiegel Wirtschaft",
+   "zeit": "2026-12-02T00:46:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Was Geld investieren und eine katholische Heirat gemeinsam haben? Warren Buffet war immer für einen Spruch zu haben. Ein Überblick über seine Investoren-Weisheiten.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/01/us/politics/trump-sanctions-azerbaijan.html",
    "titel": "Trump Removes Longtime Sanctions on Azerbaijan",
@@ -991,17 +1002,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Die Onlinebank Comdirect war mal ein Vorbild. Jetzt zeigt ein vertrauliches Dokument, woran die Commerzbank-Tochter krankt.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-deutsche-isar-aerospace-will-101-meter-hohe-rakete-bauen/100272343.html",
-   "titel": "Raumfahrt: Isar Aerospace will neue Rakete bauen – so groß wie die „New Glenn“",
-   "link": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-deutsche-isar-aerospace-will-101-meter-hohe-rakete-bauen/100272343.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-30T14:47:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Das Start-up eröffnet am Montag ein Werk bei München und erhöht wohl direkt die Kapazitäten: Die hohe Nachfrage sorgt für Wachstum. Zudem gibt es eine spektakuläre Neuentwicklung.",
    "sprache": "de"
   }
  ],
