@@ -1,5 +1,6 @@
 import type { Candle } from '../types'
 import { letzterAtr } from './indikatoren/atr'
+import { SCHWELLEN } from './schwellen'
 
 // Zonen-Erkennung für die Top-Down-Übung: markante Hochs und Tiefs (Fraktale), Range-Kanten und
 // Ausgangspunkte starker Bewegungen werden zu Preisbändern gebündelt. Jede Zone bekommt einen Typ
@@ -69,7 +70,15 @@ export interface ZonenOptionen {
   impulsAtr: number
 }
 
-export const STANDARD_ZONEN: ZonenOptionen = { fraktal: 3, toleranzAtr: 0.6, minBreiteAtr: 0.4, maxBreiteAtr: 2, maxWichtig: 5, rueckschau: 300, impulsAtr: 2.5 }
+export const STANDARD_ZONEN: ZonenOptionen = {
+  fraktal: 3,
+  toleranzAtr: SCHWELLEN.zonen.buendelAtr,
+  minBreiteAtr: SCHWELLEN.zonen.minBreiteAtr,
+  maxBreiteAtr: SCHWELLEN.zonen.maxBreiteAtr,
+  maxWichtig: 5,
+  rueckschau: 300,
+  impulsAtr: SCHWELLEN.zonen.impulsAtr,
+}
 
 export interface Swing {
   index: number
@@ -229,7 +238,7 @@ export function zonenFazit(z: Pick<Zone, 'reaktionen' | 'durchlaeufe' | 'art'>):
 
 // ── Einordnung: Typ, verbraucht, Priorität ──────────────────────────────────
 
-export type ZonenTyp = 'rollenwechsel' | 'range-kante' | 'hoch-tief' | 'basis'
+export type ZonenTyp = 'rollenwechsel' | 'range-kante' | 'hoch-tief' | 'basis' | 'range-mitte'
 export type Prioritaet = 'hoch' | 'mittel' | 'niedrig'
 
 export const ZONEN_TYP_NAME: Record<ZonenTyp, string> = {
@@ -237,6 +246,7 @@ export const ZONEN_TYP_NAME: Record<ZonenTyp, string> = {
   'range-kante': 'Range-Kante',
   'hoch-tief': 'Markantes Hoch/Tief',
   basis: 'Basis einer Bewegung',
+  'range-mitte': 'Range-Mitte',
 }
 
 /** Gebrochene Unterstützung wird Widerstand (oder umgekehrt) */
@@ -275,12 +285,61 @@ export interface BewerteteZone extends Zone {
   rollenwechsel?: Rollenwechsel
   /** liegt direkt neben einer stärkeren Zone (deren id) und gehört zum selben Bereich */
   gehoertZu?: string
+  /** aus diesen benachbarten Zonen zusammengeführt (ein Bereich) */
+  zusammengefuehrt?: { von: number; bis: number }[]
 }
 
-/** Zonen, die näher als so viele ATR beieinanderliegen, sind ein Bereich – nur die stärkere wird wichtig */
-const BEREICH_ATR = 0.75
+const Z = SCHWELLEN.zonen
 /** so viele wichtige Zonen je Seite, vom Kurs nach außen */
-export const MAX_JE_SEITE = 3
+export const MAX_JE_SEITE = Z.maxJeSeite
+
+/** Wendebereich einer Wendekerze: vom Docht bis zum Körper, der Docht höchstens dochtMaxAtr lang */
+export function wendebereich(k: Candle, art: 'hoch' | 'tief', atr: number): { von: number; bis: number } {
+  const max = Z.dochtMaxAtr * atr
+  if (art === 'hoch') return { von: Math.max(Math.max(k.open, k.close), k.high - max), bis: k.high }
+  return { von: k.low, bis: Math.min(Math.min(k.open, k.close), k.low + max) }
+}
+
+/** Punkte nach Dichte bündeln: das Fenster der Breite `breite` mit dem größten Gewicht zuerst, dann der Rest */
+function buendeln(punkte: Punkt[], breite: number): Punkt[][] {
+  const rest = [...punkte].sort((a, b) => a.preis - b.preis)
+  const gruppen: Punkt[][] = []
+  while (rest.length) {
+    let von = 0
+    let bis = 1
+    let bestes = -1
+    for (let i = 0; i < rest.length; i++) {
+      let g = 0
+      let j = i
+      while (j < rest.length && rest[j].preis - rest[i].preis <= breite) g += rest[j++].gewicht
+      if (g > bestes) {
+        bestes = g
+        von = i
+        bis = j
+      }
+    }
+    gruppen.push(rest.splice(von, bis - von))
+  }
+  return gruppen
+}
+
+/** Band einer Gruppe: alle Wendebereiche zusammen, mindestens `min` und höchstens `max` breit (um den Schwerpunkt) */
+function bandAus(g: Punkt[], min: number, max: number): { von: number; bis: number } {
+  let von = Math.min(...g.map((p) => p.von ?? p.preis))
+  let bis = Math.max(...g.map((p) => p.bis ?? p.preis))
+  const gewicht = g.reduce((s, p) => s + p.gewicht, 0)
+  const schwerpunkt = g.reduce((s, p) => s + p.preis * p.gewicht, 0) / gewicht
+  if (bis - von < min) {
+    const mitte = (von + bis) / 2
+    von = mitte - min / 2
+    bis = mitte + min / 2
+  }
+  if (bis - von > max) {
+    von = Math.max(von, Math.min(schwerpunkt - max / 2, bis - max))
+    bis = von + max
+  }
+  return { von, bis }
+}
 
 /**
  * Rollenwechsel aus der Kontaktfolge: mindestens zweimal von einer Seite gedreht, dann durchbrochen,
@@ -332,7 +391,8 @@ export function findeZonen(kerzen: Candle[], opt: ZonenOptionen = STANDARD_ZONEN
   if (!(atr > 0)) return []
   const close = c[n - 1].close
 
-  const punkte: Punkt[] = swings(c, opt.fraktal).map((s) => ({ preis: s.preis, index: s.index, gewicht: 1, art: 'swing' as const, swing: s.art }))
+  // Wendepunkte mit ihrem Wendebereich: vom Docht bis zum Körper der Wendekerze
+  const punkte: Punkt[] = swings(c, opt.fraktal).map((s) => ({ preis: s.preis, index: s.index, gewicht: 1, art: 'swing' as const, swing: s.art, ...wendebereich(c[s.index], s.art, atr) }))
   punkte.push(...impulsUrspruenge(c, atr, opt.impulsAtr))
   const range = rangeKanten(c, atr)
   if (range) {
@@ -340,54 +400,49 @@ export function findeZonen(kerzen: Candle[], opt: ZonenOptionen = STANDARD_ZONEN
     punkte.push({ preis: range.hoch, index: n - 1, gewicht: 2, art: 'range', von: range.hoch - rand, bis: range.hoch + rand })
     punkte.push({ preis: range.tief, index: n - 1, gewicht: 2, art: 'range', von: range.tief - rand, bis: range.tief + rand })
   }
-  punkte.sort((a, b) => a.preis - b.preis)
 
-  // Bündeln: benachbarte Punkte innerhalb der Toleranz bilden eine Zone
-  const gruppen: Punkt[][] = []
-  for (const p of punkte) {
-    const g = gruppen[gruppen.length - 1]
-    if (g && p.preis - g[g.length - 1].preis <= opt.toleranzAtr * atr) g.push(p)
-    else gruppen.push([p])
-  }
+  // Bündeln nach Dichte: immer das Preisfenster (Breite toleranzAtr) mit den meisten Wendepunkten zuerst. Eine
+  // Kette aus vielen Hochs und Tiefs zerfällt so in ihre dichten Kerne, statt zu einem breiten Band zu werden.
+  const gruppen = buendeln(punkte, opt.toleranzAtr * atr)
 
   interface Roh {
     von: number
     bis: number
     punkte: Punkt[]
   }
-  const roh: Roh[] = gruppen.map((g) => {
-    let von = Math.min(...g.map((p) => p.von ?? p.preis))
-    let bis = Math.max(...g.map((p) => p.bis ?? p.preis))
-    const minBreite = opt.minBreiteAtr * atr
-    if (bis - von < minBreite) {
-      const mitte = (von + bis) / 2
-      von = mitte - minBreite / 2
-      bis = mitte + minBreite / 2
-    }
-    // breiter als 2 ATR ist keine Zone mehr, sondern ein Bereich – auf die Mitte eindampfen
-    if (bis - von > opt.maxBreiteAtr * atr) {
-      const mitte = (von + bis) / 2
-      von = mitte - (opt.maxBreiteAtr * atr) / 2
-      bis = mitte + (opt.maxBreiteAtr * atr) / 2
-    }
-    // Nur die Punkte der Gruppe, die im (ggf. eingedampften) Band liegen, tragen die Zone – eine lange Kette
-    // von Hochs und Tiefs in der Mitte der Bewegung soll das Band nicht stärker machen, als es ist
-    return { von, bis, punkte: g.filter((p) => (p.bis ?? p.preis) >= von - 1e-9 && (p.von ?? p.preis) <= bis + 1e-9) }
-  })
-
-  // Nachbarn verschmelzen: Zonen mit Lücke unter einer halben ATR sind eine Zone (sonst drei Bänder für ein Level)
+  // Breite: vom äußersten Docht bis zum Körper der Wendekerzen, mit Unter- und Obergrenze
+  const roh: Roh[] = gruppen.map((g) => ({ ...bandAus(g, opt.minBreiteAtr * atr, opt.maxBreiteAtr * atr), punkte: g }))
   roh.sort((a, b) => a.von - b.von)
-  const verschmolzen: Roh[] = []
-  for (const z of roh) {
-    const v = verschmolzen[verschmolzen.length - 1]
-    if (v && z.von - v.bis <= 0.5 * atr && Math.max(v.bis, z.bis) - Math.min(v.von, z.von) <= opt.maxBreiteAtr * atr)
-      verschmolzen[verschmolzen.length - 1] = { von: Math.min(v.von, z.von), bis: Math.max(v.bis, z.bis), punkte: [...v.punkte, ...z.punkte] }
-    else verschmolzen.push(z)
+  // Überlappen sich zwei Bänder (dichte Bereiche), teilen sie sich die Überlappung in der Mitte
+  // (bleibt dabei nur ein Rest unter der Mindestbreite, geht er im Nachbarn auf)
+  const gewichtVon = (r: Roh) => r.punkte.reduce((s, p) => s + p.gewicht, 0)
+  for (let i = 0; i + 1 < roh.length; ) {
+    const a = roh[i]
+    const b = roh[i + 1]
+    if (a.bis <= b.von) {
+      i++
+      continue
+    }
+    const mitte = Math.min(Math.max((a.bis + b.von) / 2, a.von), b.bis)
+    const min = 0.75 * opt.minBreiteAtr * atr
+    const [klein, gross] = gewichtVon(a) <= gewichtVon(b) ? [a, b] : [b, a]
+    const restKlein = klein === a ? mitte - a.von : b.bis - mitte
+    if (restKlein < min) {
+      gross.punkte = [...gross.punkte, ...klein.punkte]
+      roh.splice(klein === a ? i : i + 1, 1)
+      if (i > 0) i--
+      continue
+    }
+    a.bis = mitte
+    b.von = mitte
+    i++
   }
 
   const einstiegsSeite = (seite: BewerteteZone['seite']): boolean => !richtung || richtung === 'seitwaerts' || (richtung === 'ab' ? seite !== 'unter' : seite !== 'ueber')
 
-  let zonen: BewerteteZone[] = verschmolzen.map(({ von, bis, punkte: imBand }, nr) => {
+  const punkteVon = new Map<string, Punkt[]>()
+  const bewerte = ({ von, bis, punkte: imBand }: Roh, nr: number): BewerteteZone => {
+    punkteVon.set(`z${nr}`, imBand)
     const liste = kontakte(c, von, bis)
     const { reaktionen, durchlaeufe, letzterIndex } = zaehle(liste)
     const herkunft: Herkunft[] = imBand
@@ -399,8 +454,12 @@ export function findeZonen(kerzen: Candle[], opt: ZonenOptionen = STANDARD_ZONEN
     const art: ZonenArt = hatRange ? 'range' : hatImpuls ? 'impuls' : bis < close ? 'unterstuetzung' : 'widerstand'
     const rw = rollenwechselAus(c, liste, von, bis, atr)
     // Typ aus dem, was der Kurs an der Zone gemacht hat – ein Impuls irgendwo im Band macht noch keine „Basis“
-    const typ: ZonenTyp = rw ? 'rollenwechsel' : hatRange ? 'range-kante' : reaktionen >= 2 || !hatImpuls ? 'hoch-tief' : 'basis'
     const verbraucht = !rw && durchlaeufe > 0 && durchlaeufe >= reaktionen
+    const hochZahl = imBand.filter((p) => p.swing === 'hoch').length
+    const tiefZahl = imBand.filter((p) => p.swing === 'tief').length
+    // Range-Mitte: Hochs und Tiefs gemischt und mindestens so oft durchlaufen wie gedreht – hier pendelt der Kurs nur
+    const mitte = verbraucht && !hatRange && hochZahl >= 1 && tiefZahl >= 1 && hochZahl + tiefZahl >= Z.mittePunkte
+    const typ: ZonenTyp = rw ? 'rollenwechsel' : hatRange ? 'range-kante' : mitte ? 'range-mitte' : reaktionen >= 2 || !hatImpuls ? 'hoch-tief' : 'basis'
     const amKurs = seite === 'am-kurs'
     const qualifiziert = !verbraucht && !amKurs && (typ !== 'hoch-tief' || reaktionen >= 2)
     const alterKerzen = n - 1 - letzterIndex
@@ -418,9 +477,11 @@ export function findeZonen(kerzen: Candle[], opt: ZonenOptionen = STANDARD_ZONEN
         ? `Rollenwechsel: frühere ${rw.vorher === 'unterstuetzung' ? 'Unterstützung, jetzt Widerstand' : 'Widerstand, jetzt Unterstützung'} – ${rw.vorherReaktionen}× gedreht, dann gebrochen, seither ${rw.retests ? `${rw.retests}× getestet` : 'nicht getestet'}`
         : typ === 'range-kante'
           ? `Range-${(von + bis) / 2 > close ? 'Oberkante' : 'Unterkante'}, ${kt}`
-          : typ === 'basis'
-            ? `Basis einer starken Bewegung (${lage}), ${kt}`
-            : `${wende} (${lage}), ${kt}, zuletzt vor ${alterKerzen} Kerzen`) + (verbraucht ? ' – verbraucht' : '')
+          : typ === 'range-mitte'
+            ? `Mitte einer Range: Hochs und Tiefs gemischt, ${kt}`
+            : typ === 'basis'
+              ? `Basis einer starken Bewegung (${lage}), ${kt}`
+              : `${wende} (${lage}), ${kt}, zuletzt vor ${alterKerzen} Kerzen`) + (verbraucht ? ' – verbraucht' : '')
     return {
       id: `z${nr}`,
       von,
@@ -449,15 +510,44 @@ export function findeZonen(kerzen: Candle[], opt: ZonenOptionen = STANDARD_ZONEN
       gruende: [],
       ...(rw ? { rollenwechsel: rw } : {}),
     }
-  })
+  }
 
-  // Splitter: eine schmale Zone direkt neben einer stärkeren, mindestens doppelt so breiten ist dasselbe Level
-  zonen = zonen.filter((b) => !zonen.some((a) => a !== b && luecke(a, b) <= 0.5 * atr && b.bis - b.von <= 0.5 * (a.bis - a.von) && a.staerke > b.staerke))
+  let zonen: BewerteteZone[] = roh.map(bewerte)
+
+  // Benachbarte schmale Zonen zusammenführen: Lücke unter zusammenAtr, jede höchstens zusammenTeilAtr breit und
+  // zusammen nicht breiter als maxBereichAtr → ein Bereich, eine Zone (neu bewertet mit dem gemeinsamen Band).
+  // Ein Ausbruch durch die untere und zurück ist für den Bereich als Ganzes eine Abweisung, kein Durchlauf.
+  let nr = zonen.length
+  for (let weiter = true; weiter; ) {
+    weiter = false
+    zonen.sort((a, b) => a.von - b.von)
+    for (let i = 0; i + 1 < zonen.length; i++) {
+      const a = zonen[i]
+      const b = zonen[i + 1]
+      if (a.seite !== b.seite || a.seite === 'am-kurs') continue
+      if (a.bis - a.von > Z.zusammenTeilAtr * atr || b.bis - b.von > Z.zusammenTeilAtr * atr) continue
+      if (b.von - a.bis > Z.zusammenAtr * atr || b.bis - a.von > Z.maxBereichAtr * atr) continue
+      const punkteAb = [...punkteVon.get(a.id)!, ...punkteVon.get(b.id)!]
+      const neu = bewerte({ von: a.von, bis: b.bis, punkte: punkteAb }, nr++)
+      // nur, wenn der gemeinsame Bereich als Zone taugt – sonst bleiben es zwei
+      if (!neu.qualifiziert) continue
+      neu.zusammengefuehrt = [
+        { von: a.von, bis: a.bis },
+        { von: b.von, bis: b.bis },
+      ]
+      zonen.splice(i, 2, neu)
+      weiter = true
+      break
+    }
+  }
+
+  // Splitter: Reste direkt neben einer stärkeren Zone sind dasselbe Level, keine eigene Zone
+  zonen = zonen.filter((b) => !zonen.some((a) => a !== b && a.qualifiziert && luecke(a, b) <= Z.splitterAtr * atr && a.staerke > b.staerke && b.herkunft.length <= Z.splitterPunkte))
 
   // Ein Bereich, eine Zone: liegen zwei brauchbare Zonen dicht beieinander, wird nur die stärkere wichtig
   const behalten: BewerteteZone[] = []
   for (const z of zonen.filter((x) => x.qualifiziert).sort((a, b) => b.staerke - a.staerke)) {
-    const nachbar = behalten.find((b) => b.seite === z.seite && luecke(b, z) <= BEREICH_ATR * atr)
+    const nachbar = behalten.find((b) => b.seite === z.seite && luecke(b, z) <= Z.zusammenAtr * atr)
     if (nachbar) z.gehoertZu = nachbar.id
     else behalten.push(z)
   }
@@ -515,8 +605,8 @@ export interface Band {
 }
 
 /** IoU (Überlappung / Vereinigung) ab hier: voller Treffer bzw. teilweise getroffen (halber Punkt) */
-export const TREFFER_VOLL = 0.4
-export const TREFFER_TEILWEISE = 0.1
+export const TREFFER_VOLL = Z.trefferVoll
+export const TREFFER_TEILWEISE = Z.trefferTeilweise
 /** Punkte je wichtiger Zone nach Priorität */
 export const GEWICHT: Record<Prioritaet, number> = { hoch: 3, mittel: 2, niedrig: 1 }
 
@@ -545,11 +635,25 @@ export interface ZonenVergleich {
   doppelt: { zone: BewerteteZone; band: Band }[]
   /** Bänder ohne jede Zone */
   ueberfluessig: Band[]
+  /** Bänder weit weg vom Kurs, jenseits der wichtigen Zonen: kein Fehler, für dieses Setup nur nicht relevant */
+  nichtRelevant: { band: Band; zone: BewerteteZone | null; abstandAtr: number }[]
   /** gewichtete Punkte: Priorität × (voll 1, teilweise 0,5) */
   punkte: number
   punkteMax: number
   /** punkte / punkteMax, 0..1 */
   quote: number
+}
+
+/** Wendepunkte, die ein Band stützen: Hochs und Tiefs, deren Extrem im Band liegt (letzte `rueckschau` Kerzen) */
+export function stuetzpunkte(kerzen: Candle[], band: Band, opt: ZonenOptionen = STANDARD_ZONEN): { hochs: number; tiefs: number; alterKerzen: number | null } {
+  const c = kerzen.slice(-opt.rueckschau)
+  const g = grenzen(band)
+  const im = swings(c, opt.fraktal).filter((s) => s.preis >= g.von && s.preis <= g.bis)
+  return {
+    hochs: im.filter((s) => s.art === 'hoch').length,
+    tiefs: im.filter((s) => s.art === 'tief').length,
+    alterKerzen: im.length ? c.length - 1 - Math.max(...im.map((s) => s.index)) : null,
+  }
 }
 
 function grenzen(b: Band): { von: number; bis: number } {
@@ -565,13 +669,15 @@ export function iou(band: Band, z: { von: number; bis: number }): number {
   return vereinigung > 0 ? schnitt / vereinigung : 0
 }
 
-function treffer(zone: BewerteteZone, band: Band, wert: number): Treffer {
+function treffer(zone: BewerteteZone, band: Band, wert: number, atr = 0): Treffer {
   const b = grenzen(band)
   const zb = zone.bis - zone.von || 1e-9
   const bb = b.bis - b.von
-  const stufe = wert >= TREFFER_VOLL ? 'voll' : 'teilweise'
+  // Breitenregel wie bei den Zonen: Ein Band über der Obergrenze ist höchstens ein teilweiser Treffer
+  const zuBreit = atr > 0 && bb > Z.bandMaxAtr * atr && bb > zb
+  const stufe = wert >= TREFFER_VOLL && !zuBreit ? 'voll' : 'teilweise'
   const lage: Treffer['lage'] =
-    stufe === 'voll' ? 'passt' : bb > 1.5 * zb ? 'zu-breit' : bb < zb / 1.5 && b.von >= zone.von && b.bis <= zone.bis ? 'zu-schmal' : (b.von + b.bis) / 2 > (zone.von + zone.bis) / 2 ? 'zu-hoch' : 'zu-tief'
+    stufe === 'voll' ? 'passt' : zuBreit ? 'zu-breit' : bb > 1.5 * zb ? 'zu-breit' : bb < zb / 1.5 && b.von >= zone.von && b.bis <= zone.bis ? 'zu-schmal' : (b.von + b.bis) / 2 > (zone.von + zone.bis) / 2 ? 'zu-hoch' : 'zu-tief'
   return { zone, band, stufe, iou: wert, deckung: Math.max(0, Math.min(b.bis, zone.bis) - Math.max(b.von, zone.von)) / zb, bandBreite: bb, lage }
 }
 
@@ -579,7 +685,8 @@ function treffer(zone: BewerteteZone, band: Band, wert: number): Treffer {
  * Bänder gegen Zonen: Jedes Band zählt für höchstens eine Zone und umgekehrt, die beste Deckung (IoU) zuerst.
  * Berühren allein reicht nicht – unter TREFFER_TEILWEISE ist es kein Treffer.
  */
-export function vergleicheZonen(zonen: BewerteteZone[], baender: Band[]): ZonenVergleich {
+export function vergleicheZonen(zonen: BewerteteZone[], baender: Band[], kontext: { atr?: number; kurs?: number } = {}): ZonenVergleich {
+  const atr = kontext.atr ?? 0
   const wichtige = zonen.filter((z) => z.wichtig)
   const uebrige = zonen.filter((z) => !z.wichtig)
   const paare = baender
@@ -593,12 +700,25 @@ export function vergleicheZonen(zonen: BewerteteZone[], baender: Band[]): ZonenV
     if (bandVergeben.has(p.b) || zoneVergeben.has(p.zone.id)) continue
     bandVergeben.add(p.b)
     zoneVergeben.add(p.zone.id)
-    getroffen.push(treffer(p.zone, p.band, p.wert))
+    getroffen.push(treffer(p.zone, p.band, p.wert, atr))
   }
 
   const nebensaechlich: ZonenVergleich['nebensaechlich'] = []
   const doppelt: ZonenVergleich['doppelt'] = []
   const ueberfluessig: Band[] = []
+  const nichtRelevant: ZonenVergleich['nichtRelevant'] = []
+  // weit weg: weiter als fernAtr vom Kurs und jenseits der äußersten wichtigen Zone auf dieser Seite
+  const fern = (band: Band): number | null => {
+    if (!(atr > 0) || kontext.kurs === undefined) return null
+    const g = grenzen(band)
+    const ueber = g.von > kontext.kurs
+    if (!ueber && !(g.bis < kontext.kurs)) return null
+    const abstand = ueber ? g.von - kontext.kurs : kontext.kurs - g.bis
+    if (abstand <= Z.fernAtr * atr) return null
+    const aussen = wichtige.filter((z) => z.seite === (ueber ? 'ueber' : 'unter'))
+    if (aussen.some((z) => (ueber ? z.bis >= g.von : z.von <= g.bis))) return null
+    return abstand / atr
+  }
   baender.forEach((band, b) => {
     if (bandVergeben.has(b)) return
     const beste = (liste: BewerteteZone[]) =>
@@ -612,14 +732,20 @@ export function vergleicheZonen(zonen: BewerteteZone[], baender: Band[]): ZonenV
     const haupt = sonst?.zone.gehoertZu ? wichtige.find((z) => z.id === sonst.zone.gehoertZu && !zoneVergeben.has(z.id)) : undefined
     if (sonst && haupt) {
       zoneVergeben.add(haupt.id)
-      getroffen.push({ ...treffer(haupt, band, iou(band, haupt)), stufe: 'teilweise', lage: (sonst.zone.von + sonst.zone.bis) / 2 > (haupt.von + haupt.bis) / 2 ? 'zu-hoch' : 'zu-tief', ueberNachbar: sonst.zone })
+      // gleicher Bereich: Das Band zählt für die wichtige Zone, so gut es die Nachbarzone trifft
+      const anNachbar = treffer(sonst.zone, band, sonst.wert, atr)
+      getroffen.push({ ...anNachbar, zone: haupt, ueberNachbar: sonst.zone })
     } else if (schon && (!sonst || schon.wert >= sonst.wert)) doppelt.push({ zone: schon.zone, band })
-    else if (sonst) nebensaechlich.push({ zone: sonst.zone, band })
-    else ueberfluessig.push(band)
+    else {
+      const weit = fern(band)
+      if (weit !== null) nichtRelevant.push({ band, zone: sonst?.zone ?? null, abstandAtr: weit })
+      else if (sonst) nebensaechlich.push({ zone: sonst.zone, band })
+      else ueberfluessig.push(band)
+    }
   })
 
   const verfehlt = wichtige.filter((z) => !zoneVergeben.has(z.id))
   const punkteMax = wichtige.reduce((s, z) => s + GEWICHT[z.prioritaet], 0)
   const punkte = getroffen.reduce((s, t) => s + GEWICHT[t.zone.prioritaet] * (t.stufe === 'voll' ? 1 : 0.5), 0)
-  return { getroffen, verfehlt, nebensaechlich, doppelt, ueberfluessig, punkte, punkteMax, quote: punkteMax ? punkte / punkteMax : 1 }
+  return { getroffen, verfehlt, nebensaechlich, doppelt, ueberfluessig, nichtRelevant, punkte, punkteMax, quote: punkteMax ? punkte / punkteMax : 1 }
 }

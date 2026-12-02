@@ -4,6 +4,7 @@ import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { anlaeufe, findeZonen, impulsUrspruenge, iou, kontakte, kontaktText, rangeKanten, rollenwechselAus, swings, vergleicheZonen, zonenFazit, type BewerteteZone, type Prioritaet } from './zonen'
 import { richtungAus } from './richtung'
+import { letzterAtr } from './indikatoren/atr'
 import type { Candle } from '../types'
 
 function k(time: number, open: number, high: number, low: number, close: number): Candle {
@@ -225,11 +226,32 @@ describe('Zonen: Treffer-Logik', () => {
     expect(v.quote).toBeCloseTo(4 / 6)
   })
 
-  it('Band auf der Nachbarzone desselben Bereichs zählt teilweise für die wichtige Zone', () => {
+  it('Band auf der Nachbarzone desselben Bereichs zählt für die wichtige Zone – so gut, wie es die Nachbarzone trifft', () => {
     const liste = [z('a', 100, 100.5, true), z('n', 100.8, 101.6, false, 'niedrig', { gehoertZu: 'a' })]
     const v = vergleicheZonen(liste, [{ preisVon: 100.8, preisBis: 101.6 }])
-    expect(v.getroffen.map((g) => [g.zone.id, g.stufe, g.ueberNachbar?.id])).toEqual([['a', 'teilweise', 'n']])
+    expect(v.getroffen.map((g) => [g.zone.id, g.stufe, g.ueberNachbar?.id])).toEqual([['a', 'voll', 'n']])
     expect(v.nebensaechlich).toEqual([])
+    const halb = vergleicheZonen(liste, [{ preisVon: 101.3, preisBis: 102.1 }])
+    expect(halb.getroffen.map((g) => [g.zone.id, g.stufe])).toEqual([['a', 'teilweise']])
+  })
+
+  it('Breitenregel: ein Band über der Obergrenze (in ATR) ist höchstens ein teilweiser Treffer', () => {
+    const liste = [z('a', 100, 102, true)]
+    // ATR 1 → Obergrenze 1,6; das Band ist 2,4 breit und deckt die Zone ganz (IoU 0,83)
+    const breit = vergleicheZonen(liste, [{ preisVon: 99.8, preisBis: 102.2 }], { atr: 1, kurs: 95 }).getroffen[0]
+    expect(breit).toMatchObject({ stufe: 'teilweise', lage: 'zu-breit' })
+    // ohne ATR-Angabe und bei größerer ATR greift die Regel nicht
+    expect(vergleicheZonen(liste, [{ preisVon: 99.8, preisBis: 102.2 }]).getroffen[0].stufe).toBe('voll')
+    expect(vergleicheZonen(liste, [{ preisVon: 99.8, preisBis: 102.2 }], { atr: 2, kurs: 95 }).getroffen[0].stufe).toBe('voll')
+  })
+
+  it('weit entfernte Bänder jenseits der wichtigen Zonen sind nicht relevant statt falsch', () => {
+    const liste = [z('a', 100, 101, true, 'hoch', { seite: 'ueber' }), z('alt', 120, 121, false, 'niedrig', { seite: 'ueber' })]
+    const v = vergleicheZonen(liste, [{ preisVon: 120, preisBis: 121 }, { preisVon: 130, preisBis: 131 }, { preisVon: 103, preisBis: 104 }], { atr: 1, kurs: 98 })
+    expect(v.nichtRelevant.map((x) => [x.band.preisVon, x.zone?.id ?? null])).toEqual([[120, 'alt'], [130, null]])
+    expect(v.nebensaechlich).toEqual([])
+    // nah am Kurs bleibt ein Band ohne Zone ein Band ohne Zone
+    expect(v.ueberfluessig.map((b) => b.preisVon)).toEqual([103])
   })
 })
 
@@ -272,7 +294,8 @@ describe('Zonen: Beispielrunde SOLUSDT 01.11.2026', () => {
     [98.38, 99.47],
     [92.4, 93.4],
   ].map(([preisVon, preisBis]) => ({ preisVon, preisBis }))
-  const v = vergleicheZonen(zonen, baender)
+  const atr = letzterAtr(kerzen, kerzen.length - 1, 14)
+  const v = vergleicheZonen(zonen, baender, { atr, kurs: 94.61 })
 
   it('Fixture stimmt: letzter Kurs 94,61', () => {
     expect(kerzen[kerzen.length - 1].close).toBe(94.61)
@@ -316,20 +339,110 @@ describe('Zonen: Beispielrunde SOLUSDT 01.11.2026', () => {
     expect(wichtige.every((x) => !x.verbraucht)).toBe(true)
   })
 
-  it('98,38–99,47 trifft den Rollenwechsel voll; 100,4–101,1 trifft nichts', () => {
+  it('98,38–99,47 trifft den Rollenwechsel (IoU über 0,4), ist mit 2,2 ATR aber zu breit → teilweise', () => {
     const t = v.getroffen.find((g) => g.band.preisVon === 98.38)!
     expect(t.zone.typ).toBe('rollenwechsel')
-    expect(t.stufe).toBe('voll')
-    const zone101 = bei(101.5)!
-    expect(v.getroffen.some((g) => g.zone.id === zone101.id)).toBe(false)
-    expect(v.nebensaechlich.some((g) => g.band.preisVon === 100.4)).toBe(false)
-    expect(v.ueberfluessig.some((b) => b.preisVon === 100.4)).toBe(true)
+    expect(t.iou).toBeGreaterThanOrEqual(0.4)
+    expect(t.bandBreite / atr).toBeGreaterThan(1.6)
+    expect(t).toMatchObject({ stufe: 'teilweise', lage: 'zu-breit' })
+    // ohne die Breitenregel wäre es ein voller Treffer
+    expect(vergleicheZonen(zonen, baender).getroffen.find((g) => g.band.preisVon === 98.38)!.stufe).toBe('voll')
   })
 
-  it('die fehlende Zone direkt über dem Kurs steht unter „verfehlt“; 108–109 ist nebensächlich', () => {
-    expect(v.verfehlt.some((x) => x.naechste && x.seite === 'ueber')).toBe(true)
-    expect(v.nebensaechlich.some((g) => g.band.preisVon === 108.03)).toBe(true)
+  it('100,4–101,1 ist kein Treffer: es liegt auf einer verbrauchten Range-Mitte, weit hinter den wichtigen Zonen', () => {
+    expect(v.getroffen.some((g) => g.band.preisVon === 100.4)).toBe(false)
+    // ohne Kontext: nur eine Zone ohne Gewicht
+    const n = vergleicheZonen(zonen, baender).nebensaechlich.find((g) => g.band.preisVon === 100.4)!
+    expect(n.zone).toMatchObject({ typ: 'range-mitte', verbraucht: true, wichtig: false })
+    // mit Kurs und ATR: über 10 ATR entfernt und jenseits der äußersten wichtigen Zone → nicht relevant
+    const fern = v.nichtRelevant.find((g) => g.band.preisVon === 100.4)!
+    expect(fern.abstandAtr).toBeGreaterThan(10)
+    expect(fern.zone?.id).toBe(n.zone.id)
+    expect(v.punkte).toBeLessThan(v.punkteMax / 2)
+  })
+
+  it('die fehlende Zone direkt über dem Kurs steht unter „verfehlt“ und wiegt am meisten; 108–109 ist nicht relevant', () => {
+    const fehlt = v.verfehlt.find((x) => x.naechste && x.seite === 'ueber')!
+    expect(fehlt.von).toBeCloseTo(95, 1)
+    expect(fehlt.prioritaet).toBe('hoch')
+    expect(v.nichtRelevant.some((g) => g.band.preisVon === 108.03)).toBe(true)
+    expect(v.nebensaechlich.some((g) => g.band.preisVon === 108.03)).toBe(false)
+    expect(v.ueberfluessig.some((b) => b.preisVon === 108.03)).toBe(false)
     expect(v.quote).toBeLessThan(0.6)
+  })
+})
+
+// Testfall 2: Gold (GC=F) 1h, Stand 29.07.2026 22:00, Kurs 4.126. Die alte Logik fand 4.166–4.176 und 4.140–4.150
+// als zwei Zonen (ein Widerstandsbereich), nichts bei 4.100–4.113 (nächste Zone unter dem Kurs) und eine 50 $ breite
+// Zone 4.016–4.066 neben 10 $ breiten.
+describe('Zonen: Beispielrunde Gold 29.07.2026', () => {
+  const lade = (datei: string): Candle[] =>
+    (JSON.parse(readFileSync(join(process.cwd(), 'src', 'engine', 'fixtures', datei), 'utf8')) as number[][]).map(([time, open, high, low, close, volume]) => ({ time, open, high, low, close, volume }))
+  const kerzen = lade('gold-2026-07-29-1h.json')
+  const ende = kerzen[kerzen.length - 1]
+  const tag = lade('gold-2026-07-29-1d.json').filter((x) => x.time + 86_400 <= ende.time + 3600)
+  const atr = letzterAtr(kerzen, kerzen.length - 1, 14)
+  const zonen = findeZonen(kerzen, undefined, richtungAus(tag).richtung)
+  const wichtige = zonen.filter((x) => x.wichtig)
+  const baender = [
+    [4153, 4175],
+    [4100, 4113],
+    [4017, 4037],
+  ].map(([preisVon, preisBis]) => ({ preisVon, preisBis }))
+  const v = vergleicheZonen(zonen, baender, { atr, kurs: ende.close })
+
+  it('Fixture stimmt: letzter Kurs 4.126', () => {
+    expect(ende.close).toBe(4126)
+  })
+
+  it('4.140–4.176 ist ein zusammengeführter Widerstandsbereich und die nächste Zone über dem Kurs', () => {
+    const oben = wichtige.find((x) => x.seite === 'ueber' && x.naechste)!
+    expect(oben.von).toBeGreaterThan(4130)
+    expect(oben.von).toBeLessThan(4142)
+    expect(oben.bis).toBeGreaterThan(4168)
+    expect(oben.bis).toBeLessThan(4178)
+    expect(oben.zusammengefuehrt).toHaveLength(2)
+    expect(oben.verbraucht).toBe(false)
+    // keine zweite Zone mehr in diesem Bereich
+    expect(zonen.filter((x) => x.von >= 4130 && x.bis <= 4180)).toHaveLength(1)
+  })
+
+  it('bei 4.100–4.113 liegt eine Zone direkt unter dem Kurs, gestützt von Hochs und Tiefs', () => {
+    const zone = zonen.find((x) => x.von <= 4106 && x.bis >= 4106)!
+    expect(zone.seite).toBe('unter')
+    expect(zone.herkunft.filter((h) => h.art === 'hoch').length).toBeGreaterThanOrEqual(2)
+    expect(zone.herkunft.filter((h) => h.art === 'tief').length).toBeGreaterThanOrEqual(2)
+    expect(zone.reaktionen).toBeGreaterThan(zone.durchlaeufe)
+  })
+
+  it('einheitliche Breite: keine Zone über 1,6 ATR, die untere Zone um 4.030 ist unter 1 ATR breit', () => {
+    expect(Math.max(...zonen.map((x) => x.breiteAtr))).toBeLessThanOrEqual(1.6)
+    // nur der zusammengeführte Bereich ist breiter als die Obergrenze einer einzelnen Zone
+    expect(zonen.filter((x) => x.breiteAtr > 1.2 + 1e-9).every((x) => x.zusammengefuehrt)).toBe(true)
+    const unten = zonen.find((x) => x.von <= 4030 && x.bis >= 4030)!
+    expect(unten.breiteAtr).toBeLessThan(1)
+    expect(unten.wichtig).toBe(true)
+  })
+
+  it('die dichte Mitte 4.040–4.075 ist Range-Mitte und verbraucht, keine wichtige Zone', () => {
+    const mitte = zonen.find((x) => x.von <= 4048 && x.bis >= 4048)!
+    expect(mitte).toMatchObject({ typ: 'range-mitte', verbraucht: true, wichtig: false })
+    expect(mitte.text).toMatch(/Mitte einer Range/)
+  })
+
+  it('alle drei Bänder treffen voll je eine wichtige Zone, kein Band ohne Zone', () => {
+    expect(v.getroffen.map((g) => [g.band.preisVon, g.stufe]).sort()).toEqual([
+      [4017, 'voll'],
+      [4100, 'voll'],
+      [4153, 'voll'],
+    ])
+    expect(v.ueberfluessig).toEqual([])
+    expect(v.nebensaechlich).toEqual([])
+    // offen bleibt nur das weit entfernte Tief der ganzen Spanne (über 5 ATR unter dem Kurs)
+    expect(v.verfehlt).toHaveLength(1)
+    expect(v.verfehlt[0].abstandAtr).toBeGreaterThan(5)
+    expect(v.verfehlt[0].naechste).toBe(false)
+    expect(v.quote).toBeGreaterThan(0.8)
   })
 })
 

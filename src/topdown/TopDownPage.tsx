@@ -17,7 +17,7 @@ import { fmtKurs } from '../aktien/engine/format'
 import { fmtR } from '../engine/format'
 import type { Richtung, Zeichnung } from '../types'
 import { bewerteRichtung, richtungAus, richtungName, RICHTUNG_TEXT, type Richtung3, type RichtungErgebnis } from '../engine/richtung'
-import { findeZonen, vergleicheZonen, ZONEN_TYP_NAME, type Band, type BewerteteZone, type Prioritaet, type Treffer, type ZonenVergleich } from '../engine/zonen'
+import { findeZonen, stuetzpunkte, vergleicheZonen, ZONEN_TYP_NAME, type Band, type BewerteteZone, type Prioritaet, type Treffer, type ZonenVergleich } from '../engine/zonen'
 import { letzterAtr } from '../engine/indikatoren/atr'
 import { rundePreis } from '../engine/format'
 import { ladeReplay, neueRunde, type ReplayDaten, type Runde } from './daten'
@@ -159,7 +159,7 @@ export function TopDownPage() {
     if (!runde) return
     const z = findeZonen(runde.stunde, undefined, richtung?.richtung)
     const baender = zeichnungen.flatMap((x) => (x.typ === 'zone' ? [{ preisVon: x.preisVon, preisBis: x.preisBis }] : []))
-    const v = vergleicheZonen(z, baender)
+    const v = vergleicheZonen(z, baender, { atr: atrStunde, kurs: kursStunde })
     setZonen(z)
     setVergleich(v)
     setSchritt('zonenAufgeloest')
@@ -398,6 +398,7 @@ export function TopDownPage() {
           <span className="rounded bg-flaeche px-1.5 py-0.5 text-[11px] font-semibold text-schrift">{ZONEN_TYP_NAME[zone.typ]}</span>
           <span className={`rounded px-1.5 py-0.5 text-[11px] font-semibold ${PRIO_CHIP[zone.prioritaet]}`}>Priorität {zone.prioritaet}</span>
           <span className="rounded bg-flaeche px-1.5 py-0.5 text-[11px] text-gedimmt">{zone.rolle === 'einstieg' ? 'Einstieg' : 'Ziel'}</span>
+          {zone.zusammengefuehrt && <span className="rounded bg-flaeche px-1.5 py-0.5 text-[11px] text-gedimmt">zusammengeführter Bereich</span>}
           {warum(zone)}
         </div>
         <p className="mt-1 text-gedimmt">
@@ -609,14 +610,27 @@ export function TopDownPage() {
                         </li>
                         {wichtigeZonen.filter((z) => z.seite === 'unter').map(zonenZeile)}
                       </ul>
-                      {(vergleich.nebensaechlich.length > 0 || vergleich.doppelt.length > 0 || vergleich.ueberfluessig.length > 0) && (
+                      {(vergleich.nebensaechlich.length > 0 || vergleich.doppelt.length > 0 || vergleich.ueberfluessig.length > 0 || vergleich.nichtRelevant.length > 0) && (
                         <div>
                           <div className="text-xs font-semibold text-akzent">Deine übrigen Bänder</div>
-                          <ul className="mt-1 space-y-1 text-xs text-schrift">
+                          <ul className="mt-1 space-y-1 text-xs text-schrift" data-test="zonen-uebrige">
                             {vergleich.nebensaechlich.map(({ zone, band }, i) => (
                               <li key={`n${i}`}>
-                                {spanne(bandVon(band), bandBis(band))}: trifft nur eine Zone ohne Gewicht ({spanne(zone.von, zone.bis)}, {abstandText(zone)}) – {zone.gruende.join(' · ')}
+                                {spanne(bandVon(band), bandBis(band))}: schwache Zone – {ZONEN_TYP_NAME[zone.typ]} {spanne(zone.von, zone.bis)}, {abstandText(zone)}. Zählt nicht zu den wichtigen: {zone.gruende.join(' · ')}.
                                 {warum(zone)}
+                              </li>
+                            ))}
+                            {vergleich.nichtRelevant.map(({ zone, band, abstandAtr }, i) => (
+                              <li key={`f${i}`} className="text-gedimmt">
+                                {spanne(bandVon(band), bandBis(band))}: für dieses Setup nicht relevant – {komma(abstandAtr)} ATR vom Kurs entfernt und hinter den wichtigen Zonen. Kein Fehler, aber auch kein Punkt.
+                                {zone && (
+                                  <>
+                                    {' '}
+                                    Dort liegt: {ZONEN_TYP_NAME[zone.typ]} {spanne(zone.von, zone.bis)}
+                                    {zone.verbraucht ? ', verbraucht' : ''}, zuletzt vor {zone.alterKerzen} Kerzen berührt.
+                                    {warum(zone)}
+                                  </>
+                                )}
                               </li>
                             ))}
                             {vergleich.doppelt.map(({ zone, band }, i) => (
@@ -624,11 +638,18 @@ export function TopDownPage() {
                                 {spanne(bandVon(band), bandBis(band))}: liegt auf der Zone {spanne(zone.von, zone.bis)}, die schon ein anderes Band von dir trifft – ein Band je Zone reicht.
                               </li>
                             ))}
-                            {vergleich.ueberfluessig.map((band, i) => (
-                              <li key={`u${i}`}>
-                                {spanne(bandVon(band), bandBis(band))}: trifft keine Zone – berühren allein reicht nicht. Welche Hochs oder Tiefs stützen das Band?
-                              </li>
-                            ))}
+                            {vergleich.ueberfluessig.map((band, i) => {
+                              const s = stuetzpunkte(runde.stunde, band)
+                              const teile = [s.hochs ? `${s.hochs} ${s.hochs === 1 ? 'Hoch' : 'Hochs'}` : '', s.tiefs ? `${s.tiefs} ${s.tiefs === 1 ? 'Tief' : 'Tiefs'}` : ''].filter(Boolean)
+                              return (
+                                <li key={`u${i}`}>
+                                  {spanne(bandVon(band), bandBis(band))}: trifft keine Zone.{' '}
+                                  {teile.length
+                                    ? `Im Band ${teile.length === 1 && s.hochs + s.tiefs === 1 ? 'liegt' : 'liegen'} ${teile.join(' und ')}, zuletzt vor ${s.alterKerzen} Kerzen – zu wenig für eine eigene Zone oder nur der Rand einer stärkeren daneben.`
+                                    : 'Kein Hoch und kein Tief stützt das Band, der Kurs ist hier nur durchgelaufen. Eine Zone braucht Wendepunkte.'}
+                                </li>
+                              )
+                            })}
                           </ul>
                         </div>
                       )}

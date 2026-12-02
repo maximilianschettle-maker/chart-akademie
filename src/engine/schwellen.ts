@@ -15,6 +15,35 @@ export const SCHWELLEN = {
     rangeRand: 0.25,
     rangeWechsel: 3,
   },
+  zonen: {
+    /** Wendepunkte innerhalb eines Fensters dieser Breite (ATR, Stunde) bilden eine Zone */
+    buendelAtr: 0.6,
+    /** Breite einer Zone: Unter- und Obergrenze in ATR; der Docht einer Wendekerze zählt höchstens so weit */
+    minBreiteAtr: 0.4,
+    maxBreiteAtr: 1.2,
+    dochtMaxAtr: 0.5,
+    /** Benachbarte schmale Zonen (jede höchstens zusammenTeilAtr breit) mit kleinerer Lücke als zusammenAtr
+     *  werden zu einem Bereich zusammengeführt, bis zu dieser Gesamtbreite */
+    zusammenAtr: 0.75,
+    zusammenTeilAtr: 0.6,
+    maxBereichAtr: 1.6,
+    /** Reste mit höchstens so vielen Wendepunkten direkt (Lücke in ATR) neben einer stärkeren Zone entfallen */
+    splitterAtr: 0.3,
+    splitterPunkte: 2,
+    /** Range-Mitte: ab so vielen gemischten Hochs und Tiefs in einer verbrauchten Zone */
+    mittePunkte: 3,
+    /** Treffer eines Nutzerbands: IoU (Überlappung / Vereinigung) ab hier voll bzw. teilweise (halber Punkt) */
+    trefferVoll: 0.4,
+    trefferTeilweise: 0.1,
+    /** Nutzerband breiter als so viele ATR: höchstens ein teilweiser Treffer */
+    bandMaxAtr: 1.6,
+    /** Bänder weiter als so viele ATR vom Kurs und jenseits der wichtigen Zonen: nicht relevant statt falsch */
+    fernAtr: 6,
+    /** Impuls: Bewegung über drei Kerzen in ATR */
+    impulsAtr: 2.5,
+    /** so viele wichtige Zonen je Seite, vom Kurs nach außen */
+    maxJeSeite: 3,
+  },
   replay: {
     /** Auto-Pause, wenn der Kurs näher als so viele ATR an Einstieg, Stop oder Ziel herankommt */
     naeheAtr: 0.3,

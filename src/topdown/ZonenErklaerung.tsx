@@ -47,7 +47,17 @@ function typSaetze(z: BewerteteZone, waehrung: string): string[] {
   }
   if (z.typ === 'range-kante') return ['Rand der Seitwärtsphase am Chartende. In der Range dreht der Kurs an den Kanten; bricht er aus, wird die Kante zum Kandidaten für einen Rollenwechsel.']
   if (z.typ === 'basis') return ['Hier begann eine starke Bewegung, und der Kurs ist seither kaum zurückgekommen. Dort können noch offene Orders liegen – ein Kandidat, aber noch kein bewährtes Level.']
-  return ['Hier hat der Kurs mehrfach gedreht. Je öfter er dreht und je seltener er durchläuft, desto verlässlicher ist das Level.']
+  if (z.typ === 'range-mitte')
+    return [
+      'Mitte einer Range: Hier liegen Hochs und Tiefs durcheinander, und der Kurs läuft mindestens so oft durch, wie er dreht.',
+      'Als Einstieg taugt die Mitte nicht – gehandelt wird an den Kanten. Sie ist höchstens ein Zwischenziel oder eine Marke, an der sich zeigt, welche Seite gerade stärker ist.',
+    ]
+  const saetze = ['Hier hat der Kurs mehrfach gedreht. Je öfter er dreht und je seltener er durchläuft, desto verlässlicher ist das Level.']
+  if (z.zusammengefuehrt)
+    saetze.push(
+      `Zusammengeführt aus ${z.zusammengefuehrt.map((t) => `${fmtKurs(t.von, waehrung)} – ${fmtKurs(t.bis, waehrung)}`).join(' und ')}: Zwei schmale Zonen so dicht beieinander sind ein Bereich. Läuft der Kurs durch die erste und dreht an der zweiten, hat der Bereich gehalten.`,
+    )
+  return saetze
 }
 
 /** Sätze zur Herkunft: Hochs, Tiefs, Impulse, Range-Kante */
