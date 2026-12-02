@@ -1,7 +1,20 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-02T01:24:15.738Z",
+ "lastUpdated": "2026-12-02T02:24:16.997Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/mobilitaet/motor/autobauer-us-justizministerium-bmw-zahlt-knapp-24-millionen-dollar-strafe-wegen-umgangener-zoelle/100274285.html",
+   "titel": "Autobauer: US-Justizministerium – BMW zahlt knapp 24 Millionen Dollar Strafe wegen umgangener Zölle",
+   "link": "https://www.handelsblatt.com/mobilitaet/motor/autobauer-us-justizministerium-bmw-zahlt-knapp-24-millionen-dollar-strafe-wegen-umgangener-zoelle/100274285.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-02T01:38:41.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "Die Firma hat unzutreffend Mexiko als Herkunftsland für Teile angegeben. Um Abgaben zu vermeiden, wurde laut US-Behörde zudem verschwiegen, dass Bauteile chinesisches Aluminium enthielten.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.spiegel.de/wirtschaft/warren-buffetts-weisheiten-eine-aktie-weiss-nicht-dass-sie-ihnen-gehoert-a-4aa27b63-a60f-45f0-8896-a50c31bf989a",
    "titel": "Warren Buffetts Weisheiten: »Eine Aktie weiß nicht, dass sie Ihnen gehört«",
@@ -100,6 +113,19 @@
    "maerkte": [],
    "text": "Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. A vote and a transition of power could come within days.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/usa-usa-und-tuerkei-einigung-im-streit-um-russische-raketenabwehrsysteme/29669594.html",
+   "titel": "+++ USA unter Trump +++: USA und Türkei – Einigung im Streit um russische Raketenabwehrsysteme",
+   "link": "https://www.handelsblatt.com/politik/international/usa-usa-und-tuerkei-einigung-im-streit-um-russische-raketenabwehrsysteme/29669594.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-01T19:15:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "halbleiter"
+   ],
+   "text": "Trump erwägt Staatsbeteiligung an Nvidia +++ Vance trifft designierten demokratischen Senator El-Sayed +++ Gericht stoppt vorerst Militärhinrichtung in Texas +++ Der Newsblog.",
+   "sprache": "de"
   },
   {
    "id": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
@@ -981,36 +1007,14 @@
    "maerkte": [],
    "text": "Ties between the two forces must now intensify in order to form a new government - but their past relationship has been bumpy.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/berlin-koalition-einigt-sich-bei-eeg-novelle-und-netzpaket-a-e006542e-428b-4958-be27-e61ee9c126d0",
-   "titel": "Berlin: Koalition einigt sich bei EEG-Novelle und Netzpaket",
-   "link": "https://www.spiegel.de/wirtschaft/berlin-koalition-einigt-sich-bei-eeg-novelle-und-netzpaket-a-e006542e-428b-4958-be27-e61ee9c126d0#ref=rss",
-   "quelle": "Spiegel Wirtschaft",
-   "zeit": "2026-11-30T15:18:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "»Gerade noch rechtzeitig«: Union und SPD haben sich auf Vorschläge zur sogenannten EEG-Novelle und zum Netzpaket verständigt. Über beide Gesetzentwürfe war länger gestritten worden.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/comdirect-das-null-kunden-problem-der-einstigen-vorzeigebank/100273751.html",
-   "titel": "Commerzbank-Tochter: Das Null-Kunden-Problem der einstigen Vorzeigebank Comdirect",
-   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/comdirect-das-null-kunden-problem-der-einstigen-vorzeigebank/100273751.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-30T14:55:29.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die Onlinebank Comdirect war mal ein Vorbild. Jetzt zeigt ein vertrauliches Dokument, woran die Commerzbank-Tochter krankt.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 10,
+  "tagesschau": 9,
   "DW": 8,
   "Spiegel Wirtschaft": 7,
   "FAZ Wirtschaft": 5,
-  "Handelsblatt": 5,
+  "Handelsblatt": 7,
   "BBC World": 9,
   "NYT World": 17,
   "EIA Today in Energy": 1
