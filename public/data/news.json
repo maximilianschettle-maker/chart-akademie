@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-02T08:24:12.611Z",
+ "lastUpdated": "2026-12-02T09:24:13.834Z",
  "eintraege": [
+  {
+   "id": "https://www.spiegel.de/wirtschaft/service/spritpreisdeckel-neue-regelung-der-koalition-umfasst-nun-doch-autobahntankstellen-a-14b7509d-9a59-4b0c-8767-d68245330c82",
+   "titel": "Spritpreisdeckel: Neue Regelung der Koalition umfasst nun doch Autobahntankstellen",
+   "link": "https://www.spiegel.de/wirtschaft/service/spritpreisdeckel-neue-regelung-der-koalition-umfasst-nun-doch-autobahntankstellen-a-14b7509d-9a59-4b0c-8767-d68245330c82#ref=rss",
+   "quelle": "Spiegel Wirtschaft",
+   "zeit": "2026-12-02T09:15:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die Koalition hat in letzter Minute einen Kompromiss beim Spritpreisdeckel gefunden. Autobahntankstellen sollen nach SPIEGEL-Informationen nun doch unter den Deckel fallen – mit einem deutlichen Aufschlag.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/pp-und-vox-planen-in-spanien-weniger-steuern-und-mehr-wohnungen-accg-201733791.html",
+   "titel": "Nach Spanien-Wahl: Weniger Steuern und mehr Wohnungen, aber wie?",
+   "link": "https://www.faz.net/aktuell/wirtschaft/pp-und-vox-planen-in-spanien-weniger-steuern-und-mehr-wohnungen-accg-201733791.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-02T08:26:03.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Nach dem Wahlsieg der spanischen Rechten lässt sich die künftige Wirtschafts- und Finanzpolitik erst in groben Zügen erkennen. Einig ist man sich über eine Verlängerung der Laufzeit der Kernkraftwerke.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/trump-deal-auch-der-letzte-diesel-tanker-vor-den-usa-dreht-ab/100274342.html",
    "titel": "Energie: Trumps Deal mit Putin ohne Wert – Auch der letzte Diesel-Tanker vor den USA dreht ab",
@@ -216,7 +238,7 @@
    "zeit": "2026-12-02T00:46:00.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Was Geld investieren und eine katholische Heirat gemeinsam haben? Warren Buffett war immer für einen Spruch zu haben. Ein Überblick über seine Investoren-Weisheiten.",
+   "text": "Was Geld investieren und eine katholische Heirat gemeinsam haben? Warren Buffett war immer für einen Spruch zu haben. Ein Überblick über seine Investorenweisheiten.",
    "sprache": "de"
   },
   {
@@ -989,35 +1011,13 @@
    "maerkte": [],
    "text": "The country’s people are known for enduring through hardship and turmoil, but many are exhausted by the suffering and dread of daily life after another year of conflict.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/eeg-reform-friendly-fire-in-der-energiepolitik-201732141.html",
-   "titel": "Erneuerbares-Energien-Gesetz: „Friendly fire“ in der Energiepolitik",
-   "link": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/eeg-reform-friendly-fire-in-der-energiepolitik-201732141.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-11-30T19:58:02.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Abstimmung und Kommunikation in der Koalition sind desaströs. In der Solar- und Biogasförderung tanzen die Fraktionen der Regierung auf der Nase herum.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo",
-   "titel": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
-   "link": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-11-30T19:37:09.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
-   "sprache": "en"
   }
  ],
  "quellen": {
   "tagesschau": 12,
   "DW": 8,
   "Spiegel Wirtschaft": 8,
-  "FAZ Wirtschaft": 6,
+  "FAZ Wirtschaft": 7,
   "Handelsblatt": 3,
   "BBC World": 8,
   "NYT World": 17,
