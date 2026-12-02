@@ -16,7 +16,7 @@ import { KNOPF, KNOPF_AKZENT, Kachel } from '../aktien/components/ui'
 import { fmtKurs } from '../aktien/engine/format'
 import { fmtR } from '../engine/format'
 import type { Richtung, Zeichnung } from '../types'
-import { richtungAus, RICHTUNG_TEXT, type Richtung3, type RichtungErgebnis } from '../engine/richtung'
+import { bewerteRichtung, richtungAus, richtungName, RICHTUNG_TEXT, type Richtung3, type RichtungErgebnis } from '../engine/richtung'
 import { findeZonen, vergleicheZonen, ZONEN_TYP_NAME, type Band, type BewerteteZone, type Prioritaet, type Treffer, type ZonenVergleich } from '../engine/zonen'
 import { letzterAtr } from '../engine/indikatoren/atr'
 import { rundePreis } from '../engine/format'
@@ -153,6 +153,8 @@ export function TopDownPage() {
     setSchritt('richtungAufgeloest')
   }
 
+  const richtungWertung = useMemo(() => (wahl && richtung ? bewerteRichtung(wahl, richtung) : null), [wahl, richtung])
+
   const zonenPruefen = () => {
     if (!runde) return
     const z = findeZonen(runde.stunde, undefined, richtung?.richtung)
@@ -168,6 +170,7 @@ export function TopDownPage() {
       am,
       instrument: runde.instrumentName,
       richtungRichtig: wahl === richtung?.richtung,
+      richtungPunkte: richtungWertung?.punkte ?? 0,
       zonenGetroffen: v.getroffen.length,
       zonenWichtig: z.filter((x) => x.wichtig).length,
       zonenPunkte: v.punkte,
@@ -416,7 +419,6 @@ export function TopDownPage() {
   }
 
   const anzahlBaender = zeichnungen.filter((z) => z.typ === 'zone').length
-  const richtigeRichtung = wahl !== null && wahl === richtung?.richtung
   const chip = (aktiv: boolean, extra = '') => `tipp inline-flex items-center gap-1 rounded-md px-2.5 py-1.5 text-xs font-semibold ${aktiv ? 'bg-akzent text-nacht' : 'bg-nacht text-gedimmt hover:text-schrift'} ${extra}`
   const crvAktuell = wahlAktuell ? Math.abs(wahlAktuell.ziel - wahlAktuell.entry) / Math.max(1e-9, Math.abs(wahlAktuell.entry - wahlAktuell.stop)) : 0
 
@@ -473,12 +475,29 @@ export function TopDownPage() {
               </div>
             ) : (
               richtung && (
-                <div className={`mt-3 rounded-lg border p-3 text-sm ${richtigeRichtung ? 'border-long/40 bg-long/10' : 'border-short/40 bg-short/10'}`}>
+                <div
+                  data-test="richtung-aufloesung"
+                  className={`mt-3 rounded-lg border p-3 text-sm ${richtungWertung?.stufe === 'richtig' ? 'border-long/40 bg-long/10' : richtungWertung?.stufe === 'vertretbar' ? 'border-akzent/40 bg-akzent/10' : 'border-short/40 bg-short/10'}`}
+                >
                   <p className="font-semibold text-white">
-                    {richtigeRichtung ? <Check className="mr-1 inline h-4 w-4 text-long" /> : <X className="mr-1 inline h-4 w-4 text-short" />}
-                    Du: {wahl ? RICHTUNG_TEXT[wahl] : '–'} · Auflösung: {RICHTUNG_TEXT[richtung.richtung]}
+                    {richtungWertung?.stufe === 'richtig' ? (
+                      <Check className="mr-1 inline h-4 w-4 text-long" />
+                    ) : richtungWertung?.stufe === 'vertretbar' ? (
+                      <Check className="mr-1 inline h-4 w-4 text-akzent" />
+                    ) : (
+                      <X className="mr-1 inline h-4 w-4 text-short" />
+                    )}
+                    Du: {wahl ? RICHTUNG_TEXT[wahl] : '–'} · Auflösung: {richtungName(richtung)}
+                    {richtungWertung?.stufe === 'vertretbar' && <span className="ml-1 font-normal text-akzent">– vertretbar, halber Punkt</span>}
                   </p>
+                  {richtungWertung?.stufe === 'vertretbar' && <p className="mt-1 text-schrift">Deine Antwort: {richtungWertung.text}</p>}
                   <p className="mt-1 text-schrift">{richtung.begruendung}</p>
+                  {richtungWertung?.stufe !== 'vertretbar' &&
+                    (Object.entries(richtung.vertretbar) as [Richtung3, string][]).map(([r, text]) => (
+                      <p key={r} className="mt-1 text-xs text-gedimmt">
+                        Auch vertretbar (halber Punkt): {RICHTUNG_TEXT[r]}. {text}
+                      </p>
+                    ))}
                   {schritt === 'richtungAufgeloest' && (
                     <button type="button" onClick={() => setSchritt('zonen')} className={`${KNOPF_AKZENT} mt-3`}>
                       Weiter zu den Zonen
@@ -585,7 +604,7 @@ export function TopDownPage() {
                         <li className="flex items-center gap-2 text-[11px] font-semibold text-akzent">
                           <span className="h-px flex-1 bg-akzent/40" />
                           Kurs {fmtKurs(kursStunde, w)}
-                          {richtung ? ` · Tageschart: ${RICHTUNG_TEXT[richtung.richtung]}` : ''}
+                          {richtung ? ` · Tageschart: ${richtungName(richtung)}` : ''}
                           <span className="h-px flex-1 bg-akzent/40" />
                         </li>
                         {wichtigeZonen.filter((z) => z.seite === 'unter').map(zonenZeile)}

@@ -73,6 +73,15 @@ export function trackerKandidaten(daten: TrackerDaten | null): TrackerDaten['ins
   return daten.instrumente.filter((i) => TRACKER_INSTRUMENTE.includes(i.id) && (i.stunde?.kerzen.length ?? 0) >= MIN_STUNDEN && i.kerzen.length >= 100)
 }
 
+/**
+ * Tageskerzen, die zum Zeitpunkt T schon abgeschlossen sind. Die Kerze des laufenden Tages enthält sonst den
+ * Schlusskurs vom Abend – ein Blick in die Zukunft, wenn T mitten im Tag liegt.
+ */
+export function nurFertigeTage(tag: Candle[], endeZeit: number): Candle[] {
+  // die Stundenkerze mit Startzeit T ist die letzte bekannte, sie endet eine Stunde später
+  return tag.filter((k) => k.time + 86_400 <= endeZeit + 3600)
+}
+
 /** Mindestens so viele Tageskerzen vor T und so viele Stundenkerzen nach T (fürs Replay) */
 const MIN_TAGE_VOR = 100
 const MIN_STUNDEN_NACH = 30
@@ -95,7 +104,7 @@ export function rundeAusKerzen(
   const endeZeit = stundeAlle[endeIndex].time
   const stunde = stundeAlle.slice(0, endeIndex + 1).slice(-STUNDEN_VORLAUF)
   const stundeNach = stundeAlle.slice(endeIndex + 1)
-  const tag = tagAlle.filter((k) => k.time <= endeZeit).slice(-TAGE_VORLAUF)
+  const tag = nurFertigeTage(tagAlle, endeZeit).slice(-TAGE_VORLAUF)
   return { quelle: 'tracker', instrumentName: inst.name, symbol: inst.symbol, waehrung: inst.waehrung, endeZeit, tag, stunde, stundeNach }
 }
 
@@ -122,7 +131,7 @@ export async function rundeAusBinance(zufall: () => number = Math.random): Promi
     getCandles(k.symbol, '1h', endeZeit - STUNDEN_VORLAUF * 3600, endeZeit),
   ])
   if (tag.length < 100 || stunde.length < MIN_STUNDEN) throw new Error('Zu wenige Kerzen von Binance')
-  return { quelle: 'binance', instrumentName: k.name, symbol: k.symbol, waehrung: 'USDT', endeZeit, tag: tag.filter((c) => c.time <= endeZeit), stunde: stunde.filter((c) => c.time <= endeZeit) }
+  return { quelle: 'binance', instrumentName: k.name, symbol: k.symbol, waehrung: 'USDT', endeZeit, tag: nurFertigeTage(tag, endeZeit), stunde: stunde.filter((c) => c.time <= endeZeit) }
 }
 
 /** Neue Runde: Tracker und Binance im Wechsel, Fallback jeweils auf die andere Quelle */

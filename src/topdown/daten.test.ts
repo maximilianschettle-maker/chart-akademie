@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { rundeAusKerzen, waehleZufall } from './daten'
+import { nurFertigeTage, rundeAusKerzen, waehleZufall } from './daten'
 import type { Candle } from '../types'
 
 const k = (time: number): Candle => ({ time, open: 1, high: 2, low: 0, close: 1, volume: 1 })
@@ -22,6 +22,16 @@ describe('Top-Down-Runde aus Kerzen', () => {
     expect(spaet!.tag.length).toBeLessThanOrEqual(300)
     // alle Tageskerzen liegen vor T
     expect(spaet!.tag.every((c) => c.time <= spaet!.endeZeit)).toBe(true)
+  })
+
+  it('die Tageskerze des laufenden Tages fehlt – sie enthielte den Schlusskurs vom Abend', () => {
+    // T = 12:00 am Tag 200: die Kerze von Tag 200 ist noch nicht fertig
+    const mittags = 200 * TAG + 12 * 3600
+    expect(nurFertigeTage(tag, mittags).at(-1)!.time).toBe(199 * TAG)
+    // letzte Stundenkerze des Tages (23:00): der Tag ist mit ihr abgeschlossen
+    expect(nurFertigeTage(tag, 200 * TAG + 23 * 3600).at(-1)!.time).toBe(200 * TAG)
+    const r = rundeAusKerzen({ name: 'Gold', symbol: 'GC=F', waehrung: 'USD' }, tag, stunde, () => 0.5)!
+    expect(r.tag.every((c) => c.time + TAG <= r.endeZeit + 3600)).toBe(true)
   })
 
   it('null bei zu wenig Spanne', () => {

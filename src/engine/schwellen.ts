@@ -2,6 +2,19 @@
 // Ebene (Tag bei der Richtung, Stunde bei den Zonen, Replay-Intervall bei der Ausführung).
 
 export const SCHWELLEN = {
+  richtung: {
+    /** Swing-Punkte näher als so viele ATR(14, Tag) gelten als gleich hoch */
+    gleichAtr: 0.5,
+    /** Neigung der EMA 50: Vergleich mit dem Wert vor so vielen Kerzen */
+    emaNeigungKerzen: 20,
+    /** Range auf dem Tageschart: Länge in Kerzen, größte Höhe in ATR, Breite des Randes (Anteil der Höhe),
+     *  und so oft muss der Kurs von Kante zu Kante gelaufen sein */
+    rangeMinKerzen: 30,
+    rangeMaxKerzen: 150,
+    rangeMaxAtr: 8,
+    rangeRand: 0.25,
+    rangeWechsel: 3,
+  },
   replay: {
     /** Auto-Pause, wenn der Kurs näher als so viele ATR an Einstieg, Stop oder Ziel herankommt */
     naeheAtr: 0.3,
