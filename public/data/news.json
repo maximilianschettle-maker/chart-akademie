@@ -1,7 +1,51 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-02T20:24:12.740Z",
+ "lastUpdated": "2026-12-02T21:24:11.503Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo",
+   "titel": "German embassy in Kyiv damaged as 24 killed in Russian attacks across Ukraine, officials say",
+   "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-02T21:23:48.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+   "titel": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
+   "link": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-02T21:08:29.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Firefighters were almost done taming the flames at the drone-struck opera house when another building nearby was gutted. And still the day was not over.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/02/world/africa/uae-sudan-war-mediating-saudi.html",
+   "titel": "The U.A.E. Quits Group Aiming to End Sudan’s War",
+   "link": "https://www.nytimes.com/2026/12/02/world/africa/uae-sudan-war-mediating-saudi.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-02T21:07:28.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The decision could strengthen a bid by a former top Emirati diplomat to become the next Secretary General of the United Nations.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ex-kanzlerin-merkel-fuer-mehr-europaeische-diplomatie-zu-ukraine-krieg/100274586.html",
+   "titel": "Ex-Kanzlerin: Merkel für mehr europäische Diplomatie zu Ukraine-Krieg",
+   "link": "https://www.handelsblatt.com/politik/international/ex-kanzlerin-merkel-fuer-mehr-europaeische-diplomatie-zu-ukraine-krieg/100274586.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-02T20:20:24.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Verhandlungen über ein Ende des russischen Krieges gegen die Ukraine laufen vor allem über die USA. Die frühere Kanzlerin wirbt für eine bedeutendere Rolle Europas.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-russische-drohne-schlaegt-vor-deutscher-botschaft-in-kiew-ein/100274543.html",
    "titel": "Ukraine: Russische Drohne schlägt vor deutscher Botschaft in Kiew ein",
@@ -47,17 +91,6 @@
    "maerkte": [],
    "text": "Trump: Russland wird bei G20-Gipfel vertreten sein +++ Selenskyj meldet acht Tote bei russischen Drohnenangriffen auf Kiew +++ Der Newsblog.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo",
-   "titel": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
-   "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-02T19:01:39.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Six others have been killed in a Russian air strike on the main bus terminal in Ukraine's second largest city, Kharkiv, local officials say.",
-   "sprache": "en"
   },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/f-a-z-exklusiv-deutschlandchef-verlaesst-finanzinvestor-permira-201735389.html",
@@ -1005,51 +1038,16 @@
    "maerkte": [],
    "text": "Mit einem offenen Brief rufen teils prominente SPD-Mitglieder zu einer Koalition aus Linke, Grünen und SPD in Berlin auf. Sie betonen große Schnittmengen - etwa bei den Themen bezahlbarer Wohnraum und Soziales.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/israelische-siedler-attackieren-kirchen-im-westjordanland/a-80104425",
-   "titel": "Israelische Siedler attackieren Kirchen im Westjordanland",
-   "link": "https://www.dw.com/de/israelische-siedler-attackieren-kirchen-im-westjordanland/a-80104425?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-01T12:11:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Extremistische israelische Siedler haben im Westjordanland zwei Kirchen angegriffen. Ministerpräsident Netanjahu spricht von beschämenden Taten. Kritiker bemängeln, dass die Siedlergewalt häufig straffrei bleibt.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/kiew-sperrt-wegen-luftangriffen-bruecken-hauptstadt-erstmals-geteilt/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Kiew sperrt wegen Luftangriffen Brücken – Ukrainische Hauptstadt erstmals geteilt",
-   "link": "https://www.handelsblatt.com/politik/international/kiew-sperrt-wegen-luftangriffen-bruecken-hauptstadt-erstmals-geteilt/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-01T12:05:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "Vier Tote bei russischen Angriffen auf Kiew +++ Vermisste Krim-Kinder: Gericht fordert Aufklärung von Moskau ++++ Kein Nato-Konsens zu Abschuss russischer Drohnen über Ukraine +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/brasilien-grossbanker-soll-unter-praesident-lula-die-staatsfinanzen-sanieren/100273513.html",
-   "titel": "Brasilien: Ein ehemaliger Großbankchef als Haushaltssanierer: Lulas Coup überzeugt Investoren",
-   "link": "https://www.handelsblatt.com/politik/international/brasilien-grossbanker-soll-unter-praesident-lula-die-staatsfinanzen-sanieren/100273513.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-01T11:56:35.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Mit der Ernennung von Luiz Carlos Trabuco zum Finanzminister überrascht Brasiliens linker Präsident die Finanzmärkte. Was den Banker für die schwierige Aufgabe qualifiziert.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 11,
+  "tagesschau": 10,
   "DW": 7,
   "Spiegel Wirtschaft": 6,
   "FAZ Wirtschaft": 8,
   "Handelsblatt": 4,
   "BBC World": 6,
-  "NYT World": 16,
+  "NYT World": 18,
   "EIA Today in Energy": 1
  }
 }
