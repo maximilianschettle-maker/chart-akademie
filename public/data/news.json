@@ -1,7 +1,66 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-02T14:24:15.373Z",
+ "lastUpdated": "2026-12-02T15:24:19.108Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+   "titel": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
+   "link": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-02T15:16:50.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Supporters of Hezbollah, the Iranian-backed militia, blocked roads and clashed with the police after the government escalated efforts to rein it in.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-der-rentenkompromiss-der-keiner-ist/100274360.html",
+   "titel": "Kommentar: Der Rentenkompromiss, der keiner ist",
+   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-der-rentenkompromiss-der-keiner-ist/100274360.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-02T14:55:25.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Union und SPD retten den Koalitionsfrieden, indem sie Zumutungen für die Bürger auf den Sankt-Nimmerleins-Tag verschieben. Die Rechnung bezahlt mal wieder die Jugend.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/wadephul-beschwoert-einheit-von-nato-und-osze-gegenueber-putin/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Russische Drohne stürzt vor deutscher Botschaft in Kiew ab",
+   "link": "https://www.handelsblatt.com/politik/international/wadephul-beschwoert-einheit-von-nato-und-osze-gegenueber-putin/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-02T14:53:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "ruestung"
+   ],
+   "text": "Wadephul beschwört Einheit von Nato und OSZE gegenüber Putin +++ Russische Benzinproduktion um ein Viertel eingebrochen +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/aurubis-kursabsturz-trotz-glaenzender-kupfernachfrage-201737786.html",
+   "titel": "Rekorddividende und Kursabsturz: Sind die goldenen Zeiten für Aurubis vorbei?",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/aurubis-kursabsturz-trotz-glaenzender-kupfernachfrage-201737786.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-02T14:40:36.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "aktien"
+   ],
+   "text": "Seit Juni hat sich der Aktienkurs für Aurubis halbiert. Tatsächlich sieht es so aus, als hätte der Kupferkonzern eine Verschnaufpause vor sich. Aber der Markt ist intakt.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html",
+   "titel": "‘Look How Smug He Is’: Relatives of Slain Filipinos Watch Duterte Trial",
+   "link": "https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-02T14:37:05.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Families of victims of Rodrigo Duterte’s so-called war on drugs in the Philippines have long waited for accountability. The former president is now being tried in The Hague.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/europa/ukraine-tote-busbahnhof-charkiw-100.html",
    "titel": "Mehrere Tote bei russischem Angriff auf Busbahnhof in Charkiw",
@@ -33,11 +92,11 @@
    "link": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
    "quelle": "BBC World",
    "zeit": "2026-12-02T13:50:57.000Z",
-   "kategorie": "handel",
+   "kategorie": "energie",
    "maerkte": [
     "oel"
    ],
-   "text": "The EU Naval Force says it boarded a tanker in the Arabian Sea suspected of being part of Russia’s ‘shadow fleet’ of ships evading Western oil sanctions.",
+   "text": "Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.",
    "sprache": "en"
   },
   {
@@ -115,17 +174,6 @@
    ],
    "text": "Die Nato-Außenminister verurteilen den russischen Schattenkrieg gegen Europa scharf. Marco Rubio nennt die Lage „alarmierend“. Die Ukraine dringt auf mehr Flugabwehr.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html",
-   "titel": "A Mix of Sorrow, Anger and Cheer as Filipinos Watch Duterte’s Trial",
-   "link": "https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-02T10:04:13.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Families of victims of Rodrigo Duterte’s so-called war on drugs in the Philippines have long waited for accountability. The former president is now being tried in The Hague.",
-   "sprache": "en"
   },
   {
    "id": "https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html",
@@ -982,60 +1030,16 @@
    "maerkte": [],
    "text": "Anfang Dezember will Ulrich Siegmund erster AfD-Ministerpräsident Deutschlands werden – auch mit Stimmen anderer Parteien. Was bei der Wahl und danach auf dem Spiel steht.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-die-spanien-wahl-koennte-eine-rechtsnationale-welle-ausloesen/100273901.html",
-   "titel": "Kommentar: Die Spanien-Wahl könnte eine rechtsnationale Welle in Europa auslösen",
-   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-die-spanien-wahl-koennte-eine-rechtsnationale-welle-ausloesen/100273901.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-01T06:58:06.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Das Land wird zum Testfall für die verbreitete These: Lasst sie nur regieren, sie werden sich entzaubern. Das könnte ein Fehlkalül sein – zum Schaden Europas.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/asien/hiv-russland-100.html",
-   "titel": "HIV in Russland: Immer mehr Infizierte - keine Aufklärung",
-   "link": "https://www.tagesschau.de/ausland/asien/hiv-russland-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-01T06:48:04.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "In Russland steigt die Zahl der HIV-Infizierten. Mehr als 1,2 Millionen Menschen leben mit dem Virus. Ein Grund ist der Krieg gegen die Ukraine. Viele Soldaten haben HIV - und Aufklärung gibt es nicht. Von Lilia Becker.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o",
-   "titel": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
-   "link": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-01T06:12:20.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "They are trying to prevent attacks on Palestinians harvesting olives after a surge in settler violence this year.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-bericht-spacex-scheidet-bei-software-auftrag-fuer-us-raketenabwehr-aus-faz-200452404.html",
-   "titel": "Business-Ticker: US-Raketenabwehr: SpaceX scheidet bei Software-Auftrag offenbar aus",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-bericht-spacex-scheidet-bei-software-auftrag-fuer-us-raketenabwehr-aus-faz-200452404.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-01T05:54:49.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "SpaceX ist einem Bericht zufolge nicht mehr an der Entwicklung der Steuerungssoftware beteiligt +++ LVMH tauscht Chef seiner größten Marke Louis Vuitton aus +++ alle Neuigkeiten im Unternehmen-Liveblog",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 12,
+  "tagesschau": 11,
   "DW": 7,
   "Spiegel Wirtschaft": 6,
-  "FAZ Wirtschaft": 6,
-  "Handelsblatt": 5,
+  "FAZ Wirtschaft": 5,
+  "Handelsblatt": 6,
   "BBC World": 7,
-  "NYT World": 17,
+  "NYT World": 18,
   "EIA Today in Energy": 1
  }
 }
