@@ -1,7 +1,53 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-02T19:24:14.884Z",
+ "lastUpdated": "2026-12-02T20:24:12.740Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-russische-drohne-schlaegt-vor-deutscher-botschaft-in-kiew-ein/100274543.html",
+   "titel": "Ukraine: Russische Drohne schlägt vor deutscher Botschaft in Kiew ein",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-russische-drohne-schlaegt-vor-deutscher-botschaft-in-kiew-ein/100274543.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-02T19:59:35.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Bei massiven Angriffen mitten im historischen Zentrum wurden mehrere Menschen getötet. Sie erinnern daran, dass Russland bei der Bombardierung der ukrainischen Städte keine Grenzen mehr kennt.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/nato-aussenministertreffen-106.html",
+   "titel": "Abschuss russischer Raketen entzweit NATO-Staaten",
+   "link": "https://www.tagesschau.de/ausland/europa/nato-aussenministertreffen-106.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-02T19:44:13.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "ruestung"
+   ],
+   "text": "Die Sorge vor einer Ausweitung von Russlands Krieg nimmt zu - darüber sind sich die NATO-Außenminister in Brüssel einig. Nicht aber in der Frage, ob russische Objekte schon im ukrainischen Luftraum mit NATO-Gerät abgeschossen werden sollten",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html",
+   "titel": "Russische Drohne schlägt vor deutscher Botschaft in Kiew ein",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-02T19:39:22.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Russland hat die Ukraine mit einer weiteren schweren Angriffswelle überzogen. In Kiew wurden mindestens acht Menschen getötet, eine Drohne schlug nahe der deutschen Botschaft ein. Auch in anderen Landesteilen kamen Menschen ums Leben.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-bundesregierung-plant-wohl-milliarden-paket-fuer-weltraumwaffen/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Bundesregierung plant offenbar Milliarden-Paket für Weltraumwaffen",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-bundesregierung-plant-wohl-milliarden-paket-fuer-weltraumwaffen/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-02T19:17:36.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Trump: Russland wird bei G20-Gipfel vertreten sein +++ Selenskyj meldet acht Tote bei russischen Drohnenangriffen auf Kiew +++ Der Newsblog.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo",
    "titel": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
@@ -34,17 +80,6 @@
    "maerkte": [],
    "text": "Supporters of Hezbollah, the Iranian-backed militia, blocked roads and clashed with the police after the government escalated efforts to rein it in.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html",
-   "titel": "Russische Drohne schlägt vor deutscher Botschaft in Kiew ein",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-02T18:01:27.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Russland hat die Ukraine mit einer weiteren schweren Angriffswelle überzogen. In Kiew wurden mindestens acht Menschen getötet, eine Drohne schlug nahe der deutschen Botschaft ein. Auch in anderen Landesteilen kamen Menschen ums Leben.",
-   "sprache": "de"
   },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/tiktok-in-europa-wolfram-weimer-will-joint-venture-erzwingen-201732881.html",
@@ -107,17 +142,6 @@
     "gas"
    ],
    "text": "Der Kongress beschleunigt den Bau von Windparks, Pipelines und Stromnetzen. Eine Klausel macht den Staat für die Behinderung von Investitionen haftbar.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-russische-drohne-schlaegt-vor-deutscher-botschaft-in-kiew-ein/100274543.html",
-   "titel": "Ukraine: Russische Drohne schlägt vor deutscher Botschaft in Kiew ein",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-russische-drohne-schlaegt-vor-deutscher-botschaft-in-kiew-ein/100274543.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-02T16:44:21.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Bei massiven Angriffen mitten im historischen Zentrum wurden mehrere Menschen getötet. Sie erinnern daran, dass Russland bei der Bombardierung der ukrainischen Städte keine Grenzen mehr kennt.",
    "sprache": "de"
   },
   {
@@ -1016,36 +1040,14 @@
    "maerkte": [],
    "text": "Mit der Ernennung von Luiz Carlos Trabuco zum Finanzminister überrascht Brasiliens linker Präsident die Finanzmärkte. Was den Banker für die schwierige Aufgabe qualifiziert.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-government-netanyahu-eisenkot.html",
-   "titel": "Anxious Israelis Watch for Which Comes First: New Government or Renewed War",
-   "link": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-government-netanyahu-eisenkot.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-01T11:20:20.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Prime Minister Benjamin Netanyahu is trying to push for a new attack on Iran. Gadi Eisenkot is trying to oust Mr. Netanyahu before he can.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
-   "titel": "Why Is Kim Jong-un in China, and What’s in It for Xi Jinping?",
-   "link": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-01T11:15:04.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "The leaders of North Korea and China held a summit meeting on Tuesday. Mr. Kim remains heavily dependent on Beijing, which can build leverage by being a conduit between him and President Trump.",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 10,
+  "tagesschau": 11,
   "DW": 7,
   "Spiegel Wirtschaft": 6,
   "FAZ Wirtschaft": 8,
-  "Handelsblatt": 3,
+  "Handelsblatt": 4,
   "BBC World": 6,
   "NYT World": 16,
   "EIA Today in Energy": 1
