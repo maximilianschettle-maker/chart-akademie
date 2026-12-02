@@ -113,7 +113,7 @@ interface HandelsChartProps {
   /** einmal beim Loslassen */
   onLinieLos?: (id: string, preis: number) => void
   /** gesetzt → der nächste Tipp in den Chart liefert einen Preis (statt zu zeichnen) */
-  onPick?: ((preis: number) => void) | null
+  onPick?: ((preis: number, zeit?: number) => void) | null
   marker?: ChartMarker[]
   boxen?: ChartBox[]
   baender?: ChartBand[]
@@ -573,7 +573,8 @@ export function HandelsChart({
       }
       const preis = rundePreis(roh)
       if (pick) {
-        pick(preis)
+        // mit der Zeit der angetippten Kerze (für Wendepunkte)
+        pick(preis, punktBei(x, preis)?.zeit)
         return
       }
       const id = `z-${Date.now()}`
@@ -857,8 +858,9 @@ export function HandelsChart({
         if (m.art === 'hinweis') {
           return {
             time: m.time as UTCTimestamp,
-            position: m.oben ? ('aboveBar' as const) : ('belowBar' as const),
-            shape: 'square' as const,
+            // mit Preis: Punkt genau dort (z.B. angetippter Wendepunkt), sonst über oder unter der Kerze
+            ...(m.preis !== undefined ? { position: 'atPriceMiddle' as const, price: m.preis } : { position: m.oben ? ('aboveBar' as const) : ('belowBar' as const) }),
+            shape: m.preis !== undefined ? ('circle' as const) : ('square' as const),
             color: m.farbe ?? '#3B82F6',
             text: beschriftet ? (m.text ?? '') : '',
             size: 0.7,

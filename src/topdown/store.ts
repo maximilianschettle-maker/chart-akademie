@@ -17,6 +17,9 @@ export interface TopDownRunde {
   zonenPunkteMax?: number
   /** Bänder ohne Zone */
   zonenUeberfluessig: number
+  /** Zwischenschritt: wichtige Zonen mit angetipptem Wendepunkt und Zahl der Tipps (fehlt ohne Zwischenschritt) */
+  wendepunkteErkannt?: number
+  wendepunkteTipps?: number
   /** Teil 2: Replay-Entscheidung (fehlt, wenn die Runde vor dem Replay beendet wurde) */
   replay?: { entscheidung: 'trade' | 'kein-trade'; bewertung: string; r: number | null; setupId?: string; /** ziel, stop, offen, nicht ausgelöst (r = null) */ ausgang?: string; orderTyp?: string; /** gut, neutral, schlecht, kein-eingriff */ management?: string; /** Ergebnis derselben Order ohne Eingriffe */ ohneR?: number | null }
 }
@@ -25,6 +28,9 @@ const MAX_RUNDEN = 200
 
 interface TopDownState {
   runden: TopDownRunde[]
+  /** Zwischenschritt „Wendepunkte antippen“ vor dem Zeichnen der Bänder */
+  wendepunkteSchritt: boolean
+  wendepunkteSchalten: (an: boolean) => void
   rundeSpeichern: (r: TopDownRunde) => void
   /** Replay-Ergebnis an die zuletzt gespeicherte Runde hängen */
   replayErgaenzen: (am: number, replay: NonNullable<TopDownRunde['replay']>) => void
@@ -35,6 +41,8 @@ export const useTopDownStore = create<TopDownState>()(
   persist(
     (set) => ({
       runden: [],
+      wendepunkteSchritt: true,
+      wendepunkteSchalten: (an) => set({ wendepunkteSchritt: an }),
       rundeSpeichern: (r) => set((s) => ({ runden: [...s.runden, r].slice(-MAX_RUNDEN) })),
       replayErgaenzen: (am, replay) => set((s) => ({ runden: s.runden.map((r) => (r.am === am ? { ...r, replay } : r)) })),
       zuruecksetzen: () => set({ runden: [] }),

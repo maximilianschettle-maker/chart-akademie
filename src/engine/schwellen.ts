@@ -39,6 +39,9 @@ export const SCHWELLEN = {
     bandMaxAtr: 1.6,
     /** Bänder weiter als so viele ATR vom Kurs und jenseits der wichtigen Zonen: nicht relevant statt falsch */
     fernAtr: 6,
+    /** Wendepunkt antippen: Toleranz im Preis (ATR) und in der Zeit (Kerzen neben dem Wendepunkt) */
+    tippAtr: 0.3,
+    tippKerzen: 4,
     /** Impuls: Bewegung über drei Kerzen in ATR */
     impulsAtr: 2.5,
     /** so viele wichtige Zonen je Seite, vom Kurs nach außen */

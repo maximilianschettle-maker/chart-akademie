@@ -337,4 +337,6 @@ Anlass: vier echte Runden (SOL 01.11., Gold 29.07., Nasdaq-Tag 25.02., Nasdaq 15
 - Marker sitzen auf dem Ausführungspreis (`ChartMarker.preis`).
 - Stolperstein: PowerShell 5.1 behandelt „ und “ in doppelt quotierten Strings als Anführungszeichen, und `[IO.File]` nutzt nicht das mit `Set-Location` gesetzte Verzeichnis.
 - Geprüft: Playwright 390 px über `playwright-core` mit `channel: 'chrome'` (kein Browser-Download nötig).
-- Offen: Push/Merge nach `main`; Handy-Test (Linien ziehen im Management); Zwischenschritt „Wendepunkte antippen“ (D.6) nicht gebaut; Gold: das weit entfernte Tief der Spanne (3.963–3.988) zählt als vierte wichtige Zone; Breitenregel macht das SOL-Band 98,38–99,47 (2,2 ATR) zum Teiltreffer.
+- **Wendepunkte antippen** (`engine/wendepunkte.ts`, 576 Tests grün): Zwischenschritt vor den Bändern, abschaltbar über `wendepunkteSchritt` im Top-Down-Store. Die Auflösung trennt je wichtiger Zone Punkt und Band (`diagnose`). `HandelsChart.onPick` liefert dafür die Zeit der Kerze.
+- Am 02.12. nach `main` gemergt und gepusht.
+- Offen: Handy-Test (Linien ziehen im Management, Wendepunkte mit dem Finger treffen – Toleranz `tippAtr`/`tippKerzen`); Gold: das weit entfernte Tief der Spanne (3.963–3.988) zählt als vierte wichtige Zone; Breitenregel macht das SOL-Band 98,38–99,47 (2,2 ATR) zum Teiltreffer.

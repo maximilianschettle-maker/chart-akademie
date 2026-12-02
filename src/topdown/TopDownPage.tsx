@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { ArrowLeft, Check, Eraser, Info, Layers, LoaderCircle, RectangleHorizontal, RotateCcw, Target, X } from 'lucide-react'
+import { ArrowLeft, Check, Crosshair, Eraser, Info, Layers, LoaderCircle, RectangleHorizontal, RotateCcw, Target, X } from 'lucide-react'
 import { ChartPanel } from '../components/chart/ChartPanel'
 import { HandelsChart, type ChartBox, type ChartMarker } from '../components/chart/HandelsChart'
 import { useSchmal } from '../hooks/useSchmal'
@@ -11,6 +11,7 @@ import type { Zeichnung } from '../types'
 import { bewerteRichtung, richtungAus, richtungName, RICHTUNG_TEXT, type Richtung3, type RichtungErgebnis } from '../engine/richtung'
 import { findeZonen, stuetzpunkte, vergleicheZonen, ZONEN_TYP_NAME, type Band, type BewerteteZone, type Prioritaet, type Treffer, type ZonenVergleich } from '../engine/zonen'
 import { letzterAtr } from '../engine/indikatoren/atr'
+import { bewerteWendepunkte, diagnose, wendepunktFazit, type Tipp, type WendepunktBewertung, type ZonenDiagnose } from '../engine/wendepunkte'
 import { ladeReplay, neueRunde, type ReplayDaten, type Runde } from './daten'
 import { topDownStatistik, useTopDownStore } from './store'
 import { ReplaySchritt } from './ReplaySchritt'
@@ -23,7 +24,7 @@ import { zonenMarker } from './zonenMarker'
 
 const INDIKATOREN = { ema: [20, 50], rsi: false, volumen: false }
 const EMA_TAG = [20, 50]
-type Schritt = 'laedt' | 'richtung' | 'richtungAufgeloest' | 'zonen' | 'zonenAufgeloest' | 'replayLaedt' | 'replay' | 'fehler'
+type Schritt = 'laedt' | 'richtung' | 'richtungAufgeloest' | 'wendepunkte' | 'zonen' | 'zonenAufgeloest' | 'replayLaedt' | 'replay' | 'fehler'
 function datumText(unixSek: number): string {
   return new Date(unixSek * 1000).toLocaleString('de-DE', { timeZone: 'Europe/Berlin', day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' })
 }
@@ -42,6 +43,12 @@ const LAGE_TEXT: Record<Treffer['lage'], string> = {
   'zu-hoch': 'Band liegt zu hoch',
   'zu-tief': 'Band liegt zu tief',
 }
+const DIAGNOSE_TEXT: Record<ZonenDiagnose, { text: string; farbe: string }> = {
+  getroffen: { text: 'Wendepunkt angetippt und Band gezogen.', farbe: 'text-long' },
+  'punkt-erkannt-band-fehlt': { text: 'Wendepunkt angetippt, aber kein passendes Band – hier liegt es am Band, nicht am Erkennen.', farbe: 'text-akzent' },
+  'band-ohne-punkt': { text: 'Band gezogen, den Wendepunkt hattest du vorher nicht angetippt.', farbe: 'text-gedimmt' },
+  'nicht-erkannt': { text: 'Weder Wendepunkt noch Band – diese Zone hast du im Chart nicht gesehen.', farbe: 'text-short' },
+}
 const komma = (x: number, stellen = 1) => x.toFixed(stellen).replace('.', ',')
 const bandVon = (b: Band) => Math.min(b.preisVon, b.preisBis)
 const bandBis = (b: Band) => Math.max(b.preisVon, b.preisBis)
@@ -51,6 +58,8 @@ export function TopDownPage() {
   const tracker = useTracker()
   const runden = useTopDownStore((s) => s.runden)
   const rundeSpeichern = useTopDownStore((s) => s.rundeSpeichern)
+  const mitWendepunkten = useTopDownStore((s) => s.wendepunkteSchritt)
+  const wendepunkteSchalten = useTopDownStore((s) => s.wendepunkteSchalten)
   const stats = useMemo(() => topDownStatistik(runden), [runden])
 
   const [schritt, setSchritt] = useState<Schritt>('laedt')
@@ -63,6 +72,9 @@ export function TopDownPage() {
   const [modus, setModus] = useState<'zone' | 'aus'>('zone')
   const [zonen, setZonen] = useState<BewerteteZone[]>([])
   const [vergleich, setVergleich] = useState<ZonenVergleich | null>(null)
+  /** Zwischenschritt: angetippte Wendepunkte und ihre Bewertung */
+  const [tipps, setTipps] = useState<Tipp[]>([])
+  const [wp, setWp] = useState<WendepunktBewertung | null>(null)
   /** Zone, die gerade erklärt wird (Marker im Stundenchart, Text darunter) */
   const [erklaertId, setErklaertId] = useState<string | null>(null)
   const stundenChartRef = useRef<HTMLDivElement | null>(null)
@@ -79,6 +91,8 @@ export function TopDownPage() {
     setZeichnungen([])
     setZonen([])
     setVergleich(null)
+    setTipps([])
+    setWp(null)
     setErklaertId(null)
     setModus('zone')
     setReplay(null)
@@ -109,8 +123,11 @@ export function TopDownPage() {
     const z = findeZonen(runde.stunde, undefined, richtung?.richtung)
     const baender = zeichnungen.flatMap((x) => (x.typ === 'zone' ? [{ preisVon: x.preisVon, preisBis: x.preisBis }] : []))
     const v = vergleicheZonen(z, baender, { atr: atrStunde, kurs: kursStunde })
+    // Wendepunkte nur werten, wenn der Zwischenschritt gemacht wurde
+    const wendepunkte = tipps.length ? bewerteWendepunkte(z, tipps, { atr: atrStunde, intervallSek: 3600 }) : null
     setZonen(z)
     setVergleich(v)
+    setWp(wendepunkte)
     setSchritt('zonenAufgeloest')
     setModus('aus')
     const am = Date.now()
@@ -125,6 +142,7 @@ export function TopDownPage() {
       zonenPunkte: v.punkte,
       zonenPunkteMax: v.punkteMax,
       zonenUeberfluessig: v.ueberfluessig.length,
+      ...(wendepunkte ? { wendepunkteErkannt: wendepunkte.erkannt.length, wendepunkteTipps: tipps.length } : {}),
     })
   }
 
@@ -159,7 +177,14 @@ export function TopDownPage() {
     return boxen
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [runde, zonen, erklaert])
-  const markerStunde = useMemo((): ChartMarker[] => (erklaert ? zonenMarker(erklaert) : []), [erklaert])
+  const markerStunde = useMemo((): ChartMarker[] => {
+    const letzte = runde?.stunde[runde.stunde.length - 1]?.time ?? 0
+    const punkte: ChartMarker[] = tipps.map((tipp, i) => {
+      const treffer = wp?.tipps[i]
+      return { time: tipp.zeit ?? letzte, art: 'hinweis', preis: tipp.preis, farbe: !treffer ? '#38BDF8' : treffer.zone?.wichtig ? '#22C55E' : treffer.zone ? '#F59E0B' : '#9CA3AF' }
+    })
+    return erklaert ? [...punkte, ...zonenMarker(erklaert)] : punkte
+  }, [erklaert, tipps, wp, runde])
   const erklaeren = (id: string) => {
     setErklaertId((alt) => (alt === id ? null : id))
     stundenChartRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
@@ -216,6 +241,7 @@ export function TopDownPage() {
         ) : (
           <p className="mt-0.5 text-short">Fehlt bei dir.</p>
         )}
+        {wp && vergleich && <p className={`mt-0.5 ${DIAGNOSE_TEXT[diagnose(zone, vergleich, wp)].farbe}`}>{DIAGNOSE_TEXT[diagnose(zone, vergleich, wp)].text}</p>}
       </li>
     )
   }
@@ -300,7 +326,7 @@ export function TopDownPage() {
                       </p>
                     ))}
                   {schritt === 'richtungAufgeloest' && (
-                    <button type="button" onClick={() => setSchritt('zonen')} className={`${KNOPF_AKZENT} mt-3`}>
+                    <button type="button" onClick={() => setSchritt(mitWendepunkten ? 'wendepunkte' : 'zonen')} className={`${KNOPF_AKZENT} mt-3`}>
                       Weiter zu den Zonen
                     </button>
                   )}
@@ -313,11 +339,32 @@ export function TopDownPage() {
           {schritt !== 'richtung' && schritt !== 'richtungAufgeloest' && (
             <section className="mt-4 rounded-xl border border-rand bg-flaeche p-3 sm:p-4">
               <h2 className="text-sm font-semibold text-white">2. Stundenchart: Zonen einzeichnen</h2>
-              {(schritt === 'zonen' || schritt === 'zonenAufgeloest') && (
+              {(schritt === 'wendepunkte' || schritt === 'zonen' || schritt === 'zonenAufgeloest') && (
                 <>
+                  {schritt === 'wendepunkte' && (
+                    <div data-test="wendepunkte-schritt">
+                      <p className="mt-0.5 text-xs text-schrift">
+                        <span className="font-semibold text-white">Zuerst die Wendepunkte:</span> Tippe die Hochs und Tiefs an, an denen der Kurs deutlich gedreht hat – die wichtigsten vier bis acht, beim aktuellen Kurs anfangen. Danach zeichnest du die Bänder.
+                      </p>
+                      <div className="mt-2 flex flex-wrap items-center gap-1.5">
+                        <span className={chip(true)}>
+                          <Crosshair className="h-3.5 w-3.5" /> Punkt antippen
+                        </span>
+                        <button type="button" className={chip(false)} onClick={() => setTipps((x) => x.slice(0, -1))} disabled={tipps.length === 0}>
+                          <Eraser className="h-3.5 w-3.5" /> Letzten weg
+                        </button>
+                        <span className="text-[11px] text-gedimmt">
+                          {tipps.length} {tipps.length === 1 ? 'Punkt' : 'Punkte'}
+                        </span>
+                      </div>
+                    </div>
+                  )}
+                  {schritt !== 'wendepunkte' && (
                   <p className="mt-0.5 text-xs text-gedimmt">
                     Bänder an gebrochenen Kanten (Rollenwechsel), markanten Hochs und Tiefs, Range-Kanten und der Basis starker Bewegungen. Zone = zwei Tipps in den Chart (obere und untere Kante).
+                    {schritt === 'zonen' && tipps.length > 0 && ' Deine Wendepunkte sind als blaue Punkte markiert.'}
                   </p>
+                  )}
                   {schritt === 'zonen' && (
                     <ol className="mt-2 list-decimal space-y-0.5 rounded-lg border border-rand bg-nacht/60 py-2 pl-7 pr-3 text-xs text-schrift" data-test="zonen-regeln">
                       <li>Beim aktuellen Kurs anfangen und nach außen arbeiten.</li>
@@ -349,8 +396,9 @@ export function TopDownPage() {
                       hoehe={schmal ? 360 : 440}
                       indikatoren={INDIKATOREN}
                       zeichnungen={zeichnungen}
-                      zeichenModus={modus}
+                      zeichenModus={schritt === 'wendepunkte' ? 'aus' : modus}
                       onZeichnung={(z) => setZeichnungen((alt) => [...alt, z])}
+                      onPick={schritt === 'wendepunkte' ? (preis, zeit) => setTipps((alt) => [...alt, { preis, ...(zeit !== undefined ? { zeit } : {}) }]) : null}
                       boxen={boxenStunde}
                       marker={markerStunde}
                       kompakteBeschriftung
@@ -363,12 +411,35 @@ export function TopDownPage() {
                   )}
                 </>
               )}
+              {schritt === 'wendepunkte' && (
+                <div className="mt-3 flex flex-wrap items-center gap-2">
+                  <button type="button" onClick={() => setSchritt('zonen')} className={KNOPF_AKZENT}>
+                    {tipps.length ? 'Weiter zu den Bändern' : 'Ohne Wendepunkte weiter'}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      wendepunkteSchalten(false)
+                      setTipps([])
+                      setSchritt('zonen')
+                    }}
+                    className={KNOPF}
+                  >
+                    Zwischenschritt künftig überspringen
+                  </button>
+                </div>
+              )}
               {schritt === 'zonen' && (
                 <div className="mt-3 flex flex-wrap items-center gap-2">
                   <button type="button" onClick={zonenPruefen} className={KNOPF_AKZENT} disabled={anzahlBaender === 0}>
                     Zonen prüfen
                   </button>
                   {anzahlBaender === 0 && <span className="text-xs text-gedimmt">Mindestens ein Band einzeichnen.</span>}
+                  {!mitWendepunkten && (
+                    <button type="button" onClick={() => wendepunkteSchalten(true)} className="tipp text-[11px] text-gedimmt underline hover:text-schrift">
+                      Zwischenschritt „Wendepunkte antippen“ wieder einschalten
+                    </button>
+                  )}
                 </div>
               )}
               {vergleich && (
@@ -389,6 +460,11 @@ export function TopDownPage() {
                       {fehltAmKurs && (
                         <p className="rounded-lg border border-short/40 bg-short/10 p-2 text-xs text-schrift" data-test="zonen-hinweis">
                           Die Zone direkt {fehltAmKurs.seite === 'ueber' ? 'über' : 'unter'} dem Kurs ({spanne(fehltAmKurs.von, fehltAmKurs.bis)}) fehlt. Fang beim aktuellen Kurs an und arbeite dich nach außen.
+                        </p>
+                      )}
+                      {wp && (
+                        <p className="rounded-lg border border-rand bg-nacht/60 p-2 text-xs text-schrift" data-test="wendepunkte-fazit">
+                          {wendepunktFazit(zonen, vergleich, wp)} Punkte im Chart: grün an einer wichtigen Zone, gelb an einer schwachen, grau daneben.
                         </p>
                       )}
                       {zuBreit && (
