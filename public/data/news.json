@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-02T04:24:11.355Z",
+ "lastUpdated": "2026-12-02T05:24:18.732Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/ukraine-gefallene-kuenstliche-befruchtung-100.html",
+   "titel": "Krieg in der Ukraine: Künstliche Befruchtung mit Spermien Gefallener",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-gefallene-kuenstliche-befruchtung-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-02T05:13:26.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Immer mehr ukrainische Soldaten lassen ihre Spermien einfrieren - für den Fall, dass sie an der Front sterben sollten. Doch die Entscheidung für eine Schwangerschaft kommt mit Risiken, vor allem für das Kind. Von Florian Kellermann.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
+   "titel": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
+   "link": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-02T05:11:23.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. A vote and a transition of power could come within days.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.nytimes.com/2026/11/30/world/europe/sweden-election-ulf-kristersson.html",
    "titel": "In Another Blow to Europe’s Left, Sweden Forms a Center-Right Government",
@@ -159,17 +181,6 @@
    "maerkte": [],
    "text": "Ihr Ziel soll ein Unternehmer aus Bayern gewesen sein, der Drohnen in die Ukraine liefert: Die Bundesanwaltschaft hat Anklage gegen zwei mutmaßliche Russland-Spione erhoben. Der Vorwurf lautet \"Vorbereitung einer geheimdienstlichen Tötungso",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
-   "titel": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
-   "link": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-01T19:38:42.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. A vote and a transition of power could come within days.",
-   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/usa-usa-und-tuerkei-einigung-im-streit-um-russische-raketenabwehrsysteme/29669594.html",
@@ -998,21 +1009,10 @@
    "maerkte": [],
    "text": "A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo",
-   "titel": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
-   "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-11-30T15:46:43.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 9,
+  "tagesschau": 10,
   "DW": 8,
   "Spiegel Wirtschaft": 7,
   "FAZ Wirtschaft": 5,
