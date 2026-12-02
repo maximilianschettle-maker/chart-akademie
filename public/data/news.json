@@ -1,16 +1,38 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-02T18:24:19.369Z",
+ "lastUpdated": "2026-12-02T19:24:14.884Z",
  "eintraege": [
   {
    "id": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo",
    "titel": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
    "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
    "quelle": "BBC World",
-   "zeit": "2026-12-02T18:22:50.000Z",
+   "zeit": "2026-12-02T19:01:39.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Six others have been killed in a Russian air strike on the main bus terminal in Ukraine's second largest city, Kharkiv, local officials say.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/f-a-z-exklusiv-deutschlandchef-verlaesst-finanzinvestor-permira-201735389.html",
+   "titel": "F.A.Z. Exklusiv: Deutschlandchef verlässt Finanzinvestor Permira",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/f-a-z-exklusiv-deutschlandchef-verlaesst-finanzinvestor-permira-201735389.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-02T18:31:21.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Das Private-Equity-Haus war schon an Hugo Boss und TeamViewer beteiligt und besitzt den Makler Engel & Völkers. Der Leiter der deutschsprachigen Region, Florian Kreuzer, geht. Künftig führt ein Duo das Büro Frankfurt.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+   "titel": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
+   "link": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-02T18:23:29.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Supporters of Hezbollah, the Iranian-backed militia, blocked roads and clashed with the police after the government escalated efforts to rein it in.",
    "sprache": "en"
   },
   {
@@ -86,17 +108,6 @@
    ],
    "text": "Der Kongress beschleunigt den Bau von Windparks, Pipelines und Stromnetzen. Eine Klausel macht den Staat für die Behinderung von Investitionen haftbar.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-   "titel": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
-   "link": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-02T17:06:20.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Supporters of Hezbollah, the Iranian-backed militia, blocked roads and clashed with the police after the government escalated efforts to rein it in.",
-   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-russische-drohne-schlaegt-vor-deutscher-botschaft-in-kiew-ein/100274543.html",
@@ -1027,25 +1038,14 @@
    "maerkte": [],
    "text": "The leaders of North Korea and China held a summit meeting on Tuesday. Mr. Kim remains heavily dependent on Beijing, which can build leverage by being a conduit between him and President Trump.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.dw.com/de/us-gericht-schiebt-hinrichtung-von-ex-major-hasan-auf/a-80104686",
-   "titel": "US-Gericht schiebt Hinrichtung von Ex-Major Hasan auf",
-   "link": "https://www.dw.com/de/us-gericht-schiebt-hinrichtung-von-ex-major-hasan-auf/a-80104686?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-01T11:00:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Der US-Bürger palästinensischer Herkunft hatte 2009 ein Massaker auf dem Militärstützpunkt Fort Hood in Texas verübt. Verteidigungsminister Hegseth wollte seine Erschießung ursprünglich live übertragen lassen.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 10,
   "DW": 7,
   "Spiegel Wirtschaft": 6,
-  "FAZ Wirtschaft": 7,
-  "Handelsblatt": 4,
+  "FAZ Wirtschaft": 8,
+  "Handelsblatt": 3,
   "BBC World": 6,
   "NYT World": 16,
   "EIA Today in Energy": 1
