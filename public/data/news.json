@@ -1,7 +1,31 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-02T05:24:18.732Z",
+ "lastUpdated": "2026-12-02T06:24:12.972Z",
  "eintraege": [
+  {
+   "id": "https://www.dw.com/de/das-orakel-von-omaha-ist-tot/a-80112999",
+   "titel": "Das \"Orakel von Omaha\" ist tot",
+   "link": "https://www.dw.com/de/das-orakel-von-omaha-ist-tot/a-80112999?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-02T05:57:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "aktien"
+   ],
+   "text": "Warren Buffett war der erfolgreichste Investor aller Zeiten. Seine Fans liebten ihn für seine einfachen und weisen Sprüche und nannten ihn \"das Orakel von Omaha\". Nun ist die Börsenlegende im Alter von 96 gestorben.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.spiegel.de/wirtschaft/nachruf-warren-buffett-mit-ihm-geht-die-gute-seele-des-kapitalismus-a-056da6b2-acfe-4345-8bb1-c9faf2783460",
+   "titel": "Nachruf Warren Buffett: Mit ihm geht die gute Seele des Kapitalismus",
+   "link": "https://www.spiegel.de/wirtschaft/nachruf-warren-buffett-mit-ihm-geht-die-gute-seele-des-kapitalismus-a-056da6b2-acfe-4345-8bb1-c9faf2783460#ref=rss",
+   "quelle": "Spiegel Wirtschaft",
+   "zeit": "2026-12-02T05:53:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Wohltätigkeit statt Luxusjacht: Der Starinvestor und Multimilliardär Warren Buffett war bescheiden und stand für das Gegenmodell zum Silicon-Valley-Kapitalismus der Tech-Oligarchen. Er wird Amerika fehlen.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/europa/ukraine-gefallene-kuenstliche-befruchtung-100.html",
    "titel": "Krieg in der Ukraine: Künstliche Befruchtung mit Spermien Gefallener",
@@ -115,6 +139,17 @@
    "maerkte": [],
    "text": "Several experts criticized President Trump’s decision to promise a long-term end to sanctions without Azerbaijan taking more concrete steps toward peace with Armenia.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/finanzen/maerkte/aktien/buffett-was-die-welt-von-warren-buffett-lernen-kann/100047312.html",
+   "titel": "Investorenlegende: „Risiko entsteht, wenn man nicht weiß, was man tut“ – Was die Welt von Warren Buffett lernen kann",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/aktien/buffett-was-die-welt-von-warren-buffett-lernen-kann/100047312.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-02T00:01:54.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Der Berkshire-Chef war nicht nur einer der erfolgreichsten Investoren der heutigen Zeit. Seine Fans liebten seine prägnanten Ratschläge. Hier eine Auswahl.",
+   "sprache": "de"
   },
   {
    "id": "https://www.handelsblatt.com/finanzen/buffett-risiko-entsteht-wenn-man-nicht-weiss-was-man-tut-was-die-welt-von-buffett-lernen-kann/100047312.html",
@@ -974,49 +1009,14 @@
    "maerkte": [],
    "text": "Union und die SPD erzielen eine Einigung bei der EEG‑Novelle und bringen ein Netzpaket auf den Weg. Neue Photovoltaik-Anlagen auf Hausdächern werden weiter gefördert – aber nur für eine Übergangsfrist.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/spanien-machtpoker-in-madrid-wie-viel-einfluss-bekommt-vox/100273746.html",
-   "titel": "Spanien: Machtpoker in Madrid – wie viel Einfluss bekommt Vox?",
-   "link": "https://www.handelsblatt.com/politik/international/spanien-machtpoker-in-madrid-wie-viel-einfluss-bekommt-vox/100273746.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-11-30T16:18:59.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die Konservativen gewinnen die Wahl, brauchen aber die rechtspopulistische Vox. Um die aus der Regierung zu halten, schlägt eine Regionalpartei ein ungewöhnliches Manöver vor.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-anthropic-verzoegert-ki-modell-um-mindestens-sechs-wochen-faz-200452404.html",
-   "titel": "Business-Ticker: Anthropic verzögert KI-Modell um „mindestens sechs Wochen“",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-anthropic-verzoegert-ki-modell-um-mindestens-sechs-wochen-faz-200452404.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-11-30T15:52:55.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "aktien"
-   ],
-   "text": "Sicherheitsverkehrungen sollen verbessert werden +++ Dangote legt größten Börsengang Afrikas hin +++ Clariant kauft in USA zu +++ Ministerpräsident Lies attackiert Volkswagen im Tarifstreit +++ alle Neuigkeiten im Unternehmen-Liveblog",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
-   "titel": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
-   "link": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
-   "quelle": "NYT World",
-   "zeit": "2026-11-30T15:48:08.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.",
-   "sprache": "en"
   }
  ],
  "quellen": {
   "tagesschau": 10,
-  "DW": 8,
-  "Spiegel Wirtschaft": 7,
+  "DW": 9,
+  "Spiegel Wirtschaft": 8,
   "FAZ Wirtschaft": 5,
-  "Handelsblatt": 6,
+  "Handelsblatt": 4,
   "BBC World": 9,
   "NYT World": 17,
   "EIA Today in Energy": 1
