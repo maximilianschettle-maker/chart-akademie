@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-02T22:24:15.488Z",
+ "lastUpdated": "2026-12-02T23:24:08.973Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html",
+   "titel": "The Aftermath of a Strike in Central Kyiv",
+   "link": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-02T23:08:03.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Amid intensifying Russian strikes on Kyiv, Ukraine, in recent months, two strikes hit the very center of the capital Kyiv — an area long considered relatively safe, wreaking havoc on busy streets lined with restaurants and landmark building",
+   "sprache": "en"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo",
    "titel": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
@@ -135,7 +146,7 @@
    "maerkte": [
     "ruestung"
    ],
-   "text": "The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+   "text": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
    "sprache": "en"
   },
   {
@@ -1027,17 +1038,6 @@
    ],
    "text": "Die EZB-Chefin Christine Lagarde soll Berichten zufolge künftig das Weltwirtschaftsforum leiten. Vor der Wahl am Freitag könnte das Forum seine Amtszeitregeln anpassen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/regional/berlin/berlin-offener-brief-rot-gruen-rot-100.html",
-   "titel": "SPD-Mitglieder werben in offenem Brief für Rot-Grün-Rot in Berlin",
-   "link": "https://www.tagesschau.de/inland/regional/berlin/berlin-offener-brief-rot-gruen-rot-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-01T12:41:38.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Mit einem offenen Brief rufen teils prominente SPD-Mitglieder zu einer Koalition aus Linke, Grünen und SPD in Berlin auf. Sie betonen große Schnittmengen - etwa bei den Themen bezahlbarer Wohnraum und Soziales.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1047,7 +1047,7 @@
   "FAZ Wirtschaft": 8,
   "Handelsblatt": 4,
   "BBC World": 6,
-  "NYT World": 18,
+  "NYT World": 19,
   "EIA Today in Energy": 1
  }
 }
