@@ -1,7 +1,75 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-03T14:24:21.495Z",
+ "lastUpdated": "2026-12-03T15:24:12.493Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo",
+   "titel": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+   "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-03T15:10:27.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html",
+   "titel": "Harry and Meghan Are Denied Taxpayer-Funded Security Once More",
+   "link": "https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-03T15:05:50.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "A committee overseeing high-profile security in Britain said the couple did not need more protection, a blow in a long-running battle over safety.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-russischer-botschafter-im-auswaertigen-amt-eingetroffen/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Russischer Botschafter im Auswärtigen Amt eingetroffen",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-russischer-botschafter-im-auswaertigen-amt-eingetroffen/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-03T14:54:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "EU verschärft Visa-Regeln für russische Staatsbürger +++ Ukraine will Euro statt Dollar als Referenzwährung +++ Botschaft in Kiew nach russischen Angriffen beschädigt +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-ministerpraesidenten-100.html",
+   "titel": "Nun wollen drei für Ministerpräsidentenwahl in Sachsen-Anhalt kandidieren",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-ministerpraesidenten-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-03T14:46:59.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "SPD und Grüne haben sich nach Informationen des ARD-Hauptstadtstudios auf einen weiteren Kandidaten für die Wahl des Ministerpräsidenten in Sachsen-Anhalt geeinigt. Der Name soll am Freitagnachmittag genannt werden.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-der-spritpreisdeckel-ist-ein-lehrstueck-fuer-politiksimulation/100273209.html",
+   "titel": "Kommentar: 75 Tage für nichts und wieder nichts – Der Spritpreisdeckel ist ein Lehrstück für Politiksimulation",
+   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-der-spritpreisdeckel-ist-ein-lehrstueck-fuer-politiksimulation/100273209.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-03T14:46:17.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Monatelang hat sich die Koalition um Höchstpreise für Benzin und Diesel gestritten. Jetzt steht ein Instrument, das kaum etwas bringt. Das zeigt: Deutschland führt die falschen Debatten.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+   "titel": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
+   "link": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-03T14:43:54.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Firefighters were almost done at the opera house in Kyiv when a building nearby was gutted. A day of relentless attacks on the Ukrainian capital was not over.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro",
    "titel": "Race to form new Israeli governing coalition hit by ultimatum",
@@ -60,17 +128,6 @@
    ],
    "text": "Fast 1000 Euro kostet Strom am Donnerstag in der Spitze. Besserung in den nächsten Tagen ist nicht in Sicht. Woran liegt das?",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo",
-   "titel": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-   "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-03T12:24:39.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
-   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/ausland/europa/angriff-deutsche-botschaft-kiew-100.html",
@@ -188,17 +245,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
-   "titel": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
-   "link": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-03T08:18:49.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Firefighters were almost done taming the flames at the drone-struck opera house when another building nearby was gutted. And still the day was not over.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.tagesschau.de/inland/innenpolitik/merkel-sachsen-anhalt-100.html",
    "titel": "Merkel warnt vor Wahl von AfD-Politiker Siegmund",
    "link": "https://www.tagesschau.de/inland/innenpolitik/merkel-sachsen-anhalt-100.html",
@@ -301,6 +347,17 @@
    "sprache": "de"
   },
   {
+   "id": "https://www.handelsblatt.com/unternehmen/energie/energie-strompreis-erreicht-am-donnerstag-aussergewoehnliche-spitze/100274585.html",
+   "titel": "Energie: Strompreis erreicht am Donnerstag außergewöhnliche Spitze",
+   "link": "https://www.handelsblatt.com/unternehmen/energie/energie-strompreis-erreicht-am-donnerstag-aussergewoehnliche-spitze/100274585.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-03T03:00:00.000Z",
+   "kategorie": "energie",
+   "maerkte": [],
+   "text": "Der Irankrieg wirkt sich jetzt auch auf den Strommarkt aus: Elektrizität ist in mehreren europäischen Ländern so teuer wie selten seit der Energiekrise.",
+   "sprache": "de"
+  },
+  {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-krieg-berlin-bremst-beim-kampf-gegen-putins-schattenflotte/100263462.html",
    "titel": "Ukraine-Krieg: Berlin bremst beim Kampf gegen Putins Schattenflotte: Warum zwei Minister sich blockieren",
    "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-berlin-bremst-beim-kampf-gegen-putins-schattenflotte/100263462.html",
@@ -311,17 +368,6 @@
     "oel"
    ],
    "text": "Frankreich und Großbritannien wollen härter gegen russische Tanker vorgehen. Doch Handelsblatt-Recherchen zeigen: Deutschland lähmt ein Streit zwischen Innen- und Verteidigungsministerium.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/unternehmen/energie/energie-strompreis-erreicht-am-donnerstag-aussergewoehnliche-spitze/100274585.html",
-   "titel": "Energie: Strompreis erreicht am Donnerstag außergewöhnliche Spitze",
-   "link": "https://www.handelsblatt.com/unternehmen/energie/energie-strompreis-erreicht-am-donnerstag-aussergewoehnliche-spitze/100274585.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-03T03:00:00.000Z",
-   "kategorie": "energie",
-   "maerkte": [],
-   "text": "Der Irankrieg wirkt sich jetzt auch auf den Strommarkt aus: Elektrizität ist in mehreren europäischen Ländern so teuer wie selten seit der Energiekrise.",
    "sprache": "de"
   },
   {
@@ -1000,60 +1046,16 @@
    "maerkte": [],
    "text": "Der Berkshire-Chef war nicht nur einer der erfolgreichsten Investoren der heutigen Zeit. Seine Fans liebten auch seine prägnanten Ratschläge. Hier eine Auswahl.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/finanzen/maerkte/aktien/buffett-was-die-welt-von-warren-buffett-lernen-kann/100047312.html",
-   "titel": "Investorenlegende: „Risiko entsteht, wenn man nicht weiß, was man tut“ – Was die Welt von Warren Buffett lernen kann",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/aktien/buffett-was-die-welt-von-warren-buffett-lernen-kann/100047312.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-02T00:01:54.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Der Berkshire-Chef war nicht nur einer der erfolgreichsten Investoren der heutigen Zeit. Seine Fans liebten seine prägnanten Ratschläge. Hier eine Auswahl.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/finanzen/buffett-risiko-entsteht-wenn-man-nicht-weiss-was-man-tut-was-die-welt-von-buffett-lernen-kann/100047312.html",
-   "titel": "Buffett: „Risiko entsteht, wenn man nicht weiß, was man tut\" – Was die Welt von Buffett lernen kann",
-   "link": "https://www.handelsblatt.com/finanzen/buffett-risiko-entsteht-wenn-man-nicht-weiss-was-man-tut-was-die-welt-von-buffett-lernen-kann/100047312.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-02T00:01:54.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Der Berkshire-Chef war nicht nur einer der erfolgreichsten Investoren der heutigen Zeit. Seine Fans liebten seine prägnanten Ratschläge. Hier eine Auswahl.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
-   "titel": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
-   "link": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-01T23:16:48.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Hackers apparently using “A.I.-enabled tools” have been compromising online government services and sites for several weeks, the government said.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/soziales/rente-was-der-kompromiss-zur-abschlagsfreien-rente-bedeutet-a-543041e2-5916-46fa-89df-cb51370f1502",
-   "titel": "Rente: Was der Kompromiss zur abschlagsfreien Rente bedeutet",
-   "link": "https://www.spiegel.de/wirtschaft/soziales/rente-was-der-kompromiss-zur-abschlagsfreien-rente-bedeutet-a-543041e2-5916-46fa-89df-cb51370f1502#ref=rss",
-   "quelle": "Spiegel Wirtschaft",
-   "zeit": "2026-12-01T20:05:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Nun liegt doch überraschend ein Kompromiss im Rentenstreit der Koalition vor: Der abschlagsfreie Ruhestand nach 45 Versicherungsjahren soll künftig erst später möglich sein. Ist das eine tragfähige Lösung?",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 9,
-  "DW": 10,
-  "Spiegel Wirtschaft": 5,
-  "FAZ Wirtschaft": 9,
-  "Handelsblatt": 3,
+  "tagesschau": 10,
+  "DW": 9,
+  "Spiegel Wirtschaft": 4,
+  "FAZ Wirtschaft": 6,
+  "Handelsblatt": 5,
   "BBC World": 6,
-  "NYT World": 17,
+  "NYT World": 18,
   "EIA Today in Energy": 1
  }
 }
