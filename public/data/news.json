@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-03T11:24:13.325Z",
+ "lastUpdated": "2026-12-03T12:24:13.311Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo",
+   "titel": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+   "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-03T12:24:39.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
+   "titel": "Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.",
+   "link": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-03T12:10:33.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Two military innovators say they have a formula to advance through the drone-infested battlefield while minimizing losses.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/europa/angriff-deutsche-botschaft-kiew-100.html",
    "titel": "Nach Angriff in Kiew: Bundesregierung bestellt russischen Botschafter ein",
@@ -21,7 +43,7 @@
    "zeit": "2026-12-03T11:03:00.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Legendäre Siege im Ring, bittere Armut danach: Joe Louis kämpft gegen Schmeling - und gegen ein System, das ihn trotz Kriegsspenden in die Steuerschuld treibt. Jetzt spricht Trump eine posthume Begnadigung aus.",
+   "text": "Legendäre Siege im Ring, bittere Armut danach: Joe Louis kämpft gegen Max Schmeling und gegen ein System, das ihn trotz Kriegsspenden in die Steuerschuld treibt. Jetzt spricht Donald Trump eine posthume Begnadigung aus.",
    "sprache": "de"
   },
   {
@@ -55,17 +77,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Amid intensifying Russian strikes on Kyiv, Ukraine, in recent months, two strikes hit the very center of the city, an area long considered relatively safe. The attacks on Kyiv and its suburbs killed at least 10 and injured dozens, according",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
-   "titel": "Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.",
-   "link": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-03T10:14:34.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Two military innovators say they have a formula to advance through the drone-infested battlefield while minimizing losses.",
    "sprache": "en"
   },
   {
@@ -116,17 +127,6 @@
    "maerkte": [],
    "text": "Frankreichs Präsident mahnt im KI-Wettrennen zur Eile und zu konkreten Fortschritten. BMW, Siemens und sechs andere europäische Unternehmen folgen dem Aufruf.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo",
-   "titel": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-   "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-03T08:42:30.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
-   "sprache": "en"
   },
   {
    "id": "https://www.spiegel.de/wirtschaft/rente-koalition-einigt-sich-und-uebersieht-das-eigentliche-problem-a-d000e28e-d8b6-4807-8b1b-69ada07830c6",
@@ -206,6 +206,17 @@
     "aktien"
    ],
    "text": "Der DAX dürfte seinen Erholungskurs am Donnerstag fortsetzen und leicht zulegen. Die Anleger werden aber auf den Ölpreis schielen. Im Nahen Osten könnte die Lage wieder eskalieren.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.spiegel.de/wirtschaft/rente-experte-kritisiert-homoeopathischen-beitrag-zur-stabilisierung-a-73b9bf2a-6bd1-46df-9a83-5b5da84e87ec",
+   "titel": "Rente: Experte kritisiert »homöopathischen Beitrag zur ⁠Stabilisierung«",
+   "link": "https://www.spiegel.de/wirtschaft/rente-experte-kritisiert-homoeopathischen-beitrag-zur-stabilisierung-a-73b9bf2a-6bd1-46df-9a83-5b5da84e87ec#ref=rss",
+   "quelle": "Spiegel Wirtschaft",
+   "zeit": "2026-12-03T06:07:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die Koalition will an der abschlagsfreien Frührente festhalten, gespart werden soll erst ab 2031. Ökonomen warnen vor einem »Kompromiss um des Kompromisses willen«, auch die Arbeitgeber sind erzürnt.",
    "sprache": "de"
   },
   {
@@ -1029,26 +1040,13 @@
    "maerkte": [],
    "text": "Ihr Ziel soll ein Unternehmer aus Bayern gewesen sein, der Drohnen in die Ukraine liefert: Die Bundesanwaltschaft hat Anklage gegen zwei mutmaßliche Russland-Spione erhoben. Der Vorwurf lautet \"Vorbereitung einer geheimdienstlichen Tötungso",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/usa-usa-und-tuerkei-einigung-im-streit-um-russische-raketenabwehrsysteme/29669594.html",
-   "titel": "+++ USA unter Trump +++: USA und Türkei – Einigung im Streit um russische Raketenabwehrsysteme",
-   "link": "https://www.handelsblatt.com/politik/international/usa-usa-und-tuerkei-einigung-im-streit-um-russische-raketenabwehrsysteme/29669594.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-01T19:15:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "halbleiter"
-   ],
-   "text": "Trump erwägt Staatsbeteiligung an Nvidia +++ Vance trifft designierten demokratischen Senator El-Sayed +++ Gericht stoppt vorerst Militärhinrichtung in Texas +++ Der Newsblog.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 11,
+  "tagesschau": 9,
   "DW": 10,
-  "Spiegel Wirtschaft": 7,
-  "FAZ Wirtschaft": 7,
+  "Spiegel Wirtschaft": 5,
+  "FAZ Wirtschaft": 8,
   "Handelsblatt": 3,
   "BBC World": 5,
   "NYT World": 17,
