@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-03T05:24:13.240Z",
+ "lastUpdated": "2026-12-03T06:24:20.290Z",
  "eintraege": [
+  {
+   "id": "https://www.spiegel.de/wirtschaft/renten-experte-kritisiert-homoeopathischen-beitrag-zur-stabilisierung-a-73b9bf2a-6bd1-46df-9a83-5b5da84e87ec",
+   "titel": "Renten-Experte kritisiert »homöopathischen Beitrag zur ⁠Stabilisierung«",
+   "link": "https://www.spiegel.de/wirtschaft/renten-experte-kritisiert-homoeopathischen-beitrag-zur-stabilisierung-a-73b9bf2a-6bd1-46df-9a83-5b5da84e87ec#ref=rss",
+   "quelle": "Spiegel Wirtschaft",
+   "zeit": "2026-12-03T06:07:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die Koalition will an der abschlagsfreien Frührente festhalten, gespart werden soll erst ab 2031. Ökonomen warnen vor einem »Kompromiss um des Kompromisses willen«, auch die Arbeitgeber sind erzürnt.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/fort-hood-attentat-100.html",
+   "titel": "US-Berufungsgericht erlaubt Militärhinrichtung von Attentäter Hasan",
+   "link": "https://www.tagesschau.de/ausland/amerika/fort-hood-attentat-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-03T05:35:43.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Der zum Tode verurteilte Attentäter Hasan darf nun doch vom US-Militär hingerichtet werden. Ein Berufungsgericht hob die Entscheidung einer unteren Instanz auf. Hasans Anwälte wollen jetzt den Supreme Court einschalten.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-was-im-streit-um-reiches-energiepaket-plaene-unterging/100274357.html",
    "titel": "Kommentar: Was im Streit um Reiches Energiepaket-Pläne unterging",
@@ -309,7 +331,7 @@
    "titel": "‘Look How Smug He Is’: Relatives of Slain Filipinos Watch Duterte Trial",
    "link": "https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-02T14:37:05.000Z",
+   "zeit": "2026-12-02T14:37:06.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Families of victims of Rodrigo Duterte’s so-called war on drugs in the Philippines have long waited for accountability. The former president is now being tried in The Hague.",
@@ -1016,32 +1038,10 @@
    "maerkte": [],
    "text": "Es war nicht das erste Mal, dass der nordkoreanische Machthaber Kim Jong Un in Peking empfangen wurde. Mit der Einstufung als Staatsbesuch will China die Verbundenheit beider Staaten diesmal aber besonders herausstellen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/trauerspiel-in-der-energiepolitik-union-laesst-katherina-reiche-im-regen-stehen-201734075.html",
-   "titel": "Solar und Biogas: Trauerspiel in der Energiepolitik",
-   "link": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/trauerspiel-in-der-energiepolitik-union-laesst-katherina-reiche-im-regen-stehen-201734075.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-01T14:27:42.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Ob Rente oder EEG: Die Koalition schlittert von einem Desaster zum nächsten. Hätte die Union noch ordnungspolitische Werte, müsste sie Katherina Reiche stützen, statt sie im Regen stehen zu lassen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-koeln-zahlt-mit-dem-ford-aus-den-preis-fuer-die-deutsche-politik/100274045.html",
-   "titel": "Kommentar: Köln zahlt mit dem Ford-Aus den Preis für die deutsche Politik",
-   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-koeln-zahlt-mit-dem-ford-aus-den-preis-fuer-die-deutsche-politik/100274045.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-01T14:27:28.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Der Abschied war angesichts der Arbeitskosten absehbar – doch er zeigt, woran es dem Standort Deutschland fehlt: Klarheit, Vision und Durchhaltevermögen. Dabei ginge es auch anders.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 10,
+  "tagesschau": 11,
   "DW": 7,
   "Spiegel Wirtschaft": 6,
   "FAZ Wirtschaft": 8,
