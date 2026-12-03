@@ -1,7 +1,32 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-03T19:38:36.655Z",
+ "lastUpdated": "2026-12-03T20:24:22.452Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chef-anhoerung-us-senat-100.html",
+   "titel": "Nvidia-Chef Huang räumt Wissen über Chip-Umleitung nach China ein",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chef-anhoerung-us-senat-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-03T20:10:25.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "halbleiter",
+    "anleihen"
+   ],
+   "text": "Es klingt wie ein James-Bond-Film:Geld, Macht und eine Affäre mit einer Spionin. Vor dem US-Senat räumte Nvidia-Chef Huang ein, dass seine Chips illegal nach China gelangten. Und wie stark war der Druck des Weißen Hauses für seine Rückkehr?",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo",
+   "titel": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+   "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-03T20:08:37.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o",
    "titel": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
@@ -113,17 +138,6 @@
    "maerkte": [],
    "text": "Wie andere Umfragen auch bestätigt der ARD-Deutschlandtrend: Die deutsche Unterstützung für die Ukraine sehen immer mehr Bürger skeptisch. Die Wahl eines AfD-Ministerpräsidenten findet eine Mehrheit beunruhigend.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo",
-   "titel": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-   "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-03T16:49:43.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
-   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/commerzbank-unicredit-laesst-ueber-alle-sieben-vorstaende-abstimmen/100274849.html",
@@ -1033,17 +1047,6 @@
    "maerkte": [],
    "text": "Wohltätigkeit statt Luxusjacht: Der Starinvestor und Multimilliardär Warren Buffett war bescheiden und stand für das Gegenmodell zum Silicon-Valley-Kapitalismus der Techoligarchen. Nun ist er gestorben. Er wird Amerika fehlen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/nachruf-warren-buffett-mit-ihm-geht-die-gute-seele-des-kapitalismus-a-056da6b2-acfe-4345-8bb1-c9faf2783460",
-   "titel": "Nachruf Warren Buffett: Mit ihm geht die gute Seele des Kapitalismus",
-   "link": "https://www.spiegel.de/wirtschaft/nachruf-warren-buffett-mit-ihm-geht-die-gute-seele-des-kapitalismus-a-056da6b2-acfe-4345-8bb1-c9faf2783460#ref=rss",
-   "quelle": "Spiegel Wirtschaft",
-   "zeit": "2026-12-02T05:53:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Wohltätigkeit statt Luxusjacht: Der Starinvestor und Multimilliardär Warren Buffett war bescheiden und stand für das Gegenmodell zum Silicon-Valley-Kapitalismus der Techoligarchen. Nun ist er gestorben. Er wird Amerika fehlen.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1051,7 +1054,7 @@
   "DW": 10,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 7,
-  "Handelsblatt": 4,
+  "Handelsblatt": 3,
   "BBC World": 7,
   "NYT World": 20,
   "EIA Today in Energy": 1
