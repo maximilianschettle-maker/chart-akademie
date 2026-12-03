@@ -1,19 +1,41 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-03T17:24:14.558Z",
+ "lastUpdated": "2026-12-03T18:24:16.381Z",
  "eintraege": [
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/jensen-huang-vor-us-senat-nvidia-chef-raeumt-geopolitische-fehleinschaetzung-ein-201741128.html",
    "titel": "Anhörung im Senat: Jensen Huang: „Ich habe nicht verraten, dass ich Sex mit Alice hatte“",
    "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/jensen-huang-vor-us-senat-nvidia-chef-raeumt-geopolitische-fehleinschaetzung-ein-201741128.html",
    "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-03T17:21:14.000Z",
+   "zeit": "2026-12-03T18:16:40.000Z",
    "kategorie": "konflikte",
    "maerkte": [
     "halbleiter"
    ],
    "text": "Der Nvidia-Chef wird in einer Anhörung vor dem Senat scharf attackiert. Er spricht über seine Affäre mit Alice Huang - und gibt zu, er habe die geopolitische Bedeutung seines Unternehmens unterschätzt.",
    "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/03/world/asia/japan-tokyo-train-bakurocho-station-arrest.html",
+   "titel": "Chinese Man Accused of Pushing Student to Her Death at Tokyo Train Station",
+   "link": "https://www.nytimes.com/2026/12/03/world/asia/japan-tokyo-train-bakurocho-station-arrest.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-03T17:55:38.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The attack on Haruka Yanase, 19, has shocked Japan and prompted some calls for stricter immigration controls.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+   "titel": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
+   "link": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-03T17:34:19.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Firefighters were almost done at the opera house in Kyiv when a building nearby was gutted. A day of relentless attacks on the Ukrainian capital was not over.",
+   "sprache": "en"
   },
   {
    "id": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
@@ -95,17 +117,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.nytimes.com/2026/12/03/world/asia/japan-tokyo-train-bakurocho-station-arrest.html",
-   "titel": "Chinese Man Accused of Pushing Student to Her Death at Tokyo Train Station",
-   "link": "https://www.nytimes.com/2026/12/03/world/asia/japan-tokyo-train-bakurocho-station-arrest.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-03T15:29:50.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The attack on Haruka Yanase, 19, has shocked Japan and prompted some calls for stricter immigration controls.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html",
    "titel": "Harry and Meghan Are Denied Taxpayer-Funded Security Once More",
    "link": "https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html",
@@ -148,17 +159,6 @@
    "maerkte": [],
    "text": "Monatelang hat sich die Koalition um Höchstpreise für Benzin und Diesel gestritten. Jetzt steht ein Instrument, das kaum etwas bringt. Das zeigt: Deutschland führt die falschen Debatten.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
-   "titel": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
-   "link": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-03T14:43:54.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Firefighters were almost done at the opera house in Kyiv when a building nearby was gutted. A day of relentless attacks on the Ukrainian capital was not over.",
-   "sprache": "en"
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro",
@@ -276,7 +276,7 @@
   },
   {
    "id": "https://www.spiegel.de/wirtschaft/diesel-wladimir-putins-treibstoff-sollte-donald-trump-helfen-nun-dreht-der-letzte-tanker-vor-der-us-kueste-ab-a-8a7bde86-4b37-4386-962e-400d0282a503",
-   "titel": "Diesel: Wladimir Putins Treibstoff sollte Donald Trump helfen, nun dreht der letzte Tanker vor der US-Küste ab",
+   "titel": "Diesel: Putins Treibstoff sollte Donald Trump helfen, nun dreht der letzte Tanker vor der US-Küste ab",
    "link": "https://www.spiegel.de/wirtschaft/diesel-wladimir-putins-treibstoff-sollte-donald-trump-helfen-nun-dreht-der-letzte-tanker-vor-der-us-kueste-ab-a-8a7bde86-4b37-4386-962e-400d0282a503#ref=rss",
    "quelle": "Spiegel Wirtschaft",
    "zeit": "2026-12-03T09:04:00.000Z",
@@ -314,7 +314,7 @@
   },
   {
    "id": "https://www.spiegel.de/wirtschaft/rente-koalition-einigt-sich-und-uebersieht-das-eigentliche-problem-a-d000e28e-d8b6-4807-8b1b-69ada07830c6",
-   "titel": "Rente: Koalition einigt sich – und übersieht das eigentliche Problem – Kommentar",
+   "titel": "Rente: Koalition einigt sich und übersieht das eigentliche Problem – Kommentar",
    "link": "https://www.spiegel.de/wirtschaft/rente-koalition-einigt-sich-und-uebersieht-das-eigentliche-problem-a-d000e28e-d8b6-4807-8b1b-69ada07830c6#ref=rss",
    "quelle": "Spiegel Wirtschaft",
    "zeit": "2026-12-03T08:26:00.000Z",
@@ -1051,7 +1051,7 @@
   "DW": 10,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 7,
-  "Handelsblatt": 5,
+  "Handelsblatt": 4,
   "BBC World": 6,
   "NYT World": 20,
   "EIA Today in Energy": 1
