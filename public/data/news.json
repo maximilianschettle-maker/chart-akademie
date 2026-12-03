@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-03T13:24:13.317Z",
+ "lastUpdated": "2026-12-03T14:24:21.495Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro",
+   "titel": "Race to form new Israeli governing coalition hit by ultimatum",
+   "link": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-03T13:51:18.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
+   "titel": "Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.",
+   "link": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-03T13:48:12.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Two military innovators say they have a formula to advance through the drone-infested battlefield while minimizing losses.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-deutschland-bestellt-den-russischen-botschafter-ein/27982126.html",
    "titel": "+++ Ukraine-Krieg +++: Nach Angriffen auf Botschaft in Kiew: Bundesregierung bestellt russischen Botschafter ein",
@@ -48,17 +70,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
-   "titel": "Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.",
-   "link": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-03T12:10:33.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Two military innovators say they have a formula to advance through the drone-infested battlefield while minimizing losses.",
    "sprache": "en"
   },
   {
@@ -1033,17 +1044,6 @@
    "maerkte": [],
    "text": "Nun liegt doch überraschend ein Kompromiss im Rentenstreit der Koalition vor: Der abschlagsfreie Ruhestand nach 45 Versicherungsjahren soll künftig erst später möglich sein. Ist das eine tragfähige Lösung?",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/rente-union-und-spd-einigen-sich-auf-kompromiss-bei-rente-mit-63/100274052.html",
-   "titel": "Rente: Union und SPD einigen sich auf Kompromiss bei „Rente mit 63“",
-   "link": "https://www.handelsblatt.com/politik/deutschland/rente-union-und-spd-einigen-sich-auf-kompromiss-bei-rente-mit-63/100274052.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-01T19:55:32.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Bis zuletzt waren mehrere Punkte der Rentenreform zwischen den Koalitionären umstritten. Nun gibt es nach Handelsblatt-Informationen einen Durchbruch.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1051,8 +1051,8 @@
   "DW": 10,
   "Spiegel Wirtschaft": 5,
   "FAZ Wirtschaft": 9,
-  "Handelsblatt": 4,
-  "BBC World": 5,
+  "Handelsblatt": 3,
+  "BBC World": 6,
   "NYT World": 17,
   "EIA Today in Energy": 1
  }
