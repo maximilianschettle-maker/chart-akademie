@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-03T04:24:11.807Z",
+ "lastUpdated": "2026-12-03T05:24:13.240Z",
  "eintraege": [
   {
    "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-was-im-streit-um-reiches-energiepaket-plaene-unterging/100274357.html",
@@ -27,6 +27,17 @@
    "sprache": "de"
   },
   {
+   "id": "https://www.handelsblatt.com/unternehmen/energie/energie-strompreis-erreicht-am-donnerstag-aussergewoehnliche-spitze/100274585.html",
+   "titel": "Energie: Strompreis erreicht am Donnerstag außergewöhnliche Spitze",
+   "link": "https://www.handelsblatt.com/unternehmen/energie/energie-strompreis-erreicht-am-donnerstag-aussergewoehnliche-spitze/100274585.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-03T03:00:00.000Z",
+   "kategorie": "energie",
+   "maerkte": [],
+   "text": "Der Iran-Krieg wirkt sich jetzt auch auf den Strommarkt aus: Elektrizität ist in mehreren europäischen Ländern so teuer wie selten seit der Energiekrise.",
+   "sprache": "de"
+  },
+  {
    "id": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo",
    "titel": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
    "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
@@ -36,6 +47,17 @@
    "maerkte": [],
    "text": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/altersvorsorge-arbeitgeber-sehen-faulen-kompromiss-bei-der-rente/100274601.html",
+   "titel": "Altersvorsorge: Arbeitgeber sehen „faulen Kompromiss“ bei der Rente",
+   "link": "https://www.handelsblatt.com/politik/deutschland/altersvorsorge-arbeitgeber-sehen-faulen-kompromiss-bei-der-rente/100274601.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-02T23:53:54.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Gegen den absehbaren Rentenkompromiss der schwarz-roten Koalition gibt es geballte Kritik. Der Schelte von Wirtschaftsforschern schließen sich die Arbeitgeber an.",
+   "sprache": "de"
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o",
@@ -1016,28 +1038,6 @@
    "maerkte": [],
    "text": "Der Abschied war angesichts der Arbeitskosten absehbar – doch er zeigt, woran es dem Standort Deutschland fehlt: Klarheit, Vision und Durchhaltevermögen. Dabei ginge es auch anders.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-rente-mit-63-einigung-100.html",
-   "titel": "Regierungskreise: Koalition wohl einig bei Frührente",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-rente-mit-63-einigung-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-01T14:12:44.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die Koalition scheint sich bei der abschlagsfreien Frührente nach 45 Beitragsjahren einig zu sein. Sie soll bleiben. Doch langjährig Versicherte sollen ab 2047 nur noch ein Jahr früher in Rente gehen können.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/unternehmen/industrie/autowerk-ford-in-koeln-ende-nach-fast-100-jahren/100274100.html",
-   "titel": "Ford: Taunus, Fiesta und wilder Streik – Bilder aus fast 100 Jahren Ford-Produktion in Köln",
-   "link": "https://www.handelsblatt.com/unternehmen/industrie/autowerk-ford-in-koeln-ende-nach-fast-100-jahren/100274100.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-01T14:11:02.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Jahrzehntelang war der US-Autobauer der größte Arbeitgeber der Stadt, doch 2028 ist Schluss. Das Kölner Ford-Werk hat Geschichte geschrieben – am Band und außerhalb.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1045,9 +1045,9 @@
   "DW": 7,
   "Spiegel Wirtschaft": 6,
   "FAZ Wirtschaft": 8,
-  "Handelsblatt": 4,
+  "Handelsblatt": 6,
   "BBC World": 6,
-  "NYT World": 18,
+  "NYT World": 17,
   "EIA Today in Energy": 1
  }
 }
