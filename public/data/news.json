@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-03T21:24:12.285Z",
+ "lastUpdated": "2026-12-03T22:24:15.472Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo",
+   "titel": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+   "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-03T22:21:29.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/jensen-huang-vor-us-senat-nvidia-chef-raeumt-geopolitische-fehleinschaetzung-ein-201741128.html",
    "titel": "Anhörung im Senat: Jensen Huang: „Ich habe nicht verraten, dass ich Sex mit Alice hatte“",
@@ -50,17 +61,6 @@
    ],
    "text": "Es klingt wie ein James-Bond-Film: Geld, Macht und eine Affäre mit einer Spionin. Vor dem US-Senat räumte Nvidia-Chef Huang ein, dass seine Chips illegal nach China gelangten. Und wie stark war der Druck des Weißen Hauses für seine Rückkehr",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo",
-   "titel": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-   "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-03T20:08:37.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
-   "sprache": "en"
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o",
@@ -1053,7 +1053,7 @@
   "Spiegel Wirtschaft": 5,
   "FAZ Wirtschaft": 7,
   "Handelsblatt": 3,
-  "BBC World": 7,
+  "BBC World": 6,
   "NYT World": 18,
   "EIA Today in Energy": 1
  }
