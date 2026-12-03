@@ -1,18 +1,40 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-03T18:24:16.381Z",
+ "lastUpdated": "2026-12-03T19:24:13.316Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/wadephul-angriff-botschaft-kiew-100.html",
+   "titel": "Wadephul: Russland hat Beschädigung Botschaft bewusst in Kauf genommen",
+   "link": "https://www.tagesschau.de/ausland/europa/wadephul-angriff-botschaft-kiew-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-03T19:04:50.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Dass eine Drohne nahe der deutschen Botschaft in Kiew abgestürzt ist, sei kein Zufall, sagt Außenminister Wadephul. Russland habe die Schäden bewusst in Kauf genommen. Der Kreml weist die Vorwürfe zurück.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/interview-ki-unterscheidet-nicht-zwischen-guten-und-boesen-absichten/100274023.html",
+   "titel": "Interview: BSI-Präsidentin: „KI unterscheidet nicht zwischen guten und bösen Absichten“",
+   "link": "https://www.handelsblatt.com/politik/deutschland/interview-ki-unterscheidet-nicht-zwischen-guten-und-boesen-absichten/100274023.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-03T19:00:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Künstliche Intelligenz macht Cyberattacken zum Massengeschäft, sagt BSI-Präsidentin Plattner. Im Interview erklärt sie, wie Deutschland Angriffe abwehren kann und was ihre größte Sorge ist.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/jensen-huang-vor-us-senat-nvidia-chef-raeumt-geopolitische-fehleinschaetzung-ein-201741128.html",
    "titel": "Anhörung im Senat: Jensen Huang: „Ich habe nicht verraten, dass ich Sex mit Alice hatte“",
    "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/jensen-huang-vor-us-senat-nvidia-chef-raeumt-geopolitische-fehleinschaetzung-ein-201741128.html",
    "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-03T18:16:40.000Z",
+   "zeit": "2026-12-03T18:59:27.000Z",
    "kategorie": "konflikte",
    "maerkte": [
     "halbleiter"
    ],
-   "text": "Der Nvidia-Chef wird in einer Anhörung vor dem Senat scharf attackiert. Er spricht über seine Affäre mit Alice Huang - und gibt zu, er habe die geopolitische Bedeutung seines Unternehmens unterschätzt.",
+   "text": "Der Nvidia-Chef wird in einer Anhörung vor dem Senat scharf attackiert. Er spricht über seine Affäre mit Alice Huang – und gibt zu, er habe die geopolitische Bedeutung seines Unternehmens unterschätzt.",
    "sprache": "de"
   },
   {
@@ -1022,28 +1044,6 @@
    "maerkte": [],
    "text": "Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. A vote and a transition of power could come within days.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/11/30/world/europe/sweden-election-ulf-kristersson.html",
-   "titel": "In Another Blow to Europe’s Left, Sweden Forms a Center-Right Government",
-   "link": "https://www.nytimes.com/2026/11/30/world/europe/sweden-election-ulf-kristersson.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-02T03:46:02.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "A coalition of parties on the center left won more votes in the general elections in September, but disagreements doomed their chances of taking power.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
-   "titel": "Israeli Extremists Attack 2 Churches in West Bank",
-   "link": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-02T03:35:59.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The buildings were vandalized and set on fire, local officials said. The U.S. ambassador said “Israeli terrorists” were behind the attacks, and called on Israel to arrest the perpetrators.",
-   "sprache": "en"
   }
  ],
  "quellen": {
@@ -1052,7 +1052,7 @@
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 7,
   "Handelsblatt": 4,
-  "BBC World": 6,
+  "BBC World": 5,
   "NYT World": 20,
   "EIA Today in Energy": 1
  }
