@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-03T03:24:19.493Z",
+ "lastUpdated": "2026-12-03T04:24:11.807Z",
  "eintraege": [
   {
    "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-was-im-streit-um-reiches-energiepaket-plaene-unterging/100274357.html",
@@ -342,6 +342,17 @@
     "oel"
    ],
    "text": "Das Thema Ölpreise ist zurück an den Märkten. Angriffe auf Öltanker im Persischen Golf haben die Notierungen steigen lassen - und sorgen für wachsende Nervosität unter Anlegern.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/politik-banaszak-schliesst-koalition-mit-der-linken-nicht-aus/100137034.html",
+   "titel": "+++ Politik +++: Banaszak schließt Koalition mit der Linken nicht aus",
+   "link": "https://www.handelsblatt.com/politik/deutschland/politik-banaszak-schliesst-koalition-mit-der-linken-nicht-aus/100137034.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-02T12:58:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Union warnt SPD vor Abkehr von der politischen Mitte +++ Annäherung im Rentenstreit – Gesetzesentwurf wird überarbeitet +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -1026,17 +1037,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Jahrzehntelang war der US-Autobauer der größte Arbeitgeber der Stadt, doch 2028 ist Schluss. Das Kölner Ford-Werk hat Geschichte geschrieben – am Band und außerhalb.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/wichtige-bruecke-ueber-dnipro-in-kiew-zerstoert-hauptstadt-erstmals-geteilt/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Wichtige Brücke über Dnipro bei Kiew zerstört – Hauptstadt erstmals geteilt",
-   "link": "https://www.handelsblatt.com/politik/international/wichtige-bruecke-ueber-dnipro-in-kiew-zerstoert-hauptstadt-erstmals-geteilt/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-01T14:03:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Auch britische Botschafter-Residenz in Kiew beschädigt +++ Vier Tote bei russischen Angriffen auf Kiew +++ Vermisste Krim-Kinder: Gericht fordert Aufklärung von Moskau ++++ Der Newsblog.",
    "sprache": "de"
   }
  ],
