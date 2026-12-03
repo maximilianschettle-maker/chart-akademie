@@ -1,10 +1,21 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-03T19:24:13.316Z",
+ "lastUpdated": "2026-12-03T19:38:36.655Z",
  "eintraege": [
   {
+   "id": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o",
+   "titel": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+   "link": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-03T19:10:57.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
+   "sprache": "en"
+  },
+  {
    "id": "https://www.tagesschau.de/ausland/europa/wadephul-angriff-botschaft-kiew-100.html",
-   "titel": "Wadephul: Russland hat Beschädigung Botschaft bewusst in Kauf genommen",
+   "titel": "Wadephul: Russland hat Beschädigung der Botschaft bewusst in Kauf genommen",
    "link": "https://www.tagesschau.de/ausland/europa/wadephul-angriff-botschaft-kiew-100.html",
    "quelle": "tagesschau",
    "zeit": "2026-12-03T19:04:50.000Z",
@@ -36,6 +47,17 @@
    ],
    "text": "Der Nvidia-Chef wird in einer Anhörung vor dem Senat scharf attackiert. Er spricht über seine Affäre mit Alice Huang – und gibt zu, er habe die geopolitische Bedeutung seines Unternehmens unterschätzt.",
    "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o",
+   "titel": "Ethiopia backs plans for Prime Minister Abiy to become president",
+   "link": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-03T18:50:25.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.",
+   "sprache": "en"
   },
   {
    "id": "https://www.nytimes.com/2026/12/03/world/asia/japan-tokyo-train-bakurocho-station-arrest.html",
@@ -1022,28 +1044,6 @@
    "maerkte": [],
    "text": "Wohltätigkeit statt Luxusjacht: Der Starinvestor und Multimilliardär Warren Buffett war bescheiden und stand für das Gegenmodell zum Silicon-Valley-Kapitalismus der Techoligarchen. Nun ist er gestorben. Er wird Amerika fehlen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/ukraine-gefallene-kuenstliche-befruchtung-100.html",
-   "titel": "Krieg in der Ukraine: Künstliche Befruchtung mit Spermien Gefallener",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-gefallene-kuenstliche-befruchtung-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-02T05:13:26.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Immer mehr ukrainische Soldaten lassen ihre Spermien einfrieren - für den Fall, dass sie an der Front sterben sollten. Doch die Entscheidung für eine Schwangerschaft kommt mit Risiken, vor allem für das Kind. Von Florian Kellermann.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
-   "titel": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
-   "link": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-02T05:11:24.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. A vote and a transition of power could come within days.",
-   "sprache": "en"
   }
  ],
  "quellen": {
@@ -1052,7 +1052,7 @@
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 7,
   "Handelsblatt": 4,
-  "BBC World": 5,
+  "BBC World": 7,
   "NYT World": 20,
   "EIA Today in Energy": 1
  }
