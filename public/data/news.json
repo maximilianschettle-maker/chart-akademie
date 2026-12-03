@@ -1,7 +1,42 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-03T15:24:12.493Z",
+ "lastUpdated": "2026-12-03T16:24:10.143Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-hauptversammlung-100.html",
+   "titel": "UniCredit will Misstrauensvotum gegen ganzen Commerzbank-Vorstand",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-hauptversammlung-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-03T16:04:18.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die UniCredit erhöht vor der außerordentlichen Hauptversammlung der Commerzbank den Druck auf deren Vorstände. Die italienische Großbank will die Aktionäre über einen Vertrauensentzug abstimmen lassen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.spiegel.de/wirtschaft/service/strompreise-fast-ein-euro-pro-kilowattstunde-strom-so-teuer-wie-fast-noch-nie-a-b09beb3d-7f8e-40a2-a8ec-609def0b220e",
+   "titel": "Strompreise: Fast ein Euro pro Kilowattstunde – Strom so teuer wie fast noch nie",
+   "link": "https://www.spiegel.de/wirtschaft/service/strompreise-fast-ein-euro-pro-kilowattstunde-strom-so-teuer-wie-fast-noch-nie-a-b09beb3d-7f8e-40a2-a8ec-609def0b220e#ref=rss",
+   "quelle": "Spiegel Wirtschaft",
+   "zeit": "2026-12-03T15:40:00.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "An diesem Donnerstag um 16.45 Uhr kostet eine Kilowattstunde Strom im Großhandel rund 99,4 Cent. Teurer war sie bisher nur bei technischen Störungen. Ein Grund dafür ist die deutsche Energiepolitik.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/03/world/asia/japan-tokyo-train-bakurocho-station-arrest.html",
+   "titel": "Chinese Man Accused of Pushing Student to Her Death at Tokyo Train Station",
+   "link": "https://www.nytimes.com/2026/12/03/world/asia/japan-tokyo-train-bakurocho-station-arrest.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-03T15:29:50.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The attack on Haruka Yanase, 19, has shocked Japan and prompted some calls for stricter immigration controls.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo",
    "titel": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
@@ -1013,49 +1048,16 @@
    ],
    "text": "Die Firma hat unzutreffend Mexiko als Herkunftsland für Teile angegeben. Um Abgaben zu vermeiden, wurde laut US-Behörde zudem verschwiegen, dass Bauteile chinesisches Aluminium enthielten.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/warren-buffetts-weisheiten-eine-aktie-weiss-nicht-dass-sie-ihnen-gehoert-a-4aa27b63-a60f-45f0-8896-a50c31bf989a",
-   "titel": "Warren Buffetts Weisheiten: »Eine Aktie weiß nicht, dass sie Ihnen gehört«",
-   "link": "https://www.spiegel.de/wirtschaft/warren-buffetts-weisheiten-eine-aktie-weiss-nicht-dass-sie-ihnen-gehoert-a-4aa27b63-a60f-45f0-8896-a50c31bf989a#ref=rss",
-   "quelle": "Spiegel Wirtschaft",
-   "zeit": "2026-12-02T00:46:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Was Geld investieren und eine katholische Heirat gemeinsam haben? Warren Buffett war immer für einen Spruch zu haben. Ein Überblick über seine Investorenweisheiten.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/01/us/politics/trump-sanctions-azerbaijan.html",
-   "titel": "Trump Removes Longtime Sanctions on Azerbaijan",
-   "link": "https://www.nytimes.com/2026/12/01/us/politics/trump-sanctions-azerbaijan.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-02T00:03:52.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Several experts criticized President Trump’s decision to promise a long-term end to sanctions without Azerbaijan taking more concrete steps toward peace with Armenia.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/finanzen/maerkte/aktien/warren-buffett-was-die-welt-vom-starinvestor-lernen-kann/100047312.html",
-   "titel": "Investorenlegende: „Risiko entsteht, wenn man nicht weiß, was man tut“ – Was die Welt von Warren Buffett lernen kann",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/aktien/warren-buffett-was-die-welt-vom-starinvestor-lernen-kann/100047312.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-02T00:01:54.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Der Berkshire-Chef war nicht nur einer der erfolgreichsten Investoren der heutigen Zeit. Seine Fans liebten auch seine prägnanten Ratschläge. Hier eine Auswahl.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 10,
+  "tagesschau": 8,
   "DW": 9,
-  "Spiegel Wirtschaft": 4,
+  "Spiegel Wirtschaft": 5,
   "FAZ Wirtschaft": 6,
   "Handelsblatt": 5,
   "BBC World": 6,
-  "NYT World": 18,
+  "NYT World": 19,
   "EIA Today in Energy": 1
  }
 }
