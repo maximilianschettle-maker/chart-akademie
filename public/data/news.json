@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-04T12:24:11.421Z",
+ "lastUpdated": "2026-12-04T13:24:15.345Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/pflege-koalition-einigt-sich-auf-aenderungen-der-pflegereform/100275097.html",
+   "titel": "Pflege: Koalition einigt sich auf Änderungen der Pflegereform",
+   "link": "https://www.handelsblatt.com/politik/deutschland/pflege-koalition-einigt-sich-auf-aenderungen-der-pflegereform/100275097.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-04T12:58:56.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Ein Spargesetz soll die Pflegeversicherung 2027 finanziell absichern. Die Regierungsfraktionen nehmen jetzt noch Korrekturen vor, die vor allem Angehörige schützen sollen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/innenpolitik/koalition-aenderungen-pflegereform-100.html",
+   "titel": "Koalition einigt sich auf Änderungen an Pflegereform",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/koalition-aenderungen-pflegereform-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-04T12:45:29.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die Pflegeversicherung ist in der Krise - und die Regierung sucht nach Lösungen. Nach Protesten gegen erste Sparpläne haben die Fraktionen nachgebessert: Die Verhinderungspflege bleibt, wird aber begrenzt. Für den Pflegegrad 1 gibt es Aufsc",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/rohstoffe-ausverkauf-am-rohstoffmarkt-nur-ein-preis-steigt-deutlich/100273664.html",
    "titel": "Rohstoffe: Ausverkauf am Rohstoffmarkt – nur ein Preis steigt deutlich",
@@ -1022,39 +1044,14 @@
    "maerkte": [],
    "text": "Families of victims of Rodrigo Duterte’s so-called war on drugs in the Philippines have long waited for accountability. The former president is now being tried in The Hague.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/ukraine-tote-busbahnhof-charkiw-100.html",
-   "titel": "Mehrere Tote bei russischem Angriff auf Busbahnhof in Charkiw",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-tote-busbahnhof-charkiw-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-02T14:21:53.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Russland hat einen Busbahnhof in der ukrainischen Großstadt Charkiw angegriffen und dabei mindestens sechs Menschen getötet sowie zahlreiche weitere verletzt. Auch in Kiew starben bei russischen Angriffen vier Menschen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.eia.gov/todayinenergy/detail.php",
-   "titel": "Nevada relies on neighboring states for its transport fuels",
-   "link": "https://www.eia.gov/todayinenergy/detail.php?id=68546",
-   "quelle": "EIA Today in Energy",
-   "zeit": "2026-12-02T14:00:00.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "oel",
-    "gas"
-   ],
-   "text": "Nevada relies on neighboring states to supply its markets with transportation fuels such as gasoline and distillate fuel oil, which is primarily diesel. With only one relatively small refinery, the state's major metropolitan areas are prima",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 9,
-  "DW": 6,
+  "tagesschau": 10,
+  "DW": 5,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 5,
-  "Handelsblatt": 6,
+  "Handelsblatt": 7,
   "BBC World": 5,
   "NYT World": 16,
   "EIA Today in Energy": 1
