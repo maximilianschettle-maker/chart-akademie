@@ -1,7 +1,42 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-04T19:14:19.605Z",
+ "lastUpdated": "2026-12-04T20:24:10.328Z",
  "eintraege": [
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/javier-milei-setzt-auf-sanktionen-gegen-oelfoerderung-vor-den-falklandinseln-201741203.html",
+   "titel": "Disput mit London: Mileis Kampf um das Öl vor den Falklandinseln",
+   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/javier-milei-setzt-auf-sanktionen-gegen-oelfoerderung-vor-den-falklandinseln-201741203.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-04T20:12:03.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "Argentinien will mit Sanktionen die Erdölförderung vor den Falklandinseln verhindern. Warum das für Präsident Milei ein wirtschaftspolitisch riskanter Kurs ist.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/usa-trump-sicherheitsberater-bolton-haft-100.html",
+   "titel": "USA: Trumps Ex-Sicherheitsberater Bolton muss 6 Monate in Haft",
+   "link": "https://www.tagesschau.de/ausland/amerika/usa-trump-sicherheitsberater-bolton-haft-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-04T19:52:44.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "John Bolton war bis 2019 Sicherheitsberater von US-Präsident Trump, dann zerstritt er sich mit dem US-Präsidenten. Nun wurde der 78-Jährige zu sechs Monaten Haft verurteilt, weil er geheime Dokumente weitergegeben hatte.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/john-bolton-trumps-ex-sicherheitsberater-zu-haft-verurteilt/100275231.html",
+   "titel": "USA: Trumps Ex-Sicherheitsberater John Bolton zu sechs Monaten Haft verurteilt",
+   "link": "https://www.handelsblatt.com/politik/international/john-bolton-trumps-ex-sicherheitsberater-zu-haft-verurteilt/100275231.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-04T19:24:04.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Während Trumps erster Amtszeit war er zeitweise dessen Nationaler Sicherheitsberater, danach wurde er zu einem seiner schärfsten Kritiker. Nun hat ein Gericht John Bolton verurteilt.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.spiegel.de/wirtschaft/ben-buchanan-wenn-ein-mensch-befiehlt-eine-biowaffe-zu-bauen-wollen-wir-dass-die-maschine-sich-weigert-a-bcae5d0d-8de3-4825-a096-22fd9b11b9b7",
    "titel": "Ben Buchanan: »Wenn ein Mensch befiehlt, eine Biowaffe zu bauen, wollen wir, dass die Maschine sich weigert«",
@@ -14,16 +49,14 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/javier-milei-setzt-auf-sanktionen-gegen-oelfoerderung-vor-den-falklandinseln-201741203.html",
-   "titel": "Disput mit London: Mileis Kampf um das Öl vor den Falklandinseln",
-   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/javier-milei-setzt-auf-sanktionen-gegen-oelfoerderung-vor-den-falklandinseln-201741203.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-04T18:59:22.000Z",
-   "kategorie": "handel",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "Argentinien will mit Sanktionen die Erdölförderung vor den Falklandinseln verhindern. Warum das für Präsident Milei ein wirtschaftspolitisch riskanter Kurs ist.",
+   "id": "https://www.handelsblatt.com/politik/international/usa-supreme-court-lehnt-einspruch-gegen-militaerhinrichtung-ab/29669594.html",
+   "titel": "+++ USA unter Trump +++: Supreme Court lehnt Einspruch gegen Militärhinrichtung ab",
+   "link": "https://www.handelsblatt.com/politik/international/usa-supreme-court-lehnt-einspruch-gegen-militaerhinrichtung-ab/29669594.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-04T18:45:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Trumps Krach um Kennedy Center: Gericht macht Weg für Schließung frei +++ US-Berufungsgericht lässt Klage von Nachrichtenportalen gegen OpenAI wieder zu +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -1012,51 +1045,16 @@
    "maerkte": [],
    "text": "Die Koalition hat sich unter Schmerzen auf ein Energiepaket verständigt. Es enthält mehr positive Elemente als erwartet. Insbesondere für die Industrie gibt es eine Überraschung.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/unternehmen/energie/energie-strompreis-erreicht-am-donnerstag-aussergewoehnliche-spitze/100274585.html",
-   "titel": "Energie: Strompreis erreicht am Donnerstag außergewöhnliche Spitze",
-   "link": "https://www.handelsblatt.com/unternehmen/energie/energie-strompreis-erreicht-am-donnerstag-aussergewoehnliche-spitze/100274585.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-03T03:00:00.000Z",
-   "kategorie": "energie",
-   "maerkte": [],
-   "text": "Der Irankrieg wirkt sich jetzt auch auf den Strommarkt aus: Elektrizität ist in mehreren europäischen Ländern so teuer wie selten seit der Energiekrise.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-krieg-berlin-bremst-beim-kampf-gegen-putins-schattenflotte/100263462.html",
-   "titel": "Ukraine-Krieg: Berlin bremst beim Kampf gegen Putins Schattenflotte: Warum zwei Minister sich blockieren",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-berlin-bremst-beim-kampf-gegen-putins-schattenflotte/100263462.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-03T03:00:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "Frankreich und Großbritannien wollen härter gegen russische Tanker vorgehen. Doch Handelsblatt-Recherchen zeigen: Deutschland lähmt ein Streit zwischen Innen- und Verteidigungsministerium.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo",
-   "titel": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
-   "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-03T00:15:42.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 14,
+  "tagesschau": 15,
   "DW": 6,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 7,
-  "Handelsblatt": 6,
+  "Handelsblatt": 8,
   "BBC World": 3,
-  "NYT World": 15,
+  "NYT World": 14,
   "EIA Today in Energy": 1
  }
 }
