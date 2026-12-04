@@ -1,7 +1,20 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-04T05:24:16.312Z",
+ "lastUpdated": "2026-12-04T06:24:15.237Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/oelpreis-prognose-2027-russland-schattenflotte-100.html",
+   "titel": "Kampf gegen Russlands Schattenflotte: Warum die Ölpreise 2027 sinken könnten",
+   "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/oelpreis-prognose-2027-russland-schattenflotte-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-04T05:23:01.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "Der Westen will den Druck auf Russlands Schattenflotte erhöhen. Die Entwicklung am weltweiten Ölmarkt könnte dabei helfen. Ein Überangebot würde Moskaus Öleinnahmen schmälern - und Benzin, Diesel und Heizöl günstiger machen. Von Angela Göpf",
+   "sprache": "de"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/c3702117kdj5o",
    "titel": "Exiled opposition leader Edmundo González returns to Venezuela",
@@ -1034,25 +1047,14 @@
    "maerkte": [],
    "text": "Erst mal zum Hausarzt? Ärztepräsident Klaus Reinhardt hegt Zweifel, dass Patienten sich den geplanten Regeln unterwerfen wollen. Nach seiner Auffassung könnte etwas anderes helfen: Sanktionen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/wirtschaft/finanzen/buffett-nachruf-100.html",
-   "titel": "US-Investor Buffett ist tot: Bodenständig - und sehr, sehr reich",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/buffett-nachruf-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-02T06:46:37.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Sein Spitzname \"Orakel von Omaha\" zeugte von seinem legendären Ruf: Warren Buffett ist mit 96 Jahren gestorben. Der US-Investor und -Wohltäter war reich wie sonst fast niemand - und lebte doch bescheiden. Von N. Barth.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 10,
+  "tagesschau": 11,
   "DW": 10,
   "Spiegel Wirtschaft": 5,
   "FAZ Wirtschaft": 7,
-  "Handelsblatt": 5,
+  "Handelsblatt": 4,
   "BBC World": 6,
   "NYT World": 17,
   "EIA Today in Energy": 1
