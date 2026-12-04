@@ -1,7 +1,21 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-04T21:24:12.118Z",
+ "lastUpdated": "2026-12-04T22:24:09.659Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/technik/ki/tech-tsmc-investiert-weitere-100-milliarden-dollar-in-den-usa/100275239.html",
+   "titel": "Tech: TSMC investiert weitere 100 Milliarden Dollar in den USA",
+   "link": "https://www.handelsblatt.com/technik/ki/tech-tsmc-investiert-weitere-100-milliarden-dollar-in-den-usa/100275239.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-04T22:01:14.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "eurusd",
+    "halbleiter"
+   ],
+   "text": "Der taiwanische Chipkonzern will seinen Standort in Arizona auf zwölf Anlagen zur Fertigung und Montage ausbauen. US-Präsident Donald Trump feiert das Vorhaben als Erfolg seiner Zollpolitik.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o",
    "titel": "US Supreme Court will not stop Fort Hood attacker's execution",
@@ -10,7 +24,7 @@
    "zeit": "2026-12-04T21:00:52.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times.",
+   "text": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times. It is now scheduled for Saturday.",
    "sprache": "en"
   },
   {
@@ -1034,17 +1048,6 @@
    "maerkte": [],
    "text": "Die Koalition will an der abschlagsfreien Frührente festhalten, gespart werden soll erst ab 2031. Ökonomen warnen vor einem »Kompromiss um des Kompromisses willen«, auch die Arbeitgeber sind erzürnt.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/fort-hood-attentat-100.html",
-   "titel": "US-Berufungsgericht erlaubt Militärhinrichtung von Attentäter Hasan",
-   "link": "https://www.tagesschau.de/ausland/amerika/fort-hood-attentat-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-03T05:35:43.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Der zum Tode verurteilte Attentäter Hasan darf nun doch vom US-Militär hingerichtet werden. Ein Berufungsgericht hob die Entscheidung einer unteren Instanz auf. Hasans Anwälte wollen jetzt den Supreme Court einschalten.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1052,7 +1055,7 @@
   "DW": 6,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 7,
-  "Handelsblatt": 8,
+  "Handelsblatt": 9,
   "BBC World": 4,
   "NYT World": 14,
   "EIA Today in Energy": 1
