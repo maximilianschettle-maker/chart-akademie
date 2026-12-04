@@ -1,7 +1,31 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-04T07:24:14.351Z",
+ "lastUpdated": "2026-12-04T08:24:11.588Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/papua-ausschreitungen-tote-100.html",
+   "titel": "Mindestens 62 Tote bei Ausschreitungen in indonesischer Provinz Papua",
+   "link": "https://www.tagesschau.de/ausland/asien/papua-ausschreitungen-tote-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-04T08:22:30.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Zwischen Separatisten der Provinz Papua und der indonesischen Regierung gibt es immer wieder Gewalt. Bei jüngsten Protesten kamen mindestens 62 Menschen ums Leben. Auslöser war ein Gerücht.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/kryptowaehrung-bitcoin-verliert-weiter-rutsch-unter-50.000-dollar-droht/100275002.html",
+   "titel": "Kryptowährung: Bitcoin verliert weiter – Rutsch unter 50.000 Dollar droht",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/kryptowaehrung-bitcoin-verliert-weiter-rutsch-unter-50.000-dollar-droht/100275002.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-04T08:00:49.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "Auf Wochensicht verliert die digitale Währung mehr als 18 Prozent. Grund für die Verunsicherung war eine gemeinsame Warnung von US-Techkonzernen vor Risiken bei der Datenverschlüsselung.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/nach-nvidia-affaere-neues-ki-modell-aus-china-nutzt-huawei-chips/100275000.html",
    "titel": "Minimax: Nach Nvidia-Affäre: Neues KI-Modell aus China nutzt Huawei-Chips",
@@ -1027,38 +1051,14 @@
    "maerkte": [],
    "text": "Die Koalition hat in letzter Minute einen Kompromiss beim Spritpreisdeckel gefunden. Autobahntankstellen sollen nach SPIEGEL-Informationen nun doch unter den Deckel fallen – mit einem deutlichen Aufschlag.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/pp-und-vox-planen-in-spanien-weniger-steuern-und-mehr-wohnungen-accg-201733791.html",
-   "titel": "Nach Spanien-Wahl: Weniger Steuern und mehr Wohnungen, aber wie?",
-   "link": "https://www.faz.net/aktuell/wirtschaft/pp-und-vox-planen-in-spanien-weniger-steuern-und-mehr-wohnungen-accg-201733791.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-02T08:26:03.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Nach dem Wahlsieg der spanischen Rechten lässt sich die künftige Wirtschafts- und Finanzpolitik erst in groben Zügen erkennen. Einig ist man sich über eine Verlängerung der Laufzeit der Kernkraftwerke.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/trump-deal-auch-der-letzte-diesel-tanker-vor-den-usa-dreht-ab/100274342.html",
-   "titel": "Energie: Trumps Deal mit Putin ohne Wert – Auch der letzte Diesel-Tanker vor den USA dreht ab",
-   "link": "https://www.handelsblatt.com/politik/international/trump-deal-auch-der-letzte-diesel-tanker-vor-den-usa-dreht-ab/100274342.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-02T07:55:51.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "Der Tanker „Agioi Fanendes“, zuletzt auf dem Weg in Richtung US-Ostküste, verlässt seine Route. Donald Trumps umstrittener Deal mit Russland droht daher ohne Wirkung zu verpuffen.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 10,
-  "DW": 10,
+  "tagesschau": 11,
+  "DW": 9,
   "Spiegel Wirtschaft": 5,
-  "FAZ Wirtschaft": 7,
-  "Handelsblatt": 5,
+  "FAZ Wirtschaft": 6,
+  "Handelsblatt": 6,
   "BBC World": 6,
   "NYT World": 17,
   "EIA Today in Energy": 1
