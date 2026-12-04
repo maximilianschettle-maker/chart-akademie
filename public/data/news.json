@@ -1,7 +1,42 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-04T17:24:13.250Z",
+ "lastUpdated": "2026-12-04T18:24:15.166Z",
  "eintraege": [
+  {
+   "id": "https://www.spiegel.de/wirtschaft/weltwirtschaftsforum-waehlt-christine-lagarde-zur-neuen-praesidentin-a-b92c84e3-7d50-4856-86d9-e902f1838768",
+   "titel": "Weltwirtschaftsforum wählt Christine Lagarde zur neuen Präsidentin",
+   "link": "https://www.spiegel.de/wirtschaft/weltwirtschaftsforum-waehlt-christine-lagarde-zur-neuen-praesidentin-a-b92c84e3-7d50-4856-86d9-e902f1838768#ref=rss",
+   "quelle": "Spiegel Wirtschaft",
+   "zeit": "2026-12-04T18:08:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "Christine Lagarde war schon französische Wirtschafts- und Finanzministerin, IWF-Chefin und EZB-Präsidentin. Nächster Job: die Leitung des Weltwirtschaftsforums in Davos.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
+   "titel": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
+   "link": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-04T17:47:34.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Gadi Eisenkot, the former military chief looking to oust Prime Minister Benjamin Netanyahu, sought to reassure voters as he tries to secure the backing of an ultra-Orthodox party.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/verbaende-ueber-eeg-zank-um-energiegesetze-gefaehrdet-investitionen-201745903.html",
+   "titel": "appell der Verbände: „Zank um Energiegesetze gefährdet Investitionen“",
+   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/verbaende-ueber-eeg-zank-um-energiegesetze-gefaehrdet-investitionen-201745903.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-04T17:29:32.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Mehr als 40 große Vereinigungen fordern schnellere Entscheidungen: Die Koalition soll sich beim Erneuerbare-Energien-Gesetz und dem Netzpaket zusammenraufen.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/04/world/europe/king-charles-ai-regulation-ditchley.html",
    "titel": "King Charles Urged Tech Giants to Put A.I. in ‘Service to Humanity.’ That May Have to Wait.",
@@ -87,7 +122,7 @@
   },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/china-schickt-die-militaerroboter-los-201745207.html",
-   "titel": "Beitrag im Staatsfernsehen: China schickt die Militärroboter los",
+   "titel": "Beitrag im Staats-TV: China schickt die Militärroboter los",
    "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/china-schickt-die-militaerroboter-los-201745207.html",
    "quelle": "FAZ Wirtschaft",
    "zeit": "2026-12-04T15:45:40.000Z",
@@ -1012,50 +1047,15 @@
    "maerkte": [],
    "text": "Russland hat die Ukraine mit einer weiteren schweren Angriffswelle überzogen. In Kiew wurden mindestens acht Menschen getötet, eine Drohne schlug nahe der deutschen Botschaft ein. Auch in anderen Landesteilen kamen Menschen ums Leben.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ex-kanzlerin-merkel-fuer-mehr-europaeische-diplomatie-zu-ukraine-krieg/100274586.html",
-   "titel": "Ex-Kanzlerin: Merkel für mehr europäische Diplomatie zu Ukraine-Krieg",
-   "link": "https://www.handelsblatt.com/politik/international/ex-kanzlerin-merkel-fuer-mehr-europaeische-diplomatie-zu-ukraine-krieg/100274586.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-02T20:20:24.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die Verhandlungen über ein Ende des russischen Krieges gegen die Ukraine laufen vor allem über die USA. Die frühere Kanzlerin wirbt für eine bedeutendere Rolle Europas.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-russische-drohne-schlaegt-vor-deutscher-botschaft-in-kiew-ein/100274543.html",
-   "titel": "Ukraine: Russische Drohne schlägt vor deutscher Botschaft in Kiew ein",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-russische-drohne-schlaegt-vor-deutscher-botschaft-in-kiew-ein/100274543.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-02T19:59:35.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Bei massiven Angriffen mitten im historischen Zentrum wurden mehrere Menschen getötet. Sie erinnern daran, dass Russland bei der Bombardierung der ukrainischen Städte keine Grenzen mehr kennt.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/nato-aussenministertreffen-106.html",
-   "titel": "Abschuss russischer Raketen entzweit NATO-Staaten",
-   "link": "https://www.tagesschau.de/ausland/europa/nato-aussenministertreffen-106.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-02T19:44:13.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "Die Sorge über eine Ausweitung von Russlands Krieg nimmt zu - darüber sind sich die NATO-Außenminister in Brüssel einig. Nicht aber in der Frage, ob russische Objekte schon im ukrainischen Luftraum mit NATO-Gerät abgeschossen werden sollten",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 15,
   "DW": 6,
-  "Spiegel Wirtschaft": 2,
-  "FAZ Wirtschaft": 5,
+  "Spiegel Wirtschaft": 3,
+  "FAZ Wirtschaft": 6,
   "Handelsblatt": 7,
-  "BBC World": 4,
+  "BBC World": 3,
   "NYT World": 16,
   "EIA Today in Energy": 1
  }
