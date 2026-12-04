@@ -1,7 +1,93 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-04T15:24:18.518Z",
+ "lastUpdated": "2026-12-04T16:24:09.568Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/04/world/europe/king-charles-ai-regulation-ditchley.html",
+   "titel": "King Charles Urged Tech Giants to Put A.I. in ‘Service to Humanity.’ That May Have to Wait.",
+   "link": "https://www.nytimes.com/2026/12/04/world/europe/king-charles-ai-regulation-ditchley.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-04T16:18:02.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "A set of 10 principles developed after the king hosted a summit of A.I. leaders in Scotland steers away from calling for tough new regulations on the industry.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
+   "titel": "Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.",
+   "link": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-04T16:14:24.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Two military innovators say they have a formula to advance through the drone-infested battlefield while minimizing losses.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/russland-eskalation-general-breuer-100.html",
+   "titel": "General Breuer: \"Gefährlichste Phase in meinen 42 Jahren als Soldat\"",
+   "link": "https://www.tagesschau.de/ausland/europa/russland-eskalation-general-breuer-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-04T16:07:03.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "ruestung"
+   ],
+   "text": "Die aktuellen massiven Angriffe Russlands auf die Ukraine seien hochgefährlich, sagt der künftige oberste europäische NATO-Militär, General Breuer. Die NATO müsse schneller werden - damit sie von den aktuellen Ereignissen nicht überholt wir",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/europaeische-sanktionen-gegen-russlands-schattenflotte-ausgeweitet-100.html",
+   "titel": "Sanktionen gegen Russische Schattenflotte sollen ausgeweitet werden",
+   "link": "https://www.tagesschau.de/ausland/europa/europaeische-sanktionen-gegen-russlands-schattenflotte-ausgeweitet-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-04T16:07:03.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "Russland macht mit maroden Tankern unter fremder Flagge Milliarden - und finanziert so den Ukraine-Krieg. Die EU und Großbritannien wollen nun mit neuen Sanktionen das \"Ökosystem der Schattenflotte\" treffen - darunter auch die Kapitäne.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/schuldspruch-mord-v-mann-100.html",
+   "titel": "Hells-Angels-Rocker wegen Mordes an V-Mann schuldig gesprochen",
+   "link": "https://www.tagesschau.de/inland/schuldspruch-mord-v-mann-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-04T16:04:03.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "In Spanien ist ein deutscher Hells-Angels-Rocker wegen des Mordes an einem Mann aus Hessen schuldig gesprochen worden. Das Opfer war ein V-Mann der Frankfurter Polizei, der im Kokain-Geschäft eingesetzt wurde. Von F. Flade, R. Pinkert und J",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/china-schickt-die-militaerroboter-los-201745207.html",
+   "titel": "Beitrag im Staatsfernsehen: China schickt die Militärroboter los",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/china-schickt-die-militaerroboter-los-201745207.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-04T15:45:40.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "halbleiter"
+   ],
+   "text": "Chinas Staatsmedien präsentieren einen humanoiden Militärroboter. Ein wichtiger Partner des Herstellers hat enge Verbindungen zu Nvidia.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/aktien-crash-bei-kupfer-und-gold-als-einstiegschance-fuer-minenwerte/100271610.html",
+   "titel": "Aktien: Crash bei Kupfer und Gold als Einstiegschance für Minenwerte?",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/aktien-crash-bei-kupfer-und-gold-als-einstiegschance-fuer-minenwerte/100271610.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-04T15:30:19.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "gold",
+    "aktien"
+   ],
+   "text": "Das Ende des KI-Hypes lässt Kupfer und Gold zeitweise auf den tiefsten Stand seit mehr als einem Jahr fallen – und Minenaktien gleich mit. Sollten Anleger zukaufen oder warten?",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/europa/eu-telefonat-propaganda-100.html",
    "titel": "EU bezeichnet angebliches Gesprächsprotokoll als russische Propaganda",
@@ -44,19 +130,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Bund und Länder sollen künftig bei der Drohnenabwehr zusammenarbeiten. Das beschlossen die Innenminister auf ihrer Herbsttagung. Uneinig blieben sie hingegen beim Thema Böllerverbot.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/europaeische-sanktionen-gegen-russlands-schattenflotte-ausgeweitet-100.html",
-   "titel": "Sanktionen gegen Russische Schattenflotte sollen ausgeweitet werden",
-   "link": "https://www.tagesschau.de/ausland/europa/europaeische-sanktionen-gegen-russlands-schattenflotte-ausgeweitet-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-04T14:25:54.000Z",
-   "kategorie": "handel",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "Russland macht mit maroden Tankern unter fremder Flagge Milliarden - und finanziert so den Ukraine-Krieg. Die EU und Großbritannien wollen nun mit neuen Sanktionen das \"Ökosystem der Schattenflotte\" treffen - darunter auch die Kapitäne.",
    "sprache": "de"
   },
   {
@@ -109,7 +182,7 @@
   },
   {
    "id": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
-   "titel": "Attacks on Black Sea Shipping Threaten Global Food Supplies",
+   "titel": "Attacks on Black Sea Shipping Choke Ukraine and Russia Food Exports",
    "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
    "quelle": "NYT World",
    "zeit": "2026-12-04T11:19:33.000Z",
@@ -582,17 +655,6 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
-   "titel": "Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.",
-   "link": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-03T13:48:13.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Two military innovators say they have a formula to advance through the drone-infested battlefield while minimizing losses.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-deutschland-bestellt-den-russischen-botschafter-ein/27982126.html",
    "titel": "+++ Ukraine-Krieg +++: Nach Angriffen auf Botschaft in Kiew: Bundesregierung bestellt russischen Botschafter ein",
    "link": "https://www.handelsblatt.com/politik/international/ukraine-deutschland-bestellt-den-russischen-botschafter-ein/27982126.html",
@@ -983,77 +1045,16 @@
    "maerkte": [],
    "text": "Das Private-Equity-Haus war schon an Hugo Boss und TeamViewer beteiligt und besitzt den Makler Engel & Völkers. Der Leiter der deutschsprachigen Region, Florian Kreuzer, geht. Künftig führt ein Duo das Büro Frankfurt.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-   "titel": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
-   "link": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-02T18:23:29.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Supporters of Hezbollah, the Iranian-backed militia, blocked roads and clashed with the police after the government escalated efforts to rein it in.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/tiktok-in-europa-wolfram-weimer-will-joint-venture-erzwingen-201732881.html",
-   "titel": "Videoplattform: Der Weg zu einem Verkauf von TikTok in Europa ist weit",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/tiktok-in-europa-wolfram-weimer-will-joint-venture-erzwingen-201732881.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-02T17:58:03.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Medienstaatsminister Wolfram Weimer will mit TikTok über ein europäisches Gemeinschaftsunternehmen verhandeln. In Amerika kam es wegen US-Sanktionen so. Wie realistisch ist ein Joint Venture in Europa?",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/recycling-als-erfolgsgeheimnis-warum-aurubis-zum-kupferrecycler-wurde-201737425.html",
-   "titel": "Wo Oma recht hatte: Recycling als Erfolgsgeheimnis",
-   "link": "https://www.faz.net/aktuell/wirtschaft/recycling-als-erfolgsgeheimnis-warum-aurubis-zum-kupferrecycler-wurde-201737425.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-02T17:40:38.000Z",
-   "kategorie": "energie",
-   "maerkte": [],
-   "text": "Chinesische Firmen kaufen in Europa Kupferschrott. Brüssel setzt auf Ausfuhrbeschränkungen, denn in alten Autos und Handys stecken wertvolle Rohstoffe.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-nvidia-buffett-100.html",
-   "titel": "Marktbericht: DAX schließt erneut im Plus",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-nvidia-buffett-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-02T17:30:23.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "oel",
-    "halbleiter",
-    "aktien"
-   ],
-   "text": "Nach dem schwachen November hat der deutsche Aktienmarkt wieder Fahrt aufgenommen. Erneut beendete der DAX den Handel heute mit Gewinnen - trotz steigender Ölpreise und Schlagzeilen rund um Nvidia.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/us-kongress-beschleunigt-genehmigungen-fuer-energieprojekte-201737622.html",
-   "titel": "SChneller mit deregulierung: USA erleichtern den Bau von Energieprojekten",
-   "link": "https://www.faz.net/aktuell/wirtschaft/us-kongress-beschleunigt-genehmigungen-fuer-energieprojekte-201737622.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-02T17:21:37.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "gas"
-   ],
-   "text": "Der Kongress beschleunigt den Bau von Windparks, Pipelines und Stromnetzen. Eine Klausel macht den Staat für die Behinderung von Investitionen haftbar.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 13,
+  "tagesschau": 15,
   "DW": 6,
   "Spiegel Wirtschaft": 2,
-  "FAZ Wirtschaft": 4,
+  "FAZ Wirtschaft": 5,
   "Handelsblatt": 7,
   "BBC World": 4,
-  "NYT World": 16,
+  "NYT World": 17,
   "EIA Today in Energy": 1
  }
 }
