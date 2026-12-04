@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-04T09:24:16.963Z",
+ "lastUpdated": "2026-12-04T14:24:12.634Z",
  "termine": [
   {
    "id": "us:arbeitsmarkt:2026-12-04",
@@ -208,10 +208,10 @@
    "region": "us",
    "indikator": "arbeitsmarkt",
    "titel": "Arbeitslosenquote USA",
-   "periode": "2026-10",
-   "wert": 4.1,
+   "periode": "2026-11",
+   "wert": 4,
    "einheit": "%",
-   "vorher": 4.2,
+   "vorher": 4.1,
    "quelle": "FRED (UNRATE)",
    "link": "https://fred.stlouisfed.org/series/UNRATE"
   },
@@ -219,10 +219,10 @@
    "region": "us",
    "indikator": "arbeitsmarkt",
    "titel": "Neue Stellen USA (Payrolls)",
-   "periode": "2026-10",
-   "wert": 165,
+   "periode": "2026-11",
+   "wert": -6,
    "einheit": "Tsd.",
-   "vorher": 60,
+   "vorher": 144,
    "quelle": "FRED (PAYEMS)",
    "link": "https://fred.stlouisfed.org/series/PAYEMS"
   },
