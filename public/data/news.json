@@ -1,7 +1,77 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-04T14:24:12.634Z",
+ "lastUpdated": "2026-12-04T15:24:18.518Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/eu-telefonat-propaganda-100.html",
+   "titel": "EU bezeichnet angebliches Gesprächsprotokoll als russische Propaganda",
+   "link": "https://www.tagesschau.de/ausland/europa/eu-telefonat-propaganda-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-04T15:18:40.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Bis 2029 Krieg in der Ukraine - darauf sollen sich einem angeblichen Geprächsprotokoll zufolge London und Paris verständigt haben. Beide Länder weisen es als Fälschung zurück, die EU warnt vor russischer Propaganda.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/handel-eu-plant-neue-ausgleichszoelle-gegen-billig-exporte-aus-china/100274111.html",
+   "titel": "Handel: Autos, Maschinenbau, Chemie – EU plant neue Ausgleichszölle gegen China",
+   "link": "https://www.handelsblatt.com/politik/international/handel-eu-plant-neue-ausgleichszoelle-gegen-billig-exporte-aus-china/100274111.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-04T15:06:00.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Die EU entwickelt neue Instrumente, um gegen Dumping aus China vorzugehen. Schon in den kommenden Wochen könnte Brüssel zudem weitere Schutzzölle auf Chemieprodukte verhängen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/satelliten-krieg-was-weltall-waffen-k%C3%B6nnen/a-80142489",
+   "titel": "Satelliten-Krieg? Was Weltall-Waffen können",
+   "link": "https://www.dw.com/de/satelliten-krieg-was-weltall-waffen-können/a-80142489?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-04T15:03:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "USA, Russland, China und jetzt auch Deutschland: Immer mehr Länder wollen im Weltraum aufrüsten. Warum Satelliten die Hauptziele sind und wie die Waffen sich unterscheiden.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/innenpolitik/beschluesse-innenministerkonferenz-hamburg-100.html",
+   "titel": "Innenminister fassen Beschlüsse zu Drohnenabwehr und Schutzräumen",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/beschluesse-innenministerkonferenz-hamburg-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-04T14:41:17.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Bund und Länder sollen künftig bei der Drohnenabwehr zusammenarbeiten. Das beschlossen die Innenminister auf ihrer Herbsttagung. Uneinig blieben sie hingegen beim Thema Böllerverbot.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/europaeische-sanktionen-gegen-russlands-schattenflotte-ausgeweitet-100.html",
+   "titel": "Sanktionen gegen Russische Schattenflotte sollen ausgeweitet werden",
+   "link": "https://www.tagesschau.de/ausland/europa/europaeische-sanktionen-gegen-russlands-schattenflotte-ausgeweitet-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-04T14:25:54.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "Russland macht mit maroden Tankern unter fremder Flagge Milliarden - und finanziert so den Ukraine-Krieg. Die EU und Großbritannien wollen nun mit neuen Sanktionen das \"Ökosystem der Schattenflotte\" treffen - darunter auch die Kapitäne.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/schattenflotte-18-westliche-staaten-wollen-russlands-tanker-gemeinsam-stoppen/100273881.html",
+   "titel": "Schattenflotte: „Bedrohung der Sicherheit Europas“: 18 westliche Staaten wollen Russlands Tanker gemeinsam stoppen",
+   "link": "https://www.handelsblatt.com/politik/international/schattenflotte-18-westliche-staaten-wollen-russlands-tanker-gemeinsam-stoppen/100273881.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-04T13:56:36.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "Ukraine-Unterstützer demonstrieren in Paris Entschlossenheit im Kampf gegen die Schattenflotte. Deutschland zeigte sich dabei zuletzt zögerlich, hat nun aber zugestimmt.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/deutschland/pflege-koalition-einigt-sich-auf-aenderungen-der-pflegereform/100275097.html",
    "titel": "Pflege: Koalition einigt sich auf Änderungen der Pflegereform",
@@ -213,6 +283,17 @@
    "maerkte": [],
    "text": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/technik/ki/technologie-das-sind-die-spektakulaersten-ki-cyberangriffe/100274496.html",
+   "titel": "Technologie: Diese spektakulären Cyberangriffe sind allein in den letzten Monaten passiert",
+   "link": "https://www.handelsblatt.com/technik/ki/technologie-das-sind-die-spektakulaersten-ki-cyberangriffe/100274496.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-04T03:00:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Durch den leichten Zugang zu vorgefertigten Hacker-Baukästen rechnen Experten in Zukunft mit deutlich mehr Attacken im Netz. Fälle der jüngsten Vergangenheit könnten Blaupausen sein.",
+   "sprache": "de"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/weisses-haus-trump-signalisiert-grenzen-fuer-unterstuetzung-von-huang/100274941.html",
@@ -963,96 +1044,15 @@
    ],
    "text": "Der Kongress beschleunigt den Bau von Windparks, Pipelines und Stromnetzen. Eine Klausel macht den Staat für die Behinderung von Investitionen haftbar.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html",
-   "titel": "With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant",
-   "link": "https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-02T16:28:19.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Canada, the province of Ontario and a union are in talks with the car-maker Stellantis on reversing the plant sale and resuming production.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-krieg-russische-drohne-stuerzt-vor-deutscher-botschaft-in-kiew-ab/100274535.html",
-   "titel": "Ukraine-Krieg: Russische Drohne stürzt vor deutscher Botschaft in Kiew ab",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-russische-drohne-stuerzt-vor-deutscher-botschaft-in-kiew-ab/100274535.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-02T16:18:25.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Mehrere Menschen sterben durch russische Drohnenangriffe in Kiew. Eine Drohne schlägt in der Nähe der deutschen Botschaft im Zentrum Kiews ein.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/asien/papst-angriffe-kirchen-westjordanland-100.html",
-   "titel": "Papst verurteilt Angriffe auf Kirchen und Kloster im Westjordanland",
-   "link": "https://www.tagesschau.de/ausland/asien/papst-angriffe-kirchen-westjordanland-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-02T16:03:38.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Mit scharfen Worten hat Papst Leo XIV. die Angriffe auf zwei Kirchen und ein Kloster im Westjordanland angeprangert. Israelische Siedler hatten dort Wände beschmiert und Feuer gelegt. Auch Israels Führung zeigte sich entsetzt.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-der-rentenkompromiss-der-keiner-ist/100274360.html",
-   "titel": "Kommentar: Der Rentenkompromiss, der keiner ist",
-   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-der-rentenkompromiss-der-keiner-ist/100274360.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-02T14:55:25.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Union und SPD retten den Koalitionsfrieden, indem sie Zumutungen für die Bürger auf den Sankt-Nimmerleins-Tag verschieben. Die Rechnung bezahlt mal wieder die Jugend.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/wadephul-beschwoert-einheit-von-nato-und-osze-gegenueber-putin/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Russische Drohne stürzt vor deutscher Botschaft in Kiew ab",
-   "link": "https://www.handelsblatt.com/politik/international/wadephul-beschwoert-einheit-von-nato-und-osze-gegenueber-putin/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-02T14:53:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "Wadephul beschwört Einheit von Nato und OSZE gegenüber Putin +++ Russische Benzinproduktion um ein Viertel eingebrochen +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/aurubis-kursabsturz-trotz-glaenzender-kupfernachfrage-201737786.html",
-   "titel": "Rekorddividende und Kursabsturz: Sind die goldenen Zeiten für Aurubis vorbei?",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/aurubis-kursabsturz-trotz-glaenzender-kupfernachfrage-201737786.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-02T14:40:36.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "aktien"
-   ],
-   "text": "Seit Juni hat sich der Aktienkurs für Aurubis halbiert. Tatsächlich sieht es so aus, als hätte der Kupferkonzern eine Verschnaufpause vor sich. Aber der Markt ist intakt.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html",
-   "titel": "‘Look How Smug He Is’: Relatives of Slain Filipinos Watch Duterte Trial",
-   "link": "https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-02T14:37:06.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Families of victims of Rodrigo Duterte’s so-called war on drugs in the Philippines have long waited for accountability. The former president is now being tried in The Hague.",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 10,
-  "DW": 5,
+  "tagesschau": 13,
+  "DW": 6,
   "Spiegel Wirtschaft": 2,
-  "FAZ Wirtschaft": 5,
-  "Handelsblatt": 5,
-  "BBC World": 5,
+  "FAZ Wirtschaft": 4,
+  "Handelsblatt": 7,
+  "BBC World": 4,
   "NYT World": 16,
   "EIA Today in Energy": 1
  }
