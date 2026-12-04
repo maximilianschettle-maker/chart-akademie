@@ -1,13 +1,26 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-04T11:24:09.266Z",
+ "lastUpdated": "2026-12-04T12:24:11.421Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/rohstoffe-ausverkauf-am-rohstoffmarkt-nur-ein-preis-steigt-deutlich/100273664.html",
+   "titel": "Rohstoffe: Ausverkauf am Rohstoffmarkt – nur ein Preis steigt deutlich",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/rohstoffe-ausverkauf-am-rohstoffmarkt-nur-ein-preis-steigt-deutlich/100273664.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-04T11:52:37.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "aktien"
+   ],
+   "text": "Der Crash bei KI-Aktien reißt den Großteil der Rohstoffe im November mit nach unten. Einer der wenigen Gewinner ist ein Energieträger – dessen europäisches Pendant zählt zu den Verlierern.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
    "titel": "Attacks on Black Sea Shipping Threaten Global Food Supplies",
    "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-04T11:19:32.000Z",
+   "zeit": "2026-12-04T11:19:33.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Russia and Ukraine had good harvests this year, but food the world needs can’t get out, as commercial ships stay away from the Black Sea, now the world’s deadliest waterway.",
@@ -61,7 +74,7 @@
   },
   {
    "id": "https://www.handelsblatt.com/technik/ki/cyberangriffe-wie-ki-hackern-die-macht-ueber-daten-konten-und-maschinen-verleiht/100273222.html",
-   "titel": "IT-Sicherheit: „Jetzt ermöglicht unsere Nachlässigkeit den perfekten Sturm“: KI macht jeden Anfänger zum gefährlichen Hacker",
+   "titel": "IT-Sicherheit: Das gefährlichste Tool des Internets: „Jetzt ermöglicht unsere Nachlässigkeit den perfekten Sturm“",
    "link": "https://www.handelsblatt.com/technik/ki/cyberangriffe-wie-ki-hackern-die-macht-ueber-daten-konten-und-maschinen-verleiht/100273222.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-04T09:15:00.000Z",
@@ -1034,24 +1047,11 @@
    ],
    "text": "Nevada relies on neighboring states to supply its markets with transportation fuels such as gasoline and distillate fuel oil, which is primarily diesel. With only one relatively small refinery, the state's major metropolitan areas are prima",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo",
-   "titel": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
-   "link": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-02T13:50:57.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.",
-   "sprache": "en"
   }
  ],
  "quellen": {
   "tagesschau": 9,
-  "DW": 7,
+  "DW": 6,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 5,
   "Handelsblatt": 6,
