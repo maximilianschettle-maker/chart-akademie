@@ -1,7 +1,42 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-04T08:24:11.588Z",
+ "lastUpdated": "2026-12-04T09:24:16.963Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/technik/ki/cyberangriffe-wie-ki-hackern-die-macht-ueber-daten-konten-und-maschinen-verleiht/100273222.html",
+   "titel": "IT-Sicherheit: Das gefährlichste Tool des Internets: Wie KI Hackern die Macht über Daten, Konten und Maschinen verleiht",
+   "link": "https://www.handelsblatt.com/technik/ki/cyberangriffe-wie-ki-hackern-die-macht-ueber-daten-konten-und-maschinen-verleiht/100273222.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-04T09:15:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Datendiebstahl in fünf Minuten: Mit Software-Baukästen wie Artex können Hacker Cyberangriffe automatisieren – dank Künstlicher Intelligenz. Experten warnen vor KI-Attacken als Massenphänomen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-usa-beraten-mit-berlin-london-und-paris-ueber-ukraine/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: USA beraten mit Vertretern aus Berlin, London und Paris über Ukraine",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-usa-beraten-mit-berlin-london-und-paris-ueber-ukraine/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-04T09:06:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Fünf Tote bei Zwischenfall in russischem Atomzentrum +++ Rubio zweifelt an Russlands Ernsthaftigkeit bei Ukraine-Gesprächen +++ Rückhalt für Ukraine-Hilfen nimmt ab +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/nach-nvidia-affaere-neues-ki-modell-aus-china-nutzt-huawei-chips/100275000.html",
+   "titel": "Minimax: Nach Nvidia-Affäre: Neues KI-Modell aus China nutzt Huawei-Chips",
+   "link": "https://www.handelsblatt.com/politik/international/nach-nvidia-affaere-neues-ki-modell-aus-china-nutzt-huawei-chips/100275000.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-04T08:53:33.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "halbleiter"
+   ],
+   "text": "Nach der Verschärfung der US-Exportkontrollen für Chips setzen Chinas KI-Labore verstärkt auf heimische Prozessoren. Das lässt sich auch beim KI-Start-up Minimax beobachten.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/asien/papua-ausschreitungen-tote-100.html",
    "titel": "Mindestens 62 Tote bei Ausschreitungen in indonesischer Provinz Papua",
@@ -11,6 +46,19 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Zwischen Separatisten der Provinz Papua und der indonesischen Regierung gibt es immer wieder Gewalt. Bei jüngsten Protesten kamen mindestens 62 Menschen ums Leben. Auslöser war ein Gerücht.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/kryptowaehrung-bitcoin-verliert-weiter-und-koennte-unter-50.000-dollar-rutschen/100275002.html",
+   "titel": "Kryptowährung: Bitcoin verliert weiter – und könnte unter 50.000 Dollar rutschen",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/kryptowaehrung-bitcoin-verliert-weiter-und-koennte-unter-50.000-dollar-rutschen/100275002.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-04T08:00:49.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "Auf Wochensicht verliert die digitale Währung mehr als 18 Prozent. Grund für die Verunsicherung war eine gemeinsame Warnung von US-Techkonzernen vor Risiken bei der Datenverschlüsselung.",
    "sprache": "de"
   },
   {
@@ -24,19 +72,6 @@
     "eurusd"
    ],
    "text": "Auf Wochensicht verliert die digitale Währung mehr als 18 Prozent. Grund für die Verunsicherung war eine gemeinsame Warnung von US-Techkonzernen vor Risiken bei der Datenverschlüsselung.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/nach-nvidia-affaere-neues-ki-modell-aus-china-nutzt-huawei-chips/100275000.html",
-   "titel": "Minimax: Nach Nvidia-Affäre: Neues KI-Modell aus China nutzt Huawei-Chips",
-   "link": "https://www.handelsblatt.com/politik/international/nach-nvidia-affaere-neues-ki-modell-aus-china-nutzt-huawei-chips/100275000.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-04T07:21:05.000Z",
-   "kategorie": "handel",
-   "maerkte": [
-    "halbleiter"
-   ],
-   "text": "Nach der Verschärfung der US-Exportkontrollen für Chips setzen Chinas KI-Labore verstärkt auf heimische Prozessoren. Das lässt sich auch beim KI-Start-up Minimax beobachten.",
    "sprache": "de"
   },
   {
@@ -1016,49 +1051,14 @@
    ],
    "text": "Ed Miliband says Britain's support for Ukraine is \"unshakeable\" as he arrived to a meeting of Nato foreign secretaries.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukrainekrieg-us-aussenminister-rubio-warnt-russland-vor-eskalation/100274139.html",
-   "titel": "Nato: US-Außenminister Rubio warnt Russland vor Ausweitung des Ukraine-Kriegs",
-   "link": "https://www.handelsblatt.com/politik/international/ukrainekrieg-us-aussenminister-rubio-warnt-russland-vor-eskalation/100274139.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-02T11:16:26.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "Die Nato-Außenminister verurteilen den russischen Schattenkrieg gegen Europa scharf. Marco Rubio nennt die Lage „alarmierend“. Die Ukraine dringt auf mehr Flugabwehr.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/meinung/kolumnen/asia-techonomics-china-ruestet-mit-robotern-im-handelsstreit-auf/100274129.html",
-   "titel": "Asia Techonomics: China verschärft Exportregeln für Roboter – Aktien der Firmen fallen",
-   "link": "https://www.handelsblatt.com/meinung/kolumnen/asia-techonomics-china-ruestet-mit-robotern-im-handelsstreit-auf/100274129.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-02T10:00:36.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Peking rüstet mit Robotern im Handelsstreit auf. Betroffen sind Vierbeiner, Komponenten und Software. Das soll die USA treffen, wirkt sich aber auch auf heimische Hersteller aus.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/service/spritpreisdeckel-neue-regelung-der-koalition-umfasst-nun-doch-autobahntankstellen-a-14b7509d-9a59-4b0c-8767-d68245330c82",
-   "titel": "Spritpreisdeckel umfasst nun doch Autobahntankstellen",
-   "link": "https://www.spiegel.de/wirtschaft/service/spritpreisdeckel-neue-regelung-der-koalition-umfasst-nun-doch-autobahntankstellen-a-14b7509d-9a59-4b0c-8767-d68245330c82#ref=rss",
-   "quelle": "Spiegel Wirtschaft",
-   "zeit": "2026-12-02T09:15:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die Koalition hat in letzter Minute einen Kompromiss beim Spritpreisdeckel gefunden. Autobahntankstellen sollen nach SPIEGEL-Informationen nun doch unter den Deckel fallen – mit einem deutlichen Aufschlag.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 11,
-  "DW": 9,
+  "tagesschau": 10,
+  "DW": 8,
   "Spiegel Wirtschaft": 5,
   "FAZ Wirtschaft": 6,
-  "Handelsblatt": 6,
+  "Handelsblatt": 7,
   "BBC World": 6,
   "NYT World": 17,
   "EIA Today in Energy": 1
