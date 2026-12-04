@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-04T20:24:10.328Z",
+ "lastUpdated": "2026-12-04T21:24:12.118Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o",
+   "titel": "US Supreme Court will not stop Fort Hood attacker's execution",
+   "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-04T21:00:52.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/usa-hinrichtung-fort-hood-supreme-court-100.html",
+   "titel": "USA: Supreme Court erlaubt Militärhinrichtung von Attentäter",
+   "link": "https://www.tagesschau.de/ausland/amerika/usa-hinrichtung-fort-hood-supreme-court-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-04T20:51:52.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Todesstrafe gegen den Ford-Hood-Attentäter Hasan darf vollstreckt werden. Der Supreme Court wies Hasans Bitte um Aufschub seiner Exekution ab. Nun soll er am Samstag von US-Soldaten erschossen werden.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/javier-milei-setzt-auf-sanktionen-gegen-oelfoerderung-vor-den-falklandinseln-201741203.html",
    "titel": "Disput mit London: Mileis Kampf um das Öl vor den Falklandinseln",
@@ -83,7 +105,7 @@
   },
   {
    "id": "https://www.spiegel.de/wirtschaft/weltwirtschaftsforum-waehlt-christine-lagarde-zur-neuen-praesidentin-a-b92c84e3-7d50-4856-86d9-e902f1838768",
-   "titel": "Weltwirtschaftsforum wählt Christine Lagarde zur neuen Präsidentin",
+   "titel": "Davos: Weltwirtschaftsforum wählt Christine Lagarde zur neuen Präsidentin",
    "link": "https://www.spiegel.de/wirtschaft/weltwirtschaftsforum-waehlt-christine-lagarde-zur-neuen-praesidentin-a-b92c84e3-7d50-4856-86d9-e902f1838768#ref=rss",
    "quelle": "Spiegel Wirtschaft",
    "zeit": "2026-12-04T18:08:00.000Z",
@@ -1023,28 +1045,6 @@
    "maerkte": [],
    "text": "Der zum Tode verurteilte Attentäter Hasan darf nun doch vom US-Militär hingerichtet werden. Ein Berufungsgericht hob die Entscheidung einer unteren Instanz auf. Hasans Anwälte wollen jetzt den Supreme Court einschalten.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/videos/cj752xn29g41o",
-   "titel": "Watch: Moment drone strike hits near Kyiv Opera House",
-   "link": "https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-03T05:11:47.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Dashcam footage captured the moment a Russian drone struck central Kyiv.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-was-im-streit-um-reiches-energiepaket-plaene-unterging/100274357.html",
-   "titel": "Kommentar: Was im Streit um Reiches Energiepaket-Pläne unterging",
-   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-was-im-streit-um-reiches-energiepaket-plaene-unterging/100274357.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-03T03:01:48.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die Koalition hat sich unter Schmerzen auf ein Energiepaket verständigt. Es enthält mehr positive Elemente als erwartet. Insbesondere für die Industrie gibt es eine Überraschung.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1053,7 +1053,7 @@
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 7,
   "Handelsblatt": 8,
-  "BBC World": 3,
+  "BBC World": 4,
   "NYT World": 14,
   "EIA Today in Energy": 1
  }
