@@ -1,7 +1,53 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-04T18:24:15.166Z",
+ "lastUpdated": "2026-12-04T19:14:19.605Z",
  "eintraege": [
+  {
+   "id": "https://www.spiegel.de/wirtschaft/ben-buchanan-wenn-ein-mensch-befiehlt-eine-biowaffe-zu-bauen-wollen-wir-dass-die-maschine-sich-weigert-a-bcae5d0d-8de3-4825-a096-22fd9b11b9b7",
+   "titel": "Ben Buchanan: »Wenn ein Mensch befiehlt, eine Biowaffe zu bauen, wollen wir, dass die Maschine sich weigert«",
+   "link": "https://www.spiegel.de/wirtschaft/ben-buchanan-wenn-ein-mensch-befiehlt-eine-biowaffe-zu-bauen-wollen-wir-dass-die-maschine-sich-weigert-a-bcae5d0d-8de3-4825-a096-22fd9b11b9b7#ref=rss",
+   "quelle": "Spiegel Wirtschaft",
+   "zeit": "2026-12-04T19:05:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Unter US-Präsident Joe Biden war Ben Buchanan Sonderberater für künstliche Intelligenz. Er sieht enorme Gefahren, aber auch einen Weg, um die Technologie zum Nutzen der Menschheit zu entwickeln.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/javier-milei-setzt-auf-sanktionen-gegen-oelfoerderung-vor-den-falklandinseln-201741203.html",
+   "titel": "Disput mit London: Mileis Kampf um das Öl vor den Falklandinseln",
+   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/javier-milei-setzt-auf-sanktionen-gegen-oelfoerderung-vor-den-falklandinseln-201741203.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-04T18:59:22.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "Argentinien will mit Sanktionen die Erdölförderung vor den Falklandinseln verhindern. Warum das für Präsident Milei ein wirtschaftspolitisch riskanter Kurs ist.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/work-and-stay-agentur-kritik-an-entscheidung-fuer-fachkraefte-in-deutschland-201744211.html",
+   "titel": "Work-And-Stay-Agentur: Kein Abschied vom Bürokratiewust?",
+   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/work-and-stay-agentur-kritik-an-entscheidung-fuer-fachkraefte-in-deutschland-201744211.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-04T18:40:12.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Mit der Work-and-Stay-Agentur will die Koalition ausländischen Fachkräften das Ankommen und Bleiben in Deutschland leichter machen. Doch nun wurde eine Entscheidung getroffen, die für Unmut sorgt.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/gruene-parteispitze-draengt-auf-afdverbotsverfahren/100274405.html",
+   "titel": "Parteitag: „Ich glaub, es hackt“ – Grünen-Spitze fordert AfD-Verbotsverfahren und kritisiert Koalition",
+   "link": "https://www.handelsblatt.com/politik/deutschland/gruene-parteispitze-draengt-auf-afdverbotsverfahren/100274405.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-04T18:30:57.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Zum Auftakt ihres Parteitags kurz vor der Ministerpräsidentenwahl in Sachsen-Anhalt macht Parteichef Banaszak gegen die AfD mobil. Die Grünen wollen sich aber auch selbst verändern.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.spiegel.de/wirtschaft/weltwirtschaftsforum-waehlt-christine-lagarde-zur-neuen-praesidentin-a-b92c84e3-7d50-4856-86d9-e902f1838768",
    "titel": "Weltwirtschaftsforum wählt Christine Lagarde zur neuen Präsidentin",
@@ -1001,62 +1047,16 @@
    "maerkte": [],
    "text": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/altersvorsorge-arbeitgeber-sehen-faulen-kompromiss-bei-der-rente/100274601.html",
-   "titel": "Altersvorsorge: Arbeitgeber sehen „faulen Kompromiss“ bei der Rente",
-   "link": "https://www.handelsblatt.com/politik/deutschland/altersvorsorge-arbeitgeber-sehen-faulen-kompromiss-bei-der-rente/100274601.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-02T23:53:54.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Gegen den absehbaren Rentenkompromiss der schwarz-roten Koalition gibt es geballte Kritik. Der Schelte von Wirtschaftsforschern schließen sich die Arbeitgeber an.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o",
-   "titel": "Rubio warns Ukraine war risks spreading into other countries",
-   "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-02T23:41:16.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/02/world/africa/uae-sudan-war-mediating-saudi.html",
-   "titel": "The U.A.E. Quits Group Aiming to End Sudan’s War",
-   "link": "https://www.nytimes.com/2026/12/02/world/africa/uae-sudan-war-mediating-saudi.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-02T21:31:22.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The decision could strengthen a bid by a former top Emirati diplomat to become the next Secretary General of the United Nations.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html",
-   "titel": "Russische Drohne schlägt vor deutscher Botschaft in Kiew ein",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-02T21:28:40.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Russland hat die Ukraine mit einer weiteren schweren Angriffswelle überzogen. In Kiew wurden mindestens acht Menschen getötet, eine Drohne schlug nahe der deutschen Botschaft ein. Auch in anderen Landesteilen kamen Menschen ums Leben.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 15,
+  "tagesschau": 14,
   "DW": 6,
-  "Spiegel Wirtschaft": 3,
-  "FAZ Wirtschaft": 6,
-  "Handelsblatt": 7,
+  "Spiegel Wirtschaft": 4,
+  "FAZ Wirtschaft": 7,
+  "Handelsblatt": 6,
   "BBC World": 3,
-  "NYT World": 16,
+  "NYT World": 15,
   "EIA Today in Energy": 1
  }
 }
