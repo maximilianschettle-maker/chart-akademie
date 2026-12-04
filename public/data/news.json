@@ -1,10 +1,32 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-04T09:24:16.963Z",
+ "lastUpdated": "2026-12-04T10:19:39.103Z",
  "eintraege": [
   {
+   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/einigung-zu-pflegereform-der-pflegegrad-1-wird-vorerst-nicht-abgeschafft-accg-201743987.html",
+   "titel": "Pflegereform: Koalition einigt sich: Der Pflegegrad 1 wird vorerst nicht abgeschafft",
+   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/einigung-zu-pflegereform-der-pflegegrad-1-wird-vorerst-nicht-abgeschafft-accg-201743987.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-04T10:03:39.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die Koalition hat sich auf einen Bestandsschutz geeinigt: Bis Juli 2028 müssen die Pflegekassen selbst für leichte Fälle auch weiterhin Haushaltshilfen bezahlen. Die Verhinderungspflege bleibt erhalten.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-jetzt-ist-die-spd-genau-die-partei-die-sie-nie-sein-wollte/100274788.html",
+   "titel": "Kommentar: Jetzt ist die SPD genau die Partei, die sie nie sein wollte",
+   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-jetzt-ist-die-spd-genau-die-partei-die-sie-nie-sein-wollte/100274788.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-04T09:42:56.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Lange war der Vorwurf, die SPD sei die Reform-Blockiererin, unberechtigt. Doch nun haben sich die Sozialdemokraten als Status-quo-Partei eingerichtet und halten den Fortschritt auf.",
+   "sprache": "de"
+  },
+  {
    "id": "https://www.handelsblatt.com/technik/ki/cyberangriffe-wie-ki-hackern-die-macht-ueber-daten-konten-und-maschinen-verleiht/100273222.html",
-   "titel": "IT-Sicherheit: Das gefährlichste Tool des Internets: Wie KI Hackern die Macht über Daten, Konten und Maschinen verleiht",
+   "titel": "IT-Sicherheit: „Jetzt ermöglicht unsere Nachlässigkeit den perfekten Sturm“: KI macht jeden Anfänger zum gefährlichen Hacker",
    "link": "https://www.handelsblatt.com/technik/ki/cyberangriffe-wie-ki-hackern-die-macht-ueber-daten-konten-und-maschinen-verleiht/100273222.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-04T09:15:00.000Z",
@@ -172,7 +194,7 @@
   },
   {
    "id": "https://www.spiegel.de/wirtschaft/soziales/streit-ueber-eeg-und-netzpaket-energie-chaostage-in-der-union-a-e612175e-f632-4634-a9b6-60ddb4c6dc4f",
-   "titel": "Streit über EEG und Netzpaket: Energie-Chaostage in der Union",
+   "titel": "Katherina Reiche: Streit um EEG – Union stellt eben erst gefundenen Kompromiss infrage",
    "link": "https://www.spiegel.de/wirtschaft/soziales/streit-ueber-eeg-und-netzpaket-energie-chaostage-in-der-union-a-e612175e-f632-4634-a9b6-60ddb4c6dc4f#ref=rss",
    "quelle": "Spiegel Wirtschaft",
    "zeit": "2026-12-03T20:25:00.000Z",
@@ -1027,40 +1049,16 @@
    ],
    "text": "Russland und die Ukraine überziehen sich weiter gegenseitig mit Drohnenangriffen. Zwischenfälle gab es in letzter Zeit aber auch woanders. US-Außenminister Marco Rubio zeigt sich sehr besorgt.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/warren-buffett-ist-tot-das-orakel-von-omaha-ist-verstummt-a-62555f6f-4aec-42ee-96b2-ec2a204582ff",
-   "titel": "Warren Buffett ist tot: Das Orakel von Omaha ist verstummt",
-   "link": "https://www.spiegel.de/wirtschaft/warren-buffett-ist-tot-das-orakel-von-omaha-ist-verstummt-a-62555f6f-4aec-42ee-96b2-ec2a204582ff#ref=rss",
-   "quelle": "Spiegel Wirtschaft",
-   "zeit": "2026-12-02T11:23:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Mit Menschen tat er sich manchmal schwer, mit Geld konnte er umgehen wie kein anderer: Der Milliardär Warren Buffett war der wohl größte Investor unserer Zeit – und einer mit einem moralischen Kompass.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o",
-   "titel": "UK to sanction 'Russia's answer' to Starlink satellite system",
-   "link": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-02T11:20:30.000Z",
-   "kategorie": "handel",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "Ed Miliband says Britain's support for Ukraine is \"unshakeable\" as he arrived to a meeting of Nato foreign secretaries.",
-   "sprache": "en"
   }
  ],
  "quellen": {
   "tagesschau": 10,
   "DW": 8,
-  "Spiegel Wirtschaft": 5,
-  "FAZ Wirtschaft": 6,
-  "Handelsblatt": 7,
+  "Spiegel Wirtschaft": 3,
+  "FAZ Wirtschaft": 5,
+  "Handelsblatt": 6,
   "BBC World": 6,
-  "NYT World": 17,
+  "NYT World": 16,
   "EIA Today in Energy": 1
  }
 }
