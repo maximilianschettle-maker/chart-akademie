@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-05T03:24:18.420Z",
+ "lastUpdated": "2026-12-05T05:24:15.095Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html",
+   "titel": "Sudan’s War Looms Over the Race to Lead the United Nations",
+   "link": "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-05T05:01:18.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Britain is blocking an Emirati diplomat’s bid to lead the United Nations over her country’s role in the war in Sudan, testing relations with a powerful Gulf ally.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-krieg-nato-eu-und-ukraine-draengen-moskau-auf-einen-termin-fuer-friedensgespraeche/100275257.html",
    "titel": "Ukraine-Krieg: Nato, EU und Ukraine drängen Moskau auf einen Termin für Friedensgespräche",
@@ -1038,17 +1049,6 @@
    "maerkte": [],
    "text": "Es wäre ein \"Einschnitt\": Ex-Kanzlerin Merkel hat eindringlich davor gewarnt, dem AfD-Politiker Siegmund in Sachsen-Anhalt bei der Ministerpräsidentenwahl zum Sieg zu verhelfen - auch ihre eigene Partei.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/news-kompakt-neuer-druck-auf-trump-im-fall-epstein/a-80125258",
-   "titel": "News kompakt: Neuer Druck auf Trump im Fall Epstein",
-   "link": "https://www.dw.com/de/news-kompakt-neuer-druck-auf-trump-im-fall-epstein/a-80125258?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-03T07:59:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "In den USA kommt in den Fall des Sexualstraftäters Epstein Bewegung, Bundeskanzler Merz verurteilt Drohnenangriff auf deutsche Botschaft in Kyjiw und Historiker Joshe Zimmermann ist tot. Der DW-Nachrichtenüberblick.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1057,8 +1057,8 @@
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 7,
   "Handelsblatt": 8,
-  "BBC World": 4,
-  "NYT World": 14,
+  "BBC World": 1,
+  "NYT World": 15,
   "EIA Today in Energy": 1
  }
 }
