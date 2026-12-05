@@ -1,7 +1,62 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-05T08:24:09.165Z",
+ "lastUpdated": "2026-12-05T09:24:10.786Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/crp3eze24w1po",
+   "titel": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+   "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-05T08:54:40.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
+   "titel": "Krieg gegen die Ukraine: Wieder Angriffe auf Kiew mit Toten",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-05T08:39:58.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Nach den Angriffen diese Woche mit vielen Toten galt ein Tag der Trauer - doch auch am Freitagabend fielen wieder Raketen auf die Ukraine. Das russische Militär tötete dabei mindestens zwei Menschen in Kiew.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/usa-supreme-court-lehnt-einspruch-gegen-militaerhinrichtung-ab/29669594.html",
+   "titel": "+++ USA unter Trump +++: Supreme Court lehnt Einspruch gegen Militärhinrichtung ab",
+   "link": "https://www.handelsblatt.com/politik/international/usa-supreme-court-lehnt-einspruch-gegen-militaerhinrichtung-ab/29669594.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-05T08:32:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "ICE-Beamter schießt in Texas Mann an – Polizei und Bund ermitteln +++ UN-Botschafter Waltz wird Pressesprecher im Weißen Haus +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+   "titel": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
+   "link": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-05T08:29:03.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Authorities in Balochistan province said four civilians and one security official were killed and more than 950 people, including foreign nationals, had been brought to safety. Around two dozen people were still being held.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/weisses-haus-un-botschafter-waltz-wird-trumps-neuer-pressesprecher/100275288.html",
+   "titel": "Weißes Haus: UN-Botschafter Waltz wird Trumps neuer Pressesprecher",
+   "link": "https://www.handelsblatt.com/politik/international/weisses-haus-un-botschafter-waltz-wird-trumps-neuer-pressesprecher/100275288.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-05T08:20:32.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Nach dem Abgang von Katie Zacharia war ein Schlüsselposten im Weißen Haus wochenlang unbesetzt. Ihr Nachfolger auf dem Sprecherposten diente Präsident Trump schon in verschiedenen Funktionen.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-plus-schlaflose-naechte-fuer-83-cent-ersparnis/100274824.html",
    "titel": "Morning Briefing Plus: Schlaflose Nächte – für 83 Cent Ersparnis",
@@ -49,6 +104,17 @@
    "sprache": "de"
   },
   {
+   "id": "https://www.spiegel.de/wirtschaft/unternehmen/pharmakonzern-bayer-erwartet-ausnahme-bei-us-zoellen-a-4ee4880d-1a46-4a35-9088-7643bcff229f",
+   "titel": "Bayer erwartet Ausnahme bei US-Zöllen",
+   "link": "https://www.spiegel.de/wirtschaft/unternehmen/pharmakonzern-bayer-erwartet-ausnahme-bei-us-zoellen-a-4ee4880d-1a46-4a35-9088-7643bcff229f#ref=rss",
+   "quelle": "Spiegel Wirtschaft",
+   "zeit": "2026-12-05T07:06:00.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Durch den Bau eines neuen Produktionsstandorts im US-Bundesstaat Ohio sieht sich der Pharmakonzern Bayer gewappnet gegen die Zollkeule von US-Präsident Donald Trump. Das Unternehmen werde wohl verschont.",
+   "sprache": "de"
+  },
+  {
    "id": "https://www.spiegel.de/wirtschaft/pharmakonzern-bayer-erwartet-ausnahme-bei-us-zoellen-a-4ee4880d-1a46-4a35-9088-7643bcff229f",
    "titel": "Pharmakonzern: Bayer erwartet Ausnahme bei US-Zöllen",
    "link": "https://www.spiegel.de/wirtschaft/pharmakonzern-bayer-erwartet-ausnahme-bei-us-zoellen-a-4ee4880d-1a46-4a35-9088-7643bcff229f#ref=rss",
@@ -58,6 +124,17 @@
    "maerkte": [],
    "text": "Durch den Bau eines neuen Produktionsstandorts im US-Bundesstaat Ohio sieht sich der Pharmakonzern Bayer gewappnet gegen die Zollkeule von US-Präsident Donald Trump. Das Unternehmen werde wohl verschont.",
    "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo",
+   "titel": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+   "link": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-05T06:02:51.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
+   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteivorsitz-wahl-100.html",
@@ -130,17 +207,6 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-   "titel": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
-   "link": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-05T00:28:51.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Security services in Balochistan province launched a rescue operation after the assault, which underscored the security challenges facing companies operating in the mineral-rich province.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.handelsblatt.com/technik/ki/tech-tsmc-investiert-weitere-100-milliarden-dollar-in-den-usa/100275239.html",
    "titel": "Tech: TSMC investiert weitere 100 Milliarden Dollar in den USA",
    "link": "https://www.handelsblatt.com/technik/ki/tech-tsmc-investiert-weitere-100-milliarden-dollar-in-den-usa/100275239.html",
@@ -209,17 +275,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Unter US-Präsident Joe Biden war Ben Buchanan Sonderberater für künstliche Intelligenz. Er sieht enorme Gefahren, aber auch einen Weg, um die Technologie zum Nutzen der Menschheit zu entwickeln.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/usa-supreme-court-lehnt-einspruch-gegen-militaerhinrichtung-ab/29669594.html",
-   "titel": "+++ USA unter Trump +++: Supreme Court lehnt Einspruch gegen Militärhinrichtung ab",
-   "link": "https://www.handelsblatt.com/politik/international/usa-supreme-court-lehnt-einspruch-gegen-militaerhinrichtung-ab/29669594.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-04T18:45:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Trumps Krach um Kennedy Center: Gericht macht Weg für Schließung frei +++ US-Berufungsgericht lässt Klage von Nachrichtenportalen gegen OpenAI wieder zu +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -991,70 +1046,15 @@
    ],
    "text": "Fast 1000 Euro kostet Strom am Donnerstag in der Spitze. Besserung in den nächsten Tagen ist nicht in Sicht. Woran liegt das?",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/angriff-deutsche-botschaft-kiew-100.html",
-   "titel": "Nach Angriff in Kiew: Bundesregierung bestellt russischen Botschafter ein",
-   "link": "https://www.tagesschau.de/ausland/europa/angriff-deutsche-botschaft-kiew-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-03T11:08:42.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Bei landesweiten russischen Angriffen auf die Ukraine wurde gestern auch die deutsche Botschaft in Kiew beschädigt. Nun reagiert das Auswärtige Amt und hat Russlands Botschafter einbestellt. Kiew meldet auch heute russischen Beschuss.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/trump-begnadigt-boxlegende-joe-louis-45-jahre-nach-dessen-tod/a-80126928",
-   "titel": "Trump begnadigt Boxlegende Joe Louis - 45 Jahre nach dessen Tod",
-   "link": "https://www.dw.com/de/trump-begnadigt-boxlegende-joe-louis-45-jahre-nach-dessen-tod/a-80126928?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-03T11:03:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Legendäre Siege im Ring, bittere Armut danach: Joe Louis kämpft gegen Max Schmeling und gegen ein System, das ihn trotz Kriegsspenden in die Steuerschuld treibt. Jetzt spricht Donald Trump eine posthume Begnadigung aus.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/drohnenangriff-auf-kyjiw-berlin-bestellt-botschafter-ein/a-80126535",
-   "titel": "Drohnenangriff auf Kyjiw: Berlin bestellt Botschafter ein",
-   "link": "https://www.dw.com/de/drohnenangriff-auf-kyjiw-berlin-bestellt-botschafter-ein/a-80126535?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-03T10:37:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Bei einem russischen Luftangriff auf Kyjiw ist die deutsche Botschaft beschädigt worden. Berlin reagiert mit einem diplomatischen Protest. Unterdessen fordern neue Angriffe auf die ukrainische Hauptstadt weitere Tote.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html",
-   "titel": "The Aftermath of a Strike in Central Kyiv",
-   "link": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-03T10:31:51.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Amid intensifying Russian strikes on Kyiv, Ukraine, in recent months, two strikes hit the very center of the city, an area long considered relatively safe. The attacks on Kyiv and its suburbs killed at least 10 and injured dozens, according",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/telekom-steigt-in-drohnenabwehr-ein-blendwerfer-soll-unerwuenschte-drohnen-stoppen-accg-201687533.html",
-   "titel": "F.A.Z. exklusiv: Die Telekom bietet jetzt Drohnenabwehr für jedermann",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/telekom-steigt-in-drohnenabwehr-ein-blendwerfer-soll-unerwuenschte-drohnen-stoppen-accg-201687533.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-03T10:01:51.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die Bedrohung von Industrieanlagen, Flughäfen und Großveranstaltungen durch Drohnen wächst in Deutschland täglich. Die rechtlichen Hürden zu deren Abwehr sind jedoch hoch. Die Telekom will das nun ändern.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 16,
-  "DW": 5,
+  "DW": 4,
   "Spiegel Wirtschaft": 5,
   "FAZ Wirtschaft": 7,
   "Handelsblatt": 9,
-  "BBC World": 1,
+  "BBC World": 3,
   "NYT World": 15,
   "EIA Today in Energy": 1
  }
