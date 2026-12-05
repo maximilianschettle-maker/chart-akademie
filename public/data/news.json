@@ -1,7 +1,40 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-05T06:24:11.058Z",
+ "lastUpdated": "2026-12-05T07:24:12.808Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/international/usa-un-botschafter-waltz-wird-pressesprecher-im-weissen-haus/29669594.html",
+   "titel": "+++ USA unter Trump +++: UN-Botschafter Waltz wird Pressesprecher im Weißen Haus",
+   "link": "https://www.handelsblatt.com/politik/international/usa-un-botschafter-waltz-wird-pressesprecher-im-weissen-haus/29669594.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-05T07:16:26.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Supreme Court lehnt Einspruch gegen Militärhinrichtung ab +++ Trumps Krach um Kennedy Center: Gericht macht Weg für Schließung frei +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/trump-neuer-pressesprecher-100.html",
+   "titel": "UN-Botschafter Waltz wird Trumps neuer Pressesprecher",
+   "link": "https://www.tagesschau.de/ausland/amerika/trump-neuer-pressesprecher-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-05T07:12:53.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Nach dem Abgang von Katie Zacharia war der Sprecherposten im Weißen Haus wochenlang unbesetzt, jetzt gibt es einen Nachfolger: Mike Waltz diente Präsident Trump schon in verschiedenen Funktionen - nicht immer pannenfrei.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.spiegel.de/wirtschaft/pharmakonzern-bayer-erwartet-ausnahme-bei-us-zoellen-a-4ee4880d-1a46-4a35-9088-7643bcff229f",
+   "titel": "Pharmakonzern: Bayer erwartet Ausnahme bei US-Zöllen",
+   "link": "https://www.spiegel.de/wirtschaft/pharmakonzern-bayer-erwartet-ausnahme-bei-us-zoellen-a-4ee4880d-1a46-4a35-9088-7643bcff229f#ref=rss",
+   "quelle": "Spiegel Wirtschaft",
+   "zeit": "2026-12-05T07:06:00.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Durch den Bau eines neuen Produktionsstandorts im US-Bundesstaat Ohio sieht sich der Pharmakonzern Bayer gewappnet gegen die Zollkeule von US-Präsident Donald Trump. Das Unternehmen werde wohl verschont.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteivorsitz-wahl-100.html",
    "titel": "Bundesparteitag: Grüne wählen Parteivorsitz neu",
@@ -1016,45 +1049,12 @@
    ],
    "text": "Die Bundeswehr will ihre militärischen Fähigkeiten im All deutlich ausbauen. Einem Medienbericht zufolge sollen dafür 6,7 Milliarden Euro bereitgestellt werden. Hintergrund ist unter anderem die Bedrohung durch Russland.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/milliardenprojekte-paris-und-berlin-blasen-zur-grossen-ki-offensive-accg-201739896.html",
-   "titel": "KI-Gipfel in Paris: „Wir können dieses Rennen gewinnen“",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/milliardenprojekte-paris-und-berlin-blasen-zur-grossen-ki-offensive-accg-201739896.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-03T08:44:52.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Frankreichs Präsident mahnt im KI-Wettrennen zur Eile und zu konkreten Fortschritten. BMW, Siemens und sechs andere europäische Unternehmen folgen dem Aufruf.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/rente-koalition-einigt-sich-und-uebersieht-das-eigentliche-problem-a-d000e28e-d8b6-4807-8b1b-69ada07830c6",
-   "titel": "Rente: Koalition einigt sich und übersieht das eigentliche Problem – Kommentar",
-   "link": "https://www.spiegel.de/wirtschaft/rente-koalition-einigt-sich-und-uebersieht-das-eigentliche-problem-a-d000e28e-d8b6-4807-8b1b-69ada07830c6#ref=rss",
-   "quelle": "Spiegel Wirtschaft",
-   "zeit": "2026-12-03T08:26:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die Koalition hat sich bei der Rente geeinigt – und dabei das Problem übersehen, das sie eigentlich lösen wollte. Das muss Konsequenzen haben.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/osze-treffen-ukraine-100.html",
-   "titel": "Die OSZE führt nur noch ein Schattendasein",
-   "link": "https://www.tagesschau.de/ausland/europa/osze-treffen-ukraine-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-03T08:24:43.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die Außenminister der OSZE-Staaten treffen sich heute in der Schweiz, um über den Krieg gegen die Ukraine zu beraten. Es dürfte aber auch um die Zukunft der OSZE selbst gehen, denn der Einfluss der Organisation schwindet. Von Silke Hahne.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 16,
   "DW": 5,
-  "Spiegel Wirtschaft": 4,
+  "Spiegel Wirtschaft": 5,
   "FAZ Wirtschaft": 7,
   "Handelsblatt": 8,
   "BBC World": 1,
