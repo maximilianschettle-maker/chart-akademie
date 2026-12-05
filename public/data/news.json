@@ -1,7 +1,54 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-05T11:24:14.417Z",
+ "lastUpdated": "2026-12-05T12:24:10.873Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/haifia-chanukka-fest-100.html",
+   "titel": "Zwischen Chanukka, Advent und Kriegsnarben - \"Fest der Feste\" in Haifa",
+   "link": "https://www.tagesschau.de/ausland/haifia-chanukka-fest-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-05T12:11:39.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Im Dezember wird in Haifa das Festival \"Fest der Feste\" gefeiert. Im Viertel Wadi Nisnas sind viele Kunstwerke zu sehen. Der israelische Künstler Touma pflegt die Werke seiner Mutter- auch um ein Zeichen der Hoffnung zu setzen. Von J. Segad",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/energie-afrikas-reichster-mann-will-europa-noch-mehr-kerosin-verkaufen/100273049.html",
+   "titel": "Energie: Aliko Dangote: Afrikas reichster Mann will Europa noch mehr Kerosin verkaufen",
+   "link": "https://www.handelsblatt.com/politik/international/energie-afrikas-reichster-mann-will-europa-noch-mehr-kerosin-verkaufen/100273049.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-05T12:09:33.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "oel",
+    "aktien"
+   ],
+   "text": "Der größte Börsengang in der Geschichte Afrikas Anfang Dezember hat Dangote Milliarden eingebracht. Mit dem Kapital will der Industriemagnat nun die größte Raffinerie der Welt bauen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o",
+   "titel": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
+   "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-05T12:07:15.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
+   "titel": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+   "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-05T11:46:11.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html",
    "titel": "Why Gambia’s Unique Marble Voting System Faces an Uncertain Future",
@@ -89,17 +136,6 @@
    "maerkte": [],
    "text": "Nach dem Abgang von Katie Zacharia war ein Schlüsselposten im Weißen Haus wochenlang unbesetzt. Ihr Nachfolger auf dem Sprecherposten diente Präsident Trump schon in verschiedenen Funktionen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
-   "titel": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-   "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-05T08:10:36.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
-   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-plus-schlaflose-naechte-fuer-83-cent-ersparnis/100274824.html",
@@ -238,17 +274,6 @@
    "maerkte": [],
    "text": "Ein Kleinflugzeug hat über Kubas Hauptstadt Havanna Flugblätter abgeworfen. Die regierungskritischen Botschaften umfassten die Forderung nach freien Wahlen und Meinungsfreiheit. Medienberichten zufolge steckt ein Kanadier hinter der Aktion.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o",
-   "titel": "US Supreme Court will not stop Fort Hood attacker's execution",
-   "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-05T02:00:24.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
-   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/technik/ki/tech-tsmc-investiert-weitere-100-milliarden-dollar-in-den-usa/100275239.html",
@@ -1020,36 +1045,14 @@
    "maerkte": [],
    "text": "A committee overseeing high-profile security in Britain said the couple did not need more protection, a blow in a long-running battle over safety.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-russischer-botschafter-im-auswaertigen-amt-eingetroffen/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Russischer Botschafter im Auswärtigen Amt eingetroffen",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-russischer-botschafter-im-auswaertigen-amt-eingetroffen/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-03T14:54:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Wadephul: Russland hat Beschädigung von Botschaft in Kauf genommen +++ Le Pen will Finanzhilfen für Ukraine beenden +++ EU verschärft Visa-Regeln für russische Staatsbürger +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-ministerpraesidenten-100.html",
-   "titel": "Nun wollen drei für Ministerpräsidentenwahl in Sachsen-Anhalt kandidieren",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-ministerpraesidenten-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-03T14:46:59.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "SPD und Grüne haben sich nach Informationen des ARD-Hauptstadtstudios auf einen weiteren Kandidaten für die Wahl des Ministerpräsidenten in Sachsen-Anhalt geeinigt. Der Name soll am Freitagnachmittag genannt werden.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 15,
+  "tagesschau": 16,
   "DW": 2,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 7,
-  "Handelsblatt": 10,
+  "Handelsblatt": 9,
   "BBC World": 4,
   "NYT World": 17,
   "EIA Today in Energy": 1
