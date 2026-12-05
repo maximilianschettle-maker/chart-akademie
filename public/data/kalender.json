@@ -1,16 +1,7 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-05T10:24:18.571Z",
+ "lastUpdated": "2026-12-05T14:24:11.599Z",
  "termine": [
-  {
-   "id": "us:arbeitsmarkt:2026-12-04",
-   "region": "us",
-   "indikator": "arbeitsmarkt",
-   "titel": "Arbeitsmarktbericht (Payrolls, Arbeitslosenquote)",
-   "zeitUtc": "2026-12-04T13:30:00.000Z",
-   "quelle": "FRED",
-   "link": "https://fred.stlouisfed.org/release?rid=50"
-  },
   {
    "id": "us:cpi:2026-12-10",
    "region": "us",
