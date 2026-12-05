@@ -1,7 +1,40 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-05T09:24:10.786Z",
+ "lastUpdated": "2026-12-05T10:24:18.571Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+   "titel": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
+   "link": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-05T10:16:42.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Authorities in Balochistan province said four civilians and one security official were killed and more than 950 people, including foreign nationals, had been brought to safety. Around two dozen people were still being held.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html",
+   "titel": "Why Gambia’s Unique Marble Voting System Faces an Uncertain Future",
+   "link": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-05T10:01:10.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "An election tradition of dropping marbles into large metal drums has endured in Gambia for more than half a century. Some want to use A.I. to replace it.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/usa-supreme-court-lehnt-einspruch-gegen-militaerhinrichtung-ab/29669594.html",
+   "titel": "+++ USA unter Trump +++: Supreme Court und Bundesgericht lehnen Einspruch gegen Militärhinrichtung ab",
+   "link": "https://www.handelsblatt.com/politik/international/usa-supreme-court-lehnt-einspruch-gegen-militaerhinrichtung-ab/29669594.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-05T09:27:13.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "ICE-Beamter schießt in Texas Mann an – Polizei und Bund ermitteln +++ UN-Botschafter Waltz wird Pressesprecher im Weißen Haus +++ Der Newsblog.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/crp3eze24w1po",
    "titel": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
@@ -15,36 +48,14 @@
   },
   {
    "id": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
-   "titel": "Krieg gegen die Ukraine: Wieder Angriffe auf Kiew mit Toten",
+   "titel": "Krieg gegen die Ukraine: Am Tag der Trauer tötet Russland weitere Zivilisten in Kiew",
    "link": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
    "quelle": "tagesschau",
    "zeit": "2026-12-05T08:39:58.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Nach den Angriffen diese Woche mit vielen Toten galt ein Tag der Trauer - doch auch am Freitagabend fielen wieder Raketen auf die Ukraine. Das russische Militär tötete dabei mindestens zwei Menschen in Kiew.",
+   "text": "Es sollte ein Tag der Trauer sein - für die vielen zivilen Todesopfer in der vergangenen Woche. Doch Russland feuerte Freitagabend und in der Nacht wieder Raketen und Drohnen auf Kiew. Mindestens zwei Menschen starben, zahlreiche wurden ver",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/usa-supreme-court-lehnt-einspruch-gegen-militaerhinrichtung-ab/29669594.html",
-   "titel": "+++ USA unter Trump +++: Supreme Court lehnt Einspruch gegen Militärhinrichtung ab",
-   "link": "https://www.handelsblatt.com/politik/international/usa-supreme-court-lehnt-einspruch-gegen-militaerhinrichtung-ab/29669594.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-05T08:32:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "ICE-Beamter schießt in Texas Mann an – Polizei und Bund ermitteln +++ UN-Botschafter Waltz wird Pressesprecher im Weißen Haus +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-   "titel": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
-   "link": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-05T08:29:03.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Authorities in Balochistan province said four civilians and one security official were killed and more than 950 people, including foreign nationals, had been brought to safety. Around two dozen people were still being held.",
-   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/weisses-haus-un-botschafter-waltz-wird-trumps-neuer-pressesprecher/100275288.html",
@@ -56,6 +67,17 @@
    "maerkte": [],
    "text": "Nach dem Abgang von Katie Zacharia war ein Schlüsselposten im Weißen Haus wochenlang unbesetzt. Ihr Nachfolger auf dem Sprecherposten diente Präsident Trump schon in verschiedenen Funktionen.",
    "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
+   "titel": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+   "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-05T08:10:36.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-plus-schlaflose-naechte-fuer-83-cent-ersparnis/100274824.html",
@@ -559,6 +581,17 @@
    "sprache": "de"
   },
   {
+   "id": "https://www.handelsblatt.com/audio/meckel-und-matthes/meckel-matthes-der-kompromiss-der-die-koalition-spaltet/100274973.html",
+   "titel": "Meckel & Matthes: Der Kompromiss, der die Koalition spaltet",
+   "link": "https://www.handelsblatt.com/audio/meckel-und-matthes/meckel-matthes-der-kompromiss-der-die-koalition-spaltet/100274973.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-04T10:35:14.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Meckel & Matthes diskutieren, warum die Politik mit dem Rentenkompromiss eine ganze Generation zu verlieren droht. Außerdem: Wo KI die digitale Sicherheit gefährdet.",
+   "sprache": "de"
+  },
+  {
    "id": "https://www.tagesschau.de/inland/innenpolitik/iris-t-lieferung-ukraine-100.html",
    "titel": "Deutschland schickt weitere Flugabwehrraketen in die Ukraine",
    "link": "https://www.tagesschau.de/inland/innenpolitik/iris-t-lieferung-ukraine-100.html",
@@ -1009,53 +1042,16 @@
    "maerkte": [],
    "text": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-deutschland-bestellt-den-russischen-botschafter-ein/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Nach Angriffen auf Botschaft in Kiew: Bundesregierung bestellt russischen Botschafter ein",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-deutschland-bestellt-den-russischen-botschafter-ein/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-03T13:23:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Botschaft in Kiew nach russischen Angriffen beschädigt +++ Pistorius übermittelt Botschaft an Putin +++ Kreml warnt Polen vor Abfangen von Raketen über Ukraine +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/energieversorgung-wettlauf-um-osteuropas-gasmarkt-wer-ersetzt-russland/100272152.html",
-   "titel": "Energieversorgung: Wettlauf um Osteuropas Gasmarkt – Wer ersetzt den Lieferanten Russland?",
-   "link": "https://www.handelsblatt.com/politik/international/energieversorgung-wettlauf-um-osteuropas-gasmarkt-wer-ersetzt-russland/100272152.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-03T12:39:31.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "gas"
-   ],
-   "text": "Ab 2027 soll kein russisches Erdgas mehr in die EU fließen. Lieferanten und Transitländer bringen sich in Stellung. Griechenland setzt auf amerikanisches LNG. Doch es gibt Konkurrenten.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/dunkelflaute-treibt-strompreis-auf-hoechsten-wert-seit-jahren-accg-201740433.html",
-   "titel": "Energiewende: Dunkelflaute treibt Strompreis auf höchsten Wert seit Jahren",
-   "link": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/dunkelflaute-treibt-strompreis-auf-hoechsten-wert-seit-jahren-accg-201740433.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-03T12:33:46.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "eurusd"
-   ],
-   "text": "Fast 1000 Euro kostet Strom am Donnerstag in der Spitze. Besserung in den nächsten Tagen ist nicht in Sicht. Woran liegt das?",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 16,
   "DW": 4,
-  "Spiegel Wirtschaft": 5,
+  "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 7,
-  "Handelsblatt": 9,
-  "BBC World": 3,
-  "NYT World": 15,
+  "Handelsblatt": 10,
+  "BBC World": 4,
+  "NYT World": 16,
   "EIA Today in Energy": 1
  }
 }
