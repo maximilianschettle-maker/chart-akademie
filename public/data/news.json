@@ -1,7 +1,33 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-05T02:24:11.686Z",
+ "lastUpdated": "2026-12-05T03:24:18.420Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-krieg-nato-eu-und-ukraine-draengen-moskau-auf-einen-termin-fuer-friedensgespraeche/100275257.html",
+   "titel": "Ukraine-Krieg: Nato, EU und Ukraine drängen Moskau auf einen Termin für Friedensgespräche",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-nato-eu-und-ukraine-draengen-moskau-auf-einen-termin-fuer-friedensgespraeche/100275257.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-05T03:07:20.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "ruestung"
+   ],
+   "text": "An den Friedensgesprächen sollen neben Kiew und Moskau auch die USA und Europa teilnehmen. Mit den US-Unterhändlern haben die Beteiligten bereits über Sicherheitsgarantien für die Ukraine beraten.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html",
+   "titel": "US-Kampfflugzeug bei Straße von Hormus abgestürzt",
+   "link": "https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-05T02:31:52.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "Laut US-Präsident Trump ist vor der Küste der Straße von Hormus ein amerikanischer F-16-Kampfjet abgestürzt. Ob es sich um eine gezielte Attacke Irans, einen Defekt oder ein Versehen handelt, ist bisher unklar.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/amerika/kuba-flugblaetter-100.html",
    "titel": "Kuba: Flugzeug wirft kritische Flugblätter über Havanna ab",
@@ -157,7 +183,7 @@
    "titel": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
    "link": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-04T17:47:34.000Z",
+   "zeit": "2026-12-04T17:47:35.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Gadi Eisenkot, the former military chief looking to oust Prime Minister Benjamin Netanyahu, sought to reassure voters as he tries to secure the backing of an ultra-Orthodox party.",
@@ -523,7 +549,7 @@
    "titel": "Syrian Military Officers Killed in Incident in Saudi Arabia",
    "link": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-04T06:28:41.000Z",
+   "zeit": "2026-12-04T06:28:42.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The head of the navy and three others died during a training exercise as Syria considers whether to send troops to help Saudi Arabia in its war with the Houthis in Yemen.",
@@ -1023,31 +1049,6 @@
    "maerkte": [],
    "text": "In den USA kommt in den Fall des Sexualstraftäters Epstein Bewegung, Bundeskanzler Merz verurteilt Drohnenangriff auf deutsche Botschaft in Kyjiw und Historiker Joshe Zimmermann ist tot. Der DW-Nachrichtenüberblick.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-todesopfer-100.html",
-   "titel": "Zahl der Todesopfer nach jüngsten Angriffen auf Ukraine gestiegen",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-todesopfer-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-03T07:46:07.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Nach den jüngsten landesweiten russischen Angriffen steigt die Zahl der Todesopfer und Verletzten in der Ukraine. Neben der deutschen Botschaft in Kiew wurde auch die Nationaloper des Landes schwer beschädigt.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-178.html",
-   "titel": "Marktbericht: Anleger warten auf Impulse vom US-Arbeitsmarkt",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-178.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-03T06:34:05.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "oel",
-    "aktien"
-   ],
-   "text": "Der DAX dürfte seinen Erholungskurs am Donnerstag fortsetzen und leicht zulegen. Die Anleger werden aber auf den Ölpreis schielen. Im Nahen Osten könnte die Lage wieder eskalieren.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1055,7 +1056,7 @@
   "DW": 6,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 7,
-  "Handelsblatt": 9,
+  "Handelsblatt": 8,
   "BBC World": 4,
   "NYT World": 14,
   "EIA Today in Energy": 1
