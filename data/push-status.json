@@ -200,6 +200,7 @@
     "tracker:nasdaq100:tunnel:long:stunde:2026-12-04T14|780b2fafac": "2026-12-04T14:30:32.956Z",
     "tracker:bitcoin:ausbruch:short:stunde:2026-12-04T18|780b2fafac": "2026-12-04T18:00:39.730Z",
     "tracker:bitcoin:tunnel:long:stunde:2026-12-04T19|780b2fafac": "2026-12-04T19:15:37.493Z",
-    "tracker:gold:rsi:short:stunde:2026-12-04T20|780b2fafac": "2026-12-04T20:15:45.242Z"
+    "tracker:gold:rsi:short:stunde:2026-12-04T20|780b2fafac": "2026-12-04T20:15:45.242Z",
+    "tracker:gold:ausbruch:long:stunde:2026-12-04T21|780b2fafac": "2026-12-05T06:00:59.464Z"
   }
 }
