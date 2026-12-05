@@ -1,7 +1,40 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-05T18:24:08.897Z",
+ "lastUpdated": "2026-12-05T19:22:31.615Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cklyezl0e366o",
+   "titel": "Hezbollah says it is launching political movement to defend its existence",
+   "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-05T18:55:01.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/john-wayne-trump-wald-100.html",
+   "titel": "Trump benennt Berg und Wald nach Western-Star John Wayne",
+   "link": "https://www.tagesschau.de/ausland/amerika/john-wayne-trump-wald-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-05T18:50:56.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "US-Präsident Trump lässt einen Wald und einen Berg in Südkalifornien nach John Wayne benennen. Nach Rassismus-Vorwürfen war zuvor der Name des Western-Schauspielers von einem kalifornischen Flughafen entfernt worden.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+   "titel": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+   "link": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-05T18:50:40.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company, authorities said. Three foreigners were among those killed, in a rare attack on Western interests.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/volksrepublik-25-jahre-in-der-wto-chinas-urknall-201743709.html",
    "titel": "Volksrepublik in der WTO: Chinas Urknall",
@@ -22,17 +55,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-   "titel": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
-   "link": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-05T17:49:13.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company, authorities said. Three foreigners were among those killed, in a rare attack on Western interests.",
    "sprache": "en"
   },
   {
@@ -1023,28 +1045,6 @@
    "maerkte": [],
    "text": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/03/world/asia/japan-tokyo-train-bakurocho-station-arrest.html",
-   "titel": "Chinese Man Accused of Pushing Student to Her Death at Tokyo Train Station",
-   "link": "https://www.nytimes.com/2026/12/03/world/asia/japan-tokyo-train-bakurocho-station-arrest.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-03T17:55:39.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The attack on Haruka Yanase, 19, has shocked Japan and prompted some calls for stricter immigration controls.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
-   "titel": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
-   "link": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-03T17:34:19.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Firefighters were almost done at the opera house in Kyiv when a building nearby was gutted. A day of relentless attacks on the Ukrainian capital was not over.",
-   "sprache": "en"
   }
  ],
  "quellen": {
@@ -1053,7 +1053,7 @@
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 6,
   "Handelsblatt": 7,
-  "BBC World": 4,
+  "BBC World": 5,
   "NYT World": 15,
   "EIA Today in Energy": 0
  }
