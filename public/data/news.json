@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-05T05:24:15.095Z",
+ "lastUpdated": "2026-12-05T06:24:11.058Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteivorsitz-wahl-100.html",
+   "titel": "Bundesparteitag: Grüne wählen Parteivorsitz neu",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteivorsitz-wahl-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-05T05:31:23.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die Grünen setzen ihren Bundesparteitag fort, heute steht die Wahl des Vorstands auf dem Programm. Die Vorsitzenden Brantner und Banaszak kandidieren erneut. Eine Bestätigung gilt als sicher.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html",
    "titel": "Sudan’s War Looms Over the Race to Lead the United Nations",
@@ -1038,22 +1049,11 @@
    "maerkte": [],
    "text": "Die Außenminister der OSZE-Staaten treffen sich heute in der Schweiz, um über den Krieg gegen die Ukraine zu beraten. Es dürfte aber auch um die Zukunft der OSZE selbst gehen, denn der Einfluss der Organisation schwindet. Von Silke Hahne.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/innenpolitik/merkel-sachsen-anhalt-100.html",
-   "titel": "Merkel warnt vor Wahl von AfD-Politiker Siegmund",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/merkel-sachsen-anhalt-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-03T08:17:14.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Es wäre ein \"Einschnitt\": Ex-Kanzlerin Merkel hat eindringlich davor gewarnt, dem AfD-Politiker Siegmund in Sachsen-Anhalt bei der Ministerpräsidentenwahl zum Sieg zu verhelfen - auch ihre eigene Partei.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 16,
-  "DW": 6,
+  "DW": 5,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 7,
   "Handelsblatt": 8,
