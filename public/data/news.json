@@ -1,7 +1,40 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-05T15:24:11.250Z",
+ "lastUpdated": "2026-12-05T16:24:05.931Z",
  "eintraege": [
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/globalisierung-im-wandel-was-ein-schiff-darueber-erzaehlt-accg-201298751.html",
+   "titel": "Wirtschaftsbücher: Die Globalisierung ist auch nicht mehr, was sie mal war",
+   "link": "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/globalisierung-im-wandel-was-ein-schiff-darueber-erzaehlt-accg-201298751.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-05T15:53:31.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Ein Buch erzählt die Geschichte der Globalisierung anhand eines Schiffes. Für die Zeit danach liefern zwei Autoren eine Anleitung zum Handelskrieg.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
+   "titel": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+   "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-05T15:39:33.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
+   "titel": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-05T15:27:46.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html",
    "titel": "Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival",
@@ -22,17 +55,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
-   "titel": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-   "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-05T14:54:37.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
    "sprache": "en"
   },
   {
@@ -1023,35 +1045,13 @@
    "maerkte": [],
    "text": "Wie viel Rente gibt es - und was ist, wenn sie nicht reicht? Vielen Deutschen macht das Sorgen, ebenso wie die Absicherung im Pflegefall. Zur Wahl eines möglichen AfD-Ministerpräsidenten ist die Meinung im ARD-DeutschlandTrend gespalten. Vo",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/deutschlandtrend-finanzhilfen-f%C3%BCr-die-ukraine-ohne-mehrheit/a-80127896",
-   "titel": "Deutschlandtrend: Finanzhilfen für die Ukraine ohne Mehrheit",
-   "link": "https://www.dw.com/de/deutschlandtrend-finanzhilfen-für-die-ukraine-ohne-mehrheit/a-80127896?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-03T17:00:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Wie andere Umfragen auch bestätigt der ARD-Deutschlandtrend: Die deutsche Unterstützung für die Ukraine sehen immer mehr Bürger skeptisch. Die Wahl eines AfD-Ministerpräsidenten findet eine Mehrheit beunruhigend.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-usa-beraten-mit-vertretern-aus-berlin-london-und-paris/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: USA beraten mit Vertretern aus Berlin, London und Paris",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-usa-beraten-mit-vertretern-aus-berlin-london-und-paris/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-03T16:46:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Insider: Rubio zweifelt an Russlands Ernsthaftigkeit bei Ukraine-Gesprächen +++ Umfrage: Rückhalt für deutsche Ukraine-Hilfen nimmt ab +++ Ukraine: Russland hat in drei Tagen 40 Mal Energieanlagen angegriffen +++ Der Newsblog.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 15,
+  "tagesschau": 16,
   "DW": 3,
   "Spiegel Wirtschaft": 4,
-  "FAZ Wirtschaft": 6,
+  "FAZ Wirtschaft": 7,
   "Handelsblatt": 8,
   "BBC World": 4,
   "NYT World": 17,
