@@ -1,7 +1,51 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-05T12:24:10.873Z",
+ "lastUpdated": "2026-12-05T13:24:06.650Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html",
+   "titel": "Why Gambia’s Unique Marble Voting System Faces an Uncertain Future",
+   "link": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-05T13:23:06.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "An election tradition of dropping marbles into large metal drums has endured in Gambia for more than half a century. Some want to use A.I. to replace it.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
+   "titel": "Krieg gegen die Ukraine: Am Tag der Trauer tötet Russland weitere Zivilisten in Kiew",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-05T12:54:09.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Es sollte ein Tag der Trauer sein - für die vielen zivilen Todesopfer in der vergangenen Woche. Doch Russland feuerte Freitagabend und in der Nacht wieder Raketen und Drohnen auf die Ukraine. Mindestens vier Menschen starben.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/geiselnahme-pakistan-100.html",
+   "titel": "Geiselnahme an Kupfermine in Pakistan",
+   "link": "https://www.tagesschau.de/ausland/asien/geiselnahme-pakistan-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-05T12:48:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "In Pakistans Unruheregion Belutschistan kommt es immer wieder zu bewaffneten Zwischenfällen. Jetzt haben Angreifer viele Menschen als Geiseln genommen, unter ihnen auch Ausländer. Mindestens fünf Menschen wurden getötet.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/bsw-krise-mehrere-namhafte-bsw-mitglieder-erklaeren-austritt/100275323.html",
+   "titel": "BSW-Krise: Mehrere namhafte BSW-Mitglieder erklären Austritt – Auch Millionenspender verlassen die Partei",
+   "link": "https://www.handelsblatt.com/politik/deutschland/bsw-krise-mehrere-namhafte-bsw-mitglieder-erklaeren-austritt/100275323.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-05T12:45:39.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die Austrittswelle beim BSW geht weiter: Vier Mitglieder mit wichtigen Rollen sehen sich vor die Wahl gestellt, mit ihren Anti-AfD-Überzeugungen zu brechen – oder mit ihrer Partei.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/haifia-chanukka-fest-100.html",
    "titel": "Zwischen Chanukka, Advent und Kriegsnarben - \"Fest der Feste\" in Haifa",
@@ -47,17 +91,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html",
-   "titel": "Why Gambia’s Unique Marble Voting System Faces an Uncertain Future",
-   "link": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-05T11:12:17.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "An election tradition of dropping marbles into large metal drums has endured in Gambia for more than half a century. Some want to use A.I. to replace it.",
    "sprache": "en"
   },
   {
@@ -114,17 +147,6 @@
    "maerkte": [],
    "text": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
-   "titel": "Krieg gegen die Ukraine: Am Tag der Trauer tötet Russland weitere Zivilisten in Kiew",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-05T08:39:58.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Es sollte ein Tag der Trauer sein - für die vielen zivilen Todesopfer in der vergangenen Woche. Doch Russland feuerte Freitagabend und in der Nacht wieder Raketen und Drohnen auf Kiew. Mindestens zwei Menschen starben, zahlreiche wurden ver",
-   "sprache": "de"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/weisses-haus-un-botschafter-waltz-wird-trumps-neuer-pressesprecher/100275288.html",
@@ -1021,30 +1043,6 @@
    "maerkte": [],
    "text": "Le Pen will Anerkennung eines Staats Palästina zurücknehmen +++ Trump: Syrien kann US-Militärhilfen erhalten +++ Von Saudi-Arabien geführte Koalition fängt Huthi-Marschflugkörper ab +++ Der Newsblog.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/service/strompreise-fast-ein-euro-pro-kilowattstunde-strom-so-teuer-wie-fast-noch-nie-a-b09beb3d-7f8e-40a2-a8ec-609def0b220e",
-   "titel": "Strompreise: Fast ein Euro pro Kilowattstunde – Strom so teuer wie fast noch nie",
-   "link": "https://www.spiegel.de/wirtschaft/service/strompreise-fast-ein-euro-pro-kilowattstunde-strom-so-teuer-wie-fast-noch-nie-a-b09beb3d-7f8e-40a2-a8ec-609def0b220e#ref=rss",
-   "quelle": "Spiegel Wirtschaft",
-   "zeit": "2026-12-03T15:40:00.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "eurusd"
-   ],
-   "text": "An diesem Donnerstag um 16.45 Uhr kostet eine Kilowattstunde Strom im Großhandel rund 99,4 Cent. Teurer war sie bisher nur bei technischen Störungen. Ein Grund dafür ist die deutsche Energiepolitik.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html",
-   "titel": "Harry and Meghan Are Denied Taxpayer-Funded Security Once More",
-   "link": "https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-03T15:05:50.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "A committee overseeing high-profile security in Britain said the couple did not need more protection, a blow in a long-running battle over safety.",
-   "sprache": "en"
   }
  ],
  "quellen": {
@@ -1052,7 +1050,7 @@
   "DW": 2,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 7,
-  "Handelsblatt": 9,
+  "Handelsblatt": 8,
   "BBC World": 4,
   "NYT World": 17,
   "EIA Today in Energy": 1
