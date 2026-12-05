@@ -1,7 +1,31 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-05T07:24:12.808Z",
+ "lastUpdated": "2026-12-05T08:24:09.165Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-plus-schlaflose-naechte-fuer-83-cent-ersparnis/100274824.html",
+   "titel": "Morning Briefing Plus: Schlaflose Nächte – für 83 Cent Ersparnis",
+   "link": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-plus-schlaflose-naechte-fuer-83-cent-ersparnis/100274824.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-05T07:41:31.000Z",
+   "kategorie": "politik",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "Beim Spritpreisdeckel streitet sich die Koalition über Monate – für eine Entlastung von vielleicht nur zehn Euro pro Jahr. Sie sollte ihre Energie sinnvoller einsetzen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/jemen-taiz-102.html",
+   "titel": "Huthi-Miliz verschärft Krise im Jemen durch Belagerungen",
+   "link": "https://www.tagesschau.de/ausland/asien/jemen-taiz-102.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-05T07:40:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Seit Jahren versucht die Huthi-Miliz im Jemen, die Stadt Taiz zu erobern. Seit Oktober hat sich die Lage verschärft - es kommen kaum noch Hilfsgüter hinein. Und eine weitere Stadt stellt sich auf verschärfte Angriffe ein. Von M. Behrendt",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/usa-un-botschafter-waltz-wird-pressesprecher-im-weissen-haus/29669594.html",
    "titel": "+++ USA unter Trump +++: UN-Botschafter Waltz wird Pressesprecher im Weißen Haus",
@@ -138,7 +162,7 @@
    "zeit": "2026-12-04T20:51:52.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Die Todesstrafe gegen den Ford-Hood-Attentäter Hasan darf vollstreckt werden. Der Supreme Court wies Hasans Bitte um Aufschub seiner Exekution ab. Nun soll er am Samstag von US-Soldaten erschossen werden.",
+   "text": "Die Todesstrafe gegen den Fort-Hood-Attentäter Hasan darf vollstreckt werden. Der Supreme Court wies Hasans Bitte um Aufschub seiner Exekution ab. Er soll heute von US-Soldaten erschossen werden.",
    "sprache": "de"
   },
   {
@@ -1022,33 +1046,6 @@
    "maerkte": [],
    "text": "Die Bedrohung von Industrieanlagen, Flughäfen und Großveranstaltungen durch Drohnen wächst in Deutschland täglich. Die rechtlichen Hürden zu deren Abwehr sind jedoch hoch. Die Telekom will das nun ändern.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/diesel-wladimir-putins-treibstoff-sollte-donald-trump-helfen-nun-dreht-der-letzte-tanker-vor-der-us-kueste-ab-a-8a7bde86-4b37-4386-962e-400d0282a503",
-   "titel": "Diesel: Putins Treibstoff sollte Donald Trump helfen, nun dreht der letzte Tanker vor der US-Küste ab",
-   "link": "https://www.spiegel.de/wirtschaft/diesel-wladimir-putins-treibstoff-sollte-donald-trump-helfen-nun-dreht-der-letzte-tanker-vor-der-us-kueste-ab-a-8a7bde86-4b37-4386-962e-400d0282a503#ref=rss",
-   "quelle": "Spiegel Wirtschaft",
-   "zeit": "2026-12-03T09:04:00.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "Außer Spesen nichts gewesen: Eigentlich sollten russische Diesellieferungen Donald Trump vor den Midtermwahlen helfen. Tatsächlich hat kein Liter Treibstoff die USA erreicht. Nun dreht auch das letzte Schiff offenbar ab.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/deutschland-plant-milliarden-f%C3%BCr-weltraumwaffen/a-80125948",
-   "titel": "Deutschland plant Milliarden für Weltraumwaffen",
-   "link": "https://www.dw.com/de/deutschland-plant-milliarden-für-weltraumwaffen/a-80125948?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-03T08:54:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "eurusd",
-    "ruestung"
-   ],
-   "text": "Die Bundeswehr will ihre militärischen Fähigkeiten im All deutlich ausbauen. Einem Medienbericht zufolge sollen dafür 6,7 Milliarden Euro bereitgestellt werden. Hintergrund ist unter anderem die Bedrohung durch Russland.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1056,7 +1053,7 @@
   "DW": 5,
   "Spiegel Wirtschaft": 5,
   "FAZ Wirtschaft": 7,
-  "Handelsblatt": 8,
+  "Handelsblatt": 9,
   "BBC World": 1,
   "NYT World": 15,
   "EIA Today in Energy": 1
