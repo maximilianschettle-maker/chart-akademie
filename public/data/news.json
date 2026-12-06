@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-06T07:24:09.076Z",
+ "lastUpdated": "2026-12-06T08:24:11.321Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo",
+   "titel": "Hamas military chief killed in overnight Gaza strike, says IDF",
+   "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-06T08:13:55.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+   "sprache": "en"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-cdu-spekuliert-ueber-koalitionsbruch-durch-spd-im-falle-von-siegmund-wahl/100275345.html",
    "titel": "Sachsen-Anhalt: CDU spekuliert über Koalitionsbruch durch SPD im Falle von Siegmund-Wahl",
@@ -22,6 +33,17 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Im von der Türkei gestützten Nordzypern könnte es bei der Wahl heute einen Machtwechsel geben. Auch wenn es kein Thema im Wahlkampf war: Die Opposition will eine Vereinigung mit der Republik Zypern. Kommt Bewegung in die Zypernfrage? Von B.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-cia-chef-sieht-putin-wohl-erst-im-fruehjahr-offen-fuer-diplomatie/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: CIA-Chef: Putin wohl erst im Frühjahr offen für Diplomatie",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-cia-chef-sieht-putin-wohl-erst-im-fruehjahr-offen-fuer-diplomatie/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-06T07:04:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Selenskyj verdoppelt Mindest-Sold für ukrainische Soldaten +++ Stromausfall in russisch besetzten Gebieten der Ukraine nach Angriffen +++ Kreml nennt Gespräche mit den Europäern sinnlos +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -122,8 +144,8 @@
    "zeit": "2026-12-05T23:30:00.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Armee beendet Geiselnahme in Pakistan: acht Arbeiter getötet +++ Erneut Zusammenstöße bei Hisbollah-Protesten in Beirut +++ Irans Außenminister warnt – Lage könnte außer Kontrolle geraten +++ Der Newsblog.",
-   "sprache": "en"
+   "text": "Israel: Militärchef der Hamas in Gaza ins Visier genommen +++ Erneut Zusammenstöße bei Hisbollah-Protesten in Beirut +++ Irans Außenminister warnt: Lage könnte außer Kontrolle geraten +++ Der Newsblog.",
+   "sprache": "de"
   },
   {
    "id": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o",
@@ -1014,30 +1036,6 @@
    ],
    "text": "Auf Wochensicht verliert die digitale Währung mehr als 18 Prozent. Grund für die Verunsicherung war eine gemeinsame Warnung von US-Techkonzernen vor Risiken bei der Datenverschlüsselung.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/nvidia-trump-signalisiert-grenzen-fuer-unterstuetzung-von-huang/100274941.html",
-   "titel": "Jensen Huang: „Ich will, dass die Wahrheit herauskommt“: Trump rückt von Nvidia-Chef ab",
-   "link": "https://www.handelsblatt.com/politik/international/nvidia-trump-signalisiert-grenzen-fuer-unterstuetzung-von-huang/100274941.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-04T07:02:36.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "halbleiter"
-   ],
-   "text": "Donald Trump war bisher der wichtigste Verbündete von Nvidia-Chef Jensen Huang. Doch nachdem Huang von US-Senatoren in die Mangel genommen wurde, rückt der Präsident ein Stück von ihm ab.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
-   "titel": "Syrian Military Officers Killed in Incident in Saudi Arabia",
-   "link": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-04T06:28:42.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The head of the navy and three others died during a training exercise as Syria considers whether to send troops to help Saudi Arabia in its war with the Houthis in Yemen.",
-   "sprache": "en"
   }
  ],
  "quellen": {
@@ -1045,8 +1043,8 @@
   "DW": 3,
   "Spiegel Wirtschaft": 5,
   "FAZ Wirtschaft": 5,
-  "Handelsblatt": 6,
-  "BBC World": 9,
+  "Handelsblatt": 7,
+  "BBC World": 10,
   "NYT World": 14,
   "EIA Today in Energy": 0
  }
