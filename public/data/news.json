@@ -1,7 +1,40 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-06T16:24:15.050Z",
+ "lastUpdated": "2026-12-06T17:24:14.356Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o",
+   "titel": "New Yorkers march to honour immigrant chef killed in subway attack",
+   "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-06T16:45:33.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/ukraine-kindergaerten-100.html",
+   "titel": "Kindergarten in der Ukraine: Ein Leben ohne Krieg kennen sie nicht",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-kindergaerten-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-06T16:29:43.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Das Leben der Kinder in Sumy ist vom Krieg geprägt. Es gibt unentwegt Luftalarm, die Kita findet im Keller statt. Gespielt wird: Krieg. Die Erzieherinnen versuchen trotzdem, ihnen eine unbeschwerte Zeit zu ermöglichen. Von Niels Bula.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c804w3w6el56o",
+   "titel": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+   "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-06T16:08:49.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Schumer first won election to public office in 1974, and will serve as the Senate's majority leader for his final two years in Congress.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/iran-krieg-iran-meldet-beschuss-von-oeltankern-in-der-strasse-von-hormus/100136895.html",
    "titel": "+++ Iran-Krieg +++: Iran meldet Beschuss von Öltankern in der Straße von Hormus",
@@ -995,50 +1028,15 @@
    "maerkte": [],
    "text": "USA, Russland, China und jetzt auch Deutschland: Immer mehr Länder wollen im Weltraum aufrüsten. Warum Satelliten die Hauptziele sind und wie die Waffen sich unterscheiden.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/innenpolitik/beschluesse-innenministerkonferenz-hamburg-100.html",
-   "titel": "Innenminister fassen Beschlüsse zu Drohnenabwehr und Schutzräumen",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/beschluesse-innenministerkonferenz-hamburg-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-04T14:41:17.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Bund und Länder sollen künftig bei der Drohnenabwehr zusammenarbeiten. Das beschlossen die Innenminister auf ihrer Herbsttagung. Uneinig blieben sie hingegen beim Thema Böllerverbot.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/schattenflotte-18-westliche-staaten-wollen-russlands-tanker-gemeinsam-stoppen/100273881.html",
-   "titel": "Schattenflotte: „Bedrohung der Sicherheit Europas“: 18 westliche Staaten wollen Russlands Tanker gemeinsam stoppen",
-   "link": "https://www.handelsblatt.com/politik/international/schattenflotte-18-westliche-staaten-wollen-russlands-tanker-gemeinsam-stoppen/100273881.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-04T13:56:36.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "Ukraine-Unterstützer demonstrieren in Paris Entschlossenheit im Kampf gegen die Schattenflotte. Deutschland zeigte sich dabei zuletzt zögerlich, hat nun aber zugestimmt.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/biscoff-wie-hat-dieser-belgische-karamellkeks-die-welt-erobert/100271545.html",
-   "titel": "Biscoff: „Es ist ein Trend, kein Hype“ – Wie hat dieser belgische Karamellkeks die Welt erobert?",
-   "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/biscoff-wie-hat-dieser-belgische-karamellkeks-die-welt-erobert/100271545.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-04T13:31:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Einst war Biscoff bloß der Keks, den es zum Kaffee gab. Nun ist er Liebling der Gen Z und steckt auch in deutschen Schokoweihnachtsmännern. Wie ist Hersteller Lotus Bakeries das gelungen?",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 16,
-  "DW": 7,
+  "tagesschau": 15,
+  "DW": 6,
   "Spiegel Wirtschaft": 5,
   "FAZ Wirtschaft": 3,
   "Handelsblatt": 5,
-  "BBC World": 9,
+  "BBC World": 11,
   "NYT World": 12,
   "EIA Today in Energy": 0
  }
