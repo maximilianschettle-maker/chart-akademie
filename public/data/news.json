@@ -1,7 +1,40 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-06T18:24:11.590Z",
+ "lastUpdated": "2026-12-06T19:24:11.896Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html",
+   "titel": "Huthi-Miliz beschießt Wolkenkratzer in Saudi-Arabiens Hauptstadt Riad",
+   "link": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-06T19:08:47.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Der Faisalijah-Wolkenkratzer - ein Wahrzeichen der saudi-arabischen Hauptstadt Riad - ist von einem Geschoss getroffen worden. Die Huthi-Miliz bekannte sich zu dem Angriff - sie hatte schon tags zuvor gedroht, den Turm zu attackieren.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo",
+   "titel": "Gambian president wins third term in tight election",
+   "link": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-06T18:53:33.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/afrika/nigeria-angriffe-100.html",
+   "titel": "Mindestens 80 Tote bei Angriffen in Nigeria - Opfer überwiegend Christen",
+   "link": "https://www.tagesschau.de/ausland/afrika/nigeria-angriffe-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-06T18:46:04.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Nigeria wird immer wieder von Gewalt erschüttert. Bei jüngsten Angriffen wurden 80 Menschen getötet. Die Hintergründe sind noch nicht geklärt - allerdings verschärft der Klimawandel Streitigkeiten um Landflächen.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-us-regierungsflugzeug-soll-in-moskau-gelandet-sein/27982126.html",
    "titel": "+++ Ukraine-Krieg +++: US-Regierungsflugzeug soll in Moskau gelandet sein – offiziell war kein Besuch angekündigt",
@@ -21,7 +54,7 @@
    "zeit": "2026-12-06T18:02:44.000Z",
    "kategorie": "politik",
    "maerkte": [],
-   "text": "Schumer, who first won election to public office in 1974, said on Sunday that \"this is where I pass the baton\".",
+   "text": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
    "sprache": "en"
   },
   {
@@ -990,53 +1023,15 @@
    ],
    "text": "Russland macht mit maroden Tankern unter fremder Flagge Milliarden - und finanziert so den Ukraine-Krieg. Die EU und Großbritannien wollen nun mit neuen Sanktionen das \"Ökosystem der Schattenflotte\" treffen - darunter auch die Kapitäne.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/schuldspruch-mord-v-mann-100.html",
-   "titel": "Hells-Angels-Rocker wegen Mordes an V-Mann schuldig gesprochen",
-   "link": "https://www.tagesschau.de/inland/schuldspruch-mord-v-mann-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-04T16:04:03.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "In Spanien ist ein deutscher Hells-Angels-Rocker wegen des Mordes an einem Mann aus Hessen schuldig gesprochen worden. Das Opfer war ein V-Mann der Frankfurter Polizei, der im Kokain-Geschäft eingesetzt wurde. Von F. Flade, R. Pinkert und J",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/china-schickt-die-militaerroboter-los-201745207.html",
-   "titel": "Beitrag im Staats-TV: China schickt die Militärroboter los",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/china-schickt-die-militaerroboter-los-201745207.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-04T15:45:40.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "halbleiter"
-   ],
-   "text": "Chinas Staatsmedien präsentieren einen humanoiden Militärroboter. Ein wichtiger Partner des Herstellers hat enge Verbindungen zu Nvidia.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/aktien-crash-bei-kupfer-und-gold-als-einstiegschance-fuer-minenwerte/100271610.html",
-   "titel": "Aktien: Crash bei Kupfer und Gold als Einstiegschance für Minenwerte?",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/aktien-crash-bei-kupfer-und-gold-als-einstiegschance-fuer-minenwerte/100271610.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-04T15:30:19.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "gold",
-    "aktien"
-   ],
-   "text": "Das Ende des KI-Hypes lässt Kupfer und Gold zeitweise auf den tiefsten Stand seit mehr als einem Jahr fallen – und Minenaktien gleich mit. Sollten Anleger zukaufen oder warten?",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 14,
+  "tagesschau": 15,
   "DW": 6,
   "Spiegel Wirtschaft": 5,
   "FAZ Wirtschaft": 3,
   "Handelsblatt": 4,
-  "BBC World": 12,
+  "BBC World": 13,
   "NYT World": 10,
   "EIA Today in Energy": 0
  }
