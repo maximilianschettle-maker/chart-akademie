@@ -1,7 +1,42 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-06T02:24:11.172Z",
+ "lastUpdated": "2026-12-06T03:24:11.328Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
+   "titel": "Three foreigners among eight killed in militant attack on Pakistan mine",
+   "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-06T03:21:21.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/geiselnahme-mine-pakistan-100.html",
+   "titel": "Acht Minenarbeiter getötet: Pakistanische Armee beendet Geiselnahme",
+   "link": "https://www.tagesschau.de/ausland/asien/geiselnahme-mine-pakistan-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-06T03:04:03.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "gold"
+   ],
+   "text": "In Pakistan hat die Armee eine Geiselnahme an einer Gold- und Kupfermine beendet. Acht Arbeiter sind getötet worden. Die Regierung wirft dem Nachbarn Indien vor, hinter dem Überfall zu stecken.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/gesellschaft/antraege-pflegekassen-100.html",
+   "titel": "Anstehende Pflegereform: Deutlich mehr Anträge bei großen Pflegekassen",
+   "link": "https://www.tagesschau.de/inland/gesellschaft/antraege-pflegekassen-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-06T03:03:40.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die Koalition will vor Weihnachten ein Spargesetz für die Pflegeversicherung beschließen. Einer Befragung großer Pflegekassen zufolge reichen deshalb viele Menschen jetzt noch ihre Anträge ein.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-cdu-spekuliert-ueber-koalitionsbruch-durch-spd/100275345.html",
    "titel": "Sachsen-Anhalt: CDU spekuliert über Koalitionsbruch durch SPD",
@@ -22,17 +57,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Armee beendet Geiselnahme in Pakistan: acht Arbeiter getötet +++ Erneut Zusammenstöße bei Hisbollah-Protesten in Beirut +++ Irans Außenminister warnt – Lage könnte außer Kontrolle geraten +++ Der Newsblog.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
-   "titel": "Three foreigners among eight killed in militant attack on Pakistan mine",
-   "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-05T23:09:51.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
    "sprache": "en"
   },
   {
@@ -1022,32 +1046,10 @@
    ],
    "text": "Der Nvidia-Chef wird in einer Anhörung vor dem Senat scharf attackiert. Er spricht über seine Affäre mit Alice Huang – und gibt zu, er habe die geopolitische Bedeutung seines Unternehmens unterschätzt.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo",
-   "titel": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-   "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-03T22:21:29.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/angriffe-ukraine-144.html",
-   "titel": "Angriffe auf Kiew am Tag: \"Das hat ein Ziel: Panik auszulösen\"",
-   "link": "https://www.tagesschau.de/ausland/europa/angriffe-ukraine-144.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-03T20:41:25.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Russland attackiert Kiew zunehmend am Tag. Experten sehen darin eine neue Eskalationsstufe und den Versuch, Panik zu verbreiten. Das könnte mit ausbleibenden Erfolgen der russischen Armee an der Front zu tun haben. Von F. Kellermann.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 15,
+  "tagesschau": 16,
   "DW": 3,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 6,
