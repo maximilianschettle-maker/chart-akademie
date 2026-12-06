@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-06T14:24:08.180Z",
+ "lastUpdated": "2026-12-06T15:24:10.013Z",
  "eintraege": [
   {
    "id": "https://www.handelsblatt.com/politik/international/iran-krieg-iran-meldet-beschuss-von-oeltankern-in-der-strasse-von-hormus/100136895.html",
@@ -13,6 +13,17 @@
     "oel"
    ],
    "text": "US-Militär prüft offenbar Eigenbeschuss bei F-16-Absturz +++ Israel: Militärchef der Hamas in Gaza ins Visier genommen +++ Erneut Zusammenstöße bei Hisbollah-Protesten in Beirut +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-cdu-landesvorstand-macht-weg-fuer-eigenen-kandidaten-frei/100275449.html",
+   "titel": "Sachsen-Anhalt: CDU-Landesvorstand macht Weg für eigenen Kandidaten als Regierungschef in Magdeburg frei",
+   "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-cdu-landesvorstand-macht-weg-fuer-eigenen-kandidaten-frei/100275449.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-06T14:09:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "AfD-Kandidat Siegmund ist sich der Wahl zum Regierungschef sicher. Die CDU macht nun kurzfristig die Tür für einen eigenen Kandidaten auf – und gibt ihren Abgeordneten so eine neue Handlungsoption.",
    "sprache": "de"
   },
   {
@@ -67,7 +78,7 @@
    "zeit": "2026-12-06T13:24:41.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Police identified the surfer as 22-year-old Phillip Davies, according to local media reports.",
+   "text": "Police identified the surfer as 22-year-old Phillip Davies, local media report.",
    "sprache": "en"
   },
   {
@@ -526,7 +537,7 @@
    "titel": "Canada’s High-Speed Rail Plan Becomes a Fight Over Farms and Costs",
    "link": "https://www.nytimes.com/2026/12/05/world/canada/alto-high-speed-train-ontario-quebec.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-05T11:00:07.000Z",
+   "zeit": "2026-12-05T11:00:08.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Conservatives and Quebec’s new premier are attacking the Alto project, and the route that could settle many of their claims has yet to be revealed.",
@@ -1019,27 +1030,16 @@
    "maerkte": [],
    "text": "Einst war Biscoff bloß der Keks, den es zum Kaffee gab. Nun ist er Liebling der Gen Z und steckt auch in deutschen Schokoweihnachtsmännern. Wie ist Hersteller Lotus Bakeries das gelungen?",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/pflege-koalition-einigt-sich-auf-aenderungen-der-pflegereform/100275097.html",
-   "titel": "Pflege: Koalition einigt sich auf Änderungen der Pflegereform",
-   "link": "https://www.handelsblatt.com/politik/deutschland/pflege-koalition-einigt-sich-auf-aenderungen-der-pflegereform/100275097.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-04T12:58:56.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Ein Spargesetz soll die Pflegeversicherung 2027 finanziell absichern. Die Regierungsfraktionen nehmen jetzt noch Korrekturen vor, die vor allem Angehörige schützen sollen.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 17,
+  "tagesschau": 16,
   "DW": 7,
   "Spiegel Wirtschaft": 5,
   "FAZ Wirtschaft": 3,
   "Handelsblatt": 7,
   "BBC World": 9,
-  "NYT World": 13,
+  "NYT World": 12,
   "EIA Today in Energy": 0
  }
 }
