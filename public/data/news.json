@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-06T04:24:10.502Z",
+ "lastUpdated": "2026-12-06T05:24:07.517Z",
  "eintraege": [
   {
    "id": "https://www.tagesschau.de/ausland/amerika/russland-ukraine-cia-100.html",
@@ -22,6 +22,17 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo",
+   "titel": "Surfer dies in shark attack in eastern Australia",
+   "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-06T03:04:45.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
    "sprache": "en"
   },
   {
@@ -1031,19 +1042,6 @@
    ],
    "text": "Donald Trump war bisher der wichtigste Verbündete von Nvidia-Chef Jensen Huang. Doch nachdem Huang von US-Senatoren in die Mangel genommen wurde, rückt der Präsident ein Stück von ihm ab.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/jensen-huang-vor-us-senat-ich-habe-nicht-verraten-dass-ich-sex-mit-alice-hatte-201741128.html",
-   "titel": "Anhörung im Senat: Jensen Huang: „Ich habe nicht verraten, dass ich Sex mit Alice hatte“",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/jensen-huang-vor-us-senat-ich-habe-nicht-verraten-dass-ich-sex-mit-alice-hatte-201741128.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-04T00:06:19.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "halbleiter"
-   ],
-   "text": "Der Nvidia-Chef wird in einer Anhörung vor dem Senat scharf attackiert. Er spricht über seine Affäre mit Alice Huang – und gibt zu, er habe die geopolitische Bedeutung seines Unternehmens unterschätzt.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1052,7 +1050,7 @@
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 6,
   "Handelsblatt": 7,
-  "BBC World": 7,
+  "BBC World": 8,
   "NYT World": 14,
   "EIA Today in Energy": 0
  }
