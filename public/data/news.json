@@ -1,7 +1,40 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-06T11:24:11.892Z",
+ "lastUpdated": "2026-12-06T12:24:10.114Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo",
+   "titel": "Hamas military chief killed in overnight Gaza strike",
+   "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-06T12:17:02.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.spiegel.de/wirtschaft/verhaltene-umsaetze-vor-dem-zweiten-advent-haendler-attestieren-weihnachtsgeschaeft-startschwierigkeiten-a-1925a724-a98f-47f7-b618-12b53db0e971",
+   "titel": "Verhaltene Umsätze vor dem zweiten Advent: Händler attestieren Weihnachtsgeschäft ‌»Startschwierigkeiten«",
+   "link": "https://www.spiegel.de/wirtschaft/verhaltene-umsaetze-vor-dem-zweiten-advent-haendler-attestieren-weihnachtsgeschaeft-startschwierigkeiten-a-1925a724-a98f-47f7-b618-12b53db0e971#ref=rss",
+   "quelle": "Spiegel Wirtschaft",
+   "zeit": "2026-12-06T12:14:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Recht leere Geschäfte und mehrheitlich unzufriedene Händler: Auch in der Woche vor dem zweiten Advent war die Kauflust der Deutschen einer Umfrage zufolge gedämpft. Am besten lief es noch für die großen Unternehmen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html",
+   "titel": "Israelische Armee tötet Militärchef der Hamas im Gazastreifen",
+   "link": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-06T11:57:09.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Er war der fünfte Militärchef seit dem Hamas-Überfall auf Israel vor gut drei Jahren. In der Nacht auf Sonntag hat das israelische Militär nun auch Nafez Sabih getötet.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.dw.com/de/steinmeier-setzt-auf-vertrauensbildung-im-nahen-osten/a-80152243",
    "titel": "Steinmeier setzt auf Vertrauensbildung im Nahen Osten",
@@ -22,17 +55,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Die belarussische Oppositionsführerin spricht im Interview über die Rolle ihres Landes im Ukraine-Krieg, die Haltung der USA und die Frage, warum Europa weiter Druck auf Machthaber Lukaschenko ausüben sollte.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html",
-   "titel": "Israel meldet Tötung von Militärchef der Hamas im Gazastreifen",
-   "link": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-06T10:38:47.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Er war der fünfte Militärchef seit dem Hamas-Überfall auf Israel vor gut drei Jahren. In der Nacht auf Sonntag hat das israelische Militär offenbar auch Nafez Sabih getötet. Der Angriff passierte in Gaza-Stadt.",
    "sprache": "de"
   },
   {
@@ -58,17 +80,6 @@
    ],
    "text": "Eine Eskalation an der NATO-Ostflanke würde einen massiven Truppenaufmarsch durch Deutschland zur Folge haben. In Niedersachsen informiert die Bundeswehr, was das für die Zivilgesellschaft heißt. Von T. Hildebrandt.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo",
-   "titel": "Hamas military chief killed in overnight Gaza strike, says IDF",
-   "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-06T09:08:08.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-   "sprache": "en"
   },
   {
    "id": "https://www.dw.com/de/erschie%C3%9Fungskommando-des-us-milit%C3%A4rs-richtet-attent%C3%A4ter-hin/a-80151701",
@@ -111,7 +122,7 @@
    "zeit": "2026-12-06T07:04:00.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Selenskyj verdoppelt Mindest-Sold für ukrainische Soldaten +++ Stromausfall in russisch besetzten Gebieten der Ukraine nach Angriffen +++ Kreml nennt Gespräche mit den Europäern sinnlos +++ Der Newsblog.",
+   "text": "Selenskyj nicht zu G20-Gipfel in USA eingeladen +++ Ukraine verdoppelt Mindest-Sold für ihre Soldaten +++ Stromausfall in russisch besetzten Gebieten der Ukraine nach Angriffen +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -1021,23 +1032,12 @@
    ],
    "text": "25 Tote, viele Verletzte - und ein Einschlag nahe der deutschen Botschaft in Kiew: Nach massiven russischen Angriffen stellt Deutschland weitere Iris-T-Raketen bereit. Präsident Selenskyj kritisiert ausbleibende Waffenlieferungen - auch aus",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/einigung-zu-pflegereform-der-pflegegrad-1-wird-vorerst-nicht-abgeschafft-accg-201743987.html",
-   "titel": "Koalition einigt sich: Der Pflegegrad eins wird vorerst nicht abgeschafft",
-   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/einigung-zu-pflegereform-der-pflegegrad-1-wird-vorerst-nicht-abgeschafft-accg-201743987.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-04T10:03:39.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die Koalition hat sich auf einen Bestandsschutz geeinigt. Bis Juli 2028 müssen die Pflegekassen selbst für leichte Fälle auch weiterhin Haushaltshilfen bezahlen.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 17,
   "DW": 6,
-  "Spiegel Wirtschaft": 4,
+  "Spiegel Wirtschaft": 5,
   "FAZ Wirtschaft": 4,
   "Handelsblatt": 7,
   "BBC World": 9,
