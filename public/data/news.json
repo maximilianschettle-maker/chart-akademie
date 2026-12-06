@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-06T00:24:12.763Z",
+ "lastUpdated": "2026-12-06T01:24:07.394Z",
  "eintraege": [
   {
    "id": "https://www.handelsblatt.com/politik/international/iran-krieg-us-militaer-prueft-offenbar-eigenbeschuss-bei-f-16-absturz/100136895.html",
@@ -75,8 +75,10 @@
    "quelle": "Handelsblatt",
    "zeit": "2026-12-05T19:36:00.000Z",
    "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Trump benennt Wald und Berg in Kalifornien um +++ ICE-Beamter schießt in Texas Mann an – Polizei und Bund ermitteln +++ UN-Botschafter Waltz wird Pressesprecher im Weißen Haus +++ Der Newsblog.",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "Hegseth dringt auf 1,5 Billionen Dollar für US-Militär +++ Trump benennt Wald und Berg in Kalifornien um +++ ICE-Beamter schießt in Texas Mann an – Polizei und Bund ermitteln +++ Der Newsblog.",
    "sprache": "de"
   },
   {
