@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-06T03:24:11.328Z",
+ "lastUpdated": "2026-12-06T04:24:10.502Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/russland-ukraine-cia-100.html",
+   "titel": "CIA-Chef: Putin wohl erst im Frühjahr offen für Diplomatie",
+   "link": "https://www.tagesschau.de/ausland/amerika/russland-ukraine-cia-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-06T03:58:54.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Laut CIA-Chef Ratcliffe ist Russlands Präsident Putin entschlossen, den Winter über weiter gegen die Ukraine zu kämpfen. Erst im Frühjahr sieht Ratcliffe Chancen für Verhandlungen - und Russland in einer zunehmend schlechten Position.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
    "titel": "Three foreigners among eight killed in militant attack on Pakistan mine",
@@ -75,7 +86,7 @@
    "titel": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
    "link": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-05T22:08:10.000Z",
+   "zeit": "2026-12-05T22:08:11.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were among those killed.",
@@ -118,7 +129,7 @@
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/cklyezl0e366o",
-   "titel": "Hezbollah says it is launching political movement to defend its existence",
+   "titel": "Hezbollah says it is launching political campaign to defend its existence",
    "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
    "quelle": "BBC World",
    "zeit": "2026-12-05T18:55:01.000Z",
@@ -1033,23 +1044,10 @@
    ],
    "text": "Der Nvidia-Chef wird in einer Anhörung vor dem Senat scharf attackiert. Er spricht über seine Affäre mit Alice Huang – und gibt zu, er habe die geopolitische Bedeutung seines Unternehmens unterschätzt.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/jensen-huang-vor-us-senat-nvidia-chef-raeumt-geopolitische-fehleinschaetzung-ein-201741128.html",
-   "titel": "Anhörung im Senat: Jensen Huang: „Ich habe nicht verraten, dass ich Sex mit Alice hatte“",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/jensen-huang-vor-us-senat-nvidia-chef-raeumt-geopolitische-fehleinschaetzung-ein-201741128.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-04T00:06:19.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "halbleiter"
-   ],
-   "text": "Der Nvidia-Chef wird in einer Anhörung vor dem Senat scharf attackiert. Er spricht über seine Affäre mit Alice Huang – und gibt zu, er habe die geopolitische Bedeutung seines Unternehmens unterschätzt.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 16,
+  "tagesschau": 17,
   "DW": 3,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 6,
