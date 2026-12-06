@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-05T23:24:13.825Z",
+ "lastUpdated": "2026-12-06T00:24:12.763Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/international/iran-krieg-us-militaer-prueft-offenbar-eigenbeschuss-bei-f-16-absturz/100136895.html",
+   "titel": "+++ Iran-Krieg +++: Medien: US-Militär prüft Eigenbeschuss bei F-16-Absturz",
+   "link": "https://www.handelsblatt.com/politik/international/iran-krieg-us-militaer-prueft-offenbar-eigenbeschuss-bei-f-16-absturz/100136895.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-05T23:30:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Armee beendet Geiselnahme in Pakistan: acht Arbeiter getötet +++ Erneut Zusammenstöße bei Hisbollah-Protesten in Beirut +++ Irans Außenminister warnt – Lage könnte außer Kontrolle geraten +++ Der Newsblog.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
    "titel": "Three foreigners among eight killed in militant attack on Pakistan mine",
@@ -1030,20 +1041,6 @@
    "kategorie": "politik",
    "maerkte": [],
    "text": "Das Energie-Gesetzespaket der schwarz-roten Koalition droht auf den letzten Metern zu scheitern: Die Union stellt den eben erst gefundenen Kompromiss mit der SPD infrage. Einige wollen gleich alles zurückdrehen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chef-anhoerung-us-senat-100.html",
-   "titel": "Nvidia-Chef Huang räumt Wissen über Chip-Umleitung nach China ein",
-   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chef-anhoerung-us-senat-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-03T20:10:25.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "halbleiter",
-    "anleihen"
-   ],
-   "text": "Es klingt wie ein James-Bond-Film: Geld, Macht und eine Affäre mit einer Spionin. Vor dem US-Senat räumte Nvidia-Chef Huang ein, dass seine Chips illegal nach China gelangten. Und wie stark war der Druck des Weißen Hauses für seine Rückkehr",
    "sprache": "de"
   }
  ],
