@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-06T19:24:11.896Z",
+ "lastUpdated": "2026-12-06T20:24:21.783Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html",
+   "titel": "Eisenkot meldet Regierungsbildung in Israel",
+   "link": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-06T20:10:48.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Israel könnte vor einem Machtwechsel stehen: Ex-Militärchef Eisenkot teilte kurz vor Ablauf einer Frist mit, er habe erfolgreich eine Koalition geschmiedet. Um die Regierung Netanjahu abzulösen, muss er ein Vertrauensvotum im Parlament gewi",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/israel-eisenkot-meldet-regierungsbildung-schritt-zur-abloesung-netanjahus/100275484.html",
+   "titel": "Israel: Eisenkot meldet Regierungsbildung – Schritt zur Ablösung Netanjahus",
+   "link": "https://www.handelsblatt.com/politik/international/israel-eisenkot-meldet-regierungsbildung-schritt-zur-abloesung-netanjahus/100275484.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-06T19:55:40.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Israels langjähriger Regierungschef Netanjahu steht vor der Ablösung. Ex-Militärchef Eisenkot will eine Minderheitsregierung bilden – welche Rollen spielen arabische Abgeordnete?",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html",
    "titel": "Huthi-Miliz beschießt Wolkenkratzer in Saudi-Arabiens Hauptstadt Riad",
@@ -997,40 +1019,14 @@
    "maerkte": [],
    "text": "Two military innovators say they have a formula to advance through the drone-infested battlefield while minimizing losses.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/russland-eskalation-general-breuer-100.html",
-   "titel": "General Breuer: \"Gefährlichste Phase in meinen 42 Jahren als Soldat\"",
-   "link": "https://www.tagesschau.de/ausland/europa/russland-eskalation-general-breuer-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-04T16:07:03.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "Die aktuellen massiven Angriffe Russlands auf die Ukraine seien hochgefährlich, sagt der künftige oberste europäische NATO-Militär, General Breuer. Die NATO müsse schneller werden - damit sie von den aktuellen Ereignissen nicht überholt wir",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/europaeische-sanktionen-gegen-russlands-schattenflotte-ausgeweitet-100.html",
-   "titel": "Sanktionen gegen Russische Schattenflotte sollen ausgeweitet werden",
-   "link": "https://www.tagesschau.de/ausland/europa/europaeische-sanktionen-gegen-russlands-schattenflotte-ausgeweitet-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-04T16:07:03.000Z",
-   "kategorie": "handel",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "Russland macht mit maroden Tankern unter fremder Flagge Milliarden - und finanziert so den Ukraine-Krieg. Die EU und Großbritannien wollen nun mit neuen Sanktionen das \"Ökosystem der Schattenflotte\" treffen - darunter auch die Kapitäne.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 15,
+  "tagesschau": 16,
   "DW": 6,
   "Spiegel Wirtschaft": 5,
   "FAZ Wirtschaft": 3,
-  "Handelsblatt": 4,
+  "Handelsblatt": 5,
   "BBC World": 13,
   "NYT World": 10,
   "EIA Today in Energy": 0
