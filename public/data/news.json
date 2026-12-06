@@ -1,7 +1,51 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-06T10:24:08.444Z",
+ "lastUpdated": "2026-12-06T11:24:11.892Z",
  "eintraege": [
+  {
+   "id": "https://www.dw.com/de/steinmeier-setzt-auf-vertrauensbildung-im-nahen-osten/a-80152243",
+   "titel": "Steinmeier setzt auf Vertrauensbildung im Nahen Osten",
+   "link": "https://www.dw.com/de/steinmeier-setzt-auf-vertrauensbildung-im-nahen-osten/a-80152243?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-06T11:15:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Einst trug der KSZE-Prozess zur Entspannung im Kalten Krieg zwischen Ost und West bei. Im Nahen Osten wirbt der Bundespräsident für ein ähnliches Vorgehen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/belarus-natuerlich-haengt-das-schicksal-vom-ausgang-des-ukraine-kriegs-ab/100274240.html",
+   "titel": "Swetlana Tichanowskaja: „Natürlich hängt das Schicksal von Belarus vom Ausgang des Ukraine-Kriegs ab“",
+   "link": "https://www.handelsblatt.com/politik/international/belarus-natuerlich-haengt-das-schicksal-vom-ausgang-des-ukraine-kriegs-ab/100274240.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-06T11:09:13.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die belarussische Oppositionsführerin spricht im Interview über die Rolle ihres Landes im Ukraine-Krieg, die Haltung der USA und die Frage, warum Europa weiter Druck auf Machthaber Lukaschenko ausüben sollte.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html",
+   "titel": "Israel meldet Tötung von Militärchef der Hamas im Gazastreifen",
+   "link": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-06T10:38:47.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Er war der fünfte Militärchef seit dem Hamas-Überfall auf Israel vor gut drei Jahren. In der Nacht auf Sonntag hat das israelische Militär offenbar auch Nafez Sabih getötet. Der Angriff passierte in Gaza-Stadt.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/israel-meldet-t%C3%B6tung-des-hamas-milit%C3%A4rchefs-im-gazastreifen/a-80151962",
+   "titel": "Israel meldet Tötung des Hamas-Militärchefs im Gazastreifen",
+   "link": "https://www.dw.com/de/israel-meldet-tötung-des-hamas-militärchefs-im-gazastreifen/a-80151962?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-06T10:33:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Das Büro von Premier Netanjahu teilte mit, die israelische Armee habe den Chef des bewaffneten Arms der Hamas, Nafez Sabih, \"ausgeschaltet\". Er soll bei einem Angriff in Gaza-Stadt getötet worden sein.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/inland/nato-truppen-autobahnen-100.html",
    "titel": "\"Operationsplan Deutschland\": Wenn Panzer über die Autobahn rollen",
@@ -23,7 +67,7 @@
    "zeit": "2026-12-06T09:08:08.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+   "text": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
    "sprache": "en"
   },
   {
@@ -988,62 +1032,16 @@
    "maerkte": [],
    "text": "Die Koalition hat sich auf einen Bestandsschutz geeinigt. Bis Juli 2028 müssen die Pflegekassen selbst für leichte Fälle auch weiterhin Haushaltshilfen bezahlen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-jetzt-ist-die-spd-genau-die-partei-die-sie-nie-sein-wollte/100274788.html",
-   "titel": "Kommentar: Jetzt ist die SPD genau die Partei, die sie nie sein wollte",
-   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-jetzt-ist-die-spd-genau-die-partei-die-sie-nie-sein-wollte/100274788.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-04T09:42:56.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Lange war der Vorwurf, die SPD sei die Reform-Blockiererin, unberechtigt. Doch nun haben sich die Sozialdemokraten als Status-quo-Partei eingerichtet und halten den Fortschritt auf.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/technik/ki/cyberangriffe-wie-ki-hackern-die-macht-ueber-daten-konten-und-maschinen-verleiht/100273222.html",
-   "titel": "IT-Sicherheit: Das gefährlichste Tool des Internets: „Jetzt ermöglicht unsere Nachlässigkeit den perfekten Sturm“",
-   "link": "https://www.handelsblatt.com/technik/ki/cyberangriffe-wie-ki-hackern-die-macht-ueber-daten-konten-und-maschinen-verleiht/100273222.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-04T09:15:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Neue Software-Baukästen können Cyberangriffe automatisieren. Experten warnen vor Massen an Attacken. Wer ist noch sicher, wenn selbst der einzige deutsche IT-Konzern von Weltrang in Gefahr gerät?",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-usa-beraten-mit-berlin-london-und-paris-ueber-ukraine/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: USA beraten mit Vertretern aus Berlin, London und Paris über Ukraine",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-usa-beraten-mit-berlin-london-und-paris-ueber-ukraine/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-04T09:06:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Fünf Tote bei Zwischenfall in russischem Atomzentrum +++ Rubio zweifelt an Russlands Ernsthaftigkeit bei Ukraine-Gesprächen +++ Rückhalt für Ukraine-Hilfen nimmt ab +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/nach-nvidia-affaere-neues-ki-modell-aus-china-nutzt-huawei-chips/100275000.html",
-   "titel": "Minimax: Nach Nvidia-Affäre: Neues KI-Modell aus China nutzt Huawei-Chips",
-   "link": "https://www.handelsblatt.com/politik/international/nach-nvidia-affaere-neues-ki-modell-aus-china-nutzt-huawei-chips/100275000.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-04T08:53:33.000Z",
-   "kategorie": "handel",
-   "maerkte": [
-    "halbleiter"
-   ],
-   "text": "Nach der Verschärfung der US-Exportkontrollen für Chips setzen Chinas KI-Labore verstärkt auf heimische Prozessoren. Das lässt sich auch beim KI-Start-up Minimax beobachten.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 17,
-  "DW": 4,
+  "DW": 6,
   "Spiegel Wirtschaft": 4,
-  "FAZ Wirtschaft": 5,
+  "FAZ Wirtschaft": 4,
   "Handelsblatt": 7,
   "BBC World": 9,
-  "NYT World": 14,
+  "NYT World": 13,
   "EIA Today in Energy": 0
  }
 }
