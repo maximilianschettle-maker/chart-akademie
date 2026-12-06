@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-06T08:57:15.213Z",
+ "lastUpdated": "2026-12-06T09:24:11.040Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo",
+   "titel": "Hamas military chief killed in overnight Gaza strike, says IDF",
+   "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-06T09:08:08.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+   "sprache": "en"
+  },
   {
    "id": "https://www.dw.com/de/erschie%C3%9Fungskommando-des-us-milit%C3%A4rs-richtet-attent%C3%A4ter-hin/a-80151701",
    "titel": "Erschießungskommando des US-Militärs richtet Attentäter hin",
@@ -12,17 +23,6 @@
    "maerkte": [],
    "text": "Der letzte Versuch, seine Exekution doch zu stoppen, scheiterte erst in der Stunde vor seinem Tod. Dann erschossen Soldaten den Attentäter von Fort Hood. Es ist die erste US-Militärhinrichtung seit rund 65 Jahren.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo",
-   "titel": "Hamas military chief killed in overnight Gaza strike, says IDF",
-   "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-06T08:13:55.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-cdu-spekuliert-ueber-koalitionsbruch-durch-spd-im-falle-von-siegmund-wahl/100275345.html",
@@ -246,6 +246,17 @@
    "kategorie": "handel",
    "maerkte": [],
    "text": "Vor 25 Jahren trat China der Welthandelsorganisation bei. Hunderte Millionen Chinesen haben davon profitiert, die Bilanz im Westen fällt gemischter aus.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/parteitag-brantner-und-banaszak-als-gruenen-chefs-wiedergewaehlt/100273884.html",
+   "titel": "Parteitag: Brantner und Banaszak als Grünen-Chefs wiedergewählt – Denkzettel für Vize-Vorsitzende",
+   "link": "https://www.handelsblatt.com/politik/deutschland/parteitag-brantner-und-banaszak-als-gruenen-chefs-wiedergewaehlt/100273884.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-05T17:57:29.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Grünen bestätigen ihren Bundesvorstand. Der Parteitag war jedoch von einigen Turbulenzen geprägt. Auch ein Rücktritt stand im Raum.",
    "sprache": "de"
   },
   {
@@ -1021,19 +1032,6 @@
    "maerkte": [],
    "text": "Zwischen Separatisten der Provinz Papua und der indonesischen Regierung gibt es immer wieder Gewalt. Bei jüngsten Protesten kamen mindestens 62 Menschen ums Leben. Auslöser war ein Gerücht.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/kryptowaehrung-bitcoin-verliert-weiter-und-koennte-unter-50.000-dollar-rutschen/100275002.html",
-   "titel": "Kryptowährung: Bitcoin verliert weiter – und könnte unter 50.000 Dollar rutschen",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/kryptowaehrung-bitcoin-verliert-weiter-und-koennte-unter-50.000-dollar-rutschen/100275002.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-04T08:00:49.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "eurusd"
-   ],
-   "text": "Auf Wochensicht verliert die digitale Währung mehr als 18 Prozent. Grund für die Verunsicherung war eine gemeinsame Warnung von US-Techkonzernen vor Risiken bei der Datenverschlüsselung.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1041,7 +1039,7 @@
   "DW": 4,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 5,
-  "Handelsblatt": 7,
+  "Handelsblatt": 8,
   "BBC World": 10,
   "NYT World": 14,
   "EIA Today in Energy": 0
