@@ -1,7 +1,75 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-06T13:24:08.501Z",
+ "lastUpdated": "2026-12-06T14:24:08.180Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/international/iran-krieg-iran-meldet-beschuss-von-oeltankern-in-der-strasse-von-hormus/100136895.html",
+   "titel": "+++ Iran-Krieg +++: Iran meldet Beschuss von Öltankern in der Straße von Hormus",
+   "link": "https://www.handelsblatt.com/politik/international/iran-krieg-iran-meldet-beschuss-von-oeltankern-in-der-strasse-von-hormus/100136895.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-06T14:21:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "US-Militär prüft offenbar Eigenbeschuss bei F-16-Absturz +++ Israel: Militärchef der Hamas in Gaza ins Visier genommen +++ Erneut Zusammenstöße bei Hisbollah-Protesten in Beirut +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/wahl-cdu-landesvorstand-will-eigenen-kandidaten-in-sachsen-anhalt/100275449.html",
+   "titel": "Wahl: CDU-Landesvorstand will eigenen Kandidaten in Sachsen-Anhalt",
+   "link": "https://www.handelsblatt.com/politik/deutschland/wahl-cdu-landesvorstand-will-eigenen-kandidaten-in-sachsen-anhalt/100275449.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-06T14:09:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "AfD-Kandidat Siegmund ist sich der Wahl zum Ministerpräsidenten sicher. Der CDU-Landesvorstand macht den Weg für einen eigenen Gegenkandidaten frei und gibt seinen Abgeordneten damit eine neue Handlungsoption.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/parteitag-der-gr%C3%BCnen-jetzt-vor-allem-die-demokratie-verteidigen/a-80149015",
+   "titel": "Parteitag der Grünen: Jetzt vor allem die Demokratie verteidigen",
+   "link": "https://www.dw.com/de/parteitag-der-grünen-jetzt-vor-allem-die-demokratie-verteidigen/a-80149015?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-06T14:00:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die Grünen fordern auf ihrem Parteitag, mehr auf die verunsicherten Menschen zuzugehen. Die mögliche Wahl eines AfD-Kandidaten zum Regierungschef in Sachsen-Anhalt liegt wie ein Schatten über dem Treffen",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-ausschreitungen-100.html",
+   "titel": "Libanon: Warum sich der Machtkampf mit der Hisbollah zuspitzt",
+   "link": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-ausschreitungen-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-06T13:56:06.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Regierung in Beirut verschärft ihren Kurs gegenüber der proiranischen Hisbollah-Miliz. Die reagiert zunehmend mit Gewalt auf den Straßen - jetzt gehe es um die bloße Existenz, sagt Hisbollah-Chef Qassem. Von Moritz Behrendt.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/snipes-berichtet-ueber-it-sicherheitsvorfall-accg-201749511.html",
+   "titel": "Daten erbeutet: Snipes berichtet über IT-Sicherheitsvorfall",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/snipes-berichtet-ueber-it-sicherheitsvorfall-accg-201749511.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-06T13:35:12.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Kunden des Bekleidungshändlers könnten von einem Angriff auf die IT betroffen sein. Durch eine Sicherheitslücke war Angreifern der Zugriff auf Daten möglich.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo",
+   "titel": "Surfer dies in shark attack in eastern Australia",
+   "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-06T13:24:41.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Police identified the surfer as 22-year-old Phillip Davies, according to local media reports.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo",
    "titel": "Hamas military chief killed in overnight Gaza strike",
@@ -15,7 +83,7 @@
   },
   {
    "id": "https://www.spiegel.de/wirtschaft/verhaltene-umsaetze-vor-dem-zweiten-advent-haendler-attestieren-weihnachtsgeschaeft-startschwierigkeiten-a-1925a724-a98f-47f7-b618-12b53db0e971",
-   "titel": "Verhaltene Umsätze vor dem zweiten Advent: Händler attestieren Weihnachtsgeschäft ‌»Startschwierigkeiten«",
+   "titel": "Handel attestiert Weihnachtsgeschäft ‌»Startschwierigkeiten«",
    "link": "https://www.spiegel.de/wirtschaft/verhaltene-umsaetze-vor-dem-zweiten-advent-haendler-attestieren-weihnachtsgeschaeft-startschwierigkeiten-a-1925a724-a98f-47f7-b618-12b53db0e971#ref=rss",
    "quelle": "Spiegel Wirtschaft",
    "zeit": "2026-12-06T12:14:00.000Z",
@@ -156,17 +224,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo",
-   "titel": "Surfer dies in shark attack in eastern Australia",
-   "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-06T03:04:45.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
    "sprache": "en"
   },
   {
@@ -953,6 +1010,17 @@
    "sprache": "de"
   },
   {
+   "id": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/biscoff-wie-hat-dieser-belgische-karamellkeks-die-welt-erobert/100271545.html",
+   "titel": "Biscoff: „Es ist ein Trend, kein Hype“ – Wie hat dieser belgische Karamellkeks die Welt erobert?",
+   "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/biscoff-wie-hat-dieser-belgische-karamellkeks-die-welt-erobert/100271545.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-04T13:31:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Einst war Biscoff bloß der Keks, den es zum Kaffee gab. Nun ist er Liebling der Gen Z und steckt auch in deutschen Schokoweihnachtsmännern. Wie ist Hersteller Lotus Bakeries das gelungen?",
+   "sprache": "de"
+  },
+  {
    "id": "https://www.handelsblatt.com/politik/deutschland/pflege-koalition-einigt-sich-auf-aenderungen-der-pflegereform/100275097.html",
    "titel": "Pflege: Koalition einigt sich auf Änderungen der Pflegereform",
    "link": "https://www.handelsblatt.com/politik/deutschland/pflege-koalition-einigt-sich-auf-aenderungen-der-pflegereform/100275097.html",
@@ -962,81 +1030,11 @@
    "maerkte": [],
    "text": "Ein Spargesetz soll die Pflegeversicherung 2027 finanziell absichern. Die Regierungsfraktionen nehmen jetzt noch Korrekturen vor, die vor allem Angehörige schützen sollen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/innenpolitik/koalition-aenderungen-pflegereform-100.html",
-   "titel": "Koalition einigt sich auf Änderungen an Pflegereform",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/koalition-aenderungen-pflegereform-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-04T12:45:29.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die Pflegeversicherung ist in der Krise - und die Regierung sucht nach Lösungen. Nach Protesten gegen erste Sparpläne haben die Fraktionen nachgebessert: Die Verhinderungspflege bleibt, wird aber begrenzt. Für den Pflegegrad 1 gibt es Aufsc",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/rohstoffe-ausverkauf-am-rohstoffmarkt-nur-ein-preis-steigt-deutlich/100273664.html",
-   "titel": "Rohstoffe: Ausverkauf am Rohstoffmarkt – nur ein Preis steigt deutlich",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/rohstoffe-ausverkauf-am-rohstoffmarkt-nur-ein-preis-steigt-deutlich/100273664.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-04T11:52:37.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "aktien"
-   ],
-   "text": "Der Crash bei KI-Aktien reißt den Großteil der Rohstoffe im November mit nach unten. Einer der wenigen Gewinner ist ein Energieträger – dessen europäisches Pendant zählt zu den Verlierern.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
-   "titel": "Attacks on Black Sea Shipping Choke Ukraine and Russia Food Exports",
-   "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-04T11:19:33.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Russia and Ukraine had good harvests this year, but food the world needs can’t get out, as commercial ships stay away from the Black Sea, now the world’s deadliest waterway.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteitag-banaszak-brantner-100.html",
-   "titel": "Beginn des Parteitags: Die Grünen wollen raus aus der Nische",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteitag-banaszak-brantner-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-04T10:55:15.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Nach schwierigen Jahren läuft es wieder besser für die Grünen. Die Partei zeigt sich offen für Koalitionen - auch mit der Union. Nur muss die Spitze um Brantner und Banaszak erstmal einen Satzungsstreit in den Griff bekommen. Von Ruth Kirch",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/audio/meckel-und-matthes/meckel-matthes-der-kompromiss-der-die-koalition-spaltet/100274973.html",
-   "titel": "Meckel & Matthes: Der Kompromiss, der die Koalition spaltet",
-   "link": "https://www.handelsblatt.com/audio/meckel-und-matthes/meckel-matthes-der-kompromiss-der-die-koalition-spaltet/100274973.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-04T10:35:14.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Meckel & Matthes diskutieren, warum die Politik mit dem Rentenkompromiss eine ganze Generation zu verlieren droht. Außerdem: Wo KI die digitale Sicherheit gefährdet.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/innenpolitik/iris-t-lieferung-ukraine-100.html",
-   "titel": "Deutschland schickt weitere Flugabwehrraketen in die Ukraine",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/iris-t-lieferung-ukraine-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-04T10:30:26.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "25 Tote, viele Verletzte - und ein Einschlag nahe der deutschen Botschaft in Kiew: Nach massiven russischen Angriffen stellt Deutschland weitere Iris-T-Raketen bereit. Präsident Selenskyj kritisiert ausbleibende Waffenlieferungen - auch aus",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 17,
-  "DW": 6,
+  "DW": 7,
   "Spiegel Wirtschaft": 5,
   "FAZ Wirtschaft": 3,
   "Handelsblatt": 7,
