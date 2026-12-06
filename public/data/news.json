@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-06T17:58:42.093Z",
+ "lastUpdated": "2026-12-06T18:24:11.590Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-us-regierungsflugzeug-soll-in-moskau-gelandet-sein/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: US-Regierungsflugzeug soll in Moskau gelandet sein – offiziell war kein Besuch angekündigt",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-us-regierungsflugzeug-soll-in-moskau-gelandet-sein/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-06T18:05:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Selenskyj zu Gesprächen mit Regierung in Großbritannien +++ Selenskyj fordert von den USA härteren Kurs gegen Russland +++ Selenskyj nicht zu G20-Gipfel in USA eingeladen +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c804w3w6el56o",
+   "titel": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+   "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-06T18:02:44.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Schumer, who first won election to public office in 1974, said on Sunday that \"this is where I pass the baton\".",
+   "sprache": "en"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o",
    "titel": "Dozens killed in attacks in Nigerian plateau, local group says",
@@ -45,17 +67,6 @@
    "maerkte": [],
    "text": "Das Leben der Kinder in Sumy ist vom Krieg geprägt. Es gibt unentwegt Luftalarm, die Kita findet im Keller statt. Gespielt wird: Krieg. Die Erzieherinnen versuchen trotzdem, ihnen eine unbeschwerte Zeit zu ermöglichen. Von Niels Bula.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c804w3w6el56o",
-   "titel": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-   "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-06T16:08:49.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Schumer first won election to public office in 1974, and will serve as the Senate's majority leader for his final two years in Congress.",
-   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/iran-krieg-iran-meldet-beschuss-von-oeltankern-in-der-strasse-von-hormus/100136895.html",
@@ -1016,17 +1027,6 @@
     "aktien"
    ],
    "text": "Das Ende des KI-Hypes lässt Kupfer und Gold zeitweise auf den tiefsten Stand seit mehr als einem Jahr fallen – und Minenaktien gleich mit. Sollten Anleger zukaufen oder warten?",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/eu-telefonat-propaganda-100.html",
-   "titel": "EU bezeichnet angebliches Gesprächsprotokoll als russische Propaganda",
-   "link": "https://www.tagesschau.de/ausland/europa/eu-telefonat-propaganda-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-04T15:18:40.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Bis 2029 Krieg in der Ukraine - darauf sollen sich einem angeblichen Geprächsprotokoll zufolge London und Paris verständigt haben. Beide Länder weisen es als Fälschung zurück, die EU warnt vor russischer Propaganda.",
    "sprache": "de"
   }
  ],
