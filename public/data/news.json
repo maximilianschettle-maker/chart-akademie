@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-06T21:24:07.524Z",
+ "lastUpdated": "2026-12-06T22:24:11.197Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/international/iran-krieg-us-kampfjet-absturz-durch-eigene-streitkraefte-verursacht/100136895.html",
+   "titel": "+++ Iran-Krieg +++: US-Kampfjet-Absturz durch eigene Streitkräfte verursacht",
+   "link": "https://www.handelsblatt.com/politik/international/iran-krieg-us-kampfjet-absturz-durch-eigene-streitkraefte-verursacht/100136895.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-06T21:46:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Eisenkot will Israel mit Minderheitsregierung führen +++ Drohne trifft Ort in Saudi-Arabiens Hauptstadt +++ US-Militär prüft offenbar Eigenbeschuss bei F-16-Absturz +++ Der Newsblog.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
    "titel": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
@@ -1005,19 +1016,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Polen fängt wieder russisches Aufklärungsflugzeug ab +++ Ukrainer drängen Russen in Südostukraine zurück +++ EU zahlt Kiew weitere Milliardensumme für Abwehrkampf aus +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/jensen-huang-vor-dem-us-senat-nvidia-chef-ohne-glaubwuerdigkeit-201744738.html",
-   "titel": "Jensen Huang im Verhör: „Glauben Sie, Elvis ist noch am Leben?“",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/jensen-huang-vor-dem-us-senat-nvidia-chef-ohne-glaubwuerdigkeit-201744738.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-04T16:32:45.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "halbleiter"
-   ],
-   "text": "Nvidia-Chef Jensen Huang wird vor dem US-Senat scharf attackiert. Und selbst Donald Trump geht auf Distanz.",
    "sprache": "de"
   }
  ],
