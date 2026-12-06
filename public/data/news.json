@@ -1,7 +1,20 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-06T09:24:11.040Z",
+ "lastUpdated": "2026-12-06T10:24:08.444Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/inland/nato-truppen-autobahnen-100.html",
+   "titel": "\"Operationsplan Deutschland\": Wenn Panzer über die Autobahn rollen",
+   "link": "https://www.tagesschau.de/inland/nato-truppen-autobahnen-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-06T09:59:05.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "ruestung"
+   ],
+   "text": "Eine Eskalation an der NATO-Ostflanke würde einen massiven Truppenaufmarsch durch Deutschland zur Folge haben. In Niedersachsen informiert die Bundeswehr, was das für die Zivilgesellschaft heißt. Von T. Hildebrandt.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo",
    "titel": "Hamas military chief killed in overnight Gaza strike, says IDF",
@@ -250,7 +263,7 @@
   },
   {
    "id": "https://www.handelsblatt.com/politik/deutschland/parteitag-brantner-und-banaszak-als-gruenen-chefs-wiedergewaehlt/100273884.html",
-   "titel": "Parteitag: Brantner und Banaszak als Grünen-Chefs wiedergewählt – Denkzettel für Vize-Vorsitzende",
+   "titel": "Parteitag: Brantner und Banaszak als Grünen-Chefs wiedergewählt – Denkzettel für Vizevorsitzende",
    "link": "https://www.handelsblatt.com/politik/deutschland/parteitag-brantner-und-banaszak-als-gruenen-chefs-wiedergewaehlt/100273884.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-05T17:57:29.000Z",
@@ -1021,26 +1034,15 @@
    ],
    "text": "Nach der Verschärfung der US-Exportkontrollen für Chips setzen Chinas KI-Labore verstärkt auf heimische Prozessoren. Das lässt sich auch beim KI-Start-up Minimax beobachten.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/asien/papua-ausschreitungen-tote-100.html",
-   "titel": "Mindestens 62 Tote bei Ausschreitungen in indonesischer Provinz Papua",
-   "link": "https://www.tagesschau.de/ausland/asien/papua-ausschreitungen-tote-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-04T08:22:30.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Zwischen Separatisten der Provinz Papua und der indonesischen Regierung gibt es immer wieder Gewalt. Bei jüngsten Protesten kamen mindestens 62 Menschen ums Leben. Auslöser war ein Gerücht.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 16,
+  "tagesschau": 17,
   "DW": 4,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 5,
-  "Handelsblatt": 8,
-  "BBC World": 10,
+  "Handelsblatt": 7,
+  "BBC World": 9,
   "NYT World": 14,
   "EIA Today in Energy": 0
  }
