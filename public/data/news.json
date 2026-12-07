@@ -1,7 +1,66 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-07T07:24:14.032Z",
+ "lastUpdated": "2026-12-07T08:24:07.310Z",
  "eintraege": [
+  {
+   "id": "https://www.dw.com/de/news-kompakt-r%C3%BCstungskonzerne-setzen-zunehmend-auf-ki/a-80154734",
+   "titel": "News kompakt: Rüstungskonzerne setzen zunehmend auf KI",
+   "link": "https://www.dw.com/de/news-kompakt-rüstungskonzerne-setzen-zunehmend-auf-ki/a-80154734?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-07T08:00:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [
+    "ruestung"
+   ],
+   "text": "Laut einem SIPRI-Bericht wachsen die Rüstungskonzerne und setzen auf KI. Gadi Eisenkot verkündet eine Einigung bei der Regierungsbildung in Israel. Der DW-Nachrichtenüberblick.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/mercosur-gipfel-montevideo-100.html",
+   "titel": "Gipfel in Montevideo: Mercosur-Staaten ringen um gemeinsamen Takt",
+   "link": "https://www.tagesschau.de/ausland/amerika/mercosur-gipfel-montevideo-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-07T07:46:13.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Staaten wie Argentinien und Uruguay setzen auf individuelle Handelsabkommen - Brasilien hingegen will gemeinsame Lösungen: Auf dem Mercosur-Gipfel zeigte sich ein Richtungsstreit innerhalb des Bündnisses. Von Kai Laufen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do",
+   "titel": "Zelensky warns UK that Russia 'hates you'",
+   "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-07T07:41:57.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o",
+   "titel": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+   "link": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-07T07:27:16.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/usa-kampfjet-absturz-durch-eigene-streitkraefte-verursacht/100275553.html",
+   "titel": "USA: Kampfjet-Absturz durch eigene Streitkräfte verursacht",
+   "link": "https://www.handelsblatt.com/politik/international/usa-kampfjet-absturz-durch-eigene-streitkraefte-verursacht/100275553.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-07T07:03:30.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "Vor wenigen Tagen stürzte ein US-Flugzeug in der Nähe der Straße von Hormus ab. In US-Medien war danach von einem Abschuss zu lesen. Nun macht das US-Militär erstmals Angaben zu der Ursache.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/unternehmen/dienstleister/beratung-steuerberatung-wts-startet-neuen-angriff-auf-die-big-four/100266846.html",
    "titel": "Berater: Steuerberatung WTS startet neuen Angriff auf die „Big Four“",
@@ -36,17 +95,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do",
-   "titel": "'They hate you,' Zelensky warns UK about Russia",
-   "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-07T05:49:18.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks, especially on its financial markets.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.nytimes.com/2026/12/07/world/europe/british-drone-makers-reach-for-the-sky-and-get-tangled-in-red-tape.html",
    "titel": "British Drone Makers Reach for the Sky and Get Tangled in Red Tape",
    "link": "https://www.nytimes.com/2026/12/07/world/europe/british-drone-makers-reach-for-the-sky-and-get-tangled-in-red-tape.html",
@@ -70,13 +118,13 @@
   },
   {
    "id": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/umfrage-gen-z-israel-palaestina-7-oktober-terror-100.html",
-   "titel": "Nur Hälfte der \"Gen Z\" sieht 7. Oktober als Terror",
+   "titel": "Was die \"Gen Z\" über Israel und die Palästinenser denkt",
    "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/umfrage-gen-z-israel-palaestina-7-oktober-terror-100.html",
    "quelle": "tagesschau",
    "zeit": "2026-12-07T04:02:00.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Der Nahost-Krieg prägt die Gen-Z-Demos. Eine WDR-Umfrage zeigt: Viele 18- bis 30-Jährige solidarisieren sich nur mit einer Seite.",
+   "text": "Die Lage in Nahost war auf den \"Gen Z\"-Demos ein wichtiges Thema. Eine WDR-Umfrage zeigt, wie die 18- bis 30-Jährigen insgesamt zum Beispiel über den 7. Oktober, Gaza und die deutsche Staatsräson denken.",
    "sprache": "de"
   },
   {
@@ -159,6 +207,17 @@
    "maerkte": [],
    "text": "Der Angriff auf Pearl Harbor war ein Wendepunkt im Zweiten Weltkrieg. Heute - 85 Jahre danach - erinnern Schiffswracks in Hawaii an den japanischen Angriff. Gudrun Engel hat mit einem Augenzeugen gesprochen.",
    "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno",
+   "titel": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+   "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-07T01:32:32.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
+   "sprache": "en"
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo",
@@ -959,69 +1018,14 @@
    "maerkte": [],
    "text": "Nach dem Abgang von Katie Zacharia war der Sprecherposten im Weißen Haus wochenlang unbesetzt, jetzt gibt es einen Nachfolger: Mike Waltz diente Präsident Trump schon in verschiedenen Funktionen - nicht immer pannenfrei.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/unternehmen/pharmakonzern-bayer-erwartet-ausnahme-bei-us-zoellen-a-4ee4880d-1a46-4a35-9088-7643bcff229f",
-   "titel": "Bayer erwartet Ausnahme bei US-Zöllen",
-   "link": "https://www.spiegel.de/wirtschaft/unternehmen/pharmakonzern-bayer-erwartet-ausnahme-bei-us-zoellen-a-4ee4880d-1a46-4a35-9088-7643bcff229f#ref=rss",
-   "quelle": "Spiegel Wirtschaft",
-   "zeit": "2026-12-05T07:06:00.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Durch den Bau eines neuen Produktionsstandorts im US-Bundesstaat Ohio sieht sich der Pharmakonzern Bayer gewappnet gegen die Zollkeule von US-Präsident Donald Trump. Das Unternehmen werde wohl verschont.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/pharmakonzern-bayer-erwartet-ausnahme-bei-us-zoellen-a-4ee4880d-1a46-4a35-9088-7643bcff229f",
-   "titel": "Pharmakonzern: Bayer erwartet Ausnahme bei US-Zöllen",
-   "link": "https://www.spiegel.de/wirtschaft/pharmakonzern-bayer-erwartet-ausnahme-bei-us-zoellen-a-4ee4880d-1a46-4a35-9088-7643bcff229f#ref=rss",
-   "quelle": "Spiegel Wirtschaft",
-   "zeit": "2026-12-05T07:06:00.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Durch den Bau eines neuen Produktionsstandorts im US-Bundesstaat Ohio sieht sich der Pharmakonzern Bayer gewappnet gegen die Zollkeule von US-Präsident Donald Trump. Das Unternehmen werde wohl verschont.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo",
-   "titel": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
-   "link": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-05T06:02:51.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteivorsitz-wahl-100.html",
-   "titel": "Bundesparteitag: Grüne wählen Parteivorsitz neu",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteivorsitz-wahl-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-05T05:31:23.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die Grünen setzen ihren Bundesparteitag fort, heute steht die Wahl des Vorstands auf dem Programm. Die Vorsitzenden Brantner und Banaszak kandidieren erneut. Eine Bestätigung gilt als sicher.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html",
-   "titel": "Sudan’s War Looms Over the Race to Lead the United Nations",
-   "link": "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-05T05:01:19.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Britain is blocking an Emirati diplomat’s bid to lead the United Nations over her country’s role in the war in Sudan, testing relations with a powerful Gulf ally.",
-   "sprache": "en"
   }
  ],
  "quellen": {
   "tagesschau": 17,
-  "DW": 6,
+  "DW": 7,
   "Spiegel Wirtschaft": 5,
   "FAZ Wirtschaft": 3,
-  "Handelsblatt": 5,
+  "Handelsblatt": 6,
   "BBC World": 14,
   "NYT World": 12,
   "EIA Today in Energy": 0
