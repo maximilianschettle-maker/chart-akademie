@@ -1,7 +1,108 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-07T12:24:13.227Z",
+ "lastUpdated": "2026-12-07T13:24:10.560Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html",
+   "titel": "Huthi-Miliz beschießt Wolkenkratzer in Saudi-Arabiens Hauptstadt Riad",
+   "link": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-07T13:22:55.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Der Faisalijah-Wolkenkratzer - ein Wahrzeichen der saudi-arabischen Hauptstadt Riad - ist von einer Drohne der Huthi-Miliz getroffen worden. Auch ein Kraftwerk auf einer Insel wurde getroffen. Saudi-Arabien reagierte mit Luftangriffen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-krieg-bnd-soll-ukraine-offenbar-bald-daten-zu-zielen-in-russland-liefern/100275674.html",
+   "titel": "Ukraine-Krieg: BND soll Ukraine offenbar bald Daten zu Zielen in Russland liefern",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-bnd-soll-ukraine-offenbar-bald-daten-zu-zielen-in-russland-liefern/100275674.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-07T13:19:43.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Der Bundesnachrichtendienst erhält neue Befugnisse – und soll nach einem WDR-Bericht künftig auch in der Ukraine aktiver werden. In Moskau schrillen die Alarmglocken.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/ukraine-notenbankchef-andrij-pyschnyj-unser-feind-russland-will-uns-zerstoeren-accg-201745466.html",
+   "titel": "Notenbankchef der Ukraine: „Der Krieg dauert länger als der Erste Weltkrieg, und das Bankensystem stand keine Minute still“",
+   "link": "https://www.faz.net/aktuell/wirtschaft/ukraine-notenbankchef-andrij-pyschnyj-unser-feind-russland-will-uns-zerstoeren-accg-201745466.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-07T12:49:55.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "Der Präsident der ukrainischen Notenbank, Andrij Pyschnyj, spricht über die russischen Angriffe auf die Wirtschaft, die hohe Inflation – und eine Bankfiliale in Charkiw, die im Blackout pünktlich öffnete.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o",
+   "titel": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+   "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-07T12:48:42.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-afd-ministerpraesident-siegmund-102.html",
+   "titel": "Warum Siegmund in Sachsen-Anhalt Ministerpräsident werden könnte",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-afd-ministerpraesident-siegmund-102.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-07T12:46:17.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Dass AfD-Kandidat Siegmund zum Ministerpräsidenten von Sachsen-Anhalt gewählt werden könnte, hat Gründe. Die politische Konkurrenz der AfD hat den Wahlkampf verschlafen - und verstrickt sich nun in Widersprüchen. Von T. Lehning.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
+   "titel": "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower",
+   "link": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-07T12:39:15.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Facing steep U.S. tariffs again, Vietnam is favoring a project in Hanoi that enriches the Trump family, on land linked to the developer of a Trump golf course.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html",
+   "titel": "The Deadly Business of Fishing in Yemen",
+   "link": "https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-07T12:34:12.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Since the Iran-backed Houthis took control of the Bab al-Mandab Strait, every trip out to sea has become a gamble for Yemeni fishermen who have made a living on the water for generations. Even if they return without being shot, most locals ",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
+   "titel": "Eisenkot Faces Battle to Get Israel’s New Government Over the Line",
+   "link": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-07T12:31:20.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Gadi Eisenkot must survive a critical vote of confidence in Parliament this week while facing potential unrest from within his own coalition.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/unternehmen/industrie/musk-unternehmen-fusion-von-tesla-und-spacex-vorerst-gescheitert/100275680.html",
+   "titel": "Musk-Unternehmen: Fusion von Tesla und SpaceX vorerst gescheitert",
+   "link": "https://www.handelsblatt.com/unternehmen/industrie/musk-unternehmen-fusion-von-tesla-und-spacex-vorerst-gescheitert/100275680.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-07T12:18:12.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Der Hauptstreitpunkt war offenbar die Unternehmensbewertung. Der zuständige Tesla-Sonderausschuss wurde mit sofortiger Wirkung aufgelöst und die Zusammenarbeit mit den Beratern beendet.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/unternehmen/industrie/automobilindustrie-fusion-von-tesla-und-spacex-vorerst-gescheitert/100275680.html",
    "titel": "Automobilindustrie: Fusion von Tesla und SpaceX vorerst gescheitert",
@@ -25,17 +126,6 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html",
-   "titel": "The Deadly Business of Fishing in Yemen",
-   "link": "https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-07T12:12:26.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Since Iran-backed Houthis took control of the Bab al-Mandab Strait, every trip to sea has become a gamble for fishermen in the port city of Aden. Even if they return without being shot at, there’s no guarantee anyone can afford their catch.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-russland-baut-militaerstuetzpunkte-an-nato-nordostflanke-aus/27982126.html",
    "titel": "+++ Ukraine-Krieg +++: Russland baut Militärstützpunkte an Nato-Nordostflanke aus",
    "link": "https://www.handelsblatt.com/politik/international/ukraine-russland-baut-militaerstuetzpunkte-an-nato-nordostflanke-aus/27982126.html",
@@ -49,9 +139,9 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/eisenkot-still-has-work-to-do-before-he-can-become-prime-minister",
+   "id": "https://www.nytimes.com/2026/12/06/world/middleeast/eisenkot-israel-government-next-steps.html",
    "titel": "When Will Israel’s New Government Take Office? It’s Complicated.",
-   "link": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/eisenkot-still-has-work-to-do-before-he-can-become-prime-minister",
+   "link": "https://www.nytimes.com/2026/12/06/world/middleeast/eisenkot-israel-government-next-steps.html",
    "quelle": "NYT World",
    "zeit": "2026-12-07T11:57:37.000Z",
    "kategorie": "politik",
@@ -60,25 +150,14 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-krieg-bnd-soll-ukraine-offenbar-bald-daten-zu-zielen-in-russland-liefern/100275674.html",
-   "titel": "Ukraine-Krieg: BND soll Ukraine offenbar bald Daten zu Zielen in Russland liefern",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-bnd-soll-ukraine-offenbar-bald-daten-zu-zielen-in-russland-liefern/100275674.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-07T11:49:31.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Der Bundesnachrichtendienst erhält neue Befugnisse – und soll nach einem WDR-Bericht künftig auch in der Ukraine aktiver werden. In Moskau schrillen die Alarmglocken.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o",
-   "titel": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-   "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-07T11:46:54.000Z",
+   "id": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/eisenkot-still-has-work-to-do-before-he-can-become-prime-minister",
+   "titel": "When Will Israel’s New Government Take Office? It’s Complicated.",
+   "link": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/eisenkot-still-has-work-to-do-before-he-can-become-prime-minister",
+   "quelle": "NYT World",
+   "zeit": "2026-12-07T11:57:37.000Z",
    "kategorie": "politik",
    "maerkte": [],
-   "text": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
+   "text": "The vote on Gadi Eisenkot’s coalition must be held within the next week. A lot could happen in the interim.",
    "sprache": "en"
   },
   {
@@ -189,17 +268,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
-   "titel": "Eisenkot Faces Battle to Get Israel’s New Government Over the Line",
-   "link": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-07T10:11:16.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Gadi Eisenkot must survive a critical vote of confidence in Parliament this week while facing potential unrest from within his own coalition.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno",
    "titel": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
    "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
@@ -209,17 +277,6 @@
    "maerkte": [],
    "text": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-afd-ministerpraesident-siegmund-102.html",
-   "titel": "Warum Siegmund in Sachsen-Anhalt Ministerpräsident werden könnte",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-afd-ministerpraesident-siegmund-102.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-07T09:29:02.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Dass AfD-Kandidat Siegmund zum Ministerpräsidenten von Sachsen-Anhalt gewählt werden könnte, hat Gründe. Die politische Konkurrenz der AfD hat den Wahlkampf verschlafen - und verstrickt sich nun in Widersprüchen. Von T. Lehning.",
-   "sprache": "de"
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o",
@@ -311,17 +368,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Die Münchener WTS und der Finanzinvestor EQT umgehen das Fremdbesitzverbot für Steuerkanzleien. Zwei Topmanager erläutern, wie sie einen Marktführer in Europa schaffen wollen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html",
-   "titel": "Huthi-Miliz beschießt Wolkenkratzer in Saudi-Arabiens Hauptstadt Riad",
-   "link": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-07T06:27:47.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Der Faisalijah-Wolkenkratzer - ein Wahrzeichen der saudi-arabischen Hauptstadt Riad - ist von einem Geschoss getroffen worden. Die Huthi-Miliz bekannte sich zu dem Angriff. Auch ein Kraftwerk auf einer Touristeninsel wurde getroffen.",
    "sprache": "de"
   },
   {
@@ -975,60 +1021,16 @@
    "maerkte": [],
    "text": "US-Präsident Trump lässt einen Wald und einen Berg in Südkalifornien nach John Wayne benennen. Nach Rassismus-Vorwürfen war zuvor der Name des Western-Schauspielers von einem kalifornischen Flughafen entfernt worden.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/volksrepublik-25-jahre-in-der-wto-chinas-urknall-201743709.html",
-   "titel": "Volksrepublik in der WTO: Chinas Urknall",
-   "link": "https://www.faz.net/aktuell/wirtschaft/volksrepublik-25-jahre-in-der-wto-chinas-urknall-201743709.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-05T18:17:45.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Vor 25 Jahren trat China der Welthandelsorganisation bei. Hunderte Millionen Chinesen haben davon profitiert, die Bilanz im Westen fällt gemischter aus.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/parteitag-brantner-und-banaszak-als-gruenen-chefs-wiedergewaehlt/100273884.html",
-   "titel": "Parteitag: Brantner und Banaszak als Grünen-Chefs wiedergewählt – Denkzettel für Vizevorsitzende",
-   "link": "https://www.handelsblatt.com/politik/deutschland/parteitag-brantner-und-banaszak-als-gruenen-chefs-wiedergewaehlt/100273884.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-05T17:57:29.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die Grünen bestätigen ihren Bundesvorstand. Der Parteitag war jedoch von einigen Turbulenzen geprägt. Auch ein Rücktritt stand im Raum.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/globalisierung-im-wandel-was-ein-schiff-darueber-erzaehlt-accg-201298751.html",
-   "titel": "Wirtschaftsbücher: Die Globalisierung ist auch nicht mehr, was sie mal war",
-   "link": "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/globalisierung-im-wandel-was-ein-schiff-darueber-erzaehlt-accg-201298751.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-05T15:53:31.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Ein Buch erzählt die Geschichte der Globalisierung anhand eines Schiffes. Für die Zeit danach liefern zwei Autoren eine Anleitung zum Handelskrieg.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
-   "titel": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-05T15:27:46.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 14,
   "DW": 9,
   "Spiegel Wirtschaft": 5,
-  "FAZ Wirtschaft": 3,
-  "Handelsblatt": 9,
+  "FAZ Wirtschaft": 4,
+  "Handelsblatt": 8,
   "BBC World": 10,
-  "NYT World": 15,
+  "NYT World": 16,
   "EIA Today in Energy": 0
  }
 }
