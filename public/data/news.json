@@ -1,7 +1,104 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-07T13:24:10.560Z",
+ "lastUpdated": "2026-12-07T14:24:26.534Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/07/world/europe/stonehenge-weddings-uk.html",
+   "titel": "The Ultimate Timeless Wedding? Couples Can Marry at Stonehenge Next Year",
+   "link": "https://www.nytimes.com/2026/12/07/world/europe/stonehenge-weddings-uk.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-07T14:18:08.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "The famed Neolithic monument in southern England will play host to legal civil marriage ceremonies for the first time, from 2027.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-linke-gruene-und-spd-deuten-unterstuetzung-fuer-cdu-kandidatin-an/100275494.html",
+   "titel": "Sachsen-Anhalt: CDU schlägt Zieschang für Wahl zur Ministerpräsidentin vor – Linke, Grüne und SPD deuten Unterstützung an",
+   "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-linke-gruene-und-spd-deuten-unterstuetzung-fuer-cdu-kandidatin-an/100275494.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-07T14:00:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Am Dienstag kommt in Magdeburg der Landtag zusammen, um einen Ministerpräsidenten zu wählen. Ursprünglich hatte der AfD-Kandidat drei Gegnerinnen. Das könnte sich aber ändern.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.eia.gov/todayinenergy/detail.php",
+   "titel": "Pacific Northwest refineries supply transportation fuel across the West Coast",
+   "link": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+   "quelle": "EIA Today in Energy",
+   "zeit": "2026-12-07T14:00:00.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "oel",
+    "gas"
+   ],
+   "text": "The Pacific Northwest (PNW) is home to one of the West Coast's most important refining centers, supplying Washington and Oregon as well as other West Coast states with transportation fuels such as gasoline, distillate fuel oil, and jet fuel",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/hafen-rotterdam-brand-100.html",
+   "titel": "Brand in Wasserstoff-Pipeline legt Rotterdamer Hafen lahm",
+   "link": "https://www.tagesschau.de/ausland/europa/hafen-rotterdam-brand-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-07T13:57:08.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "gas"
+   ],
+   "text": "Rotterdam ist der wichtigste Hafen in Europa - große Teile davon mussten abgesperrt werden. Grund ist ein Brand in einer Wasserstoff-Pipeline. Schiffe waren kaum betroffen, Lkw und Züge konnten aber keine Waren abtransportieren.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
+   "titel": "Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu",
+   "link": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-07T13:38:42.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Gadi Eisenkot’s new government must survive a critical vote of confidence in Parliament this week while facing potential unrest from within his own coalition.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-russland-baut-militaerstuetzpunkte-an-nato-nordostflanke-aus/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Russland baut Militärstützpunkte an Nato-Nordostflanke aus",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-russland-baut-militaerstuetzpunkte-an-nato-nordostflanke-aus/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-07T13:32:57.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "ruestung"
+   ],
+   "text": "Selenskyj kündigt weitere Angriffe auf russische Schiffe in neutralen Gewässern an +++ Ukraine: Mehrere Tote bei neuen russischen Angriffen +++ US-Regierungsflugzeug soll in Moskau gelandet sein +++ Der Newsblog..",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/bundeswehr-das-heer-verfuegt-wieder-ueber-eine-eigene-flugabwehrtruppe/100275600.html",
+   "titel": "Bundeswehr: Das Heer verfügt wieder über eine eigene Flugabwehrtruppe",
+   "link": "https://www.handelsblatt.com/politik/deutschland/bundeswehr-das-heer-verfuegt-wieder-ueber-eine-eigene-flugabwehrtruppe/100275600.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-07T13:32:20.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "ruestung"
+   ],
+   "text": "Der Schutz mobiler Landverbände gegen Bedrohungen aus der Luft wurde 2012 aufgegeben. Doch die Erfahrungen aus dem Ukraine-Krieg lehren, dass das keine gute Idee war.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/unternehmen/industrie/tesla-und-spacex-fusion-von-elon-musks-unternehmen-vorerst-gescheitert/100275680.html",
+   "titel": "Musk-Unternehmen: Fusion von Tesla und SpaceX vorerst gescheitert",
+   "link": "https://www.handelsblatt.com/unternehmen/industrie/tesla-und-spacex-fusion-von-elon-musks-unternehmen-vorerst-gescheitert/100275680.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-07T13:24:30.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Hauptstreitpunkt war offenbar die Unternehmensbewertung. Der zuständige Tesla-Ausschuss wurde mit sofortiger Wirkung aufgelöst. Die Aktien des Elektroautobauers sinken vorbörslich deutlich.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html",
    "titel": "Huthi-Miliz beschießt Wolkenkratzer in Saudi-Arabiens Hauptstadt Riad",
@@ -56,7 +153,7 @@
    "zeit": "2026-12-07T12:46:17.000Z",
    "kategorie": "politik",
    "maerkte": [],
-   "text": "Dass AfD-Kandidat Siegmund zum Ministerpräsidenten von Sachsen-Anhalt gewählt werden könnte, hat Gründe. Die politische Konkurrenz der AfD hat den Wahlkampf verschlafen - und verstrickt sich nun in Widersprüchen. Von T. Lehning.",
+   "text": "Drei Stimmen der AfD fehlen dem Kandidaten Siegmund, um Ministerpräsident von Sachsen-Anhalt zu werden. Dass es so weit kommen konnte, liegt auch am verschlafenen Wahlkampf der politischen Konkurrenz. Sie findet keine gemeinsame Linie. Von ",
    "sprache": "de"
   },
   {
@@ -82,17 +179,6 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
-   "titel": "Eisenkot Faces Battle to Get Israel’s New Government Over the Line",
-   "link": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-07T12:31:20.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Gadi Eisenkot must survive a critical vote of confidence in Parliament this week while facing potential unrest from within his own coalition.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.handelsblatt.com/unternehmen/industrie/musk-unternehmen-fusion-von-tesla-und-spacex-vorerst-gescheitert/100275680.html",
    "titel": "Musk-Unternehmen: Fusion von Tesla und SpaceX vorerst gescheitert",
    "link": "https://www.handelsblatt.com/unternehmen/industrie/musk-unternehmen-fusion-von-tesla-und-spacex-vorerst-gescheitert/100275680.html",
@@ -112,30 +198,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Der Hauptstreitpunkt war offenbar die Unternehmensbewertung. Der zuständige Tesla-Sonderausschuss wurde mit sofortiger Wirkung aufgelöst und die Zusammenarbeit mit den Beratern beendet.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/07/world/europe/stonehenge-weddings-uk.html",
-   "titel": "The Ultimate Timeless Wedding? Couples Can Marry at Stonehenge Next Year",
-   "link": "https://www.nytimes.com/2026/12/07/world/europe/stonehenge-weddings-uk.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-07T12:14:32.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "The famed Neolithic monument in southern England will play host to legal civil marriage ceremonies for the first time, from 2027.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-russland-baut-militaerstuetzpunkte-an-nato-nordostflanke-aus/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Russland baut Militärstützpunkte an Nato-Nordostflanke aus",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-russland-baut-militaerstuetzpunkte-an-nato-nordostflanke-aus/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-07T12:11:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "Ukraine: Mehrere Tote bei neuen russischen Angriffen +++ US-Regierungsflugzeug soll in Moskau gelandet sein +++ Russland greift Selenskyj-Heimatstadt Krywyj Rih an +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -964,73 +1026,16 @@
    "maerkte": [],
    "text": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were among those killed.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cv8e0507432jo",
-   "titel": "US military executes Fort Hood attacker by firing squad",
-   "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-05T21:48:29.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko",
-   "titel": "Greece tax site temporarily taken offline over cyber-attack",
-   "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-05T20:16:36.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/usa-erste-militaerhinrichtung-in-den-usa-seit-65-jahren-vollzogen/29669594.html",
-   "titel": "+++ USA unter Trump +++: Erste Militärhinrichtung in den USA seit 65 Jahren vollzogen",
-   "link": "https://www.handelsblatt.com/politik/international/usa-erste-militaerhinrichtung-in-den-usa-seit-65-jahren-vollzogen/29669594.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-05T19:36:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "eurusd"
-   ],
-   "text": "Hegseth dringt auf 1,5 Billionen Dollar für US-Militär +++ Trump benennt Wald und Berg in Kalifornien um +++ ICE-Beamter schießt in Texas Mann an +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cklyezl0e366o",
-   "titel": "Hezbollah says it is launching political campaign to defend its existence",
-   "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-05T18:55:01.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/john-wayne-trump-wald-100.html",
-   "titel": "Trump benennt Berg und Wald nach Western-Star John Wayne",
-   "link": "https://www.tagesschau.de/ausland/amerika/john-wayne-trump-wald-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-05T18:50:56.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "US-Präsident Trump lässt einen Wald und einen Berg in Südkalifornien nach John Wayne benennen. Nach Rassismus-Vorwürfen war zuvor der Name des Western-Schauspielers von einem kalifornischen Flughafen entfernt worden.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 14,
+  "tagesschau": 15,
   "DW": 9,
   "Spiegel Wirtschaft": 5,
-  "FAZ Wirtschaft": 4,
-  "Handelsblatt": 8,
+  "FAZ Wirtschaft": 3,
+  "Handelsblatt": 9,
   "BBC World": 10,
   "NYT World": 16,
-  "EIA Today in Energy": 0
+  "EIA Today in Energy": 1
  }
 }
