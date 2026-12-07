@@ -1,7 +1,110 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-07T11:24:07.770Z",
+ "lastUpdated": "2026-12-07T12:24:13.227Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/unternehmen/industrie/automobilindustrie-fusion-von-tesla-und-spacex-vorerst-gescheitert/100275680.html",
+   "titel": "Automobilindustrie: Fusion von Tesla und SpaceX vorerst gescheitert",
+   "link": "https://www.handelsblatt.com/unternehmen/industrie/automobilindustrie-fusion-von-tesla-und-spacex-vorerst-gescheitert/100275680.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-07T12:18:12.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Der Hauptstreitpunkt war offenbar die Unternehmensbewertung. Der zuständige Tesla-Sonderausschuss wurde mit sofortiger Wirkung aufgelöst und die Zusammenarbeit mit den Beratern beendet.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/07/world/europe/stonehenge-weddings-uk.html",
+   "titel": "The Ultimate Timeless Wedding? Couples Can Marry at Stonehenge Next Year",
+   "link": "https://www.nytimes.com/2026/12/07/world/europe/stonehenge-weddings-uk.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-07T12:14:32.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "The famed Neolithic monument in southern England will play host to legal civil marriage ceremonies for the first time, from 2027.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html",
+   "titel": "The Deadly Business of Fishing in Yemen",
+   "link": "https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-07T12:12:26.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Since Iran-backed Houthis took control of the Bab al-Mandab Strait, every trip to sea has become a gamble for fishermen in the port city of Aden. Even if they return without being shot at, there’s no guarantee anyone can afford their catch.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-russland-baut-militaerstuetzpunkte-an-nato-nordostflanke-aus/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Russland baut Militärstützpunkte an Nato-Nordostflanke aus",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-russland-baut-militaerstuetzpunkte-an-nato-nordostflanke-aus/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-07T12:11:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "ruestung"
+   ],
+   "text": "Ukraine: Mehrere Tote bei neuen russischen Angriffen +++ US-Regierungsflugzeug soll in Moskau gelandet sein +++ Russland greift Selenskyj-Heimatstadt Krywyj Rih an +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/eisenkot-still-has-work-to-do-before-he-can-become-prime-minister",
+   "titel": "When Will Israel’s New Government Take Office? It’s Complicated.",
+   "link": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/eisenkot-still-has-work-to-do-before-he-can-become-prime-minister",
+   "quelle": "NYT World",
+   "zeit": "2026-12-07T11:57:37.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "The vote on Gadi Eisenkot’s coalition must be held within the next week. A lot could happen in the interim.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-krieg-bnd-soll-ukraine-offenbar-bald-daten-zu-zielen-in-russland-liefern/100275674.html",
+   "titel": "Ukraine-Krieg: BND soll Ukraine offenbar bald Daten zu Zielen in Russland liefern",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-bnd-soll-ukraine-offenbar-bald-daten-zu-zielen-in-russland-liefern/100275674.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-07T11:49:31.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Der Bundesnachrichtendienst erhält neue Befugnisse – und soll nach einem WDR-Bericht künftig auch in der Ukraine aktiver werden. In Moskau schrillen die Alarmglocken.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o",
+   "titel": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+   "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-07T11:46:54.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ruestung-china-praesentiert-erstmals-einen-humanoiden-militaerroboter/100275546.html",
+   "titel": "Rüstung: China präsentiert erstmals einen humanoiden Militärroboter",
+   "link": "https://www.handelsblatt.com/politik/international/ruestung-china-praesentiert-erstmals-einen-humanoiden-militaerroboter/100275546.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-07T11:43:11.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "ruestung"
+   ],
+   "text": "Eine Ausstellung im südchinesischen Zhuhai zeigt Einblicke in Chinas streng abgeschirmte Militärtechnologie. Zu sehen sind Tarnkappenjets, Drohnen – und ein Robotorsoldat in Menschengestalt.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/06/world/middleeast/who-gadi-eisenkot-israel.html",
+   "titel": "5 Things to Know About Gadi Eisenkot",
+   "link": "https://www.nytimes.com/2026/12/06/world/middleeast/who-gadi-eisenkot-israel.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-07T11:28:14.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The center-right former military chief of staff differs sharply from Prime Minister Benjamin Netanyahu, whom he is striving to replace.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o",
    "titel": "Pakistan accuses India's spy agency of masterminding copper mine attack",
@@ -12,6 +115,19 @@
    "maerkte": [],
    "text": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/niederlande-grossbrand-mit-wasserstoff-legt-hafen-von-rotterdam-lahm/100275648.html",
+   "titel": "Niederlande: Großbrand mit Wasserstoff legt Hafen von Rotterdam lahm",
+   "link": "https://www.handelsblatt.com/politik/international/niederlande-grossbrand-mit-wasserstoff-legt-hafen-von-rotterdam-lahm/100275648.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-07T11:05:01.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "gas"
+   ],
+   "text": "Nach einem Baggerunfall hat sich in einer Pipeline Wasserstoff entzündet. Land-Lieferketten im Hafen sind größtenteils abgeschnitten. Wie lange die Einschränkungen anhalten, ist noch offen.",
+   "sprache": "de"
   },
   {
    "id": "https://www.dw.com/de/eisenkot-will-netanjahu-mit-minderheitsregierung-abl%C3%B6sen/a-80154791",
@@ -77,21 +193,10 @@
    "titel": "Eisenkot Faces Battle to Get Israel’s New Government Over the Line",
    "link": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-07T10:11:15.000Z",
+   "zeit": "2026-12-07T10:11:16.000Z",
    "kategorie": "politik",
    "maerkte": [],
    "text": "Gadi Eisenkot must survive a critical vote of confidence in Parliament this week while facing potential unrest from within his own coalition.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html",
-   "titel": "The Deadly Business of Fishing in Yemen",
-   "link": "https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-07T09:55:10.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Since Iran-backed Houthis took control of the Bab al-Mandab Strait, every trip to sea has become a gamble for fishermen in the port city of Aden. Even if they return without being shot at, there’s no guarantee anyone can afford their catch.",
    "sprache": "en"
   },
   {
@@ -140,7 +245,7 @@
   },
   {
    "id": "https://www.handelsblatt.com/politik/deutschland/eeg-gruenen-sprecher-will-regierung-zu-mehrheit-bei-energiepaket-verhelfen/100275469.html",
-   "titel": "EEG: „Bereit, dafürzustimmen“ – Grünen-Sprecher will Regierung zu Mehrheit bei Energiepaket verhelfen",
+   "titel": "EEG: „Bereit, dafürzustimmen“: Grünen-Sprecher will Regierung zu Mehrheit bei Energiepaket verhelfen",
    "link": "https://www.handelsblatt.com/politik/deutschland/eeg-gruenen-sprecher-will-regierung-zu-mehrheit-bei-energiepaket-verhelfen/100275469.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-07T08:43:14.000Z",
@@ -914,117 +1019,16 @@
    "maerkte": [],
    "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html",
-   "titel": "Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival",
-   "link": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-05T15:13:11.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Escalating protests in Beirut, the Lebanese capital, over recent days have laid bare a simmering dispute over the government’s efforts to disarm the Iran-backed militia.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o",
-   "titel": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-   "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-05T15:11:37.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
-   "titel": "Krieg gegen die Ukraine: Am Tag der Trauer tötet Russland weitere Zivilisten in Kiew",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-05T14:49:53.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Es sollte ein Tag der Trauer sein - für die vielen zivilen Toten in der vergangenen Woche. Doch Russland griff am Abend und in der Nacht wieder die Ukraine an. Mindestens vier Menschen starben. Aus der EU kommt scharfe Kritik.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/innenpolitik/energiepolitik-reform-100.html",
-   "titel": "Union will Nachbesserungen: Energiepaket der Koalition verzögert sich",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/energiepolitik-reform-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-05T14:25:26.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Das Energiepaket von Union und SPD wird voraussichtlich nicht wie geplant in der kommenden Woche im Bundestag verabschiedet. Grund ist weiterer Abstimmungsbedarf innerhalb der Union. Auch Fraktionsvize Müller kündigte Widerstand an.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/deutschlands-gasspeicher-nicht-einmal-mehr-halb-voll/a-80149574",
-   "titel": "Deutschlands Gasspeicher nicht einmal mehr halb voll",
-   "link": "https://www.dw.com/de/deutschlands-gasspeicher-nicht-einmal-mehr-halb-voll/a-80149574?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-05T14:07:00.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "gas"
-   ],
-   "text": "Weniger als 50 Prozent Füllstand: Die deutschen Gasspeicher starten mit ungewöhnlich niedrigen Reserven in die kalte Jahreszeit. Bei Lieferproblemen könnten die Energiepreise stark steigen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html",
-   "titel": "Why Gambia’s Unique Marble Voting System Faces an Uncertain Future",
-   "link": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-05T13:23:06.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "An election tradition of dropping marbles into large metal drums has endured in Gambia for more than half a century. Some want to use A.I. to replace it.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/asien/geiselnahme-pakistan-100.html",
-   "titel": "Geiselnahme an Kupfermine in Pakistan",
-   "link": "https://www.tagesschau.de/ausland/asien/geiselnahme-pakistan-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-05T12:48:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "In Pakistans Unruheregion Belutschistan kommt es immer wieder zu bewaffneten Zwischenfällen. Jetzt haben Angreifer viele Menschen als Geiseln genommen, unter ihnen auch Ausländer. Mindestens fünf Menschen wurden getötet.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/bsw-krise-mehrere-namhafte-bsw-mitglieder-erklaeren-austritt/100275323.html",
-   "titel": "BSW-Krise: Mehrere namhafte BSW-Mitglieder erklären Austritt – Auch Millionenspender verlassen die Partei",
-   "link": "https://www.handelsblatt.com/politik/deutschland/bsw-krise-mehrere-namhafte-bsw-mitglieder-erklaeren-austritt/100275323.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-05T12:45:39.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die Austrittswelle beim BSW geht weiter: Vier Mitglieder mit wichtigen Rollen sehen sich vor die Wahl gestellt, mit ihren Anti-AfD-Überzeugungen zu brechen – oder mit ihrer Partei.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/haifia-chanukka-fest-100.html",
-   "titel": "Zwischen Chanukka, Advent und Kriegsnarben - \"Fest der Feste\" in Haifa",
-   "link": "https://www.tagesschau.de/ausland/haifia-chanukka-fest-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-05T12:11:39.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Im Dezember wird in Haifa das Festival \"Fest der Feste\" gefeiert. Im Viertel Wadi Nisnas sind viele Kunstwerke zu sehen. Der israelische Künstler Touma pflegt die Werke seiner Mutter- auch um ein Zeichen der Hoffnung zu setzen. Von J. Segad",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 15,
+  "tagesschau": 14,
   "DW": 9,
   "Spiegel Wirtschaft": 5,
-  "FAZ Wirtschaft": 4,
-  "Handelsblatt": 7,
-  "BBC World": 13,
-  "NYT World": 12,
+  "FAZ Wirtschaft": 3,
+  "Handelsblatt": 9,
+  "BBC World": 10,
+  "NYT World": 15,
   "EIA Today in Energy": 0
  }
 }
