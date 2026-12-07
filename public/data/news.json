@@ -1,7 +1,77 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-07T10:24:18.390Z",
+ "lastUpdated": "2026-12-07T11:24:07.770Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o",
+   "titel": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+   "link": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-07T11:11:22.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.dw.com/de/eisenkot-will-netanjahu-mit-minderheitsregierung-abl%C3%B6sen/a-80154791",
+   "titel": "Eisenkot will Netanjahu mit Minderheitsregierung ablösen",
+   "link": "https://www.dw.com/de/eisenkot-will-netanjahu-mit-minderheitsregierung-ablösen/a-80154791?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-07T10:57:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Nach wochenlangen Koalitionsverhandlungen zeichnet sich in Israel ein Machtwechsel ab. Doch das Bündnis um Oppositionsführer Gadi Eisenkot hat keine eigene Mehrheit. Arabischen Parteien kommt eine Schlüsselrolle zu.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/vertieft-russland-bewusst-die-politische-krise-im-senegal/a-80143863",
+   "titel": "Vertieft Russland bewusst die politische Krise im Senegal?",
+   "link": "https://www.dw.com/de/vertieft-russland-bewusst-die-politische-krise-im-senegal/a-80143863?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-07T10:55:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Ein russischer Kanal hat Dokumente über eine Militärkooperation Senegals mit Frankreich geleakt. Sie sind ein weiterer Spaltkeil für die Rivalen an Senegals Staatsspitze - und könnten die politische Krise verschärfen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo",
+   "titel": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+   "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-07T10:49:32.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.dw.com/de/un-fehlen-2027-milliarden-f%C3%BCr-humanit%C3%A4re-hilfe/a-80156487",
+   "titel": "UN fehlen 2027 Milliarden für humanitäre Hilfe",
+   "link": "https://www.dw.com/de/un-fehlen-2027-milliarden-für-humanitäre-hilfe/a-80156487?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-07T10:30:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "Während Kriege und Klimakrisen den Hilfsbedarf erhöhen, fehlen Millionen Menschen lebenswichtige Hilfen. Die UN rufen für 2027 zu Spenden von 37 Milliarden Dollar auf.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/meinung/wirtschaftsforum/lars-felds-ordnungsruf-warum-die-regierung-den-buergern-nicht-die-wahrheit-sagt/100275450.html",
+   "titel": "Lars Feld: Warum sich die Regierung nicht traut, den Bürgern die Wahrheit zu sagen",
+   "link": "https://www.handelsblatt.com/meinung/wirtschaftsforum/lars-felds-ordnungsruf-warum-die-regierung-den-buergern-nicht-die-wahrheit-sagt/100275450.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-07T10:29:07.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Der Kanzler hält Europa zusammen, die Koalition setzt ihren Vertrag um, und trotzdem glaubt die Wirtschaft nicht mehr an die Regierung. Ein Gastbeitrag.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
    "titel": "Eisenkot Faces Battle to Get Israel’s New Government Over the Line",
@@ -56,17 +126,6 @@
    "maerkte": [],
    "text": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.dw.com/de/eisenkot-will-netanjahu-mit-minderheitsregierung-abl%C3%B6sen/a-80154791",
-   "titel": "Eisenkot will Netanjahu mit Minderheitsregierung ablösen",
-   "link": "https://www.dw.com/de/eisenkot-will-netanjahu-mit-minderheitsregierung-ablösen/a-80154791?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-07T09:27:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Nach wochenlangen Koalitionsverhandlungen zeichnet sich in Israel ein Machtwechsel ab. Doch das Bündnis um Oppositionsführer Gadi Eisenkot hat keine eigene Mehrheit. Arabischen Parteien kommt eine Schlüsselrolle zu.",
-   "sprache": "de"
   },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/mercosur-in-der-krise-lula-und-milei-treiben-den-wirtschaftsblock-auseinander-accg-201747523.html",
@@ -126,17 +185,6 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o",
-   "titel": "Pakistan accuses India's spy agency of masterminding copper mine attack",
-   "link": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-07T07:27:16.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.handelsblatt.com/politik/international/usa-kampfjet-absturz-durch-eigene-streitkraefte-verursacht/100275553.html",
    "titel": "USA: Kampfjet-Absturz durch eigene Streitkräfte verursacht",
    "link": "https://www.handelsblatt.com/politik/international/usa-kampfjet-absturz-durch-eigene-streitkraefte-verursacht/100275553.html",
@@ -181,6 +229,17 @@
    "maerkte": [],
    "text": "Erst Elektro-Offensive, dann der Rückzug, nun das Aus in Köln: Ford wechselt unter Konzernchef Farley oft die Richtung. Dahinter steckt mehr Kalkül als Chaos. Doch die Strategie hat Risiken.",
    "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/07/world/europe/uk-drone-manufacturers-defense-weapons.html",
+   "titel": "British Drone Makers Reach for the Sky and Get Tangled in Red Tape",
+   "link": "https://www.nytimes.com/2026/12/07/world/europe/uk-drone-manufacturers-defense-weapons.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-07T05:01:08.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Entrepreneurs and companies say they are ready to invest in Britain’s defense industry, but that regulations are getting in the way.",
+   "sprache": "en"
   },
   {
    "id": "https://www.nytimes.com/2026/12/07/world/europe/british-drone-makers-reach-for-the-sky-and-get-tangled-in-red-tape.html",
@@ -295,19 +354,6 @@
    "maerkte": [],
    "text": "Der Angriff auf Pearl Harbor war ein Wendepunkt im Zweiten Weltkrieg. Heute - 85 Jahre danach - erinnern Schiffswracks in Hawaii an den japanischen Angriff. Gudrun Engel hat mit einem Augenzeugen gesprochen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo",
-   "titel": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-   "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-07T00:45:21.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
-   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/ausland/asien/f-16-absturz-strasse-von-hormus-100.html",
@@ -969,63 +1015,16 @@
    "maerkte": [],
    "text": "Im Dezember wird in Haifa das Festival \"Fest der Feste\" gefeiert. Im Viertel Wadi Nisnas sind viele Kunstwerke zu sehen. Der israelische Künstler Touma pflegt die Werke seiner Mutter- auch um ein Zeichen der Hoffnung zu setzen. Von J. Segad",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/energie-afrikas-reichster-mann-will-europa-noch-mehr-kerosin-verkaufen/100273049.html",
-   "titel": "Energie: Aliko Dangote: Afrikas reichster Mann will Europa noch mehr Kerosin verkaufen",
-   "link": "https://www.handelsblatt.com/politik/international/energie-afrikas-reichster-mann-will-europa-noch-mehr-kerosin-verkaufen/100273049.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-05T12:09:33.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "oel",
-    "aktien"
-   ],
-   "text": "Der größte Börsengang in der Geschichte Afrikas Anfang Dezember hat Dangote Milliarden eingebracht. Mit dem Kapital will der Industriemagnat nun die größte Raffinerie der Welt bauen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/05/world/canada/alto-high-speed-train-ontario-quebec.html",
-   "titel": "Canada’s High-Speed Rail Plan Becomes a Fight Over Farms and Costs",
-   "link": "https://www.nytimes.com/2026/12/05/world/canada/alto-high-speed-train-ontario-quebec.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-05T11:00:08.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Conservatives and Quebec’s new premier are attacking the Alto project, and the route that could settle many of their claims has yet to be revealed.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-zerschlagt-das-weiterbildungskartell/100271984.html",
-   "titel": "Kommentar: Zerschlagt das Weiterbildungskartell",
-   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-zerschlagt-das-weiterbildungskartell/100271984.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-05T10:41:14.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die Koalition sucht dringend Milliardenbeträge, um Bürger und Wirtschaft zu entlasten. Dabei wäre es ganz einfach, wenn man Arbeitslose nicht nur verwaltete, sondern in neue Jobs vermittelte.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/usa-supreme-court-lehnt-einspruch-gegen-militaerhinrichtung-ab/29669594.html",
-   "titel": "+++ USA unter Trump +++: Supreme Court und Bundesgericht lehnen Einspruch gegen Militärhinrichtung ab",
-   "link": "https://www.handelsblatt.com/politik/international/usa-supreme-court-lehnt-einspruch-gegen-militaerhinrichtung-ab/29669594.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-05T10:26:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Trump benennt Wald und Berg in Kalifornien um +++ ICE-Beamter schießt in Texas Mann an – Polizei und Bund ermitteln +++ UN-Botschafter Waltz wird Pressesprecher im Weißen Haus +++ Der Newsblog.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 16,
-  "DW": 7,
+  "tagesschau": 15,
+  "DW": 9,
   "Spiegel Wirtschaft": 5,
   "FAZ Wirtschaft": 4,
-  "Handelsblatt": 6,
+  "Handelsblatt": 7,
   "BBC World": 13,
-  "NYT World": 14,
+  "NYT World": 12,
   "EIA Today in Energy": 0
  }
 }
