@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-07T04:24:12.096Z",
+ "lastUpdated": "2026-12-07T05:24:09.385Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/07/world/europe/british-drone-makers-reach-for-the-sky-and-get-tangled-in-red-tape.html",
+   "titel": "British Drone Makers Reach for the Sky and Get Tangled in Red Tape",
+   "link": "https://www.nytimes.com/2026/12/07/world/europe/british-drone-makers-reach-for-the-sky-and-get-tangled-in-red-tape.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-07T05:01:07.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Entrepreneurs and companies say they are ready to invest in Britain’s defense industry, but that regulations are getting in the way.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/investigativ/wdr/bnd-ukraine-108.html",
+   "titel": "Russischer Angriffskrieg - BND bereitet sich auf Ukraine-Einsatz vor",
+   "link": "https://www.tagesschau.de/investigativ/wdr/bnd-ukraine-108.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-07T05:00:18.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Ein neues Gesetz soll dem Bundesnachrichtendienst ab Januar erlauben, operativer tätig zu werden. Nach WDR-Recherchen werden im Dienst schon konkrete Vorbereitungen getroffen, um die Ukraine-Unterstützung auszuweiten. Von Florian Flade.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/asien/jordanien-konferenz-voelkerrecht-100.html",
    "titel": "Jordanien will Helfer besser schützen - hochrangige Konferenz",
@@ -999,40 +1021,16 @@
    ],
    "text": "Der taiwanische Chipkonzern will seinen Standort in Arizona auf zwölf Anlagen zur Fertigung und Montage ausbauen. US-Präsident Donald Trump feiert das Vorhaben als Erfolg seiner Zollpolitik.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/usa-hinrichtung-fort-hood-supreme-court-100.html",
-   "titel": "USA: Supreme Court erlaubt Militärhinrichtung von Attentäter",
-   "link": "https://www.tagesschau.de/ausland/amerika/usa-hinrichtung-fort-hood-supreme-court-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-04T20:51:52.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die Todesstrafe gegen den Fort-Hood-Attentäter Hasan darf vollstreckt werden. Der Supreme Court wies Hasans Bitte um Aufschub seiner Exekution ab. Er soll heute von US-Soldaten erschossen werden.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/javier-milei-setzt-auf-sanktionen-gegen-oelfoerderung-vor-den-falklandinseln-201741203.html",
-   "titel": "Disput mit London: Mileis Kampf um das Öl vor den Falklandinseln",
-   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/javier-milei-setzt-auf-sanktionen-gegen-oelfoerderung-vor-den-falklandinseln-201741203.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-04T20:12:03.000Z",
-   "kategorie": "handel",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "Argentinien will mit Sanktionen die Erdölförderung vor den Falklandinseln verhindern. Warum das für Präsident Milei ein wirtschaftspolitisch riskanter Kurs ist.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 17,
+  "tagesschau": 18,
   "DW": 6,
   "Spiegel Wirtschaft": 5,
   "FAZ Wirtschaft": 3,
   "Handelsblatt": 7,
   "BBC World": 14,
-  "NYT World": 12,
+  "NYT World": 13,
   "EIA Today in Energy": 0
  }
 }
