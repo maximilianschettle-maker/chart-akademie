@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-07T17:24:12.181Z",
+ "lastUpdated": "2026-12-07T18:24:13.411Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/inland/deutschlandtrend/ard-umfrage-parteienspektrum-100.html",
+   "titel": "ARD-Umfrage: Leichte Verschiebung nach rechts",
+   "link": "https://www.tagesschau.de/inland/deutschlandtrend/ard-umfrage-parteienspektrum-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-07T18:20:32.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Deutschen nehmen das Parteienspektrum im Land zunehmend polarisiert wahr. Sich selbst verorten sie im Schnitt genau in der Mitte, wie eine repräsentative Umfrage im Auftrag der ARD zeigt. Das war zuletzt noch anders. Von Jörg Schönenbor",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-warum-das-bsw-bei-der-wahl-eine-entscheidende-rolle-spielt/100273861.html",
+   "titel": "Sachsen-Anhalt: Fünf Sitze, „machtvolle Position“: Warum das BSW bei der Wahl eine entscheidende Rolle spielt",
+   "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-warum-das-bsw-bei-der-wahl-eine-entscheidende-rolle-spielt/100273861.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-07T18:03:11.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Das BSW könnte dem AfD-Spitzenkandidaten Ulrich Siegmund ins Amt verhelfen und danach punktuell mit der AfD zusammenarbeiten. Doch die Strategie ist auch für die Partei selbst riskant.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-russland-baut-militaerstuetzpunkte-an-nato-nordostflanke-aus/27982126.html",
    "titel": "+++ Ukraine-Krieg +++: Russland baut Militärstützpunkte an Nato-Nordostflanke aus",
@@ -57,17 +79,6 @@
    "kategorie": "politik",
    "maerkte": [],
    "text": "Wie stehen die Chancen, dass Ulrich Siegmund am Dienstag als erster AfD-Ministerpräsident verhindert wird? Wie läuft der Wahltag ab? Und welche Fragen sind noch offen? Eine aktuelle Übersicht.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-warum-das-bsw-bei-der-wahl-eine-entscheidende-rolle-spielt/100273861.html",
-   "titel": "Sachsen-Anhalt: Fünf Sitze, „machtvolle Position“: Warum das BSW bei der Wahl eine entscheidende Rolle spielt",
-   "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-warum-das-bsw-bei-der-wahl-eine-entscheidende-rolle-spielt/100273861.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-07T16:11:07.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Das BSW könnte dem AfD-Spitzenkandidaten Ulrich Siegmund ins Amt verhelfen und danach punktuell mit der AfD zusammenarbeiten. Doch die Strategie ist auch für die Partei selbst riskant.",
    "sprache": "de"
   },
   {
@@ -137,17 +148,6 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-linke-gruene-und-spd-deuten-unterstuetzung-fuer-cdu-kandidatin-an/100275494.html",
-   "titel": "Sachsen-Anhalt: CDU schlägt Zieschang für Wahl zur Ministerpräsidentin vor – Linke, Grüne und SPD deuten Unterstützung an",
-   "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-linke-gruene-und-spd-deuten-unterstuetzung-fuer-cdu-kandidatin-an/100275494.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-07T14:00:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Am Dienstag kommt in Magdeburg der Landtag zusammen, um einen Ministerpräsidenten zu wählen. Ursprünglich hatte der AfD-Kandidat drei Gegnerinnen. Das könnte sich aber ändern.",
-   "sprache": "de"
-  },
-  {
    "id": "https://www.eia.gov/todayinenergy/detail.php",
    "titel": "Pacific Northwest refineries supply transportation fuel across the West Coast",
    "link": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
@@ -160,6 +160,17 @@
    ],
    "text": "The Pacific Northwest (PNW) is home to one of the West Coast's most important refining centers, supplying Washington and Oregon as well as other West Coast states with transportation fuels such as gasoline, distillate fuel oil, and jet fuel",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-linke-gruene-und-spd-deuten-unterstuetzung-fuer-cdu-kandidatin-an/100275494.html",
+   "titel": "Sachsen-Anhalt: CDU schlägt Zieschang für Wahl zur Ministerpräsidentin vor – Linke, Grüne und SPD deuten Unterstützung an",
+   "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-linke-gruene-und-spd-deuten-unterstuetzung-fuer-cdu-kandidatin-an/100275494.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-07T14:00:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Am Dienstag kommt in Magdeburg der Landtag zusammen, um einen Ministerpräsidenten zu wählen. Ursprünglich hatte der AfD-Kandidat drei Gegnerinnen. Das könnte sich aber ändern.",
+   "sprache": "de"
   },
   {
    "id": "https://www.tagesschau.de/ausland/europa/hafen-rotterdam-brand-100.html",
@@ -1015,27 +1026,16 @@
    "maerkte": [],
    "text": "Die Koalition will vor Weihnachten ein Spargesetz für die Pflegeversicherung beschließen. Einer Befragung großer Pflegekassen zufolge reichen deshalb viele Menschen jetzt noch ihre Anträge ein.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo",
-   "titel": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
-   "link": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-06T02:39:16.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
-   "sprache": "en"
   }
  ],
  "quellen": {
   "tagesschau": 13,
   "DW": 8,
-  "Spiegel Wirtschaft": 5,
+  "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 2,
-  "Handelsblatt": 8,
+  "Handelsblatt": 7,
   "BBC World": 6,
-  "NYT World": 14,
+  "NYT World": 13,
   "EIA Today in Energy": 1
  }
 }
