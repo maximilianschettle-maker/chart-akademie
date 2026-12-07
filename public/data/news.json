@@ -1,7 +1,42 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-07T18:24:13.411Z",
+ "lastUpdated": "2026-12-07T20:24:08.834Z",
  "eintraege": [
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/afd-und-die-wirtschaft-kein-chef-eines-dax-konzerns-trifft-sich-mit-chrupalla-201734683.html",
+   "titel": "Wahl in Sachsen-Anhalt: Kein Chef eines DAX-Konzerns trifft sich mit Chrupalla",
+   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/afd-und-die-wirtschaft-kein-chef-eines-dax-konzerns-trifft-sich-mit-chrupalla-201734683.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-07T19:16:16.000Z",
+   "kategorie": "politik",
+   "maerkte": [
+    "aktien"
+   ],
+   "text": "Die AfD will in Sachsen-Anhalt regieren und plant, die dortige Wirtschaft zu stärken. Parteichef Tino Chrupalla will sich schon mit mehreren DAX-Vorständen getroffen haben. Die F.A.Z. hat nachgefragt.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/commerzbank-deal-hedgefonds-und-anwaelte-bereiten-klagen-gegen-unicredit-vor/100273266.html",
+   "titel": "Deep Read: „Gute Erfolgsaussichten“ – Investoren und Kanzleien prüfen Klagen gegen Unicredit",
+   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/commerzbank-deal-hedgefonds-und-anwaelte-bereiten-klagen-gegen-unicredit-vor/100273266.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-07T18:58:28.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Mehrere Kanzleien erwägen, wegen der Übernahme der Commerzbank gegen Unicredit vorzugehen. Das Handelsblatt war bei einem Treffen mit Hedgefonds in einem Londoner Luxushotel dabei.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/ukraine-krieg-und-handel-wadephul-auf-diplomatischer-mission-in-china/a-80161052",
+   "titel": "Ukraine-Krieg und Handel: Wadephul auf diplomatischer Mission in China",
+   "link": "https://www.dw.com/de/ukraine-krieg-und-handel-wadephul-auf-diplomatischer-mission-in-china/a-80161052?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-07T18:36:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Bundesaußenminister Johann Wadephul setzt auf Chinas Unterstützung, um den Krieg in der Ukraine rasch zu beenden. Zudem steht das rekordverdächtige Handelsdefizit zwischen beiden Ländern im Fokus seines Besuchs.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/inland/deutschlandtrend/ard-umfrage-parteienspektrum-100.html",
    "titel": "ARD-Umfrage: Leichte Verschiebung nach rechts",
@@ -652,7 +687,7 @@
    "titel": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
    "link": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-06T23:01:32.000Z",
+   "zeit": "2026-12-06T23:01:33.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The authorities reported no injuries in the attack by the Yemeni-based militia on Sunday, its fifth attack to damage an office tower in Riyadh in the past month.",
@@ -991,48 +1026,13 @@
    "maerkte": [],
    "text": "Laut CIA-Chef Ratcliffe ist Russlands Präsident Putin entschlossen, den Winter über weiter gegen die Ukraine zu kämpfen. Erst im Frühjahr sieht Ratcliffe Chancen für Verhandlungen - und Russland in einer zunehmend schlechten Position.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
-   "titel": "Three foreigners among eight killed in militant attack on Pakistan mine",
-   "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-06T03:21:21.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/asien/geiselnahme-mine-pakistan-100.html",
-   "titel": "Acht Minenarbeiter getötet: Pakistanische Armee beendet Geiselnahme",
-   "link": "https://www.tagesschau.de/ausland/asien/geiselnahme-mine-pakistan-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-06T03:04:03.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "gold"
-   ],
-   "text": "In Pakistan hat die Armee eine Geiselnahme an einer Gold- und Kupfermine beendet. Acht Arbeiter sind getötet worden. Die Regierung wirft dem Nachbarn Indien vor, hinter dem Überfall zu stecken.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/gesellschaft/antraege-pflegekassen-100.html",
-   "titel": "Anstehende Pflegereform: Deutlich mehr Anträge bei großen Pflegekassen",
-   "link": "https://www.tagesschau.de/inland/gesellschaft/antraege-pflegekassen-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-06T03:03:40.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die Koalition will vor Weihnachten ein Spargesetz für die Pflegeversicherung beschließen. Einer Befragung großer Pflegekassen zufolge reichen deshalb viele Menschen jetzt noch ihre Anträge ein.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 13,
-  "DW": 8,
-  "Spiegel Wirtschaft": 4,
-  "FAZ Wirtschaft": 2,
+  "DW": 9,
+  "Spiegel Wirtschaft": 3,
+  "FAZ Wirtschaft": 3,
   "Handelsblatt": 7,
   "BBC World": 6,
   "NYT World": 13,
