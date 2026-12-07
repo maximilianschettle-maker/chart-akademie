@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-07T20:24:08.834Z",
+ "lastUpdated": "2026-12-07T21:24:07.348Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/international/usa-im-us-haushaltskrach-droht-trump-mit-truppenabzug-aus-europa/29669594.html",
+   "titel": "+++ USA unter Trump +++: Im US-Haushaltskrach droht Trump mit Truppenabzug aus Europa",
+   "link": "https://www.handelsblatt.com/politik/international/usa-im-us-haushaltskrach-droht-trump-mit-truppenabzug-aus-europa/29669594.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-07T21:17:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "FBI ermittelt gegen chinesische Geschäftsfrau Alice Huang +++ Mehrheitsführer Schumer will 2028 nicht mehr antreten +++ Erste Militärhinrichtung in den USA seit 65 Jahren vollzogen +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/07/world/israel-eisenkot-politics.html",
+   "titel": "A New Israeli Government?",
+   "link": "https://www.nytimes.com/2026/12/07/world/israel-eisenkot-politics.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-07T20:45:12.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Gadi Eisenkot says he has formed a coalition to replace Benjamin Netanyahu, but ultra-Orthodox and Arab parties make the math tricky.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/afd-und-die-wirtschaft-kein-chef-eines-dax-konzerns-trifft-sich-mit-chrupalla-201734683.html",
    "titel": "Wahl in Sachsen-Anhalt: Kein Chef eines DAX-Konzerns trifft sich mit Chrupalla",
@@ -1004,28 +1026,6 @@
    "maerkte": [],
    "text": "Selenskyj nicht zu G20-Gipfel in USA eingeladen +++ Ukraine verdoppelt Mindest-Sold für ihre Soldaten +++ Stromausfall in russisch besetzten Gebieten der Ukraine nach Angriffen +++ Der Newsblog.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/robert-habeck-raeumt-ein-akw-weiterbetrieb-haette-fuer-billigeren-strom-gesorgt-a-7100c688-0bf9-4cfb-a73e-07cbe6b47be8",
-   "titel": "Robert Habeck räumt ein: AKW-Weiterbetrieb hätte für billigeren Strom gesorgt",
-   "link": "https://www.spiegel.de/wirtschaft/robert-habeck-raeumt-ein-akw-weiterbetrieb-haette-fuer-billigeren-strom-gesorgt-a-7100c688-0bf9-4cfb-a73e-07cbe6b47be8#ref=rss",
-   "quelle": "Spiegel Wirtschaft",
-   "zeit": "2026-12-06T06:29:00.000Z",
-   "kategorie": "energie",
-   "maerkte": [],
-   "text": "Mit dem Atomausstieg stand Deutschland europaweit relativ allein da. Der damalige Wirtschaftsminister Robert Habeck hat nun darüber gesprochen, welche Auswirkungen ein Weiterbetrieb auf den Strompreis gehabt hätte.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/russland-ukraine-cia-100.html",
-   "titel": "CIA-Chef: Putin wohl erst im Frühjahr offen für Diplomatie",
-   "link": "https://www.tagesschau.de/ausland/amerika/russland-ukraine-cia-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-06T03:58:54.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Laut CIA-Chef Ratcliffe ist Russlands Präsident Putin entschlossen, den Winter über weiter gegen die Ukraine zu kämpfen. Erst im Frühjahr sieht Ratcliffe Chancen für Verhandlungen - und Russland in einer zunehmend schlechten Position.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1035,7 +1035,7 @@
   "FAZ Wirtschaft": 3,
   "Handelsblatt": 7,
   "BBC World": 6,
-  "NYT World": 13,
+  "NYT World": 14,
   "EIA Today in Energy": 1
  }
 }
