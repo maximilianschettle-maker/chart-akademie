@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-07T03:24:10.965Z",
+ "lastUpdated": "2026-12-07T04:24:12.096Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/jordanien-konferenz-voelkerrecht-100.html",
+   "titel": "Jordanien will Helfer besser schützen - hochrangige Konferenz",
+   "link": "https://www.tagesschau.de/ausland/asien/jordanien-konferenz-voelkerrecht-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-07T04:01:45.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "In Konflikten versorgen Rotes Kreuz oder Roter Halbmond die Verletzten. Doch immer wieder werden Helfer selbst zum Ziel. Um den Angriffen etwas entgegenzusetzen, richtet Jordanien nun eine Konferenz aus. Von M. Behrendt.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-us-regierungsflugzeug-soll-in-moskau-gelandet-sein/27982126.html",
    "titel": "+++ Ukraine-Krieg +++: US-Regierungsflugzeug soll in Moskau gelandet sein – offiziell war kein Besuch angekündigt",
@@ -1012,26 +1023,15 @@
    ],
    "text": "Argentinien will mit Sanktionen die Erdölförderung vor den Falklandinseln verhindern. Warum das für Präsident Milei ein wirtschaftspolitisch riskanter Kurs ist.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/usa-trump-sicherheitsberater-bolton-haft-100.html",
-   "titel": "USA: Trumps Ex-Sicherheitsberater Bolton muss 6 Monate in Haft",
-   "link": "https://www.tagesschau.de/ausland/amerika/usa-trump-sicherheitsberater-bolton-haft-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-04T19:52:44.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "John Bolton war bis 2019 Sicherheitsberater von US-Präsident Trump, dann zerstritt er sich mit dem US-Präsidenten. Nun wurde der 78-Jährige zu sechs Monaten Haft verurteilt, weil er geheime Dokumente weitergegeben hatte.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 17,
   "DW": 6,
   "Spiegel Wirtschaft": 5,
-  "FAZ Wirtschaft": 4,
+  "FAZ Wirtschaft": 3,
   "Handelsblatt": 7,
-  "BBC World": 15,
+  "BBC World": 14,
   "NYT World": 12,
   "EIA Today in Energy": 0
  }
