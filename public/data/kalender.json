@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-07T07:24:14.032Z",
+ "lastUpdated": "2026-12-07T10:24:18.390Z",
  "termine": [
   {
    "id": "us:cpi:2026-12-10",
@@ -180,7 +180,7 @@
    "periode": "2026-Q3",
    "wert": 0.4,
    "einheit": "% Q/Q",
-   "vorher": 0.6,
+   "vorher": 0.7,
    "quelle": "Eurostat (namq_10_gdp)",
    "link": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table"
   },

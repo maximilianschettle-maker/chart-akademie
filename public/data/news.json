@@ -1,7 +1,73 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-07T09:24:09.974Z",
+ "lastUpdated": "2026-12-07T10:24:18.390Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
+   "titel": "Eisenkot Faces Battle to Get Israel’s New Government Over the Line",
+   "link": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-07T10:11:15.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Gadi Eisenkot must survive a critical vote of confidence in Parliament this week while facing potential unrest from within his own coalition.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html",
+   "titel": "The Deadly Business of Fishing in Yemen",
+   "link": "https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-07T09:55:10.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Since Iran-backed Houthis took control of the Bab al-Mandab Strait, every trip to sea has become a gamble for fishermen in the port city of Aden. Even if they return without being shot at, there’s no guarantee anyone can afford their catch.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno",
+   "titel": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+   "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-07T09:34:52.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-afd-ministerpraesident-siegmund-102.html",
+   "titel": "Warum Siegmund in Sachsen-Anhalt Ministerpräsident werden könnte",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-afd-ministerpraesident-siegmund-102.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-07T09:29:02.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Dass AfD-Kandidat Siegmund zum Ministerpräsidenten von Sachsen-Anhalt gewählt werden könnte, hat Gründe. Die politische Konkurrenz der AfD hat den Wahlkampf verschlafen - und verstrickt sich nun in Widersprüchen. Von T. Lehning.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o",
+   "titel": "New Yorkers march to honour immigrant chef killed in subway attack",
+   "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-07T09:27:38.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.dw.com/de/eisenkot-will-netanjahu-mit-minderheitsregierung-abl%C3%B6sen/a-80154791",
+   "titel": "Eisenkot will Netanjahu mit Minderheitsregierung ablösen",
+   "link": "https://www.dw.com/de/eisenkot-will-netanjahu-mit-minderheitsregierung-ablösen/a-80154791?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-07T09:27:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Nach wochenlangen Koalitionsverhandlungen zeichnet sich in Israel ein Machtwechsel ab. Doch das Bündnis um Oppositionsführer Gadi Eisenkot hat keine eigene Mehrheit. Arabischen Parteien kommt eine Schlüsselrolle zu.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/mercosur-in-der-krise-lula-und-milei-treiben-den-wirtschaftsblock-auseinander-accg-201747523.html",
    "titel": "Mercosur-Gipfel: Lula stellt Ultimatum an den Mercosur",
@@ -15,7 +81,7 @@
   },
   {
    "id": "https://www.handelsblatt.com/politik/deutschland/eeg-gruenen-sprecher-will-regierung-zu-mehrheit-bei-energiepaket-verhelfen/100275469.html",
-   "titel": "EEG: „Bereit, dafür zu stimmen“ – Grünen-Sprecher will Regierung zu Mehrheit bei Energiepaket verhelfen",
+   "titel": "EEG: „Bereit, dafürzustimmen“ – Grünen-Sprecher will Regierung zu Mehrheit bei Energiepaket verhelfen",
    "link": "https://www.handelsblatt.com/politik/deutschland/eeg-gruenen-sprecher-will-regierung-zu-mehrheit-bei-energiepaket-verhelfen/100275469.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-07T08:43:14.000Z",
@@ -23,17 +89,6 @@
    "maerkte": [],
    "text": "Die Koalition ringt weiter um die Zukunft der Förderung für erneuerbare Energien. Grünen-Politiker Michael Kellner kündigt überraschend seine Unterstützung an, um das Gesetz durchzubringen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno",
-   "titel": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
-   "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-07T08:36:25.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
-   "sprache": "en"
   },
   {
    "id": "https://www.dw.com/de/news-kompakt-r%C3%BCstungskonzerne-setzen-zunehmend-auf-ki/a-80154734",
@@ -376,17 +431,6 @@
    "maerkte": [],
    "text": "Erst Elektro-Offensive, dann der Rückzug, nun das Aus in Köln: Ford wechselt unter Konzernchef Farley oft die Richtung. Dahinter steckt mehr Kalkül als Chaos. Doch die Strategie hat Risiken.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o",
-   "titel": "New Yorkers march to honour immigrant chef killed in subway attack",
-   "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-06T16:45:33.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
-   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/ausland/europa/ukraine-kindergaerten-100.html",
@@ -972,62 +1016,16 @@
    "maerkte": [],
    "text": "Trump benennt Wald und Berg in Kalifornien um +++ ICE-Beamter schießt in Texas Mann an – Polizei und Bund ermitteln +++ UN-Botschafter Waltz wird Pressesprecher im Weißen Haus +++ Der Newsblog.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/crp3eze24w1po",
-   "titel": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-   "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-05T08:54:40.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The Fort Hood attacker's death by firing squad was the first military firing squad execution since 1945.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/weisses-haus-un-botschafter-waltz-wird-trumps-neuer-pressesprecher/100275288.html",
-   "titel": "Weißes Haus: UN-Botschafter Waltz wird Trumps neuer Pressesprecher",
-   "link": "https://www.handelsblatt.com/politik/international/weisses-haus-un-botschafter-waltz-wird-trumps-neuer-pressesprecher/100275288.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-05T08:20:32.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Nach dem Abgang von Katie Zacharia war ein Schlüsselposten im Weißen Haus wochenlang unbesetzt. Ihr Nachfolger auf dem Sprecherposten diente Präsident Trump schon in verschiedenen Funktionen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-plus-schlaflose-naechte-fuer-83-cent-ersparnis/100274824.html",
-   "titel": "Morning Briefing Plus: Schlaflose Nächte – für 83 Cent Ersparnis",
-   "link": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-plus-schlaflose-naechte-fuer-83-cent-ersparnis/100274824.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-05T07:41:31.000Z",
-   "kategorie": "politik",
-   "maerkte": [
-    "eurusd"
-   ],
-   "text": "Beim Spritpreisdeckel streitet sich die Koalition über Monate – für eine Entlastung von vielleicht nur zehn Euro pro Jahr. Sie sollte ihre Energie sinnvoller einsetzen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/asien/jemen-taiz-102.html",
-   "titel": "Huthi-Miliz verschärft Krise im Jemen durch Belagerungen",
-   "link": "https://www.tagesschau.de/ausland/asien/jemen-taiz-102.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-05T07:40:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Seit Jahren versucht die Huthi-Miliz im Jemen, die Stadt Taiz zu erobern. Seit Oktober hat sich die Lage verschärft - es kommen kaum noch Hilfsgüter hinein. Und eine weitere Stadt stellt sich auf verschärfte Angriffe ein. Von M. Behrendt",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 17,
-  "DW": 6,
+  "tagesschau": 16,
+  "DW": 7,
   "Spiegel Wirtschaft": 5,
   "FAZ Wirtschaft": 4,
-  "Handelsblatt": 7,
-  "BBC World": 14,
-  "NYT World": 12,
+  "Handelsblatt": 6,
+  "BBC World": 13,
+  "NYT World": 14,
   "EIA Today in Energy": 0
  }
 }
