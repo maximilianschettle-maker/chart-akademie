@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-07T08:24:07.310Z",
+ "lastUpdated": "2026-12-07T08:38:25.444Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno",
+   "titel": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+   "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-07T08:36:25.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.dw.com/de/news-kompakt-r%C3%BCstungskonzerne-setzen-zunehmend-auf-ki/a-80154734",
    "titel": "News kompakt: Rüstungskonzerne setzen zunehmend auf KI",
@@ -207,17 +218,6 @@
    "maerkte": [],
    "text": "Der Angriff auf Pearl Harbor war ein Wendepunkt im Zweiten Weltkrieg. Heute - 85 Jahre danach - erinnern Schiffswracks in Hawaii an den japanischen Angriff. Gudrun Engel hat mit einem Augenzeugen gesprochen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno",
-   "titel": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
-   "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-07T01:32:32.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
-   "sprache": "en"
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo",
