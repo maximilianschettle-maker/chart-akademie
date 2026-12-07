@@ -1,7 +1,53 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-07T02:24:13.506Z",
+ "lastUpdated": "2026-12-07T03:24:10.965Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-us-regierungsflugzeug-soll-in-moskau-gelandet-sein/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: US-Regierungsflugzeug soll in Moskau gelandet sein – offiziell war kein Besuch angekündigt",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-us-regierungsflugzeug-soll-in-moskau-gelandet-sein/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-07T03:16:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Ukraine senkt Truppenverluste um 25 Prozent +++ Selenskyj zu Gesprächen mit Regierung in Großbritannien +++ Selenskyj fordert von den USA härteren Kurs gegen Russland +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/sicherheit-behoerde-haelt-nowitschok-anschlaege-in-deutschland-fuer-moeglich/100275004.html",
+   "titel": "Sicherheit: Behörde hält Nowitschok-Anschläge in Deutschland für möglich",
+   "link": "https://www.handelsblatt.com/politik/deutschland/sicherheit-behoerde-haelt-nowitschok-anschlaege-in-deutschland-fuer-moeglich/100275004.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-07T03:10:16.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Der Verfassungsschutz registriert mehr Hinweise zu russischen Geheimdienstaktivitäten in Deutschland. Thüringens Verfassungsschutz schließt auch Angriffe mit Nervengift nicht aus.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/unternehmen/dienstleister/berater-steuerberatung-wts-startet-neuen-angriff-auf-die-big-four/100266846.html",
+   "titel": "Berater: Steuerberatung WTS startet neuen Angriff auf die „Big Four“",
+   "link": "https://www.handelsblatt.com/unternehmen/dienstleister/berater-steuerberatung-wts-startet-neuen-angriff-auf-die-big-four/100266846.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-07T02:59:24.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Münchener WTS und der Finanzinvestor EQT umgehen das Fremdbesitzverbot für Steuerkanzleien. Zwei Topmanager erläutern, wie sie einen Marktführer in Europa schaffen wollen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/sipri-europas-hersteller-treiben-den-weltweiten-ruestungsboom-accg-201750688.html",
+   "titel": "SIPRI-Bericht: Europas Hersteller treiben den weltweiten Rüstungsboom",
+   "link": "https://www.faz.net/aktuell/wirtschaft/sipri-europas-hersteller-treiben-den-weltweiten-ruestungsboom-accg-201750688.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-07T02:48:24.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "ruestung"
+   ],
+   "text": "Die Welt rüstet auf – und bei den 100 größten Rüstungsunternehmen sorgt das laut Sipri für einen Umsatzrekord. Den größten Beitrag zum Anstieg leisten europäische Firmen, auch wegen des Kriegs in der Ukraine.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/unternehmen/industrie/ruestungshersteller-geschaeft-mit-dem-krieg-boomt-rekordumsaetze-fuer-hersteller/100275511.html",
    "titel": "Rüstungshersteller: Geschäft mit dem Krieg boomt – Rekordumsätze für Hersteller",
@@ -138,17 +184,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Nigeria wird immer wieder von Gewalt erschüttert. Bei jüngsten Angriffen wurden 80 Menschen getötet. Die Hintergründe sind noch nicht geklärt - allerdings verschärft der Klimawandel Streitigkeiten um Landflächen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-us-regierungsflugzeug-soll-in-moskau-gelandet-sein/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: US-Regierungsflugzeug soll in Moskau gelandet sein – offiziell war kein Besuch angekündigt",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-us-regierungsflugzeug-soll-in-moskau-gelandet-sein/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-06T18:05:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Selenskyj zu Gesprächen mit Regierung in Großbritannien +++ Selenskyj fordert von den USA härteren Kurs gegen Russland +++ Selenskyj nicht zu G20-Gipfel in USA eingeladen +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -988,47 +1023,14 @@
    "maerkte": [],
    "text": "John Bolton war bis 2019 Sicherheitsberater von US-Präsident Trump, dann zerstritt er sich mit dem US-Präsidenten. Nun wurde der 78-Jährige zu sechs Monaten Haft verurteilt, weil er geheime Dokumente weitergegeben hatte.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/john-bolton-trumps-ex-sicherheitsberater-zu-haft-verurteilt/100275231.html",
-   "titel": "USA: Trumps Ex-Sicherheitsberater John Bolton zu sechs Monaten Haft verurteilt",
-   "link": "https://www.handelsblatt.com/politik/international/john-bolton-trumps-ex-sicherheitsberater-zu-haft-verurteilt/100275231.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-04T19:24:04.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Während Trumps erster Amtszeit war er zeitweise dessen Nationaler Sicherheitsberater, danach wurde er zu einem seiner schärfsten Kritiker. Nun hat ein Gericht John Bolton verurteilt.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/ben-buchanan-wenn-ein-mensch-befiehlt-eine-biowaffe-zu-bauen-wollen-wir-dass-die-maschine-sich-weigert-a-bcae5d0d-8de3-4825-a096-22fd9b11b9b7",
-   "titel": "Ben Buchanan: »Wenn ein Mensch befiehlt, eine Biowaffe zu bauen, wollen wir, dass die Maschine sich weigert«",
-   "link": "https://www.spiegel.de/wirtschaft/ben-buchanan-wenn-ein-mensch-befiehlt-eine-biowaffe-zu-bauen-wollen-wir-dass-die-maschine-sich-weigert-a-bcae5d0d-8de3-4825-a096-22fd9b11b9b7#ref=rss",
-   "quelle": "Spiegel Wirtschaft",
-   "zeit": "2026-12-04T19:05:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Unter US-Präsident Joe Biden war Ben Buchanan Sonderberater für künstliche Intelligenz. Er sieht enorme Gefahren, aber auch einen Weg, um die Technologie zum Nutzen der Menschheit zu entwickeln.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/work-and-stay-agentur-kritik-an-entscheidung-fuer-fachkraefte-in-deutschland-201744211.html",
-   "titel": "Work-And-Stay-Agentur: Kein Abschied vom Bürokratiewust?",
-   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/work-and-stay-agentur-kritik-an-entscheidung-fuer-fachkraefte-in-deutschland-201744211.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-04T18:40:12.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Mit der Work-and-Stay-Agentur will die Koalition ausländischen Fachkräften das Ankommen und Bleiben in Deutschland leichter machen. Doch nun wurde eine Entscheidung getroffen, die für Unmut sorgt.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 17,
   "DW": 6,
   "Spiegel Wirtschaft": 5,
-  "FAZ Wirtschaft": 3,
-  "Handelsblatt": 6,
+  "FAZ Wirtschaft": 4,
+  "Handelsblatt": 7,
   "BBC World": 15,
   "NYT World": 12,
   "EIA Today in Energy": 0
