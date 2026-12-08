@@ -1,13 +1,106 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-08T13:24:12.211Z",
+ "lastUpdated": "2026-12-08T14:24:06.976Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
+   "titel": "Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue",
+   "link": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-08T14:12:05.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "As Gadi Eisenkot works to become Israel’s next leader, he has sought the support of an ultra-Orthodox party demanding that religious students be exempted from mandatory service.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
+   "titel": "Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party",
+   "link": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-08T14:09:41.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Gadi Eisenkot has prioritized replacing Prime Minister Benjamin Netanyahu over getting ultra-Orthodox men to submit to the military draft. A vote to form a new government could come Thursday.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.eia.gov/todayinenergy/detail.php",
+   "titel": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
+   "link": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+   "quelle": "EIA Today in Energy",
+   "zeit": "2026-12-08T14:00:00.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "oel",
+    "gas"
+   ],
+   "text": "Arizona is one of the fastest-growing states in the country by population, leading to growing demand for transportation fuel. It is also the only state in PADD 5 without any operating petroleum refineries, receiving refined products via pip",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/zollstreit-vietnam-umwirbt-trump-mit-einem-wolkenkratzer-in-hanoi/100275893.html",
+   "titel": "Handelspolitik: Vietnam umwirbt Trump im Zollstreit mit einem 86-stöckigen Wolkenkratzer in Hanoi",
+   "link": "https://www.handelsblatt.com/politik/international/zollstreit-vietnam-umwirbt-trump-mit-einem-wolkenkratzer-in-hanoi/100275893.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-08T13:58:40.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "Die USA drohen Vietnam mit hohen Zöllen. Hanoi kündigt nun einen fast eine Milliarde Dollar teuren Trump Tower an – und setzt damit auf ein bewährtes Konzept.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/unternehmen/industrie/chemie-industrie-befuerchtet-2027-eine-investitionsflucht-ins-ausland/100275928.html",
+   "titel": "Chemie: Iran-Krieg treibt den Umsatz der Chemiebranche – doch die Produktion sinkt",
+   "link": "https://www.handelsblatt.com/unternehmen/industrie/chemie-industrie-befuerchtet-2027-eine-investitionsflucht-ins-ausland/100275928.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-08T13:51:22.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die deutsche Chemieindustrie erlebte 2026 nur eine Atempause. Bereits im kommenden Jahr dürfte die Produktion stagnieren. Jeder zweite Hersteller will weniger in Deutschland investieren.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cj5y177legd0o",
+   "titel": "Far right takes power in German state for first time since World War Two",
+   "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-08T13:44:12.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/video/world/middleeast/100000011289970/israel-government-eisenkot-coalition.html",
+   "titel": "Why Israel’s Emerging Government Appears Fragile",
+   "link": "https://www.nytimes.com/video/world/middleeast/100000011289970/israel-government-eisenkot-coalition.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-08T13:41:17.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Gadi Eisenkot announced that he was ready to form Israel’s next government, aiming to fulfill his pledge to oust Benjamin Netanyahu. Our reporter Aaron Boxerman, who covers Israel and the broader Middle East, explains the coalition’s fragil",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/innenpolitik/reaktionen-wahl-siegmund-100.html",
+   "titel": "Steinmeier mahnt Siegmund zur Verfassungstreue",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/reaktionen-wahl-siegmund-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-08T13:41:12.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Nach der Wahl von Siegmund in Sachsen-Anhalt hat Bundespräsident Steinmeier den AfD-Politiker zur Achtung des Grundgesetzes aufgefordert. In Politik und Zivilgesellschaft überwiegen Sorge und Entsetzen angesichts eines AfD-Regierungschefs.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
    "titel": "Two Deadly Train Attacks, Two Different Responses From Beijing",
    "link": "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-08T13:19:16.000Z",
+   "zeit": "2026-12-08T13:19:17.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Fatal train assaults involving Chinese citizens in New York and Tokyo have cast Beijing in opposite roles.",
@@ -23,17 +116,6 @@
    "maerkte": [],
    "text": "Siegmund als erster AfD‑Ministerpräsident vereidigt +++ 44 Stimmen für den AfD-Kandidaten +++ Steinmeier mahnt Siegmund: Bund wacht über Einhaltung des Grundgesetzes +++ Der Newsblog.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
-   "titel": "Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party",
-   "link": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-08T13:10:52.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Gadi Eisenkot has prioritized replacing Prime Minister Benjamin Netanyahu over getting ultra-Orthodox men to submit to the military draft. A vote to form a new government could come Thursday.",
-   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
@@ -56,17 +138,6 @@
    "maerkte": [],
    "text": "Im Landtag von Sachsen-Anhalt geht es bei der Wahl des Ministerpräsidenten hoch her. Ulrich Siegmund erhält wohl Stimmen der CDU. Rekonstruktion einer historischen Abstimmung.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cj5y177legd0o",
-   "titel": "Far right takes power in German state for first time since World War Two",
-   "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-08T12:47:17.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt.",
-   "sprache": "en"
   },
   {
    "id": "https://www.spiegel.de/wirtschaft/unternehmen/spritpreisdeckel-freie-tankstellen-rufen-zum-protest-gegen-regelung-auf-a-7dacd6d6-2a3b-4120-87ff-561c767b7bd7",
@@ -137,17 +208,6 @@
    "maerkte": [],
    "text": "Die Bundesregierung rühmt sich, die größte Unterstützerin der Ukraine zu sein. Die deutsche Wirtschaft jedoch zahlt weiter in den russischen Staatshaushalt ein.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
-   "titel": "Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue",
-   "link": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-08T10:58:27.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "As Gadi Eisenkot works to become Israel’s next leader, has sought the support of an ultra-Orthodox party demanding that religious students be exempted from mandatory service.",
-   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-700.000-tote-warum-russland-den-krieg-nicht-gewinnen-wird/100275470.html",
@@ -714,20 +774,6 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.eia.gov/todayinenergy/detail.php",
-   "titel": "Pacific Northwest refineries supply transportation fuel across the West Coast",
-   "link": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
-   "quelle": "EIA Today in Energy",
-   "zeit": "2026-12-07T14:00:00.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "oel",
-    "gas"
-   ],
-   "text": "The Pacific Northwest (PNW) is home to one of the West Coast's most important refining centers, supplying Washington and Oregon as well as other West Coast states with transportation fuels such as gasoline, distillate fuel oil, and jet fuel",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-linke-gruene-und-spd-deuten-unterstuetzung-fuer-cdu-kandidatin-an/100275494.html",
    "titel": "Sachsen-Anhalt: CDU schlägt Zieschang für Wahl zur Ministerpräsidentin vor – Linke, Grüne und SPD deuten Unterstützung an",
    "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-linke-gruene-und-spd-deuten-unterstuetzung-fuer-cdu-kandidatin-an/100275494.html",
@@ -982,62 +1028,16 @@
    "maerkte": [],
    "text": "Der Streit über handelspolitische Alleingänge stellt den Mercosur vor eine Zerreißprobe. Das birgt auch Risiken für das Freihandelsabkommen mit der EU.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/eeg-gruenen-sprecher-will-regierung-zu-mehrheit-bei-energiepaket-verhelfen/100275469.html",
-   "titel": "EEG: „Bereit, dafürzustimmen“: Grünen-Sprecher will Regierung zu Mehrheit bei Energiepaket verhelfen",
-   "link": "https://www.handelsblatt.com/politik/deutschland/eeg-gruenen-sprecher-will-regierung-zu-mehrheit-bei-energiepaket-verhelfen/100275469.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-07T08:43:14.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die Koalition ringt weiter um die Zukunft der Förderung für erneuerbare Energien. Grünen-Politiker Michael Kellner kündigt überraschend seine Unterstützung an, um das Gesetz durchzubringen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/news-kompakt-r%C3%BCstungskonzerne-setzen-zunehmend-auf-ki/a-80154734",
-   "titel": "News kompakt: Rüstungskonzerne setzen zunehmend auf KI",
-   "link": "https://www.dw.com/de/news-kompakt-rüstungskonzerne-setzen-zunehmend-auf-ki/a-80154734?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-07T08:00:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "Laut einem SIPRI-Bericht wachsen die Rüstungskonzerne und setzen auf KI. Gadi Eisenkot verkündet eine Einigung bei der Regierungsbildung in Israel. Der DW-Nachrichtenüberblick.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/mercosur-gipfel-montevideo-100.html",
-   "titel": "Gipfel in Montevideo: Mercosur-Staaten ringen um gemeinsamen Takt",
-   "link": "https://www.tagesschau.de/ausland/amerika/mercosur-gipfel-montevideo-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-07T07:46:13.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Staaten wie Argentinien und Uruguay setzen auf individuelle Handelsabkommen - Brasilien hingegen will gemeinsame Lösungen: Auf dem Mercosur-Gipfel zeigte sich ein Richtungsstreit innerhalb des Bündnisses. Von Kai Laufen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do",
-   "titel": "Zelensky warns UK that Russia 'hates you'",
-   "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-07T07:41:57.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 10,
+  "tagesschau": 9,
   "DW": 5,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 4,
-  "Handelsblatt": 6,
+  "Handelsblatt": 7,
   "BBC World": 7,
-  "NYT World": 18,
+  "NYT World": 19,
   "EIA Today in Energy": 1
  }
 }
