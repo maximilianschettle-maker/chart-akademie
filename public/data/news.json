@@ -1,16 +1,93 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-08T15:24:16.585Z",
+ "lastUpdated": "2026-12-08T16:24:15.398Z",
  "eintraege": [
   {
+   "id": "https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html",
+   "titel": "The Deadly Business of Fishing in Yemen",
+   "link": "https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-08T16:17:42.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Since the Iran-backed Houthis took control of the Bab al-Mandab Strait, every trip out to sea has become a gamble for Yemeni fishermen who have made a living on the water for generations. Even if they return without being shot, most locals ",
+   "sprache": "en"
+  },
+  {
    "id": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
-   "titel": "Far-Right Party Takes Power in a German State, a First Since World War II",
+   "titel": "AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II",
    "link": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-08T15:11:12.000Z",
+   "zeit": "2026-12-08T16:16:40.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The Alternative for Germany, or AfD, won the premiership of the small state of Saxony-Anhalt, breaking eight decades of centrist party dominance of state and federal politics.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/video/world/middleeast/100000011289970/israel-government-eisenkot-coalition.html",
+   "titel": "Why Israel’s Emerging Government Appears Fragile",
+   "link": "https://www.nytimes.com/video/world/middleeast/100000011289970/israel-government-eisenkot-coalition.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-08T16:04:26.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Gadi Eisenkot announced that he was ready to form Israel’s next government, aiming to fulfill his pledge to oust Benjamin Netanyahu. Our reporter Aaron Boxerman, who covers Israel and the broader Middle East, explains the coalition’s fragil",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/fintech-branche-unter-druck-hacker-greifen-deutsche-fintechs-an/100275700.html",
+   "titel": "Cyberangriffe: Finanzbranche unter Druck: Hacker greifen deutsche Fintechs und Konzerne an",
+   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/fintech-branche-unter-druck-hacker-greifen-deutsche-fintechs-an/100275700.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-08T15:48:53.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "KI erhöht die Gefahren für die Finanzbranche: Hacker attackieren zwei deutsche Start-ups. Auch Munich Re registriert einen Angriff – und reagiert drastisch.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/meinung/kolumnen/kolumne-out-of-the-box-macht-schamlosigkeit-erfolgreicher/100275807.html",
+   "titel": "Kolumne „Out of the box“: Macht Schamlosigkeit erfolgreicher?",
+   "link": "https://www.handelsblatt.com/meinung/kolumnen/kolumne-out-of-the-box-macht-schamlosigkeit-erfolgreicher/100275807.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-08T15:46:37.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Früher war die öffentliche Bloßstellung eine Strafe, heute wird sie einkalkuliert. Verantwortung und Scham verlieren an Kraft – nicht nur bei Jensen Huang.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
+   "titel": "Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party",
+   "link": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-08T15:44:58.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Gadi Eisenkot has prioritized replacing Prime Minister Benjamin Netanyahu over military drafting of ultra-Orthodox men. A vote to form a new government could come Thursday.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-siegmund-reaktionen-100.html",
+   "titel": "Internationale Pressestimmen: \"Alte Tabus sind gefallen, alles ist möglich\"",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-siegmund-reaktionen-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-08T15:28:41.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Medien im Ausland finden klare Worte für die Wahl des ersten AfD-Ministerpräsidenten. Tabus seien gefallen. Sie sehen einen historischen Bruch und stellen die Frage, ob das die erste Etappe auf dem Weg zur Machtübernahme im ganzen Land sei.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cr930x87qz7go",
+   "titel": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
+   "link": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-08T15:16:32.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
    "sprache": "en"
   },
   {
@@ -80,17 +157,6 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
-   "titel": "Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party",
-   "link": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-08T14:09:41.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Gadi Eisenkot has prioritized replacing Prime Minister Benjamin Netanyahu over getting ultra-Orthodox men to submit to the military draft. A vote to form a new government could come Thursday.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.handelsblatt.com/politik/deutschland/pressestimmen-auslaendische-medien-zur-siegmund-wahl-in-sachsen-anhalt/100276067.html",
    "titel": "Pressestimmen: „Ein Wendepunkt für das Land und ein weiterer Rückschlag für Merz“ – Ausländische Medien zur Siegmund-Wahl",
    "link": "https://www.handelsblatt.com/politik/deutschland/pressestimmen-auslaendische-medien-zur-siegmund-wahl-in-sachsen-anhalt/100276067.html",
@@ -138,17 +204,6 @@
    "maerkte": [],
    "text": "Die deutsche Chemieindustrie erlebte 2026 nur eine Atempause. Bereits im kommenden Jahr dürfte die Produktion stagnieren. Jeder zweite Hersteller will weniger in Deutschland investieren.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/video/world/middleeast/100000011289970/israel-government-eisenkot-coalition.html",
-   "titel": "Why Israel’s Emerging Government Appears Fragile",
-   "link": "https://www.nytimes.com/video/world/middleeast/100000011289970/israel-government-eisenkot-coalition.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-08T13:41:17.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Gadi Eisenkot announced that he was ready to form Israel’s next government, aiming to fulfill his pledge to oust Benjamin Netanyahu. Our reporter Aaron Boxerman, who covers Israel and the broader Middle East, explains the coalition’s fragil",
-   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/inland/innenpolitik/reaktionen-wahl-siegmund-100.html",
@@ -256,7 +311,7 @@
    "titel": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?",
    "link": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-08T11:24:11.000Z",
+   "zeit": "2026-12-08T11:24:12.000Z",
    "kategorie": "konflikte",
    "maerkte": [
     "gold"
@@ -901,17 +956,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html",
-   "titel": "The Deadly Business of Fishing in Yemen",
-   "link": "https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-07T12:34:12.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Since the Iran-backed Houthis took control of the Bab al-Mandab Strait, every trip out to sea has become a gamble for Yemeni fishermen who have made a living on the water for generations. Even if they return without being shot, most locals ",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.handelsblatt.com/unternehmen/industrie/musk-unternehmen-fusion-von-tesla-und-spacex-vorerst-gescheitert/100275680.html",
    "titel": "Musk-Unternehmen: Fusion von Tesla und SpaceX vorerst gescheitert",
    "link": "https://www.handelsblatt.com/unternehmen/industrie/musk-unternehmen-fusion-von-tesla-und-spacex-vorerst-gescheitert/100275680.html",
@@ -978,63 +1022,15 @@
    "maerkte": [],
    "text": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/niederlande-grossbrand-mit-wasserstoff-legt-hafen-von-rotterdam-lahm/100275648.html",
-   "titel": "Niederlande: Großbrand mit Wasserstoff legt Hafen von Rotterdam lahm",
-   "link": "https://www.handelsblatt.com/politik/international/niederlande-grossbrand-mit-wasserstoff-legt-hafen-von-rotterdam-lahm/100275648.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-07T11:05:01.000Z",
-   "kategorie": "handel",
-   "maerkte": [
-    "gas"
-   ],
-   "text": "Nach einem Baggerunfall hat sich in einer Pipeline Wasserstoff entzündet. Land-Lieferketten im Hafen sind größtenteils abgeschnitten. Wie lange die Einschränkungen anhalten, ist noch offen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/eisenkot-will-netanjahu-mit-minderheitsregierung-abl%C3%B6sen/a-80154791",
-   "titel": "Eisenkot will Netanjahu mit Minderheitsregierung ablösen",
-   "link": "https://www.dw.com/de/eisenkot-will-netanjahu-mit-minderheitsregierung-ablösen/a-80154791?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-07T10:57:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Nach wochenlangen Koalitionsverhandlungen zeichnet sich in Israel ein Machtwechsel ab. Doch das Bündnis um Oppositionsführer Gadi Eisenkot hat keine eigene Mehrheit. Arabischen Parteien kommt eine Schlüsselrolle zu.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/vertieft-russland-bewusst-die-politische-krise-im-senegal/a-80143863",
-   "titel": "Vertieft Russland bewusst die politische Krise im Senegal?",
-   "link": "https://www.dw.com/de/vertieft-russland-bewusst-die-politische-krise-im-senegal/a-80143863?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-07T10:55:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Ein russischer Kanal hat Dokumente über eine Militärkooperation Senegals mit Frankreich geleakt. Sie sind ein weiterer Spaltkeil für die Rivalen an Senegals Staatsspitze - und könnten die politische Krise verschärfen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo",
-   "titel": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-   "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-07T10:49:32.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 8,
+  "tagesschau": 9,
   "DW": 6,
   "Spiegel Wirtschaft": 1,
-  "FAZ Wirtschaft": 4,
-  "Handelsblatt": 6,
-  "BBC World": 7,
+  "FAZ Wirtschaft": 3,
+  "Handelsblatt": 8,
+  "BBC World": 8,
   "NYT World": 19,
   "EIA Today in Energy": 1
  }
