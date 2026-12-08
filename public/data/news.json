@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-08T08:17:59.667Z",
+ "lastUpdated": "2026-12-08T08:24:14.086Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-jetzt-live-ministerpraesidentenwahl-in-sachsen-anhalt-beginnt/100137034.html",
+   "titel": "+++ Sachsen-Anhalt +++: Jetzt live: Wird AfD-Politiker Siegmund heute Ministerpräsident? Wahl in Sachsen-Anhalt beginnt",
+   "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-jetzt-live-ministerpraesidentenwahl-in-sachsen-anhalt-beginnt/100137034.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-08T08:23:31.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Linke geht mit eigener Kandidatin in ersten Wahlgang +++ Domplatz in Magdeburg füllt sich mit Demonstranten +++ SPD-Busse aus Berlin stehen offenbar im Stau +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/innenpolitik/minsterpraesident-sachsen-anhalt-wahl-100.html",
+   "titel": "So läuft die Ministerpräsidentenwahl in Sachsen-Anhalt ab",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/minsterpraesident-sachsen-anhalt-wahl-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-08T08:22:01.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Der Landtag von Sachsen-Anhalt ist zur Ministerpräsidentenwahl zusammengekommen. Wie läuft die Wahl ab? Welche Mehrheiten sind erforderlich? Und was passiert, falls kein Kandidat gewählt wird? Von Kolja Schwartz und Frank Bräutigam.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html",
    "titel": "Schwarz-rote Koalition kippt Zeitplan für Rentenpaket",
@@ -231,17 +253,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.tagesschau.de/inland/innenpolitik/minsterpraesident-sachsen-anhalt-wahl-100.html",
-   "titel": "So läuft die Ministerpräsidentenwahl in Sachsen-Anhalt ab",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/minsterpraesident-sachsen-anhalt-wahl-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-08T03:00:21.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "In Kürze tritt der Landtag von Sachsen-Anhalt zur Ministerpräsidentenwahl zusammen. Wie läuft die Wahl ab? Welche Mehrheiten sind erforderlich? Und was passiert, falls kein Kandidat gewählt wird? Von Kolja Schwartz und Frank Bräutigam.",
-   "sprache": "de"
-  },
-  {
    "id": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
    "titel": "U.S. Plans to Oust Canadian Military From Key American-Led Exercises",
    "link": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
@@ -316,6 +327,19 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "FBI ermittelt gegen chinesische Geschäftsfrau Alice Huang +++ Mehrheitsführer Schumer will 2028 nicht mehr antreten +++ Erste Militärhinrichtung in den USA seit 65 Jahren vollzogen +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/wahl-in-sachsen-anhalt-kein-dax-konzern-chef-trifft-sich-mit-chrupalla-201734683.html",
+   "titel": "Wahl in Sachsen-Anhalt: Kein Chef eines DAX-Konzerns trifft sich mit Chrupalla",
+   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/wahl-in-sachsen-anhalt-kein-dax-konzern-chef-trifft-sich-mit-chrupalla-201734683.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-07T19:16:16.000Z",
+   "kategorie": "politik",
+   "maerkte": [
+    "aktien"
+   ],
+   "text": "Die AfD will in Sachsen-Anhalt regieren und plant, die dortige Wirtschaft zu stärken. Parteichef Tino Chrupalla will sich schon mit mehreren DAX-Vorständen getroffen haben. Die F.A.Z. hat nachgefragt.",
    "sprache": "de"
   },
   {
@@ -1010,28 +1034,6 @@
    "maerkte": [],
    "text": "The authorities reported no injuries in the attack by the Yemeni-based militia on Sunday, its fifth attack to damage an office tower in Riyadh in the past month.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/iran-krieg-us-kampfjet-absturz-durch-eigene-streitkraefte-verursacht/100136895.html",
-   "titel": "+++ Iran-Krieg +++: US-Kampfjet-Absturz durch eigene Streitkräfte verursacht",
-   "link": "https://www.handelsblatt.com/politik/international/iran-krieg-us-kampfjet-absturz-durch-eigene-streitkraefte-verursacht/100136895.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-06T21:46:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Eisenkot will Israel mit Minderheitsregierung führen +++ Drohne trifft Ort in Saudi-Arabiens Hauptstadt +++ US-Militär prüft offenbar Eigenbeschuss bei F-16-Absturz +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html",
-   "titel": "Eisenkot meldet Regierungsbildung in Israel",
-   "link": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-06T20:10:48.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Israel könnte vor einem Machtwechsel stehen: Ex-Militärchef Eisenkot teilte kurz vor Ablauf einer Frist mit, er habe erfolgreich eine Koalition geschmiedet. Um die Regierung Netanjahu abzulösen, muss er ein Vertrauensvotum im Parlament gewi",
-   "sprache": "de"
   }
  ],
  "quellen": {
