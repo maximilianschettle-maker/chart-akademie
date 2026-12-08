@@ -1,7 +1,62 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-08T18:24:14.870Z",
+ "lastUpdated": "2026-12-08T19:24:19.428Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
+   "titel": "Liveblog Sachsen-Anhalt: ++ Hunderte bei Andacht im Magdeburger Dom ++",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-08T19:07:12.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Nach der Wahl von Siegmund zum ersten AfD-Ministerpräsidenten formiert sich bundesweit Protest. In zahlreichen deutschen Städten demonstrieren Menschen, Hunderte waren bei einer Andacht im Magdeburger Dom.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/pressestimmen-auslaendische-reaktionen-zur-siegmund-wahl-in-sachsen-anhalt/100276067.html",
+   "titel": "Pressestimmen: „Das Desaster beginnt von Neuem“ – ausländische Reaktionen zur Siegmund-Wahl",
+   "link": "https://www.handelsblatt.com/politik/deutschland/pressestimmen-auslaendische-reaktionen-zur-siegmund-wahl-in-sachsen-anhalt/100276067.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-08T19:06:05.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Erstmals bekommt ein Bundesland in Deutschland mit Ulrich Siegmund einen Ministerpräsidenten aus den Reihen der AfD. Medien und Politiker im Ausland finden dafür klare Worte.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
+   "titel": "Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party",
+   "link": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-08T19:04:59.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Gadi Eisenkot has prioritized replacing Prime Minister Benjamin Netanyahu over the military drafting of ultra-Orthodox men. A vote to form a new government could come Thursday.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.dw.com/de/wie-russlands-ukraine-krieg-das-leben-in-kaliningrad-ver%C3%A4ndert/a-80169026",
+   "titel": "Wie Russlands Ukraine-Krieg das Leben in Kaliningrad verändert",
+   "link": "https://www.dw.com/de/wie-russlands-ukraine-krieg-das-leben-in-kaliningrad-verändert/a-80169026?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-08T19:01:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Kaliningrad galt lange als die europäischste Region Russlands. Doch seit Beginn des Krieges gegen die Ukraine nimmt ihre Isolation zu. Viele Bewohner haben Angst, wie ein Blick auf Social Media verrät.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/eu-reaktionen-afd-100.html",
+   "titel": "EU-Reaktionen auf Siegmund-Wahl: \"Zweifellos die letzte Warnstufe\"",
+   "link": "https://www.tagesschau.de/ausland/europa/eu-reaktionen-afd-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-08T18:42:12.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Im EU-Parlament ist nach der Siegmund-Wahl von einem historischen Ereignis die Rede. Abgeordnete erinnern die neue AfD-Landesregierung zugleich daran, wieviel Geld das Bundesland aus dem EU-Haushalt bekommt. Von K. Schmid.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/eu-kaempft-gegen-tachobetrug-doch-schlupfloecher-bleiben-201745436.html",
    "titel": "Schaden in Milliardenhöhe: EU kämpft gegen Tachobetrug, doch Schlupflöcher bleiben",
@@ -12,17 +67,6 @@
    "maerkte": [],
    "text": "Ein manipulierter Tacho kann Gebrauchtwagenkäufer auch nach dem Kauf teuer zu stehen kommen. Bisher war dieser Betrug noch einfach. Die EU will nun einschreiten.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
-   "titel": "Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party",
-   "link": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-08T18:10:02.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Gadi Eisenkot has prioritized replacing Prime Minister Benjamin Netanyahu over the military drafting of ultra-Orthodox men. A vote to form a new government could come Thursday.",
-   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-merz-sieht-in-afd-wahl-tiefe-zaesur-fuer-unser-land/100276063.html",
@@ -102,17 +146,6 @@
    "maerkte": [],
    "text": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/pressestimmen-auslaendische-reaktionen-zur-siegmund-wahl-in-sachsen-anhalt/100276067.html",
-   "titel": "Pressestimmen: „Das Desaster beginnt von Neuem“ – ausländische Reaktionen zur Siegmund-Wahl",
-   "link": "https://www.handelsblatt.com/politik/deutschland/pressestimmen-auslaendische-reaktionen-zur-siegmund-wahl-in-sachsen-anhalt/100276067.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-08T16:44:16.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Erstmals bekommt ein Bundesland in Deutschland mit Ulrich Siegmund einen Ministerpräsidenten aus den Reihen der AfD. Medien und Politiker im Ausland finden dafür klare Worte.",
-   "sprache": "de"
   },
   {
    "id": "https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html",
@@ -304,17 +337,6 @@
    "kategorie": "politik",
    "maerkte": [],
    "text": "Siegmund als erster AfD‑Ministerpräsident vereidigt +++ 44 Stimmen für den AfD-Kandidaten +++ Steinmeier mahnt Siegmund: Bund wacht über Einhaltung des Grundgesetzes +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
-   "titel": "Liveblog: ++ Söder fordert mögliche Abweichler zu CDU-Austritt auf ++",
-   "link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-08T13:07:20.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Bayerns Ministerpräsident Söder fordert mögliche Abweichler zum Austritt aus der CDU auf, sollten sie für Siegmund gestimmt haben. Der AfD-Politiker war zuvor als neuer Ministerpräsident von Sachsen-Anhalt vereidigt worden.",
    "sprache": "de"
   },
   {
@@ -998,38 +1020,14 @@
    "maerkte": [],
    "text": "Der Faisalijah-Wolkenkratzer - ein Wahrzeichen der saudi-arabischen Hauptstadt Riad - ist von einer Drohne der Huthi-Miliz getroffen worden. Auch ein Kraftwerk auf einer Insel wurde getroffen. Saudi-Arabien reagierte mit Luftangriffen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/ukraine-notenbankchef-andrij-pyschnyj-unser-feind-russland-will-uns-zerstoeren-accg-201745466.html",
-   "titel": "Notenbankchef der Ukraine: „Der Krieg dauert länger als der Erste Weltkrieg, und das Bankensystem stand keine Minute still“",
-   "link": "https://www.faz.net/aktuell/wirtschaft/ukraine-notenbankchef-andrij-pyschnyj-unser-feind-russland-will-uns-zerstoeren-accg-201745466.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-07T12:49:55.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "eurusd"
-   ],
-   "text": "Der Präsident der ukrainischen Notenbank, Andrij Pyschnyj, spricht über die russischen Angriffe auf die Wirtschaft, die hohe Inflation – und eine Bankfiliale in Charkiw, die im Blackout pünktlich öffnete.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-afd-ministerpraesident-siegmund-102.html",
-   "titel": "Warum Siegmund in Sachsen-Anhalt Ministerpräsident werden könnte",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-afd-ministerpraesident-siegmund-102.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-07T12:46:17.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Drei Stimmen der AfD fehlen dem Kandidaten Siegmund, um Ministerpräsident von Sachsen-Anhalt zu werden. Dass es so weit kommen konnte, liegt auch am verschlafenen Wahlkampf der politischen Konkurrenz. Sie findet keine gemeinsame Linie. Von ",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 9,
-  "DW": 6,
+  "tagesschau": 11,
+  "DW": 7,
   "Spiegel Wirtschaft": 2,
-  "FAZ Wirtschaft": 3,
-  "Handelsblatt": 7,
+  "FAZ Wirtschaft": 2,
+  "Handelsblatt": 6,
   "BBC World": 9,
   "NYT World": 19,
   "EIA Today in Energy": 1
