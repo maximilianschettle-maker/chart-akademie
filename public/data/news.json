@@ -1,7 +1,77 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-08T06:24:07.718Z",
+ "lastUpdated": "2026-12-08T07:24:09.547Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/russland-krieg-verluste-100.html",
+   "titel": "Laut NATO 700.000 gefallene russische Soldaten seit Kriegsbeginn",
+   "link": "https://www.tagesschau.de/ausland/europa/russland-krieg-verluste-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-08T07:17:33.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "ruestung"
+   ],
+   "text": "Weder Russland noch die Ukraine machen Angaben zu gefallenen Soldaten. NATO-Generalsekretär Rutte geht davon aus, dass bislang 700.000 russische Soldaten starben. Chancen für baldige Friedensverhandlungen sieht er aber nicht.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
+   "titel": "Liveblog: ++ Erste Protestaktionen in Magdeburg gestartet ++",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-08T07:14:07.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Vor der Ministerpräsidentenwahl haben in Sachsen-Anhalts Hauptstadt Magdeburg erste Proteste begonnen. Erst gestern Abend haben SPD und Grüne angekündigt, bei der Wahl CDU-Kandidatin Zieschang unterstützen zu wollen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-erste-demonstranten-in-magdeburg-wahl-beginnt-um-930-uhr/100137034.html",
+   "titel": "+++ Sachsen-Anhalt +++: Erste Demonstranten in Magdeburg – Wahlgang beginnt um 9:30 Uhr",
+   "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-erste-demonstranten-in-magdeburg-wahl-beginnt-um-930-uhr/100137034.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-08T07:13:26.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Linke geht mit eigener Kandidatin in ersten Wahlgang +++ SPD und Grüne wollen CDU-Kandidatin wählen +++ Frei und Hoppermann warnen CDU-Abgeordnete vor Siegmund-Wahl +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
+   "titel": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?",
+   "link": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-08T06:54:28.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "gold"
+   ],
+   "text": "A brutal attack on the Reko Diq copper and gold mining project could undermine Pakistan’s efforts to attract foreign investments from the United States and others.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html",
+   "titel": "Schwarz-rote Koalition kippt Zeitplan für Rentenpaket",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-08T06:41:08.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Bis Weihnachten sollte das Rentenpaket vom Kabinett beschlossen werden - so der Plan von Kanzler Merz. Doch dieser Zeitplan ist offenbar gekippt. Der Start der Kapitalrente zum 1. Januar 2028 soll aber sichergestellt sein.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/us-haushalt-trump-droht-mit-truppenabzug-aus-europa/100275885.html",
+   "titel": "US-Haushalt: Trump droht mit Truppenabzug aus Europa",
+   "link": "https://www.handelsblatt.com/politik/international/us-haushalt-trump-droht-mit-truppenabzug-aus-europa/100275885.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-08T06:21:25.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Im Streit um den Haushalt in den USA droht in Kürze wieder eine Finanzierungslücke. Trump macht deshalb Druck auf die Demokraten – und will notfalls die Unterstützung für die Ukraine einstellen.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html",
    "titel": "Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa",
@@ -60,17 +130,15 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
-   "titel": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?",
-   "link": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-08T05:01:08.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "gold"
-   ],
-   "text": "A brutal attack on the Reko Diq copper and gold mining project could undermine Pakistan’s efforts to attract foreign investments from the United States and others.",
-   "sprache": "en"
+   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/koalition-verschiebt-beschluss-der-rentenreform-offenbar-ins-naechste-jahr-accg-201754030.html",
+   "titel": "Rentenpaket: Koalition verschiebt Rentenreform offenbar ins nächste Jahr",
+   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/koalition-verschiebt-beschluss-der-rentenreform-offenbar-ins-naechste-jahr-accg-201754030.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-08T04:43:10.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Friedrich Merz verfehlt Medienberichten zufolge seinen Zeitplan für die Rentenreform. Anders als von dem Bundeskanzler angekündigt, soll das Paket erst 2027 beschlossen werden.",
+   "sprache": "de"
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko",
@@ -964,83 +1032,15 @@
    "maerkte": [],
    "text": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/unternehmen/industrie/autohersteller-fords-bewusster-zickzackkurs/100274217.html",
-   "titel": "Deep Read: Zickzack-Kurs als Strategie – wohin Jim Farley den Ford-Konzern steuert",
-   "link": "https://www.handelsblatt.com/unternehmen/industrie/autohersteller-fords-bewusster-zickzackkurs/100274217.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-06T17:05:16.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Erst Elektro-Offensive, dann der Rückzug, nun das Aus in Köln: Ford wechselt unter Konzernchef Farley oft die Richtung. Dahinter steckt mehr Kalkül als Chaos. Doch die Strategie hat Risiken.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/ukraine-kindergaerten-100.html",
-   "titel": "Kindergarten in der Ukraine: Ein Leben ohne Krieg kennen sie nicht",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-kindergaerten-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-06T16:29:43.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Das Leben der Kinder in Sumy ist vom Krieg geprägt. Es gibt unentwegt Luftalarm, die Kita findet im Keller statt. Gespielt wird: Krieg. Die Erzieherinnen versuchen trotzdem, ihnen eine unbeschwerte Zeit zu ermöglichen. Von Niels Bula.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/iran-krieg-iran-meldet-beschuss-von-oeltankern-in-der-strasse-von-hormus/100136895.html",
-   "titel": "+++ Iran-Krieg +++: Iran meldet Beschuss von Öltankern in der Straße von Hormus",
-   "link": "https://www.handelsblatt.com/politik/international/iran-krieg-iran-meldet-beschuss-von-oeltankern-in-der-strasse-von-hormus/100136895.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-06T14:21:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "US-Militär prüft offenbar Eigenbeschuss bei F-16-Absturz +++ Israel: Militärchef der Hamas in Gaza ins Visier genommen +++ Erneut Zusammenstöße bei Hisbollah-Protesten in Beirut +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-cdu-landesvorstand-macht-weg-fuer-eigenen-kandidaten-frei/100275449.html",
-   "titel": "Sachsen-Anhalt: CDU-Landesvorstand macht Weg für eigenen Kandidaten als Regierungschef in Magdeburg frei",
-   "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-cdu-landesvorstand-macht-weg-fuer-eigenen-kandidaten-frei/100275449.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-06T14:09:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "AfD-Kandidat Siegmund ist sich der Wahl zum Regierungschef sicher. Die CDU macht nun kurzfristig die Tür für einen eigenen Kandidaten auf – und gibt ihren Abgeordneten so eine neue Handlungsoption.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/wahl-cdu-landesvorstand-will-eigenen-kandidaten-in-sachsen-anhalt/100275449.html",
-   "titel": "Wahl: CDU-Landesvorstand will eigenen Kandidaten in Sachsen-Anhalt",
-   "link": "https://www.handelsblatt.com/politik/deutschland/wahl-cdu-landesvorstand-will-eigenen-kandidaten-in-sachsen-anhalt/100275449.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-06T14:09:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "AfD-Kandidat Siegmund ist sich der Wahl zum Ministerpräsidenten sicher. Der CDU-Landesvorstand macht den Weg für einen eigenen Gegenkandidaten frei und gibt seinen Abgeordneten damit eine neue Handlungsoption.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/parteitag-der-gr%C3%BCnen-jetzt-vor-allem-die-demokratie-verteidigen/a-80149015",
-   "titel": "Parteitag der Grünen: Jetzt vor allem die Demokratie verteidigen",
-   "link": "https://www.dw.com/de/parteitag-der-grünen-jetzt-vor-allem-die-demokratie-verteidigen/a-80149015?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-06T14:00:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die Grünen fordern auf ihrem Parteitag, mehr auf die verunsicherten Menschen zuzugehen. Die mögliche Wahl eines AfD-Kandidaten zum Regierungschef in Sachsen-Anhalt liegt wie ein Schatten über dem Treffen",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 12,
+  "tagesschau": 14,
   "DW": 9,
-  "Spiegel Wirtschaft": 3,
+  "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 4,
-  "Handelsblatt": 10,
-  "BBC World": 7,
+  "Handelsblatt": 8,
+  "BBC World": 4,
   "NYT World": 16,
   "EIA Today in Energy": 1
  }
