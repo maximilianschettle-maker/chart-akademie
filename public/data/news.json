@@ -1,7 +1,84 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-08T10:24:06.761Z",
+ "lastUpdated": "2026-12-08T11:24:09.422Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo",
+   "titel": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+   "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-08T11:17:32.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
+   "titel": "Two Deadly Train Attacks, Two Different Responses From Beijing",
+   "link": "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-08T11:12:05.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Fatal train assaults involving Chinese citizens in New York and Tokyo have cast Beijing in opposite roles.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
+   "titel": "Liveblog: ++ Zweiter Wahlgang hat begonnen ++",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-08T11:08:28.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Der zweite Wahlgang im Magdeburger Landtag hat begonnen. Zur Wahl stehen erneut drei Kandidaten. Die Sitzung war zuvor unterbrochen worden, um den Fraktionen nach dem ersten Wahlgang Zeit für Beratungen zu geben.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/russland-so-finanzieren-deutsche-firmen-putins-krieg/100273837.html",
+   "titel": "Russland: So finanzieren deutsche Firmen Putins Krieg",
+   "link": "https://www.handelsblatt.com/politik/international/russland-so-finanzieren-deutsche-firmen-putins-krieg/100273837.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-08T11:03:22.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Bundesregierung rühmt sich, die größte Unterstützerin der Ukraine zu sein. Die deutsche Wirtschaft jedoch zahlt weiter in den russischen Staatshaushalt ein.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
+   "titel": "Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue",
+   "link": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-08T10:58:26.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "As Gadi Eisenkot works to become Israel’s next leader, has sought the support of an ultra-Orthodox party demanding that religious students be exempted from mandatory service.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-700.000-tote-warum-russland-den-krieg-nicht-gewinnen-wird/100275470.html",
+   "titel": "Kommentar: 700.000 Tote – warum Russland den Krieg nicht gewinnen wird",
+   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-700.000-tote-warum-russland-den-krieg-nicht-gewinnen-wird/100275470.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-08T10:47:18.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Ukraine erlebt ihren härtesten Winter, drängt aber die russischen Truppen an der Front zurück. Putins Strategie geht nicht auf, dem Kremlherrscher bleibt nur ein Ausweg.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html",
+   "titel": "Schwarz-rote Koalition kippt Zeitplan für Rentenpaket",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-08T10:31:47.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Bis Weihnachten sollte das Rentenpaket vom Kabinett auf den Weg gebracht werden - so der Plan von Kanzler Merz. Doch das Ganze verschiebt sich. Eine Einigung gibt es aber: Die Kapitalrente soll ab 2028 kommen.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
    "titel": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
@@ -12,17 +89,6 @@
    "maerkte": [],
    "text": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
-   "titel": "Liveblog: ++ Sitzung des Landtags für 90 Minuten unterbrochen ++",
-   "link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-08T10:19:10.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die Sitzung im Magdeburger Landtag wurde unterbrochen, um den Fraktionen nach dem ersten Wahlgang Zeit für Beratungen zu geben. Vor Beginn der Wahl hatte Linken-Fraktionschefin von Angern an die Opfer der Nationalsozialisten erinnert.",
-   "sprache": "de"
   },
   {
    "id": "https://www.tagesschau.de/ausland/europa/tschechien-regierung-babis-100.html",
@@ -137,17 +203,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html",
-   "titel": "Schwarz-rote Koalition kippt Zeitplan für Rentenpaket",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-08T08:12:59.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Bis Weihnachten sollte das Rentenpaket vom Kabinett beschlossen werden - so der Plan von Kanzler Merz. Doch dieser Zeitplan ist gekippt. Der Start der Kapitalrente zum 1. Januar 2028 soll aber sichergestellt sein.",
-   "sprache": "de"
-  },
-  {
    "id": "https://www.dw.com/de/news-kompakt-ministerpr%C3%A4sidenten-wahl-in-sachsen-anhalt/a-80164024",
    "titel": "News kompakt: Ministerpräsidenten-Wahl in Sachsen-Anhalt",
    "link": "https://www.dw.com/de/news-kompakt-ministerpräsidenten-wahl-in-sachsen-anhalt/a-80164024?maca=de-rss-de-all-1119-xml-mrss",
@@ -203,17 +258,6 @@
    "maerkte": [],
    "text": "Linke geht mit eigener Kandidatin in ersten Wahlgang +++ SPD und Grüne wollen CDU-Kandidatin wählen +++ Frei und Hoppermann warnen CDU-Abgeordnete vor Siegmund-Wahl +++ Der Newsblog.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo",
-   "titel": "Retail giant Woolworths websites down after new suspected cyber-attack",
-   "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-08T06:52:29.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The incident comes days after the Australian firm said a database with the information of 14m customers was breached.",
-   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/us-haushalt-trump-droht-mit-truppenabzug-aus-europa/100275885.html",
@@ -327,17 +371,6 @@
     "eurusd"
    ],
    "text": "Der weltweite KI‑Boom beschert Chinas Exportgeschäft einen Rekordüberschuss von 1,16 Billionen Dollar im Außenhandel. Das Wachstum könnte jedoch neue Handelskonflikte mit Partnern auslösen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/russland-so-finanzieren-deutsche-firmen-putins-krieg/100273837.html",
-   "titel": "Russland: So finanzieren deutsche Firmen Putins Krieg",
-   "link": "https://www.handelsblatt.com/politik/international/russland-so-finanzieren-deutsche-firmen-putins-krieg/100273837.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-08T03:03:35.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die Bundesregierung rühmt sich, die größte Unterstützerin der Ukraine zu sein. Die deutsche Wirtschaft jedoch zahlt weiter in den russischen Staatshaushalt ein.",
    "sprache": "de"
   },
   {
@@ -995,49 +1028,16 @@
    "maerkte": [],
    "text": "Ein neues Gesetz soll dem Bundesnachrichtendienst ab Januar erlauben, operativer tätig zu werden. Nach WDR-Recherchen werden im Dienst schon konkrete Vorbereitungen getroffen, um die Ukraine-Unterstützung auszuweiten. Von Florian Flade.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/umfrage-gen-z-israel-palaestina-7-oktober-terror-100.html",
-   "titel": "Was die \"Gen Z\" über Israel und die Palästinenser denkt",
-   "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/umfrage-gen-z-israel-palaestina-7-oktober-terror-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-07T04:02:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die Lage in Nahost war auf den \"Gen Z\"-Demos ein wichtiges Thema. Eine WDR-Umfrage zeigt, wie die 18- bis 30-Jährigen insgesamt zum Beispiel über den 7. Oktober, Gaza und die deutsche Staatsräson denken.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/asien/jordanien-konferenz-voelkerrecht-100.html",
-   "titel": "Jordanien will Helfer besser schützen - hochrangige Konferenz",
-   "link": "https://www.tagesschau.de/ausland/asien/jordanien-konferenz-voelkerrecht-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-07T04:01:45.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "In Konflikten versorgen Rotes Kreuz oder Roter Halbmond die Verletzten. Doch immer wieder werden Helfer selbst zum Ziel. Um den Angriffen etwas entgegenzusetzen, richtet Jordanien nun eine Konferenz aus. Von M. Behrendt.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-us-regierungsflugzeug-soll-in-moskau-gelandet-sein/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: US-Regierungsflugzeug soll in Moskau gelandet sein – offiziell war kein Besuch angekündigt",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-us-regierungsflugzeug-soll-in-moskau-gelandet-sein/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-07T03:16:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Ukraine senkt Truppenverluste um 25 Prozent +++ Selenskyj zu Gesprächen mit Regierung in Großbritannien +++ Selenskyj fordert von den USA härteren Kurs gegen Russland +++ Der Newsblog.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 12,
-  "DW": 9,
-  "Spiegel Wirtschaft": 2,
+  "DW": 7,
+  "Spiegel Wirtschaft": 1,
   "FAZ Wirtschaft": 5,
-  "Handelsblatt": 4,
+  "Handelsblatt": 5,
   "BBC World": 6,
-  "NYT World": 17,
+  "NYT World": 18,
   "EIA Today in Energy": 1
  }
 }
