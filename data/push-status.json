@@ -209,6 +209,7 @@
     "tracker:nasdaq100:tunnel:neutral:2026-12-07|780b2fafac": "2026-12-07T14:30:48.301Z",
     "tracker:gold:tunnel:long:stunde:2026-12-07T15|780b2fafac": "2026-12-07T16:00:41.295Z",
     "tracker:nasdaq100:ema-kreuz:short:stunde:2026-12-07T16|780b2fafac": "2026-12-07T16:00:41.372Z",
-    "tracker:gold:tunnel:long:stunde:2026-12-07T16|780b2fafac": "2026-12-07T17:00:39.541Z"
+    "tracker:gold:tunnel:long:stunde:2026-12-07T16|780b2fafac": "2026-12-07T17:00:39.541Z",
+    "tracker:gold:tunnel:short:stunde:2026-12-08T07|780b2fafac": "2026-12-08T07:15:31.909Z"
   }
 }
