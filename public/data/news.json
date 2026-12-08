@@ -1,7 +1,20 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-08T04:24:27.579Z",
+ "lastUpdated": "2026-12-08T05:24:07.560Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
+   "titel": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?",
+   "link": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-08T05:01:08.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "gold"
+   ],
+   "text": "A brutal attack on the Reko Diq copper and gold mining project could undermine Pakistan’s efforts to attract foreign investments from the United States and others.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/07/world/europe/uk-drone-manufacturers-defense-weapons.html",
    "titel": "British Drone Makers Reach for the Sky and Get Tangled in Red Tape",
@@ -34,7 +47,7 @@
    "maerkte": [
     "eurusd"
    ],
-   "text": "Der weltweite KI‑Boom beschert Chinas Exportgeschäft einen Rekordüberschuss von 1,16 Billionen Dollar im Außenhandel. Das Wachstum könnte jedoch neue Handelskonflikte mit wichtigen Partnern auslösen.",
+   "text": "Der weltweite KI‑Boom beschert Chinas Exportgeschäft einen Rekordüberschuss von 1,16 Billionen Dollar im Außenhandel. Das Wachstum könnte jedoch neue Handelskonflikte mit Partnern auslösen.",
    "sprache": "de"
   },
   {
@@ -1017,21 +1030,10 @@
    "maerkte": [],
    "text": "Recht leere Geschäfte und mehrheitlich unzufriedene Händler: Auch in der Woche vor dem zweiten Advent war die Kauflust der Deutschen einer Umfrage zufolge gedämpft. Am besten lief es noch für die großen Unternehmen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/videos/c9143m34epz2o",
-   "titel": "Hamas military chief killed in overnight Gaza strike, says IDF",
-   "link": "https://www.bbc.co.uk/news/videos/c9143m34epz2o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-06T12:09:25.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Israeli Prime Minister Benjamin Netanyahu said the leader of Hamas's military wing, Nafez Sabih, was targeted in a joint operation by the IDF and Shin Bet.",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 13,
+  "tagesschau": 12,
   "DW": 9,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 3,
