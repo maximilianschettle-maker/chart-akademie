@@ -1,7 +1,73 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-08T14:24:06.976Z",
+ "lastUpdated": "2026-12-08T15:24:16.585Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
+   "titel": "Far-Right Party Takes Power in a German State, a First Since World War II",
+   "link": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-08T15:11:12.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The Alternative for Germany, or AfD, won the premiership of the small state of Saxony-Anhalt, breaking eight decades of centrist party dominance of state and federal politics.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cj5y177legd0o",
+   "titel": "Far right takes power in German state for first time since World War Two",
+   "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-08T15:00:06.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
+   "titel": "U.S. Plans to Oust Canadian Military From Key American-Led Exercises",
+   "link": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-08T14:57:25.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Internal communications reviewed by The Times reveal a deepening rift between two militaries that have spent decades working in solidarity.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/ulrich-siegmund-ist-afd-ministerpraesident-in-sachsen-anhalt-nach-der-wahl-ist-vor-dem-haushalt-201755783.html",
+   "titel": "Regierung in Sachsen-Anhalt: Nach der Wahl ist vor dem Haushalt",
+   "link": "https://www.faz.net/aktuell/wirtschaft/ulrich-siegmund-ist-afd-ministerpraesident-in-sachsen-anhalt-nach-der-wahl-ist-vor-dem-haushalt-201755783.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-08T14:51:55.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Ulrich Siegmund wird erster Ministerpräsident der AfD. Die Wirtschaft in Sachsen-Anhalt hofft auf Handlungsfähigkeit. Und ein ehemaliger CDU-Mann wird Siegmunds „Superminister“.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/pakistan-greift-ziele-in-afghanistan-aus-der-luft-an/a-80168675",
+   "titel": "Pakistan greift Ziele in Afghanistan aus der Luft an",
+   "link": "https://www.dw.com/de/pakistan-greift-ziele-in-afghanistan-aus-der-luft-an/a-80168675?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-08T14:30:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Nach einem tödlichen Überfall auf eine Mine in Pakistan hat die Armee des Landes Luftangriffe in Afghanistan geflogen. Beide Seiten machen unterschiedliche Angaben zu den Opfern. Auch Indien gerät in den Konflikt.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-merz-sieht-in-afd-wahl-tiefe-zaesur-fuer-unser-land/100276063.html",
+   "titel": "Sachsen-Anhalt: Merz sieht in AfD-Wahl „tiefe Zäsur für unser Land“",
+   "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-merz-sieht-in-afd-wahl-tiefe-zaesur-fuer-unser-land/100276063.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-08T14:19:13.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Der Bundeskanzler ruft die neue Landesregierung in Magdeburg auf, sich an die demokratischen Regeln zu halten. Den Namen Siegmund erwähnte Merz in seiner Stellungnahme aber nicht.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
    "titel": "Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue",
@@ -23,6 +89,17 @@
    "maerkte": [],
    "text": "Gadi Eisenkot has prioritized replacing Prime Minister Benjamin Netanyahu over getting ultra-Orthodox men to submit to the military draft. A vote to form a new government could come Thursday.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/pressestimmen-auslaendische-medien-zur-siegmund-wahl-in-sachsen-anhalt/100276067.html",
+   "titel": "Pressestimmen: „Ein Wendepunkt für das Land und ein weiterer Rückschlag für Merz“ – Ausländische Medien zur Siegmund-Wahl",
+   "link": "https://www.handelsblatt.com/politik/deutschland/pressestimmen-auslaendische-medien-zur-siegmund-wahl-in-sachsen-anhalt/100276067.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-08T14:06:44.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Erstmals bekommt in Deutschland mit Ulrich Siegmund ein Bundesland einen Ministerpräsidenten aus den Reihen der AfD. Medien im Ausland finden dafür klare Worte.",
+   "sprache": "de"
   },
   {
    "id": "https://www.eia.gov/todayinenergy/detail.php",
@@ -61,17 +138,6 @@
    "maerkte": [],
    "text": "Die deutsche Chemieindustrie erlebte 2026 nur eine Atempause. Bereits im kommenden Jahr dürfte die Produktion stagnieren. Jeder zweite Hersteller will weniger in Deutschland investieren.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cj5y177legd0o",
-   "titel": "Far right takes power in German state for first time since World War Two",
-   "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-08T13:44:12.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt.",
-   "sprache": "en"
   },
   {
    "id": "https://www.nytimes.com/video/world/middleeast/100000011289970/israel-government-eisenkot-coalition.html",
@@ -500,17 +566,6 @@
    ],
    "text": "Der weltweite KI‑Boom beschert Chinas Exportgeschäft einen Rekordüberschuss von 1,16 Billionen Dollar im Außenhandel. Das Wachstum könnte jedoch neue Handelskonflikte mit Partnern auslösen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
-   "titel": "U.S. Plans to Oust Canadian Military From Key American-Led Exercises",
-   "link": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-08T02:57:18.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Internal communications reviewed by The Times reveal a deepening rift between two militaries that have spent decades working in solidarity.",
-   "sprache": "en"
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/cr4gn871pj57o",
@@ -971,71 +1026,14 @@
    ],
    "text": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.dw.com/de/un-fehlen-2027-milliarden-f%C3%BCr-humanit%C3%A4re-hilfe/a-80156487",
-   "titel": "UN fehlen 2027 Milliarden für humanitäre Hilfe",
-   "link": "https://www.dw.com/de/un-fehlen-2027-milliarden-für-humanitäre-hilfe/a-80156487?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-07T10:30:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "eurusd"
-   ],
-   "text": "Während Kriege und Klimakrisen den Hilfsbedarf erhöhen, fehlen Millionen Menschen lebenswichtige Hilfen. Die UN rufen für 2027 zu Spenden von 37 Milliarden Dollar auf.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/meinung/wirtschaftsforum/lars-felds-ordnungsruf-warum-die-regierung-den-buergern-nicht-die-wahrheit-sagt/100275450.html",
-   "titel": "Lars Feld: Warum sich die Regierung nicht traut, den Bürgern die Wahrheit zu sagen",
-   "link": "https://www.handelsblatt.com/meinung/wirtschaftsforum/lars-felds-ordnungsruf-warum-die-regierung-den-buergern-nicht-die-wahrheit-sagt/100275450.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-07T10:29:07.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Der Kanzler hält Europa zusammen, die Koalition setzt ihren Vertrag um, und trotzdem glaubt die Wirtschaft nicht mehr an die Regierung. Ein Gastbeitrag.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno",
-   "titel": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
-   "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-07T09:34:52.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o",
-   "titel": "New Yorkers march to honour immigrant chef killed in subway attack",
-   "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-07T09:27:38.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/mercosur-in-der-krise-lula-und-milei-treiben-den-wirtschaftsblock-auseinander-accg-201747523.html",
-   "titel": "Mercosur-Gipfel: Lula stellt Ultimatum an den Mercosur",
-   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/mercosur-in-der-krise-lula-und-milei-treiben-den-wirtschaftsblock-auseinander-accg-201747523.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-07T09:10:03.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Der Streit über handelspolitische Alleingänge stellt den Mercosur vor eine Zerreißprobe. Das birgt auch Risiken für das Freihandelsabkommen mit der EU.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 9,
-  "DW": 5,
-  "Spiegel Wirtschaft": 2,
+  "tagesschau": 8,
+  "DW": 6,
+  "Spiegel Wirtschaft": 1,
   "FAZ Wirtschaft": 4,
-  "Handelsblatt": 7,
+  "Handelsblatt": 6,
   "BBC World": 7,
   "NYT World": 19,
   "EIA Today in Energy": 1
