@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-08T20:24:09.701Z",
+ "lastUpdated": "2026-12-08T21:24:12.115Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-protest-100.html",
+   "titel": "Tausende demonstrieren bundesweit gegen AfD-Regierung in Sachsen-Anhalt",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-protest-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-08T21:03:39.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Nach der Wahl von Ulrich Siegmund zum ersten AfD-Ministerpräsidenten hat es bundesweit Demonstrationen gegeben. In Magdeburg kamen rund 2.000 Menschen zusammen, in München und Frankfurt nahmen auch die Oberbürgermeister teil.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
+   "titel": "Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue",
+   "link": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-08T20:59:21.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "As Gadi Eisenkot works to become Israel’s next leader, he has sought the support of an ultra-Orthodox party demanding that religious students be exempted from mandatory military service.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-siegmund-will-migrationspolitik-des-landes-aendern/100137034.html",
    "titel": "+++ Sachsen-Anhalt +++: Siegmund will Migrationspolitik ändern: „Ausreichung von Sozialleistungen neu ordnen“",
@@ -23,17 +45,6 @@
    "maerkte": [],
    "text": "Kanzler Merz betont auch nach der Wahl von AfD-Politiker Siegmund sein Vertrauen in die demokratischen Institutionen. Er verstehe, dass Menschen sich sorgten, sagte er im ARD-Interview. Der Bundespräsident mahnt Siegmund zur Verfassungstreu",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
-   "titel": "Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue",
-   "link": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-08T19:39:41.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "As Gadi Eisenkot works to become Israel’s next leader, he has sought the support of an ultra-Orthodox party demanding that religious students be exempted from mandatory military service.",
-   "sprache": "en"
   },
   {
    "id": "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
@@ -1007,23 +1018,10 @@
    ],
    "text": "Rotterdam ist der wichtigste Hafen in Europa - große Teile davon mussten abgesperrt werden. Grund ist ein Brand in einer Wasserstoff-Pipeline. Schiffe waren kaum betroffen, Lkw und Züge konnten aber keine Waren abtransportieren.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/bundeswehr-das-heer-verfuegt-wieder-ueber-eine-eigene-flugabwehrtruppe/100275600.html",
-   "titel": "Bundeswehr: Das Heer verfügt wieder über eine eigene Flugabwehrtruppe",
-   "link": "https://www.handelsblatt.com/politik/deutschland/bundeswehr-das-heer-verfuegt-wieder-ueber-eine-eigene-flugabwehrtruppe/100275600.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-07T13:32:20.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "Der Schutz mobiler Landverbände gegen Bedrohungen aus der Luft wurde 2012 aufgegeben. Doch die Erfahrungen aus dem Ukraine-Krieg lehren, dass das keine gute Idee war.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 11,
+  "tagesschau": 12,
   "DW": 7,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 2,
