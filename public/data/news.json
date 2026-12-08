@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-07T21:24:07.348Z",
+ "lastUpdated": "2026-12-08T00:24:09.395Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-rentenpaket-wird-offenbar-verschoben-erst-naechstes-jahr-im-kabinett/100137034.html",
+   "titel": "+++ Sachsen-Anhalt +++: Rentenpaket wird offenbar verschoben – erst nächstes Jahr im Kabinett",
+   "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-rentenpaket-wird-offenbar-verschoben-erst-naechstes-jahr-im-kabinett/100137034.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-08T00:03:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Frei und Hoppermann warnen CDU-Abgeordnete vor Siegmund-Wahl +++ Tausende Demonstranten in Magdeburg erwartet +++ BSW will keinen überparteilichen Kandidaten in Sachsen-Anhalt unterstützen +++ Der Newsblog.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/usa-im-us-haushaltskrach-droht-trump-mit-truppenabzug-aus-europa/29669594.html",
    "titel": "+++ USA unter Trump +++: Im US-Haushaltskrach droht Trump mit Truppenabzug aus Europa",
@@ -1015,17 +1026,6 @@
    "maerkte": [],
    "text": "Im von der Türkei gestützten Nordzypern könnte es bei der Wahl heute einen Machtwechsel geben. Auch wenn es kein Thema im Wahlkampf war: Die Opposition will eine Vereinigung mit der Republik Zypern. Kommt Bewegung in die Zypernfrage? Von B.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-cia-chef-sieht-putin-wohl-erst-im-fruehjahr-offen-fuer-diplomatie/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: CIA-Chef: Putin wohl erst im Frühjahr offen für Diplomatie",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-cia-chef-sieht-putin-wohl-erst-im-fruehjahr-offen-fuer-diplomatie/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-06T07:04:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Selenskyj nicht zu G20-Gipfel in USA eingeladen +++ Ukraine verdoppelt Mindest-Sold für ihre Soldaten +++ Stromausfall in russisch besetzten Gebieten der Ukraine nach Angriffen +++ Der Newsblog.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1033,7 +1033,7 @@
   "DW": 9,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 3,
-  "Handelsblatt": 7,
+  "Handelsblatt": 8,
   "BBC World": 6,
   "NYT World": 14,
   "EIA Today in Energy": 1
