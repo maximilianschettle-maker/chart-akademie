@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-08T00:24:09.395Z",
+ "lastUpdated": "2026-12-08T01:24:14.547Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
+   "titel": "U.S. Plans to Oust Canadian Military From Key American-Led Exercises",
+   "link": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-08T01:00:44.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Internal communications reviewed by The Times reveal a deepening rift between two militaries that have spent decades working in solidarity.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/07/world/americas/venezuela-human-rights.html",
+   "titel": "Spasms of Political Violence Test Venezuelan Claims of New Era",
+   "link": "https://www.nytimes.com/2026/12/07/world/americas/venezuela-human-rights.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-08T00:52:05.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "An attack on striking miners came only days after the country’s opposition leader was ambushed by government supporters at a Mass.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-rentenpaket-wird-offenbar-verschoben-erst-naechstes-jahr-im-kabinett/100137034.html",
    "titel": "+++ Sachsen-Anhalt +++: Rentenpaket wird offenbar verschoben – erst nächstes Jahr im Kabinett",
@@ -1004,28 +1026,6 @@
    "maerkte": [],
    "text": "Der letzte Versuch, seine Exekution doch zu stoppen, scheiterte erst in der Stunde vor seinem Tod. Dann erschossen Soldaten den Attentäter von Fort Hood. Es ist die erste US-Militärhinrichtung seit rund 65 Jahren.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-cdu-spekuliert-ueber-koalitionsbruch-durch-spd-im-falle-von-siegmund-wahl/100275345.html",
-   "titel": "Sachsen-Anhalt: CDU spekuliert über Koalitionsbruch durch SPD im Falle von Siegmund-Wahl",
-   "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-cdu-spekuliert-ueber-koalitionsbruch-durch-spd-im-falle-von-siegmund-wahl/100275345.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-06T07:12:22.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Sollte der AfD-Politiker mit Stimmen der CDU zum Regierungschef in Magdeburg gewählt werden, hält die Union die Koalition in Berlin für gefährdet. Das Misstrauen der SPD gegenüber der CDU ist groß.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/nordzypern-wahl-104.html",
-   "titel": "Wahl in Nordzypern: Kommt Bewegung in die Zypernfrage?",
-   "link": "https://www.tagesschau.de/ausland/europa/nordzypern-wahl-104.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-06T07:11:31.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Im von der Türkei gestützten Nordzypern könnte es bei der Wahl heute einen Machtwechsel geben. Auch wenn es kein Thema im Wahlkampf war: Die Opposition will eine Vereinigung mit der Republik Zypern. Kommt Bewegung in die Zypernfrage? Von B.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1033,9 +1033,9 @@
   "DW": 9,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 3,
-  "Handelsblatt": 8,
+  "Handelsblatt": 7,
   "BBC World": 6,
-  "NYT World": 14,
+  "NYT World": 16,
   "EIA Today in Energy": 1
  }
 }
