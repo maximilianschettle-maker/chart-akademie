@@ -1,7 +1,51 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-08T19:24:19.428Z",
+ "lastUpdated": "2026-12-08T20:24:09.701Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-siegmund-will-migrationspolitik-des-landes-aendern/100137034.html",
+   "titel": "+++ Sachsen-Anhalt +++: Siegmund will Migrationspolitik ändern: „Ausreichung von Sozialleistungen neu ordnen“",
+   "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-siegmund-will-migrationspolitik-des-landes-aendern/100137034.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-08T20:15:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Ex-CDU-Landeschef Mohring verteidigt Wechsel in AfD-Regierung – CDU-Führung leitet Parteiausschluss ein +++ Hunderte demonstrieren in Berlin nach Wahl in Magdeburg +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/innenpolitik/reaktionen-wahl-siegmund-100.html",
+   "titel": "Nach Wahl in Sachsen-Anhalt: Merz setzt auf die Institutionen der Demokratie",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/reaktionen-wahl-siegmund-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-08T19:46:52.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Kanzler Merz betont auch nach der Wahl von AfD-Politiker Siegmund sein Vertrauen in die demokratischen Institutionen. Er verstehe, dass Menschen sich sorgten, sagte er im ARD-Interview. Der Bundespräsident mahnt Siegmund zur Verfassungstreu",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
+   "titel": "Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue",
+   "link": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-08T19:39:41.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "As Gadi Eisenkot works to become Israel’s next leader, he has sought the support of an ultra-Orthodox party demanding that religious students be exempted from mandatory military service.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
+   "titel": "Two Deadly Train Attacks, Two Different Responses From Beijing",
+   "link": "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-08T19:36:06.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Fatal train assaults involving Chinese citizens in New York and Tokyo have cast Beijing in opposite roles.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
    "titel": "Liveblog Sachsen-Anhalt: ++ Hunderte bei Andacht im Magdeburger Dom ++",
@@ -247,17 +291,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
-   "titel": "Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue",
-   "link": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-08T14:12:05.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "As Gadi Eisenkot works to become Israel’s next leader, he has sought the support of an ultra-Orthodox party demanding that religious students be exempted from mandatory service.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.handelsblatt.com/politik/deutschland/pressestimmen-auslaendische-medien-zur-siegmund-wahl-in-sachsen-anhalt/100276067.html",
    "titel": "Pressestimmen: „Ein Wendepunkt für das Land und ein weiterer Rückschlag für Merz“ – Ausländische Medien zur Siegmund-Wahl",
    "link": "https://www.handelsblatt.com/politik/deutschland/pressestimmen-auslaendische-medien-zur-siegmund-wahl-in-sachsen-anhalt/100276067.html",
@@ -305,28 +338,6 @@
    "maerkte": [],
    "text": "Die deutsche Chemieindustrie erlebte 2026 nur eine Atempause. Bereits im kommenden Jahr dürfte die Produktion stagnieren. Jeder zweite Hersteller will weniger in Deutschland investieren.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/innenpolitik/reaktionen-wahl-siegmund-100.html",
-   "titel": "Steinmeier mahnt Siegmund zur Verfassungstreue",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/reaktionen-wahl-siegmund-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-08T13:41:12.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Nach der Wahl von Siegmund in Sachsen-Anhalt hat Bundespräsident Steinmeier den AfD-Politiker zur Achtung des Grundgesetzes aufgefordert. In Politik und Zivilgesellschaft überwiegen Sorge und Entsetzen angesichts eines AfD-Regierungschefs.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
-   "titel": "Two Deadly Train Attacks, Two Different Responses From Beijing",
-   "link": "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-08T13:19:17.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Fatal train assaults involving Chinese citizens in New York and Tokyo have cast Beijing in opposite roles.",
-   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-merz-aeussert-sich-zur-afd-wahl-in-magdeburg/100137034.html",
@@ -1009,17 +1020,6 @@
    ],
    "text": "Der Schutz mobiler Landverbände gegen Bedrohungen aus der Luft wurde 2012 aufgegeben. Doch die Erfahrungen aus dem Ukraine-Krieg lehren, dass das keine gute Idee war.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html",
-   "titel": "Huthi-Miliz beschießt Wolkenkratzer in Saudi-Arabiens Hauptstadt Riad",
-   "link": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-07T13:22:55.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Der Faisalijah-Wolkenkratzer - ein Wahrzeichen der saudi-arabischen Hauptstadt Riad - ist von einer Drohne der Huthi-Miliz getroffen worden. Auch ein Kraftwerk auf einer Insel wurde getroffen. Saudi-Arabien reagierte mit Luftangriffen.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1027,7 +1027,7 @@
   "DW": 7,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 2,
-  "Handelsblatt": 6,
+  "Handelsblatt": 7,
   "BBC World": 9,
   "NYT World": 19,
   "EIA Today in Energy": 1
