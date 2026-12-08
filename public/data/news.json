@@ -1,13 +1,48 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-08T02:24:11.866Z",
+ "lastUpdated": "2026-12-08T03:24:06.190Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/konjunktur/asien-chinas-handelsueberschuss-erreicht-rekordwert-exportwachstum-schwaechelt/100273605.html",
+   "titel": "Asien: Chinas Handelsüberschuss erreicht Rekordwert – Exportwachstum schwächelt",
+   "link": "https://www.handelsblatt.com/politik/konjunktur/asien-chinas-handelsueberschuss-erreicht-rekordwert-exportwachstum-schwaechelt/100273605.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-08T03:20:01.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "Der weltweite KI‑Boom beschert Chinas Exportgeschäft einen Rekordüberschuss von 1,16 Billionen Dollar im Außenhandel. Das Wachstum könnte jedoch neue Handelskonflikte mit wichtigen Partnern auslösen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/russland-so-finanzieren-deutsche-firmen-putins-krieg/100273837.html",
+   "titel": "Russland: So finanzieren deutsche Firmen Putins Krieg",
+   "link": "https://www.handelsblatt.com/politik/international/russland-so-finanzieren-deutsche-firmen-putins-krieg/100273837.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-08T03:03:35.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Bundesregierung rühmt sich, die größte Unterstützerin der Ukraine zu sein. Die deutsche Wirtschaft jedoch zahlt weiter in den russischen Staatshaushalt ein.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/innenpolitik/minsterpraesident-sachsen-anhalt-wahl-100.html",
+   "titel": "So läuft die Ministerpräsidentenwahl in Sachsen-Anhalt ab",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/minsterpraesident-sachsen-anhalt-wahl-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-08T03:00:21.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Heute wird im Landtag von Sachsen-Anhalt ein neuer Ministerpräsident gewählt. Wie läuft die Wahl ab? Welche Mehrheiten sind erforderlich? Und was passiert, falls kein Kandidat gewählt wird? Von Kolja Schwartz und Frank Bräutigam.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
    "titel": "U.S. Plans to Oust Canadian Military From Key American-Led Exercises",
    "link": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-08T02:11:53.000Z",
+   "zeit": "2026-12-08T02:57:18.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Internal communications reviewed by The Times reveal a deepening rift between two militaries that have spent decades working in solidarity.",
@@ -33,6 +68,17 @@
    "kategorie": "politik",
    "maerkte": [],
    "text": "Frei und Hoppermann warnen CDU-Abgeordnete vor Siegmund-Wahl +++ Tausende Demonstranten in Magdeburg erwartet +++ BSW will keinen überparteilichen Kandidaten in Sachsen-Anhalt unterstützen +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-ein-dienstag-der-die-koalition-in-berlin-sprengen-koennte/100275549.html",
+   "titel": "Sachsen-Anhalt: Ein Dienstag, der die Koalition in Berlin sprengen könnte",
+   "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-ein-dienstag-der-die-koalition-in-berlin-sprengen-koennte/100275549.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-07T23:59:10.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Wird erstmals ein AfD-Politiker Ministerpräsident? Die Sozialdemokraten dürften das Abstimmungsverhalten der CDU im Magdeburger Landtag genau beobachten.",
    "sprache": "de"
   },
   {
@@ -112,6 +158,19 @@
    "kategorie": "politik",
    "maerkte": [],
    "text": "Das BSW könnte dem AfD-Spitzenkandidaten Ulrich Siegmund ins Amt verhelfen und danach punktuell mit der AfD zusammenarbeiten. Doch die Strategie ist auch für die Partei selbst riskant.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-hegseth-bereitet-laut-bericht-stopp-der-ukraine-hilfen-vor/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Hegseth bereitet laut Bericht Stopp der Ukraine-Hilfen vor",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-hegseth-bereitet-laut-bericht-stopp-der-ukraine-hilfen-vor/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-07T17:21:33.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "ruestung"
+   ],
+   "text": "Großbritannien sagt der Ukraine weitreichende Marschflugkörper zu +++ Nato: Russland hat im Ukraine-Krieg rund 700.000 Soldaten verloren +++ Selenskyj kündigt weitere Angriffe auf russische Schiffe in neutralen Gewässern an +++ Der Newsblog",
    "sprache": "de"
   },
   {
@@ -969,71 +1028,14 @@
    "maerkte": [],
    "text": "Er war der fünfte Militärchef seit dem Hamas-Überfall auf Israel vor gut drei Jahren. In der Nacht auf Sonntag hat das israelische Militär nun auch Nafez Sabih getötet.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/steinmeier-setzt-auf-vertrauensbildung-im-nahen-osten/a-80152243",
-   "titel": "Steinmeier setzt auf Vertrauensbildung im Nahen Osten",
-   "link": "https://www.dw.com/de/steinmeier-setzt-auf-vertrauensbildung-im-nahen-osten/a-80152243?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-06T11:15:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Einst trug der KSZE-Prozess zur Entspannung im Kalten Krieg zwischen Ost und West bei. Im Nahen Osten wirbt der Bundespräsident für ein ähnliches Vorgehen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/belarus-natuerlich-haengt-das-schicksal-vom-ausgang-des-ukraine-kriegs-ab/100274240.html",
-   "titel": "Swetlana Tichanowskaja: „Natürlich hängt das Schicksal von Belarus vom Ausgang des Ukraine-Kriegs ab“",
-   "link": "https://www.handelsblatt.com/politik/international/belarus-natuerlich-haengt-das-schicksal-vom-ausgang-des-ukraine-kriegs-ab/100274240.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-06T11:09:13.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die belarussische Oppositionsführerin spricht im Interview über die Rolle ihres Landes im Ukraine-Krieg, die Haltung der USA und die Frage, warum Europa weiter Druck auf Machthaber Lukaschenko ausüben sollte.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/israel-meldet-t%C3%B6tung-des-hamas-milit%C3%A4rchefs-im-gazastreifen/a-80151962",
-   "titel": "Israel meldet Tötung des Hamas-Militärchefs im Gazastreifen",
-   "link": "https://www.dw.com/de/israel-meldet-tötung-des-hamas-militärchefs-im-gazastreifen/a-80151962?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-06T10:33:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Das Büro von Premier Netanjahu teilte mit, die israelische Armee habe den Chef des bewaffneten Arms der Hamas, Nafez Sabih, \"ausgeschaltet\". Er soll bei einem Angriff in Gaza-Stadt getötet worden sein.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/nato-truppen-autobahnen-100.html",
-   "titel": "\"Operationsplan Deutschland\": Wenn Panzer über die Autobahn rollen",
-   "link": "https://www.tagesschau.de/inland/nato-truppen-autobahnen-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-06T09:59:05.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "Eine Eskalation an der NATO-Ostflanke würde einen massiven Truppenaufmarsch durch Deutschland zur Folge haben. In Niedersachsen informiert die Bundeswehr, was das für die Zivilgesellschaft heißt. Von T. Hildebrandt.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/erschie%C3%9Fungskommando-des-us-milit%C3%A4rs-richtet-attent%C3%A4ter-hin/a-80151701",
-   "titel": "Erschießungskommando des US-Militärs richtet Attentäter hin",
-   "link": "https://www.dw.com/de/erschießungskommando-des-us-militärs-richtet-attentäter-hin/a-80151701?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-06T08:24:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Der letzte Versuch, seine Exekution doch zu stoppen, scheiterte erst in der Stunde vor seinem Tod. Dann erschossen Soldaten den Attentäter von Fort Hood. Es ist die erste US-Militärhinrichtung seit rund 65 Jahren.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 12,
+  "tagesschau": 13,
   "DW": 9,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 3,
-  "Handelsblatt": 7,
+  "Handelsblatt": 9,
   "BBC World": 6,
   "NYT World": 16,
   "EIA Today in Energy": 1
