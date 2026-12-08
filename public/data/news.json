@@ -1,7 +1,75 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-08T09:24:09.542Z",
+ "lastUpdated": "2026-12-08T10:24:06.761Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
+   "titel": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+   "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-08T10:21:37.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
+   "titel": "Liveblog: ++ Sitzung des Landtags für 90 Minuten unterbrochen ++",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-08T10:19:10.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die Sitzung im Magdeburger Landtag wurde unterbrochen, um den Fraktionen nach dem ersten Wahlgang Zeit für Beratungen zu geben. Vor Beginn der Wahl hatte Linken-Fraktionschefin von Angern an die Opfer der Nationalsozialisten erinnert.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/tschechien-regierung-babis-100.html",
+   "titel": "Ein Jahr Regierung Babis: Der rechtspopulistische Umbau Tschechiens",
+   "link": "https://www.tagesschau.de/ausland/europa/tschechien-regierung-babis-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-08T10:18:52.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Ukraine-Hilfen gestrichen, Medien und Kulturschaffende unter Druck gesetzt: Seit knapp einem Jahr regiert in Tschechien wieder der Rechtspopulist Babis. Kritiker werfen seiner Koalition vor, ein illiberales System aufzubauen. Von Marianne A",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
+   "titel": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?",
+   "link": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-08T10:00:36.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "gold"
+   ],
+   "text": "A brutal attack on the Reko Diq copper and gold mining project could undermine Pakistan’s efforts to attract foreign investments from the United States and others.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.dw.com/de/sachsen-anhalt-afd-kandidat-siegmund-scheitert-im-ersten-wahlgang/a-80164266",
+   "titel": "Sachsen-Anhalt: AfD-Kandidat Siegmund scheitert im ersten Wahlgang",
+   "link": "https://www.dw.com/de/sachsen-anhalt-afd-kandidat-siegmund-scheitert-im-ersten-wahlgang/a-80164266?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-08T09:59:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Nur eine Stimme fehlt Ulrich Siegmund im ersten Wahlgang zur Wahl als Ministerpräsident. Auch die Kandidatinnen von CDU und Linken erreichen keine Mehrheit. Wie es im Landtag von Magdeburg weitergeht, ist noch offen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/eeg-reform-koalition-einigt-sich-offenbar-bei-oekostrom-foerderung/100275945.html",
+   "titel": "EEG-Reform: Koalition einigt sich offenbar bei Ökostrom-Förderung",
+   "link": "https://www.handelsblatt.com/politik/deutschland/eeg-reform-koalition-einigt-sich-offenbar-bei-oekostrom-foerderung/100275945.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-08T09:14:57.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die schwarz-rote Koalition hatte bis zuletzt darum gestritten, wie Strom aus Wind und Sonne künftig gefördert wird. Nun steht wohl ein Kompromiss. Was sich ändern soll.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo",
    "titel": "'I was frustrated at times but our set-up works': The couples whose careers seesaw",
@@ -14,6 +82,17 @@
    "sprache": "en"
   },
   {
+   "id": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/swiss-brutalism-so-vielfaeltig-ist-der-schweizer-betonbau-accg-201733071.html",
+   "titel": "Swiss Brutalism: Die Schweiz als Betonland",
+   "link": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/swiss-brutalism-so-vielfaeltig-ist-der-schweizer-betonbau-accg-201733071.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-08T08:41:59.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Einfamilienhäuser und viel mehr: Ein neuer Bildband zeigt die Vielfalt Schweizer Betonbauten. Zum Klotzen war das Material vielen Architekten zu schade.",
+   "sprache": "de"
+  },
+  {
    "id": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/swiss-brutalism-bildband-zeigt-die-vielfalt-des-schweizer-betonbaus-accg-201733071.html",
    "titel": "Swiss Brutalism: Die Schweiz als Betonland",
    "link": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/swiss-brutalism-bildband-zeigt-die-vielfalt-des-schweizer-betonbaus-accg-201733071.html",
@@ -23,19 +102,6 @@
    "maerkte": [],
    "text": "Einfamilienhäuser und viel mehr: Ein neuer Bildband zeigt die Vielfalt Schweizer Betonbauten. Zum Klotzen war das Material vielen Architekten zu schade.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
-   "titel": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?",
-   "link": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-08T08:30:01.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "gold"
-   ],
-   "text": "A brutal attack on the Reko Diq copper and gold mining project could undermine Pakistan’s efforts to attract foreign investments from the United States and others.",
-   "sprache": "en"
   },
   {
    "id": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/ulrich-siegmund-saxony-anhalt",
@@ -80,17 +146,6 @@
    "maerkte": [],
    "text": "Bis Weihnachten sollte das Rentenpaket vom Kabinett beschlossen werden - so der Plan von Kanzler Merz. Doch dieser Zeitplan ist gekippt. Der Start der Kapitalrente zum 1. Januar 2028 soll aber sichergestellt sein.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
-   "titel": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-   "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-08T08:04:14.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
-   "sprache": "en"
   },
   {
    "id": "https://www.dw.com/de/news-kompakt-ministerpr%C3%A4sidenten-wahl-in-sachsen-anhalt/a-80164024",
@@ -139,17 +194,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
-   "titel": "Liveblog: ++ Erste Protestaktionen in Magdeburg gestartet ++",
-   "link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-08T07:14:07.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Vor der Ministerpräsidentenwahl haben in Sachsen-Anhalts Hauptstadt Magdeburg erste Proteste begonnen. Erst gestern Abend haben SPD und Grüne angekündigt, bei der Wahl CDU-Kandidatin Zieschang unterstützen zu wollen.",
-   "sprache": "de"
-  },
-  {
    "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-erste-demonstranten-in-magdeburg-wahl-beginnt-um-930-uhr/100137034.html",
    "titel": "+++ Sachsen-Anhalt +++: Erste Demonstranten in Magdeburg – Wahlgang beginnt um 9:30 Uhr",
    "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-erste-demonstranten-in-magdeburg-wahl-beginnt-um-930-uhr/100137034.html",
@@ -159,6 +203,17 @@
    "maerkte": [],
    "text": "Linke geht mit eigener Kandidatin in ersten Wahlgang +++ SPD und Grüne wollen CDU-Kandidatin wählen +++ Frei und Hoppermann warnen CDU-Abgeordnete vor Siegmund-Wahl +++ Der Newsblog.",
    "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo",
+   "titel": "Retail giant Woolworths websites down after new suspected cyber-attack",
+   "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-08T06:52:29.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The incident comes days after the Australian firm said a database with the information of 14m customers was breached.",
+   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/us-haushalt-trump-droht-mit-truppenabzug-aus-europa/100275885.html",
@@ -973,73 +1028,14 @@
    "maerkte": [],
    "text": "Ukraine senkt Truppenverluste um 25 Prozent +++ Selenskyj zu Gesprächen mit Regierung in Großbritannien +++ Selenskyj fordert von den USA härteren Kurs gegen Russland +++ Der Newsblog.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/sicherheit-behoerde-haelt-nowitschok-anschlaege-in-deutschland-fuer-moeglich/100275004.html",
-   "titel": "Sicherheit: Behörde hält Nowitschok-Anschläge in Deutschland für möglich",
-   "link": "https://www.handelsblatt.com/politik/deutschland/sicherheit-behoerde-haelt-nowitschok-anschlaege-in-deutschland-fuer-moeglich/100275004.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-07T03:10:16.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Der Verfassungsschutz registriert mehr Hinweise zu russischen Geheimdienstaktivitäten in Deutschland. Thüringens Verfassungsschutz schließt auch Angriffe mit Nervengift nicht aus.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/unternehmen/dienstleister/berater-steuerberatung-wts-startet-neuen-angriff-auf-die-big-four/100266846.html",
-   "titel": "Berater: Steuerberatung WTS startet neuen Angriff auf die „Big Four“",
-   "link": "https://www.handelsblatt.com/unternehmen/dienstleister/berater-steuerberatung-wts-startet-neuen-angriff-auf-die-big-four/100266846.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-07T02:59:24.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die Münchener WTS und der Finanzinvestor EQT umgehen das Fremdbesitzverbot für Steuerkanzleien. Zwei Topmanager erläutern, wie sie einen Marktführer in Europa schaffen wollen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/sipri-europas-hersteller-treiben-den-weltweiten-ruestungsboom-accg-201750688.html",
-   "titel": "SIPRI-Bericht: Europas Hersteller treiben den weltweiten Rüstungsboom",
-   "link": "https://www.faz.net/aktuell/wirtschaft/sipri-europas-hersteller-treiben-den-weltweiten-ruestungsboom-accg-201750688.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-07T02:48:24.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "Die Welt rüstet auf – und bei den 100 größten Rüstungsunternehmen sorgt das laut Sipri für einen Umsatzrekord. Den größten Beitrag zum Anstieg leisten europäische Firmen, auch wegen des Kriegs in der Ukraine.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/unternehmen/industrie/ruestungshersteller-geschaeft-mit-dem-krieg-boomt-rekordumsaetze-fuer-hersteller/100275511.html",
-   "titel": "Rüstungshersteller: Geschäft mit dem Krieg boomt – Rekordumsätze für Hersteller",
-   "link": "https://www.handelsblatt.com/unternehmen/industrie/ruestungshersteller-geschaeft-mit-dem-krieg-boomt-rekordumsaetze-fuer-hersteller/100275511.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-07T02:07:21.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "Die Welt rüstet auf – und bei den 100 größten Rüstungsunternehmen sorgt das für einen Umsatzrekord. Von dem Rüstungsboom profitieren auch vier deutsche Hersteller.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/pearl-harbor-gedenken-100.html",
-   "titel": "Augenzeuge zu Pearl Harbor: \"Der Himmel war voller Flugzeuge\"",
-   "link": "https://www.tagesschau.de/ausland/amerika/pearl-harbor-gedenken-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-07T02:05:29.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Der Angriff auf Pearl Harbor war ein Wendepunkt im Zweiten Weltkrieg. Heute - 85 Jahre danach - erinnern Schiffswracks in Hawaii an den japanischen Angriff. Gudrun Engel hat mit einem Augenzeugen gesprochen.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 11,
+  "tagesschau": 12,
   "DW": 9,
   "Spiegel Wirtschaft": 2,
-  "FAZ Wirtschaft": 4,
-  "Handelsblatt": 5,
+  "FAZ Wirtschaft": 5,
+  "Handelsblatt": 4,
   "BBC World": 6,
   "NYT World": 17,
   "EIA Today in Energy": 1
