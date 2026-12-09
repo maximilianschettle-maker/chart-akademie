@@ -1,7 +1,20 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-09T22:24:11.290Z",
+ "lastUpdated": "2026-12-09T23:24:09.263Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/meinung/kommentare/us-notenbank-der-truegerische-vergleich-mit-dem-weihnachtscrash-von-2018/100276082.html",
+   "titel": "US-Notenbank: Der trügerische Vergleich mit dem Weihnachtscrash von 2018",
+   "link": "https://www.handelsblatt.com/meinung/kommentare/us-notenbank-der-truegerische-vergleich-mit-dem-weihnachtscrash-von-2018/100276082.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-09T23:07:21.000Z",
+   "kategorie": "politik",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "Am Markt geht die Angst vor einer Wiederholung des Absturzes von 2018 um. Doch die Ausgangslage in diesem Jahr ist eine andere – und lässt dem Fed-Chef keine andere Wahl, als weiter zu straffen.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo",
    "titel": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
@@ -994,17 +1007,6 @@
    "maerkte": [],
    "text": "Medien im Ausland finden klare Worte für die Wahl des ersten AfD-Ministerpräsidenten. Tabus seien gefallen. Sie sehen einen historischen Bruch und stellen die Frage, ob das die erste Etappe auf dem Weg zur Machtübernahme im ganzen Land sei.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cr930x87qz7go",
-   "titel": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
-   "link": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-08T15:16:32.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
-   "sprache": "en"
   }
  ],
  "quellen": {
