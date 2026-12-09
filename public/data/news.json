@@ -1,17 +1,116 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-09T09:24:15.535Z",
+ "lastUpdated": "2026-12-09T10:24:10.937Z",
  "eintraege": [
   {
    "id": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
-   "titel": "Liveblog Sachsen-Anhalt: ++ CDU-Politiker Polenz: \"Die AfD lässt sich nicht wegregieren\" ++",
+   "titel": "Liveblog Sachsen-Anhalt: ++ Weidel kündigt drastische Kürzungen an ++",
    "link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
    "quelle": "tagesschau",
-   "zeit": "2026-12-09T09:21:52.000Z",
+   "zeit": "2026-12-09T10:20:31.000Z",
    "kategorie": "politik",
    "maerkte": [],
-   "text": "Nach der Wahl Siegmunds zum Ministerpräsidenten sieht der frühere CDU-Generalsekretär Polenz die demokratischen Parteien vor einer Bewährungsprobe. CSU-Chef Söder will nach der Siegmund Wahl \"sehr genau darauf achten, was in Sachsen-Anhalt ",
+   "text": "Nach der Siegmund-Wahl hat AfD-Co-Chefin Weidel drastische Kürzungen für Sachsen-Anhalt angekündigt. Außerdem forderte sie die anderen Parteien zur Zusammenarbeit auf. Der frühere CDU-Generalsekretär Polenz sieht diese nun vor einer Bewähru",
    "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/unternehmen/dienstleister/reisebranche-tourismusjahr-2026-ein-ausreisser-oder-neue-realitaet/100275596.html",
+   "titel": "Reisebranche: Tourismusjahr 2026 – Ausnahme oder die neue Realität?",
+   "link": "https://www.handelsblatt.com/unternehmen/dienstleister/reisebranche-tourismusjahr-2026-ein-ausreisser-oder-neue-realitaet/100275596.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-09T10:19:03.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "2026 war für die Reisebranche schwierig, vor allem wegen des Irankriegs. Tui spricht von einem Ausnahmejahr und will sich 2027 wieder den Rekordwerten von 2025 annähern.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/08/world/europe/southport-attack-george-cross-awarded.html",
+   "titel": "Girl, 7, Receives U.K.’s Top Civilian Honor for Bravery in Southport Attack",
+   "link": "https://www.nytimes.com/2026/12/08/world/europe/southport-attack-george-cross-awarded.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-09T10:14:52.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The girl was awarded the George Cross for shielding two other young children during the attack, which left three others dead in 2024.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/mobilitaet/ratgeber-service/eu-importvorgabe-werden-importierte-hybride-jetzt-knapp/100276304.html",
+   "titel": "EU-Importvorgabe: Werden importierte Hybride jetzt knapp?",
+   "link": "https://www.handelsblatt.com/mobilitaet/ratgeber-service/eu-importvorgabe-werden-importierte-hybride-jetzt-knapp/100276304.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-09T10:00:58.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Nach den E-Auto-Zöllen kommt nun die Hybrid-Quote: Die EU will die eigene Autoindustrie vor China schützen. Das wird den Markt mindestens kurzfristig aufwirbeln.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/luftfahrt-irankrieg-zwingt-airlines-zu-millionen-extra-kilometern/a-80175716",
+   "titel": "Luftfahrt: Irankrieg zwingt Airlines zu Millionen Extra-Kilometern",
+   "link": "https://www.dw.com/de/luftfahrt-irankrieg-zwingt-airlines-zu-millionen-extra-kilometern/a-80175716?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-09T09:54:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Lufträume über Kriegsgebieten sind für zivile Flugzeuge tabu. Das gilt für die Ukraine ebenso wie für den Iran. Und allein der Krieg am Golf hat die Airlines zu Umwegen von 73 Millionen Kilometern gezwungen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html",
+   "titel": "Trump Insists Putin Wants Peace. Europe Isn’t Buying It.",
+   "link": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-09T09:47:27.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "European leaders are eager to end Russia’s war against Ukraine, but not on Moscow’s terms, so despite President Trump’s assurances, they are making plans for continued fighting.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/wirtschaft/luftfahrt-umwege-irankrieg-100.html",
+   "titel": "Airlines fliegen wegen Iran-Krieg 73 Millionen Kilometer Umweg",
+   "link": "https://www.tagesschau.de/wirtschaft/luftfahrt-umwege-irankrieg-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-09T09:41:41.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "95 Flüge zum Mond und zurück - so viele Extra-Kilometer haben Fluggesellschaften laut einer Studie wegen des Iran-Kriegs zurücklegen müssen. Das hat auch Folgen für die Emissionen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/nach-siegmund-wahl-in-sachsen-anhalt-der-preis-der-migrationswende-accg-201733597.html",
+   "titel": "Fachkräftemangel: „Warum muss ein Lkw-Fahrer Deutsch auf B1-Niveau sprechen?“",
+   "link": "https://www.faz.net/aktuell/wirtschaft/nach-siegmund-wahl-in-sachsen-anhalt-der-preis-der-migrationswende-accg-201733597.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-09T09:39:34.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Es kommen schon heute weniger Zuwanderer nach Deutschland. Die Rechnung wird das Land bald bekommen. Und die Wahl von Ulrich Siegmund in Sachsen-Anhalt hat womöglich einen doppelten Effekt.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/spritpreise-tankstellen-preiserhoehungen-100.html",
+   "titel": "12-Uhr-Regel an Tankstellen wird wieder abgeschafft",
+   "link": "https://www.tagesschau.de/inland/spritpreise-tankstellen-preiserhoehungen-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-09T09:31:22.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Angesichts der gestiegenen Spritpreise durch den Iran-Krieg hatte die Bundesregierung die 12-Uhr-Regel eingeführt: Tankstellen dürfen demnach die Preise nur noch einmal pro Tag anheben. Doch nun steht die Regel vor dem Aus. Von J. Pentz.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do",
+   "titel": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
+   "link": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-09T09:31:05.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The BBC's Sarah Rainsford traces the stories of those killed in one of Russia's deadliest strikes on Ukraine.",
+   "sprache": "en"
   },
   {
    "id": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
@@ -54,7 +153,7 @@
    "zeit": "2026-12-09T07:55:55.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "This comes ahead of a winter Iran says will be worse because of attacks on its gas infrastructure.",
+   "text": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
    "sprache": "en"
   },
   {
@@ -201,17 +300,6 @@
    "maerkte": [],
    "text": "Ulrich Siegmund spricht im ARD-Brennpunkt über seine Wahl als Chef in der neuen AfD-Minderheitsregierung. Er sei sehr dankbar und froh. Er wolle ein Ministerpräsident für alle \"rechtschaffenden\" Sachsen-Anhalter sein.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/08/world/europe/southport-attack-george-cross-awarded.html",
-   "titel": "Girl, 7, Receives U.K.’s Top Civilian Honor for Bravery in Southport Attack",
-   "link": "https://www.nytimes.com/2026/12/08/world/europe/southport-attack-george-cross-awarded.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-08T22:33:30.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The girl was awarded the George Cross for shielding two other young children during the attack, which left three others dead in 2024.",
-   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-protest-100.html",
@@ -400,6 +488,17 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/videos/ck0jx2g956w4o",
+   "titel": "How AfD's Ulrich Siegmund made history in Germany after election win",
+   "link": "https://www.bbc.co.uk/news/videos/ck0jx2g956w4o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-08T16:34:44.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The former air freshener salesman became the first state premier from a far-right party in the country's post-war era.",
    "sprache": "en"
   },
   {
@@ -909,121 +1008,16 @@
    "maerkte": [],
    "text": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/07/world/europe/uk-drone-manufacturers-defense-weapons.html",
-   "titel": "British Drone Makers Reach for the Sky and Get Tangled in Red Tape",
-   "link": "https://www.nytimes.com/2026/12/07/world/europe/uk-drone-manufacturers-defense-weapons.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-08T03:39:22.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Entrepreneurs and companies say they are ready to invest in Britain’s defense industry, but that regulations are getting in the way.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/konjunktur/asien-chinas-handelsueberschuss-erreicht-rekordwert-exportwachstum-schwaechelt/100273605.html",
-   "titel": "Asien: Chinas Handelsüberschuss erreicht Rekordwert – Exportwachstum schwächelt",
-   "link": "https://www.handelsblatt.com/politik/konjunktur/asien-chinas-handelsueberschuss-erreicht-rekordwert-exportwachstum-schwaechelt/100273605.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-08T03:20:01.000Z",
-   "kategorie": "handel",
-   "maerkte": [
-    "eurusd"
-   ],
-   "text": "Der weltweite KI‑Boom beschert Chinas Exportgeschäft einen Rekordüberschuss von 1,16 Billionen Dollar im Außenhandel. Das Wachstum könnte jedoch neue Handelskonflikte mit Partnern auslösen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cr4gn871pj57o",
-   "titel": "Can Nigeria's opposition unite to stop Tinubu from winning a second term?",
-   "link": "https://www.bbc.co.uk/news/articles/cr4gn871pj57o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-08T02:51:57.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "The biggest obstacle facing the opposition coalition is deciding which candidate should emerge as its flagbearer.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/07/world/americas/venezuela-human-rights.html",
-   "titel": "Spasms of Political Violence Test Venezuelan Claims of New Era",
-   "link": "https://www.nytimes.com/2026/12/07/world/americas/venezuela-human-rights.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-08T00:52:05.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "An attack on striking miners came only days after the country’s opposition leader was ambushed by government supporters at a Mass.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-rentenpaket-wird-offenbar-verschoben-erst-naechstes-jahr-im-kabinett/100137034.html",
-   "titel": "+++ Sachsen-Anhalt +++: Rentenpaket wird offenbar verschoben – erst nächstes Jahr im Kabinett",
-   "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-rentenpaket-wird-offenbar-verschoben-erst-naechstes-jahr-im-kabinett/100137034.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-08T00:03:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Frei und Hoppermann warnen CDU-Abgeordnete vor Siegmund-Wahl +++ Tausende Demonstranten in Magdeburg erwartet +++ BSW will keinen überparteilichen Kandidaten in Sachsen-Anhalt unterstützen +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-ein-dienstag-der-die-koalition-in-berlin-sprengen-koennte/100275549.html",
-   "titel": "Sachsen-Anhalt: Tag der Entscheidung in Magdeburg – Droht das Ende der Koalition?",
-   "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-ein-dienstag-der-die-koalition-in-berlin-sprengen-koennte/100275549.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-07T23:59:10.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Wird erstmals ein AfD-Politiker Ministerpräsident? Die Sozialdemokraten dürften das Abstimmungsverhalten der CDU im Magdeburger Landtag genau beobachten.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/usa-im-us-haushaltskrach-droht-trump-mit-truppenabzug-aus-europa/29669594.html",
-   "titel": "+++ USA unter Trump +++: Im US-Haushaltskrach droht Trump mit Truppenabzug aus Europa",
-   "link": "https://www.handelsblatt.com/politik/international/usa-im-us-haushaltskrach-droht-trump-mit-truppenabzug-aus-europa/29669594.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-07T21:17:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "FBI ermittelt gegen chinesische Geschäftsfrau Alice Huang +++ Mehrheitsführer Schumer will 2028 nicht mehr antreten +++ Erste Militärhinrichtung in den USA seit 65 Jahren vollzogen +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/wahl-in-sachsen-anhalt-kein-dax-konzern-chef-trifft-sich-mit-chrupalla-201734683.html",
-   "titel": "Wahl in Sachsen-Anhalt: Dax-Konzernchefs streiten Treffen mit Chrupalla ab",
-   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/wahl-in-sachsen-anhalt-kein-dax-konzern-chef-trifft-sich-mit-chrupalla-201734683.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-07T19:16:16.000Z",
-   "kategorie": "politik",
-   "maerkte": [
-    "aktien"
-   ],
-   "text": "Die AfD will in Sachsen-Anhalt regieren und plant, die dortige Wirtschaft zu stärken. Parteichef Tino Chrupalla will sich schon mit mehreren DAX-Vorständen getroffen haben. Die F.A.Z. hat nachgefragt.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/afd-und-die-wirtschaft-kein-chef-eines-dax-konzerns-trifft-sich-mit-chrupalla-201734683.html",
-   "titel": "Wahl in Sachsen-Anhalt: Kein Chef eines DAX-Konzerns trifft sich mit Chrupalla",
-   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/afd-und-die-wirtschaft-kein-chef-eines-dax-konzerns-trifft-sich-mit-chrupalla-201734683.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-07T19:16:16.000Z",
-   "kategorie": "politik",
-   "maerkte": [
-    "aktien"
-   ],
-   "text": "Die AfD will in Sachsen-Anhalt regieren und plant, die dortige Wirtschaft zu stärken. Parteichef Tino Chrupalla will sich schon mit mehreren DAX-Vorständen getroffen haben. Die F.A.Z. hat nachgefragt.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 13,
-  "DW": 6,
+  "tagesschau": 14,
+  "DW": 7,
   "Spiegel Wirtschaft": 2,
-  "FAZ Wirtschaft": 2,
+  "FAZ Wirtschaft": 3,
   "Handelsblatt": 5,
-  "BBC World": 11,
-  "NYT World": 21,
+  "BBC World": 13,
+  "NYT World": 22,
   "EIA Today in Energy": 1
  }
 }
