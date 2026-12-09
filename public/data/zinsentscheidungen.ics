@@ -1911,7 +1911,8 @@ DTSTAMP:20261209T190000Z
 DTSTART:20261209T190000Z
 DTEND:20261209T200000Z
 SUMMARY:Fed-Zinsentscheidung (mit Projektionen)
-DESCRIPTION:FOMC-Statement 14:00 Uhr New York. Sitzung ab 2026-12-08.
+DESCRIPTION:FOMC-Statement 14:00 Uhr New York. Sitzung ab 2026-12-08. https
+ ://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm
 CATEGORIES:Fed
 BEGIN:VALARM
 ACTION:DISPLAY
