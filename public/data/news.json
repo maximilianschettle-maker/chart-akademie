@@ -1,7 +1,73 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-09T19:24:16.600Z",
+ "lastUpdated": "2026-12-09T20:24:11.735Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
+   "titel": "Liveblog Sachsen-Anhalt: + AfD-Regierung will Rundfunkstaatsverträge kündigen +",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-09T19:58:35.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Sachsen-Anhalts neue AfD-Landesregierung plant offenbar, sämtliche Rundfunkstaatsverträge zu kündigen. Ex-Kanzlerin Merkel bezeichnet die Wahl Siegmunds zum Ministerpräsidenten als \"Einschnitt in die Geschichte\".",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/banken-diederich-rueckt-in-deutsche-bank-vorstand-auf/100276522.html",
+   "titel": "Banken: Diederich rückt in Deutsche-Bank-Vorstand auf",
+   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/banken-diederich-rueckt-in-deutsche-bank-vorstand-auf/100276522.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-09T19:47:50.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Michael Diederich wird Deutschland-Chef der Deutschen Bank. Zuletzt war er auch für die Spitze der Commerzbank im Gespräch.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
+   "titel": "Eisenkot Clinches Key Deal for Israeli Government Without Netanyahu",
+   "link": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-09T19:38:42.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Gadi Eisenkot’s agreement with an ultra-Orthodox Jewish party sets the stage for a vote in Parliament on the coalition on Thursday.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html",
+   "titel": "Shakedowns and Threats: A Revived Hamas Tries to Show Who’s Boss",
+   "link": "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-09T19:28:17.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Though badly weakened by the war with Israel, Hamas is reasserting its rule in Gaza and using heavy-handed tactics to get funds, residents and officials say.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+   "titel": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+   "link": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-09T19:27:04.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The attack on Kingdom Tower was the latest in a string of aerial assaults on Riyadh, the Saudi capital. The militia said the strikes were retaliation for Saudi attacks in Yemen.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c68943jnvq82o",
+   "titel": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+   "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-09T19:25:51.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
    "titel": "Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government",
@@ -25,17 +91,6 @@
    ],
    "text": "Die AfD will schon länger gegen den Haushalt klagen und erhöht nach der Machtübernahme in Sachsen-Anhalt den Druck auf Berlin. Ihr Vorbild dabei ist ausgerechnet der heutige Bundeskanzler.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
-   "titel": "Eisenkot Clinches Key Deal for Israeli Government Without Netanyahu",
-   "link": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-09T19:12:20.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Gadi Eisenkot’s agreement with an ultra-Orthodox Jewish party sets the stage for a vote in Parliament on the coalition on Thursday.",
-   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/inland/innenpolitik/merz-nach-wahl-sachsen-anhalt-100.html",
@@ -62,17 +117,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/banken-diederich-rueckt-in-deutsche-bank-vorstand-auf/100276522.html",
-   "titel": "Banken: Diederich rückt in Deutsche-Bank-Vorstand auf",
-   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/banken-diederich-rueckt-in-deutsche-bank-vorstand-auf/100276522.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-09T18:56:03.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Michael Diederich wird Deutschland-Chef der Deutschen Bank. Zuletzt war er auch für die Spitze der Commerzbank im Gespräch.",
-   "sprache": "de"
-  },
-  {
    "id": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo",
    "titel": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
    "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
@@ -82,17 +126,6 @@
    "maerkte": [],
    "text": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
-   "titel": "Liveblog Sachsen-Anhalt: + AfD-Regierung will Rundfunkstaatsverträge kündigen +",
-   "link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-09T18:44:20.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Sachsen-Anhalts neue AfD-Landesregierung plant offenbar, sämtliche Rundfunkstaatsverträge zu kündigen. Ex-Kanzlerin Merkel bezeichnet die Wahl Siegmunds zum Ministerpräsidenten als \"Einschnitt in die Geschichte\".",
-   "sprache": "de"
   },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/esa-plant-eigene-bemannte-raumfahrt-gesamtkosten-von-zehn-milliarden-euro-201758842.html",
@@ -152,17 +185,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.tagesschau.de/inland/innenpolitik/merz-befragung-tumulte-100.html",
-   "titel": "Nach Siegmund-Wahl in Sachsen-Anhalt: Tumulte im Bundestag",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/merz-befragung-tumulte-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-09T16:28:29.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die Ministerpräsidentenwahl in Sachsen-Anhalt hat auch den Bundestag beschäftigt. Die Befragung von Bundeskanzler Merz nutzte die Linke zu scharfen Attacken gegen die CDU. Merz hielt dagegen und nannte die Vorwürfe \"infam\".",
-   "sprache": "de"
-  },
-  {
    "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-die-eu-kommt-im-geopolitischen-zeitalter-an/100276171.html",
    "titel": "Kommentar: „Kill Switch“ gegen China – die EU kommt im geopolitischen Zeitalter an",
    "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-die-eu-kommt-im-geopolitischen-zeitalter-an/100276171.html",
@@ -171,6 +193,17 @@
    "kategorie": "handel",
    "maerkte": [],
    "text": "Die EU muss beweisen, dass sie ihre Interessen auch gegen Xi Jinping und Donald Trump verteidigen kann. Der neue „Kill Switch“ für Handelskonflikte ist dafür ein wichtiger Schritt.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/innenpolitik/merz-befragung-tumulte-100.html",
+   "titel": "Nach Siegmund-Wahl in Sachsen-Anhalt: Tumulte im Bundestag",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/merz-befragung-tumulte-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-09T16:28:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Ministerpräsidentenwahl in Sachsen-Anhalt hat auch den Bundestag beschäftigt. Die Befragung von Bundeskanzler Merz nutzte die Linke zu scharfen Attacken gegen die CDU. Merz hielt dagegen und nannte die Vorwürfe \"infam\".",
    "sprache": "de"
   },
   {
@@ -205,17 +238,6 @@
    "maerkte": [],
    "text": "Die Wahl des ersten Ministerpräsidenten der AfD dominiert die Regierungsbefragung am Mittwoch im Bundestag. Grüne und Linke üben scharfe Kritik am Kanzler und seiner Partei.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
-   "titel": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
-   "link": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-09T15:40:42.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The attack on Kingdom Tower was the latest in a string of Houthi strikes on the Saudi capital of Riyadh. The militia says they are retaliation for Saudi attacks in Yemen.",
-   "sprache": "en"
   },
   {
    "id": "https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html",
@@ -395,17 +417,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "European leaders are eager to end Russia’s war against Ukraine, but not on Moscow’s terms, so despite President Trump’s assurances, they are making plans for continued fighting.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html",
-   "titel": "Shakedowns and Threats: A Revived Hamas Tries to Show Who’s Boss",
-   "link": "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-09T11:47:26.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Though badly weakened by the war with Israel, Hamas is reasserting its rule in Gaza and using heavy-handed tactics to get funds, residents and officials say.",
    "sprache": "en"
   },
   {
@@ -993,17 +1004,6 @@
    "kategorie": "politik",
    "maerkte": [],
    "text": "Ulrich Siegmund wird erster Ministerpräsident der AfD. Die Wirtschaft in Sachsen-Anhalt hofft auf Handlungsfähigkeit. Und ein ehemaliger CDU-Mann wird Siegmunds „Superminister“.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/pakistan-greift-ziele-in-afghanistan-aus-der-luft-an/a-80168675",
-   "titel": "Pakistan greift Ziele in Afghanistan aus der Luft an",
-   "link": "https://www.dw.com/de/pakistan-greift-ziele-in-afghanistan-aus-der-luft-an/a-80168675?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-08T14:30:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Nach einem tödlichen Überfall auf eine Mine in Pakistan hat die Armee des Landes Luftangriffe in Afghanistan geflogen. Beide Seiten machen unterschiedliche Angaben zu den Opfern. Auch Indien gerät in den Konflikt.",
    "sprache": "de"
   }
  ],
