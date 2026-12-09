@@ -1,13 +1,35 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-09T20:24:11.735Z",
+ "lastUpdated": "2026-12-09T21:20:04.987Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html",
+   "titel": "Pakistan and Afghanistan Trade Strikes After Attack on Mining Project",
+   "link": "https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-09T21:14:56.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "An insurgent attack on Pakistan’s most ambitious mining project inflamed tensions between the two countries, expanding their ‘open war’ to a new region.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/09/world/world-war-ukraine-iran-saudi.html",
+   "titel": "Is World War III Closer Than We Think?",
+   "link": "https://www.nytimes.com/2026/12/09/world/world-war-ukraine-iran-saudi.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-09T20:42:52.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Separate regional conflicts like the ones in Ukraine and Iran are threatening to merge. Some experts say the risks are too big to ignore.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
    "titel": "Liveblog Sachsen-Anhalt: + AfD-Regierung will Rundfunkstaatsverträge kündigen +",
    "link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
    "quelle": "tagesschau",
-   "zeit": "2026-12-09T19:58:35.000Z",
+   "zeit": "2026-12-09T20:28:56.000Z",
    "kategorie": "politik",
    "maerkte": [],
    "text": "Sachsen-Anhalts neue AfD-Landesregierung plant offenbar, sämtliche Rundfunkstaatsverträge zu kündigen. Ex-Kanzlerin Merkel bezeichnet die Wahl Siegmunds zum Ministerpräsidenten als \"Einschnitt in die Geschichte\".",
@@ -238,17 +260,6 @@
    "maerkte": [],
    "text": "Die Wahl des ersten Ministerpräsidenten der AfD dominiert die Regierungsbefragung am Mittwoch im Bundestag. Grüne und Linke üben scharfe Kritik am Kanzler und seiner Partei.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html",
-   "titel": "Pakistan and Afghanistan Widen Their Conflict After Attack on Mining Project",
-   "link": "https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-09T14:54:21.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "An insurgent attack on Pakistan’s most ambitious mining project inflamed tensions between the two countries, expanding their ‘open war’ to a new region.",
-   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/politik/deutschland/koalition-in-der-spd-schlaegt-die-fassungslosigkeit-in-wut-um/100276377.html",
@@ -994,27 +1005,16 @@
    "maerkte": [],
    "text": "Internal communications reviewed by The Times reveal a deepening rift between two militaries that have spent decades working in solidarity.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/ulrich-siegmund-ist-afd-ministerpraesident-in-sachsen-anhalt-nach-der-wahl-ist-vor-dem-haushalt-201755783.html",
-   "titel": "Regierung in Sachsen-Anhalt: Nach der Wahl ist vor dem Haushalt",
-   "link": "https://www.faz.net/aktuell/wirtschaft/ulrich-siegmund-ist-afd-ministerpraesident-in-sachsen-anhalt-nach-der-wahl-ist-vor-dem-haushalt-201755783.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-08T14:51:55.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Ulrich Siegmund wird erster Ministerpräsident der AfD. Die Wirtschaft in Sachsen-Anhalt hofft auf Handlungsfähigkeit. Und ein ehemaliger CDU-Mann wird Siegmunds „Superminister“.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 13,
+  "tagesschau": 12,
   "DW": 7,
   "Spiegel Wirtschaft": 2,
-  "FAZ Wirtschaft": 6,
+  "FAZ Wirtschaft": 5,
   "Handelsblatt": 7,
   "BBC World": 12,
-  "NYT World": 24,
+  "NYT World": 25,
   "EIA Today in Energy": 1
  }
 }
