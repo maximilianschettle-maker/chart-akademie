@@ -1,17 +1,85 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-09T13:24:10.693Z",
+ "lastUpdated": "2026-12-09T14:24:12.198Z",
  "eintraege": [
   {
    "id": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
-   "titel": "Liveblog Sachsen-Anhalt:++ Steinmeier warnt AfD vor Verstößen gegen Grundgesetz ++",
+   "titel": "Liveblog Sachsen-Anhalt: ++ Merz sieht Demokratie nicht gefährdet ++",
    "link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
    "quelle": "tagesschau",
-   "zeit": "2026-12-09T13:23:52.000Z",
+   "zeit": "2026-12-09T14:21:22.000Z",
    "kategorie": "politik",
    "maerkte": [],
-   "text": "Bundespräsident Steinmeier hat die neue AfD-Landesregierung in Sachsen-Anhalt erneut an ihre Pflichten aus dem Grundgesetz erinnert und sie vor Verstößen gewarnt.Nach der Siegmund-Wahl werfen die Grünen Bundeskanzler Merz Passivität vor.",
+   "text": "Die Wahl eines AfD-Ministerpräsidenten ist aus Sicht von Kanzler Merz zwar eine \"Zäsur\", aber keine Gefahr für die Demokratie. Die Grünen werfen ihm allerdings Passivität vor. Bundespräsident Steinmeier mahnte die AfD, sich an das Grundgese",
    "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo",
+   "titel": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+   "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-09T14:04:52.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to replace Prime Minister Benjamin Netanyahu.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.eia.gov/todayinenergy/detail.php",
+   "titel": "In-state refineries supply most of the transportation fuels consumed in Alaska",
+   "link": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
+   "quelle": "EIA Today in Energy",
+   "zeit": "2026-12-09T14:00:00.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "Alaska's transportation fuel market is heavily influenced by its vast geography, subarctic climate, and rugged terrain. Jet fuel demand is particularly strong in Alaska because air travel is necessary to connect remote communities. Distilla",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/libanon-hisbollah-verkehr-beirut-100.html",
+   "titel": "Hisbollah legt Verkehr in Beirut lahm",
+   "link": "https://www.tagesschau.de/ausland/libanon-hisbollah-verkehr-beirut-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-09T13:54:49.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Brennende Barrikaden, geschlossene Schulen und blockierte Hauptstraßen: Im Streit um von der Regierung beschlagnahmten Sprengstoff haben Hisbollah-Anhänger weite Teile Beiruts lahmgelegt. Soldaten räumten die Straßen nach rund vier Stunden.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-jetzt-live-kanzler-merz-stellt-sich-fragen-der-abgeordneten/100137034.html",
+   "titel": "+++ Sachsen-Anhalt +++: Jetzt live: Merz stellt sich Fragen der Abgeordneten – Linke protestieren mit Banner „Schämt euch, CDU“",
+   "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-jetzt-live-kanzler-merz-stellt-sich-fragen-der-abgeordneten/100137034.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-09T13:46:35.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Merz erteilt der AfD eine Absage im Bund +++ CDU-Chef kündigt Parteiausschluss bei Zusammenarbeit mit Weidel-Partei an +++ Grüne machen Merz Vorwürfe nach Siegmund-Wahl +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/eu-kommission-will-unternehmen-zur-entkoppelung-von-china-zwingen-201754612.html",
+   "titel": "Lieferketten: Brüssel will Industrie zur Diversifizierung zwingen",
+   "link": "https://www.faz.net/aktuell/wirtschaft/eu-kommission-will-unternehmen-zur-entkoppelung-von-china-zwingen-201754612.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-09T13:39:40.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Die Kommission will die Unternehmen mit „Zuckerbrot und Peitsche“ dazu bringen, ihre Lieferketten breiter aufzustellen. Auch Merz’ Forderung nach einer „Zweitschlagwaffe“ greift Brüssel auf.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
+   "titel": "Eisenkot Moves to Set Vote on New Government in Israel That Would Remove Netanyahu",
+   "link": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-09T13:38:03.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Gadi Eisenkot’s agreement with an ultra-Orthodox Jewish party sets the stage for a vote in Parliament on the coalition on Thursday.",
+   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-fed-100.html",
@@ -36,6 +104,17 @@
    "maerkte": [],
    "text": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-das-scheitern-der-cdu-und-ihres-vorsitzenden-friedrich-merz/100276107.html",
+   "titel": "Kommentar: Das Scheitern der CDU und ihres Vorsitzenden Friedrich Merz",
+   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-das-scheitern-der-cdu-und-ihres-vorsitzenden-friedrich-merz/100276107.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-09T12:53:54.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die CDU geht wie die SPD den Weg des Abstiegs. Die Wahl des AfD-Ministerpräsidenten ist nur ein Symptom. Die Partei muss wieder das Ohr am Volk haben, will sie eine Volkspartei bleiben.",
+   "sprache": "de"
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o",
@@ -71,22 +150,11 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-jetzt-live-kanzler-merz-stellt-sich-fragen-der-abgeordneten/100137034.html",
-   "titel": "+++ Sachsen-Anhalt +++: Jetzt live – Kanzler Merz stellt sich Fragen der Abgeordneten",
-   "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-jetzt-live-kanzler-merz-stellt-sich-fragen-der-abgeordneten/100137034.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-09T12:12:36.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die Linke protestieren bei Rede von Friedrich Merz mit Banner +++ Grüne machen Merz Vorwürfe nach Siegmund-Wahl +++ Lies: Werden keine sensiblen Infos mit Sachsen-Anhalt teilen +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
    "id": "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html",
    "titel": "Shakedowns and Threats: A Revived Hamas Tries to Show Who’s Boss",
    "link": "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-09T11:47:25.000Z",
+   "zeit": "2026-12-09T11:47:26.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Though badly weakened by the war with Israel, Hamas is reasserting its rule in Gaza and using heavy-handed tactics to get funds, residents and officials say.",
@@ -97,7 +165,7 @@
    "titel": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
    "link": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-09T11:46:56.000Z",
+   "zeit": "2026-12-09T11:46:57.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The attack on Kingdom Tower was the latest in a string of Houthi strikes on the Saudi capital of Riyadh. The militia says they are retaliation for Saudi attacks in Yemen.",
@@ -112,17 +180,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The showdown has entered a second week, heightening concerns that the tensions could fuel broader instability across the country.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
-   "titel": "Eisenkot Moves to Set Vote on New Government in Israel That Would Remove Netanyahu",
-   "link": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-09T11:22:54.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Gadi Eisenkot is pushing for a fast decision on a coalition that would drive Prime Minister Benjamin Netanyahu from power, even as a key deal with an ultra-Orthodox party remains in the works.",
    "sprache": "en"
   },
   {
@@ -724,20 +781,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.eia.gov/todayinenergy/detail.php",
-   "titel": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
-   "link": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
-   "quelle": "EIA Today in Energy",
-   "zeit": "2026-12-08T14:00:00.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "oel",
-    "gas"
-   ],
-   "text": "Arizona is one of the fastest-growing states in the country by population, leading to growing demand for transportation fuel. It is also the only state in PADD 5 without any operating petroleum refineries, receiving refined products via pip",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.handelsblatt.com/politik/international/zollstreit-vietnam-umwirbt-trump-mit-einem-wolkenkratzer-in-hanoi/100275893.html",
    "titel": "Handelspolitik: Vietnam umwirbt Trump im Zollstreit mit einem 86-stöckigen Wolkenkratzer in Hanoi",
    "link": "https://www.handelsblatt.com/politik/international/zollstreit-vietnam-umwirbt-trump-mit-einem-wolkenkratzer-in-hanoi/100275893.html",
@@ -962,59 +1005,15 @@
    "maerkte": [],
    "text": "Der Landtag von Sachsen-Anhalt ist zur Ministerpräsidentenwahl zusammengekommen. Wie läuft die Wahl ab? Welche Mehrheiten sind erforderlich? Und was passiert, falls kein Kandidat gewählt wird? Von Kolja Schwartz und Frank Bräutigam.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-jetzt-live-ministerpraesidentenwahl-in-sachsen-anhalt-beginnt/100137034.html",
-   "titel": "+++ Sachsen-Anhalt +++: Jetzt live: Wird AfD-Politiker Siegmund heute Ministerpräsident? Wahl in Sachsen-Anhalt beginnt",
-   "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-jetzt-live-ministerpraesidentenwahl-in-sachsen-anhalt-beginnt/100137034.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-08T08:23:31.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Linke geht mit eigener Kandidatin in ersten Wahlgang +++ Domplatz in Magdeburg füllt sich mit Demonstranten +++ SPD-Busse aus Berlin stehen offenbar im Stau +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/news-kompakt-ministerpr%C3%A4sidenten-wahl-in-sachsen-anhalt/a-80164024",
-   "titel": "News kompakt: Ministerpräsidenten-Wahl in Sachsen-Anhalt",
-   "link": "https://www.dw.com/de/news-kompakt-ministerpräsidenten-wahl-in-sachsen-anhalt/a-80164024?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-08T08:00:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Ulrich Siegmund will sich als erster AfD-Politiker zum Regierungschef eines deutschen Bundeslandes wählen lassen. ​In Großbritannien ist ab Mai Schluss mit Social Media für unter 16-Jährige. Der DW-Nachrichtenüberblick.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-wird-siegmund-heute-ministerpraesident-wahl-beginnt-um-930-uhr/100137034.html",
-   "titel": "+++ Sachsen-Anhalt +++: Wird Siegmund heute Ministerpräsident? – Wahl beginnt um 9:30 Uhr",
-   "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-wird-siegmund-heute-ministerpraesident-wahl-beginnt-um-930-uhr/100137034.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-08T07:55:57.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Linke geht mit eigener Kandidatin in ersten Wahlgang +++ Domplatz in Magdeburg füllt sich mit Demonstranten +++ SPD-Busse aus Berlin stehen offenbar im Stau +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/asien/china-deutschland-wadephul-100.html",
-   "titel": "Wadephul in China - Putin, Handel und viel Schnee",
-   "link": "https://www.tagesschau.de/ausland/asien/china-deutschland-wadephul-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-08T07:55:55.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Kurzbesuch in Peking: Bei Gesprächen von Außenminister Wadephul ging es um Chinas Einfluss auf Russland im Krieg gegen die Ukraine. Themen außerdem: Das Ungleichgewicht im Handel - und der Schnee. Von Nicole Markwald.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 15,
-  "DW": 6,
+  "tagesschau": 14,
+  "DW": 5,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 4,
-  "Handelsblatt": 2,
-  "BBC World": 14,
+  "Handelsblatt": 3,
+  "BBC World": 15,
   "NYT World": 25,
   "EIA Today in Energy": 1
  }
