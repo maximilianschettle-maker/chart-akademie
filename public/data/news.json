@@ -1,7 +1,73 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-09T16:24:14.537Z",
+ "lastUpdated": "2026-12-09T17:24:15.199Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
+   "titel": "Liveblog Sachsen-Anhalt: ++ Merkel spricht von \"Einschnitt in die Geschichte\" ++",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-09T17:10:46.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die ehemalige Kanzlerin Merkel hat die Wahl des AfD-Politikers Siegmund zum Ministerpräsidenten von Sachsen-Anhalt als \"Einschnitt in die Geschichte der Bundesrepublik Deutschland\" bezeichnet. Die Linke protestiert im Bundestag.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
+   "titel": "Iran Shuts Down to Contend With Flu and Energy Crisis",
+   "link": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-09T16:46:34.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "The impromptu announcement of a one-day national shutdown underscored the challenges the country faces heading into winter.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.dw.com/de/die-wahl-des-ersten-afd-ministerpr%C3%A4sidenten-besorgt-j%C3%BCdinnen-und-juden/a-80180300",
+   "titel": "Die Wahl des ersten AfD-Ministerpräsidenten besorgt Jüdinnen und Juden",
+   "link": "https://www.dw.com/de/die-wahl-des-ersten-afd-ministerpräsidenten-besorgt-jüdinnen-und-juden/a-80180300?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-09T16:38:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Sorgen, Ängste, schwindende Zuversicht, Zynismus: Die jüdische Gemeinschaft in Deutschland reagiert auf die Regierungsübernahme der AfD in Sachsen-Anhalt.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/meinung/kolumnen/handel-indien-und-grossbritannien-streiten-sich-die-eu-schaut-genau-hin/100276238.html",
+   "titel": "Asia Techonomics: Indien und Großbritannien streiten sich um Whisky – und die EU schaut genau hin",
+   "link": "https://www.handelsblatt.com/meinung/kolumnen/handel-indien-und-grossbritannien-streiten-sich-die-eu-schaut-genau-hin/100276238.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-09T16:29:31.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Kaum gilt der britisch-indische Handelsdeal, zanken sich die Regierungen. Hunderttausende Liter Whisky hängen fest, weil Indien höhere Zölle fordert. Die Lösung gilt nur vorläufig.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/innenpolitik/merz-befragung-tumulte-100.html",
+   "titel": "Nach Siegmund-Wahl in Sachsen-Anhalt: Tumulte im Bundestag",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/merz-befragung-tumulte-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-09T16:28:29.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Ministerpräsidentenwahl in Sachsen-Anhalt hat auch den Bundestag beschäftigt. Die Befragung von Bundeskanzler Merz nutzte die Linke zu scharfen Attacken gegen die CDU. Merz hielt dagegen und nannte die Vorwürfe \"infam\".",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-die-eu-kommt-im-geopolitischen-zeitalter-an/100276171.html",
+   "titel": "Kommentar: „Kill Switch“ gegen China – die EU kommt im geopolitischen Zeitalter an",
+   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-die-eu-kommt-im-geopolitischen-zeitalter-an/100276171.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-09T16:28:28.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Die EU muss beweisen, dass sie ihre Interessen auch gegen Xi Jinping und Donald Trump verteidigen kann. Der neue „Kill Switch“ für Handelskonflikte ist dafür ein wichtiger Schritt.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/kuenstliche-intelligenz/anthropic-openai-und-co-warnen-vor-ihren-systemen-duerfen-atomwaffen-von-ki-gesteuert-werden-201760007.html",
    "titel": "IT-Sicherheit: Die militärische KI und die Atomwaffen",
@@ -22,17 +88,6 @@
    "kategorie": "politik",
    "maerkte": [],
    "text": "Israels Oppositionsführer Eisenkot hat sich mit den Ultraorthodoxen auf eine Regierungsbeteiligung geeinigt. Am Donnerstag soll das Parlament über die Koalition abstimmen. Doch Eisenkots Mehrheit ist dünn - und auch im eigenen Lager gibt es",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
-   "titel": "Liveblog Sachsen-Anhalt: ++ Merkel spricht von \"Einschnitt in die Geschichte\" ++",
-   "link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-09T15:55:28.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die ehemalige Kanzlerin Merkel hat die Wahl des AfD-Politikers Siegmund zum Ministerpräsidenten von Sachsen-Anhalt als \"Einschnitt in die Geschichte der Bundesrepublik Deutschland\" bezeichnet. Die Linke protestiert im Bundestag.",
    "sprache": "de"
   },
   {
@@ -182,7 +237,7 @@
   },
   {
    "id": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
-   "titel": "Eisenkot Moves to Set Vote on New Government in Israel That Would Remove Netanyahu",
+   "titel": "Eisenkot Clinches Key Deal for Israeli Government Without Netanyahu",
    "link": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
    "quelle": "NYT World",
    "zeit": "2026-12-09T13:38:03.000Z",
@@ -948,73 +1003,16 @@
    ],
    "text": "Die geplante Preisobergrenze für Benzin und Diesel ruft den Unmut der freien Tankstellen hervor. Die Regelung treffe sie im Vergleich zu großen Ölkonzernen mit Raffinerien besonders hart.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o",
-   "titel": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
-   "link": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-08T12:34:08.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
-   "titel": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-   "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-08T12:18:11.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo",
-   "titel": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-   "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-08T11:35:44.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
-   "titel": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?",
-   "link": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-08T11:24:12.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "gold"
-   ],
-   "text": "A brutal attack on the Reko Diq copper and gold mining project could undermine Pakistan’s efforts to attract foreign investments from the United States and others.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/russland-so-finanzieren-deutsche-firmen-putins-krieg/100273837.html",
-   "titel": "Russland: So finanzieren deutsche Firmen Putins Krieg",
-   "link": "https://www.handelsblatt.com/politik/international/russland-so-finanzieren-deutsche-firmen-putins-krieg/100273837.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-08T11:03:22.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die Bundesregierung rühmt sich, die größte Unterstützerin der Ukraine zu sein. Die deutsche Wirtschaft jedoch zahlt weiter in den russischen Staatshaushalt ein.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 13,
-  "DW": 6,
+  "DW": 7,
   "Spiegel Wirtschaft": 2,
-  "FAZ Wirtschaft": 4,
-  "Handelsblatt": 4,
-  "BBC World": 13,
-  "NYT World": 24,
+  "FAZ Wirtschaft": 5,
+  "Handelsblatt": 6,
+  "BBC World": 12,
+  "NYT World": 25,
   "EIA Today in Energy": 1
  }
 }
