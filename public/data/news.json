@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-09T08:24:14.883Z",
+ "lastUpdated": "2026-12-09T09:24:15.535Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
+   "titel": "Liveblog Sachsen-Anhalt: ++ CDU-Politiker Polenz: \"Die AfD lässt sich nicht wegregieren\" ++",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-09T09:21:52.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Nach der Wahl Siegmunds zum Ministerpräsidenten sieht der frühere CDU-Generalsekretär Polenz die demokratischen Parteien vor einer Bewährungsprobe. CSU-Chef Söder will nach der Siegmund Wahl \"sehr genau darauf achten, was in Sachsen-Anhalt ",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+   "titel": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+   "link": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-09T09:04:33.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The attack on Kingdom Tower was the latest in a string of Houthi strikes on the Saudi capital of Riyadh. The militia says they are retaliation for Saudi attacks in Yemen.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
    "titel": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
@@ -12,17 +34,6 @@
    "maerkte": [],
    "text": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
-   "titel": "Liveblog Sachsen-Anhalt: ++ Söder will Siegmunds Regierung genau beobachten ++",
-   "link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-09T08:06:31.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "CSU-Chef Söder will nach der Wahl Siegmunds zum Ministerpräsidenten \"sehr genau darauf achten, was in Sachsen-Anhalt passiert.\" Die Antisemitismusbeauftragte von Schnurbein hat ihre Sorge um die Sicherheit jüdischen Lebens in Deutschland ge",
-   "sprache": "de"
   },
   {
    "id": "https://www.dw.com/de/news-kompakt-13-verletzte-durch-huthi-angriff-auf-riad/a-80175288",
@@ -146,17 +157,6 @@
    "maerkte": [],
    "text": "Der Kingdom-Tower in Saudi-Arabien wurde bei einem Angriff der Huthi-Miliz beschädigt. Es handelt sich dabei um den dritten Anschlag der pro-iranischen Terrorgruppe auf ein saudisches Wahrzeichen in dieser Woche.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
-   "titel": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
-   "link": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-09T02:32:45.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The attack on Kingdom Tower was the latest in a string of recent strikes on the nation’s capital, underscoring the ability of the Iran-backed rebels in Yemen to hit deep inside Saudi Arabia.",
-   "sprache": "en"
   },
   {
    "id": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
@@ -1017,7 +1017,7 @@
   }
  ],
  "quellen": {
-  "tagesschau": 14,
+  "tagesschau": 13,
   "DW": 6,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 2,
