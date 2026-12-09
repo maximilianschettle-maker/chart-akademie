@@ -1,17 +1,52 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-09T17:24:15.199Z",
+ "lastUpdated": "2026-12-09T18:24:13.811Z",
  "eintraege": [
   {
    "id": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
    "titel": "Liveblog Sachsen-Anhalt: ++ Merkel spricht von \"Einschnitt in die Geschichte\" ++",
    "link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
    "quelle": "tagesschau",
-   "zeit": "2026-12-09T17:10:46.000Z",
+   "zeit": "2026-12-09T18:12:19.000Z",
    "kategorie": "politik",
    "maerkte": [],
    "text": "Die ehemalige Kanzlerin Merkel hat die Wahl des AfD-Politikers Siegmund zum Ministerpräsidenten von Sachsen-Anhalt als \"Einschnitt in die Geschichte der Bundesrepublik Deutschland\" bezeichnet. Die Linke protestiert im Bundestag.",
    "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/esa-plant-eigene-bemannte-raumfahrt-gesamtkosten-von-zehn-milliarden-euro-201758842.html",
+   "titel": "Europas Bemannte Raumfahrt: Für zehn Milliarden Euro ins All",
+   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/esa-plant-eigene-bemannte-raumfahrt-gesamtkosten-von-zehn-milliarden-euro-201758842.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-09T18:10:23.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "In Rom entscheiden die Europäer über den Startschuss für eine eigene astronautische Raumfahrt. Die ESA trommelt. In zehn Jahren soll die erste Rakete abheben.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/meinung/global-challenges/gastkommentar-global-challenges-kann-neu-delhi-helfen-globale-konflikte-zu-loesen/100276280.html",
+   "titel": "Gastkommentar – Global Challenges: Kann Neu-Delhi helfen, globale Konflikte zu lösen?",
+   "link": "https://www.handelsblatt.com/meinung/global-challenges/gastkommentar-global-challenges-kann-neu-delhi-helfen-globale-konflikte-zu-loesen/100276280.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-09T18:02:43.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Indien leidet stärker als der Westen unter den Kriegen im Nahen Osten. Europa sollte das Land als relevanten Akteur sehen, statt nur auf die USA zu achten, meint Indien-Experte Leo Wigger.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
+   "titel": "Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government",
+   "link": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-09T17:42:06.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The showdown has entered a second week, heightening concerns that the tensions could fuel broader instability across the country.",
+   "sprache": "en"
   },
   {
    "id": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
@@ -323,17 +358,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Though badly weakened by the war with Israel, Hamas is reasserting its rule in Gaza and using heavy-handed tactics to get funds, residents and officials say.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
-   "titel": "Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government",
-   "link": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-09T11:45:43.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The showdown has entered a second week, heightening concerns that the tensions could fuel broader instability across the country.",
    "sprache": "en"
   },
   {
@@ -979,30 +1003,6 @@
    "maerkte": [],
    "text": "Siegmund als erster AfD‑Ministerpräsident vereidigt +++ 44 Stimmen für den AfD-Kandidaten +++ Steinmeier mahnt Siegmund: Bund wacht über Einhaltung des Grundgesetzes +++ Der Newsblog.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/wahl-der-erste-ministerpraesident-der-afd-regiert-in-sachsen-anhalt/100274194.html",
-   "titel": "Ministerpräsidentenwahl: Tränen, Tumulte, Triumphe: Der erste Ministerpräsident der AfD regiert in Sachsen-Anhalt",
-   "link": "https://www.handelsblatt.com/politik/deutschland/wahl-der-erste-ministerpraesident-der-afd-regiert-in-sachsen-anhalt/100274194.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-08T12:58:07.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Im Landtag von Sachsen-Anhalt geht es bei der Wahl des Ministerpräsidenten hoch her. Ulrich Siegmund erhält wohl Stimmen der CDU. Rekonstruktion einer historischen Abstimmung.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/unternehmen/spritpreisdeckel-freie-tankstellen-rufen-zum-protest-gegen-regelung-auf-a-7dacd6d6-2a3b-4120-87ff-561c767b7bd7",
-   "titel": "Spritpreisdeckel: Freie Tankstellen rufen zum Protest gegen Regelung auf",
-   "link": "https://www.spiegel.de/wirtschaft/unternehmen/spritpreisdeckel-freie-tankstellen-rufen-zum-protest-gegen-regelung-auf-a-7dacd6d6-2a3b-4120-87ff-561c767b7bd7#ref=rss",
-   "quelle": "Spiegel Wirtschaft",
-   "zeit": "2026-12-08T12:41:00.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "Die geplante Preisobergrenze für Benzin und Diesel ruft den Unmut der freien Tankstellen hervor. Die Regelung treffe sie im Vergleich zu großen Ölkonzernen mit Raffinerien besonders hart.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1010,9 +1010,9 @@
   "DW": 7,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 5,
-  "Handelsblatt": 6,
+  "Handelsblatt": 7,
   "BBC World": 12,
-  "NYT World": 25,
+  "NYT World": 24,
   "EIA Today in Energy": 1
  }
 }
