@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-08T23:24:11.337Z",
+ "lastUpdated": "2026-12-09T00:24:07.328Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/technik/ki/ki-anthropic-verbietet-einsatz-von-claude-zum-knacken-von-verschluesselung/100276172.html",
+   "titel": "KI: Anthropic verbietet Einsatz von Claude zum Knacken von Verschlüsselung",
+   "link": "https://www.handelsblatt.com/technik/ki/ki-anthropic-verbietet-einsatz-von-claude-zum-knacken-von-verschluesselung/100276172.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-09T00:02:55.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Beschränkungen gelten selbst für geprüfte IT-Sicherheitsexperten. Sie erfassen auch Forschung an Verfahren, die vor Angriffen mit Quantencomputern schützen sollen.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/inland/innenpolitik/siegmund-wahlabend-100.html",
    "titel": "Siegmund nach Wahl im Interview: \"Guter Tag für Demokratie\"",
@@ -73,7 +84,7 @@
    "titel": "Two Deadly Train Attacks, Two Different Responses From Beijing",
    "link": "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-08T19:36:06.000Z",
+   "zeit": "2026-12-08T19:36:07.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Fatal train assaults involving Chinese citizens in New York and Tokyo have cast Beijing in opposite roles.",
@@ -295,7 +306,7 @@
    "titel": "U.S. Plans to Oust Canadian Military From Key American-Led Exercises",
    "link": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-08T14:57:25.000Z",
+   "zeit": "2026-12-08T14:57:26.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Internal communications reviewed by The Times reveal a deepening rift between two militaries that have spent decades working in solidarity.",
@@ -1005,17 +1016,6 @@
    "maerkte": [],
    "text": "Die Ukraine stabilisiert die Front in wichtigen Abschnitten und gewinnt stellenweise Gelände zurück. Zugleich schafft es Russland offenbar nicht mehr, die Verluste auf dem Schlachtfeld auszugleichen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/07/world/europe/stonehenge-weddings-uk.html",
-   "titel": "The Ultimate Timeless Wedding? Couples Can Marry at Stonehenge Next Year",
-   "link": "https://www.nytimes.com/2026/12/07/world/europe/stonehenge-weddings-uk.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-07T14:18:08.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "The famed Neolithic monument in southern England will play host to legal civil marriage ceremonies for the first time, from 2027.",
-   "sprache": "en"
   }
  ],
  "quellen": {
@@ -1023,7 +1023,7 @@
   "DW": 7,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 2,
-  "Handelsblatt": 6,
+  "Handelsblatt": 7,
   "BBC World": 9,
   "NYT World": 20,
   "EIA Today in Energy": 1
