@@ -1,24 +1,79 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-09T15:24:17.391Z",
+ "lastUpdated": "2026-12-09T16:24:14.537Z",
  "eintraege": [
   {
-   "id": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
-   "titel": "Liveblog Sachsen-Anhalt: ++ Merz sieht Demokratie nicht gefährdet ++",
-   "link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
+   "id": "https://www.faz.net/aktuell/wirtschaft/kuenstliche-intelligenz/anthropic-openai-und-co-warnen-vor-ihren-systemen-duerfen-atomwaffen-von-ki-gesteuert-werden-201760007.html",
+   "titel": "IT-Sicherheit: Die militärische KI und die Atomwaffen",
+   "link": "https://www.faz.net/aktuell/wirtschaft/kuenstliche-intelligenz/anthropic-openai-und-co-warnen-vor-ihren-systemen-duerfen-atomwaffen-von-ki-gesteuert-werden-201760007.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-09T16:07:39.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Künstliche Intelligenz kommt zunehmend in militärischen Systemen zum Einsatz. Über die Folgen für nukleare Risiken wird bislang überraschend wenig diskutiert.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/eisenkot-israel-koalition-100.html",
+   "titel": "Israel: Eisenkot schließt Koalitionsvereinbarung mit Ultraorthodoxen",
+   "link": "https://www.tagesschau.de/ausland/europa/eisenkot-israel-koalition-100.html",
    "quelle": "tagesschau",
-   "zeit": "2026-12-09T15:20:17.000Z",
+   "zeit": "2026-12-09T15:59:01.000Z",
    "kategorie": "politik",
    "maerkte": [],
-   "text": "Die Wahl eines AfD-Ministerpräsidenten ist aus Sicht von Kanzler Merz zwar eine \"Zäsur\", aber keine Gefahr für die Demokratie. Die Grünen werfen ihm allerdings Passivität vor. Bundespräsident Steinmeier mahnte die AfD, sich an das Grundgese",
+   "text": "Israels Oppositionsführer Eisenkot hat sich mit den Ultraorthodoxen auf eine Regierungsbeteiligung geeinigt. Am Donnerstag soll das Parlament über die Koalition abstimmen. Doch Eisenkots Mehrheit ist dünn - und auch im eigenen Lager gibt es",
    "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
+   "titel": "Liveblog Sachsen-Anhalt: ++ Merkel spricht von \"Einschnitt in die Geschichte\" ++",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-09T15:55:28.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die ehemalige Kanzlerin Merkel hat die Wahl des AfD-Politikers Siegmund zum Ministerpräsidenten von Sachsen-Anhalt als \"Einschnitt in die Geschichte der Bundesrepublik Deutschland\" bezeichnet. Die Linke protestiert im Bundestag.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/bundestag-merz-weist-vorwuerfe-gegen-cdu-nach-siegmund-wahl-zurueck/100276268.html",
+   "titel": "Bundestag: „Demokratie kann nicht abgewählt werden“ – Merz weist Vorwürfe gegen CDU nach Siegmund-Wahl zurück",
+   "link": "https://www.handelsblatt.com/politik/deutschland/bundestag-merz-weist-vorwuerfe-gegen-cdu-nach-siegmund-wahl-zurueck/100276268.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-09T15:41:08.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die Wahl des ersten Ministerpräsidenten der AfD dominiert die Regierungsbefragung am Mittwoch im Bundestag. Grüne und Linke üben scharfe Kritik am Kanzler und seiner Partei.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+   "titel": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+   "link": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-09T15:40:42.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The attack on Kingdom Tower was the latest in a string of Houthi strikes on the Saudi capital of Riyadh. The militia says they are retaliation for Saudi attacks in Yemen.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo",
+   "titel": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+   "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-09T15:39:22.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
+   "sprache": "en"
   },
   {
    "id": "https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html",
    "titel": "Pakistan and Afghanistan Widen Their Conflict After Attack on Mining Project",
    "link": "https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-09T14:54:20.000Z",
+   "zeit": "2026-12-09T14:54:21.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "An insurgent attack on Pakistan’s most ambitious mining project inflamed tensions between the two countries, expanding their ‘open war’ to a new region.",
@@ -26,7 +81,7 @@
   },
   {
    "id": "https://www.handelsblatt.com/politik/deutschland/koalition-in-der-spd-schlaegt-die-fassungslosigkeit-in-wut-um/100276377.html",
-   "titel": "Koalition: In der SPD schlägt die Fassungslosigkeit in Wut um – Wut auf den Kanzler",
+   "titel": "Koalition: „Merz hat den Schuss bis heute nicht gehört“: In der SPD schlägt die Fassungslosigkeit in Wut um",
    "link": "https://www.handelsblatt.com/politik/deutschland/koalition-in-der-spd-schlaegt-die-fassungslosigkeit-in-wut-um/100276377.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-09T14:30:38.000Z",
@@ -45,17 +100,6 @@
    "maerkte": [],
    "text": "Marokko will sich an einer Stabilisierungstruppe für Gaza beteiligen. Während Rabat Ausbildung und Hilfen für die Palästinenser betont, sieht Israel die Entwaffnung der Hamas als deren Aufgabe. Wie passt das zusammen?",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
-   "titel": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
-   "link": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-09T14:26:59.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The attack on Kingdom Tower was the latest in a string of Houthi strikes on the Saudi capital of Riyadh. The militia says they are retaliation for Saudi attacks in Yemen.",
-   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/china-eu-will-bei-handelskonflikten-kuenftig-ueber-nacht-zurueckschlagen/100274121.html",
@@ -78,17 +122,6 @@
    "maerkte": [],
    "text": "Vulcan Energy soll Lithium aus Thermalwasser gewinnen. Scheitert das Vorzeigeprojekt des Rohstofffonds, gerät die Strategie der Bundesregierung ins Wanken. Die Industrie will gegensteuern.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo",
-   "titel": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-   "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-09T14:04:52.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to replace Prime Minister Benjamin Netanyahu.",
-   "sprache": "en"
   },
   {
    "id": "https://www.eia.gov/todayinenergy/detail.php",
@@ -972,49 +1005,16 @@
    "maerkte": [],
    "text": "Die Bundesregierung rühmt sich, die größte Unterstützerin der Ukraine zu sein. Die deutsche Wirtschaft jedoch zahlt weiter in den russischen Staatshaushalt ein.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-700.000-tote-warum-russland-den-krieg-nicht-gewinnen-wird/100275470.html",
-   "titel": "Kommentar: 700.000 Tote – warum Russland den Krieg nicht gewinnen wird",
-   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-700.000-tote-warum-russland-den-krieg-nicht-gewinnen-wird/100275470.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-08T10:47:18.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die Ukraine erlebt ihren härtesten Winter, drängt aber die russischen Truppen an der Front zurück. Putins Strategie geht nicht auf, dem Kremlherrscher bleibt nur ein Ausweg.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html",
-   "titel": "Schwarz-rote Koalition kippt Zeitplan für Rentenpaket",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-08T10:31:47.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Bis Weihnachten sollte das Rentenpaket vom Kabinett auf den Weg gebracht werden - so der Plan von Kanzler Merz. Doch das Ganze verschiebt sich. Eine Einigung gibt es aber: Die Kapitalrente soll ab 2028 kommen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/tschechien-regierung-babis-100.html",
-   "titel": "Ein Jahr Regierung Babis: Der rechtspopulistische Umbau Tschechiens",
-   "link": "https://www.tagesschau.de/ausland/europa/tschechien-regierung-babis-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-08T10:18:52.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Ukraine-Hilfen gestrichen, Medien und Kulturschaffende unter Druck gesetzt: Seit knapp einem Jahr regiert in Tschechien wieder der Rechtspopulist Babis. Kritiker werfen seiner Koalition vor, ein illiberales System aufzubauen. Von Marianne A",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 13,
   "DW": 6,
-  "Spiegel Wirtschaft": 3,
+  "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 4,
   "Handelsblatt": 4,
-  "BBC World": 15,
-  "NYT World": 26,
+  "BBC World": 13,
+  "NYT World": 24,
   "EIA Today in Energy": 1
  }
 }
