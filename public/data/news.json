@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-09T03:24:09.560Z",
+ "lastUpdated": "2026-12-09T04:24:12.702Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
+   "titel": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
+   "link": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-09T03:38:55.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Prime Minister Donald Tusk of Poland joined a parade of European leaders meeting with top Chinese officials, hoping to alter Beijing’s approach to the war in Ukraine and to trade.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-102.html",
+   "titel": "Angriff der Huthi-Miliz auf Riad: Kingdom-Tower-Wolkenkratzer getroffen",
+   "link": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-102.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-09T03:38:24.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Der Kingdom-Tower in Saudi-Arabien wurde bei einem Angriff der Huthi-Miliz beschädigt. Es handelt sich dabei um den dritten Anschlag der pro-iranischen Terrorgruppe auf ein saudisches Wahrzeichen in dieser Woche.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
    "titel": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
@@ -23,6 +45,17 @@
    "maerkte": [],
    "text": "Facing steep U.S. tariffs again, Vietnam is favoring a project in Hanoi that enriches the Trump family, on land linked to the developer of a Trump golf course.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-anthropic-verbietet-einsatz-von-claude-zum-knacken-von-verschluesselung/100276172.html",
+   "titel": "Künstliche Intelligenz: Anthropic verbietet Einsatz von Claude zum Knacken von Verschlüsselung",
+   "link": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-anthropic-verbietet-einsatz-von-claude-zum-knacken-von-verschluesselung/100276172.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-09T00:02:55.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Beschränkungen gelten selbst für geprüfte IT-Sicherheitsexperten. Sie erfassen auch Forschung an Verfahren, die vor Angriffen mit Quantencomputern schützen sollen.",
+   "sprache": "de"
   },
   {
    "id": "https://www.handelsblatt.com/technik/ki/ki-anthropic-verbietet-einsatz-von-claude-zum-knacken-von-verschluesselung/100276172.html",
@@ -210,17 +243,6 @@
    "maerkte": [],
    "text": "Die Koalition will mehrere wichtige Energiegesetze noch in diesem Jahr verabschieden. Die Fraktionsvorsitzenden von SPD und CDU hatten sich geeinigt, es fehlte noch das Ja der Unionsfraktion.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
-   "titel": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
-   "link": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-08T17:23:03.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Prime Minister Donald Tusk of Poland joined a parade of European leaders meeting with top Chinese officials, hoping to alter Beijing’s approach to the war in Ukraine and to trade.",
-   "sprache": "en"
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po",
@@ -994,36 +1016,14 @@
    "maerkte": [],
    "text": "Gadi Eisenkot’s new government must survive a critical vote in Parliament in the next week while facing potential unrest from within his own coalition.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o",
-   "titel": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-   "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-07T15:21:07.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-krieg-bnd-soll-ukraine-offenbar-bald-daten-zu-zielen-in-russland-liefern/100275674.html",
-   "titel": "Ukraine-Krieg: BND soll Ukraine offenbar bald Daten zu Zielen in Russland liefern",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-bnd-soll-ukraine-offenbar-bald-daten-zu-zielen-in-russland-liefern/100275674.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-07T14:51:25.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Der Bundesnachrichtendienst erhält neue Befugnisse – und soll nach einem WDR-Bericht künftig auch in der Ukraine aktiver werden. In Moskau schrillen die Alarmglocken.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 13,
+  "tagesschau": 14,
   "DW": 7,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 2,
-  "Handelsblatt": 6,
+  "Handelsblatt": 3,
   "BBC World": 8,
   "NYT World": 21,
   "EIA Today in Energy": 1
