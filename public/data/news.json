@@ -1,7 +1,40 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-09T21:20:04.987Z",
+ "lastUpdated": "2026-12-09T22:24:11.290Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo",
+   "titel": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+   "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-09T21:41:34.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
+   "titel": "Colombia’s President Says He Was Targeted in a Drone Attack",
+   "link": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-09T21:38:48.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "President Abelardo De La Espriella said an explosive drone had targeted his helicopter, killing a person several blocks from the landing pad.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
+   "titel": "Liveblog Sachsen-Anhalt: + AfD-Regierung will Rundfunkstaatsverträge kündigen +",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-09T21:27:33.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Sachsen-Anhalts neue AfD-Landesregierung plant offenbar, sämtliche Rundfunkstaatsverträge zu kündigen. Ex-Kanzlerin Merkel bezeichnet die Wahl Siegmunds zum Ministerpräsidenten als \"Einschnitt in die Geschichte\".",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html",
    "titel": "Pakistan and Afghanistan Trade Strikes After Attack on Mining Project",
@@ -23,17 +56,6 @@
    "maerkte": [],
    "text": "Separate regional conflicts like the ones in Ukraine and Iran are threatening to merge. Some experts say the risks are too big to ignore.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
-   "titel": "Liveblog Sachsen-Anhalt: + AfD-Regierung will Rundfunkstaatsverträge kündigen +",
-   "link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-09T20:28:56.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Sachsen-Anhalts neue AfD-Landesregierung plant offenbar, sämtliche Rundfunkstaatsverträge zu kündigen. Ex-Kanzlerin Merkel bezeichnet die Wahl Siegmunds zum Ministerpräsidenten als \"Einschnitt in die Geschichte\".",
-   "sprache": "de"
   },
   {
    "id": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/banken-diederich-rueckt-in-deutsche-bank-vorstand-auf/100276522.html",
@@ -137,17 +159,6 @@
    ],
    "text": "Neue Standorte, mehr militärische Posten, moderne Waffensysteme: In Berlin hat Verteidigungsminister Pistorius die künftige Struktur der Bundeswehr vorgestellt. Ein ambitionierter Plan, der nicht alle überzeugt. Von C. Nagel.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo",
-   "titel": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-   "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-09T18:53:01.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
-   "sprache": "en"
   },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/esa-plant-eigene-bemannte-raumfahrt-gesamtkosten-von-zehn-milliarden-euro-201758842.html",
@@ -994,23 +1005,12 @@
    "maerkte": [],
    "text": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
-   "titel": "U.S. Plans to Oust Canadian Military From Key American-Led Exercises",
-   "link": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-08T14:57:26.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Internal communications reviewed by The Times reveal a deepening rift between two militaries that have spent decades working in solidarity.",
-   "sprache": "en"
   }
  ],
  "quellen": {
   "tagesschau": 12,
   "DW": 7,
-  "Spiegel Wirtschaft": 2,
+  "Spiegel Wirtschaft": 1,
   "FAZ Wirtschaft": 5,
   "Handelsblatt": 7,
   "BBC World": 12,
