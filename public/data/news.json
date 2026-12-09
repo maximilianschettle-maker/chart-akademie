@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-09T02:24:10.381Z",
+ "lastUpdated": "2026-12-09T03:24:09.560Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+   "titel": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+   "link": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-09T02:32:45.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The attack on Kingdom Tower was the latest in a string of recent strikes on the nation’s capital, underscoring the ability of the Iran-backed rebels in Yemen to hit deep inside Saudi Arabia.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
+   "titel": "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower",
+   "link": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-09T02:26:45.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Facing steep U.S. tariffs again, Vietnam is favoring a project in Hanoi that enriches the Trump family, on land linked to the developer of a Trump golf course.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.handelsblatt.com/technik/ki/ki-anthropic-verbietet-einsatz-von-claude-zum-knacken-von-verschluesselung/100276172.html",
    "titel": "KI: Anthropic verbietet Einsatz von Claude zum Knacken von Verschlüsselung",
@@ -985,17 +1007,6 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
-   "titel": "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower",
-   "link": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-07T15:15:10.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Facing steep U.S. tariffs again, Vietnam is favoring a project in Hanoi that enriches the Trump family, on land linked to the developer of a Trump golf course.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-krieg-bnd-soll-ukraine-offenbar-bald-daten-zu-zielen-in-russland-liefern/100275674.html",
    "titel": "Ukraine-Krieg: BND soll Ukraine offenbar bald Daten zu Zielen in Russland liefern",
    "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-bnd-soll-ukraine-offenbar-bald-daten-zu-zielen-in-russland-liefern/100275674.html",
@@ -1005,17 +1016,6 @@
    "maerkte": [],
    "text": "Der Bundesnachrichtendienst erhält neue Befugnisse – und soll nach einem WDR-Bericht künftig auch in der Ukraine aktiver werden. In Moskau schrillen die Alarmglocken.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-krieg-kiew-kommt-gegen-russland-militaerisch-in-die-offensive/100275578.html",
-   "titel": "Ukraine-Krieg: Kiew kommt militärisch in die Offensive – Verheerende Bilanz für Russlands Militär",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-kiew-kommt-gegen-russland-militaerisch-in-die-offensive/100275578.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-07T14:25:30.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die Ukraine stabilisiert die Front in wichtigen Abschnitten und gewinnt stellenweise Gelände zurück. Zugleich schafft es Russland offenbar nicht mehr, die Verluste auf dem Schlachtfeld auszugleichen.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1024,8 +1024,8 @@
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 2,
   "Handelsblatt": 6,
-  "BBC World": 9,
-  "NYT World": 20,
+  "BBC World": 8,
+  "NYT World": 21,
   "EIA Today in Energy": 1
  }
 }
