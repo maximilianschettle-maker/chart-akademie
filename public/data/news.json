@@ -1,16 +1,82 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-09T14:24:12.198Z",
+ "lastUpdated": "2026-12-09T15:24:17.391Z",
  "eintraege": [
   {
    "id": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
    "titel": "Liveblog Sachsen-Anhalt: ++ Merz sieht Demokratie nicht gefährdet ++",
    "link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
    "quelle": "tagesschau",
-   "zeit": "2026-12-09T14:21:22.000Z",
+   "zeit": "2026-12-09T15:20:17.000Z",
    "kategorie": "politik",
    "maerkte": [],
    "text": "Die Wahl eines AfD-Ministerpräsidenten ist aus Sicht von Kanzler Merz zwar eine \"Zäsur\", aber keine Gefahr für die Demokratie. Die Grünen werfen ihm allerdings Passivität vor. Bundespräsident Steinmeier mahnte die AfD, sich an das Grundgese",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html",
+   "titel": "Pakistan and Afghanistan Widen Their Conflict After Attack on Mining Project",
+   "link": "https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-09T14:54:20.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "An insurgent attack on Pakistan’s most ambitious mining project inflamed tensions between the two countries, expanding their ‘open war’ to a new region.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/koalition-in-der-spd-schlaegt-die-fassungslosigkeit-in-wut-um/100276377.html",
+   "titel": "Koalition: In der SPD schlägt die Fassungslosigkeit in Wut um – Wut auf den Kanzler",
+   "link": "https://www.handelsblatt.com/politik/deutschland/koalition-in-der-spd-schlaegt-die-fassungslosigkeit-in-wut-um/100276377.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-09T14:30:38.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die Verteidigungslinie nach der Wahl in Magdeburg von Merz und der CDU irritiert den Koalitionspartner. Die SPD sieht sich in ihren schlimmsten Befürchtungen bestätigt.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/israel-und-gaza-marokko-auf-schwierigem-kurs/a-80167887",
+   "titel": "Israel und Gaza: Marokko auf schwierigem Kurs",
+   "link": "https://www.dw.com/de/israel-und-gaza-marokko-auf-schwierigem-kurs/a-80167887?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-09T14:30:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Marokko will sich an einer Stabilisierungstruppe für Gaza beteiligen. Während Rabat Ausbildung und Hilfen für die Palästinenser betont, sieht Israel die Entwaffnung der Hamas als deren Aufgabe. Wie passt das zusammen?",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+   "titel": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+   "link": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-09T14:26:59.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The attack on Kingdom Tower was the latest in a string of Houthi strikes on the Saudi capital of Riyadh. The militia says they are retaliation for Saudi attacks in Yemen.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/china-eu-will-bei-handelskonflikten-kuenftig-ueber-nacht-zurueckschlagen/100274121.html",
+   "titel": "Europa: Handelskonflikte mit China – EU-Kommission will über Nacht zurückschlagen können",
+   "link": "https://www.handelsblatt.com/politik/international/china-eu-will-bei-handelskonflikten-kuenftig-ueber-nacht-zurueckschlagen/100274121.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-09T14:25:29.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Brüssel plant ein Notfallinstrument, um im Krisenfall innerhalb von Stunden Beschränkungen verhängen zu können. Die Kommission reagiert damit auf zunehmende Konflikte mit China und den USA.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/vulcan-energy-bewaehrungsprobe-fuer-die-deutsche-rohstoffpolitik/100270647.html",
+   "titel": "Deep Read: Ein Start-up aus der Pfalz wird zur Bewährungsprobe der deutschen Rohstoffpolitik",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/vulcan-energy-bewaehrungsprobe-fuer-die-deutsche-rohstoffpolitik/100270647.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-09T14:23:18.000Z",
+   "kategorie": "energie",
+   "maerkte": [],
+   "text": "Vulcan Energy soll Lithium aus Thermalwasser gewinnen. Scheitert das Vorzeigeprojekt des Rohstofffonds, gerät die Strategie der Bundesregierung ins Wanken. Die Industrie will gegensteuern.",
    "sprache": "de"
   },
   {
@@ -46,6 +112,17 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Brennende Barrikaden, geschlossene Schulen und blockierte Hauptstraßen: Im Streit um von der Regierung beschlagnahmten Sprengstoff haben Hisbollah-Anhänger weite Teile Beiruts lahmgelegt. Soldaten räumten die Straßen nach rund vier Stunden.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-merz-kuendigt-parteiausschluss-bei-zusammenarbeit-mit-afd-an/100137034.html",
+   "titel": "+++ Sachsen-Anhalt +++: Merz kündigt Parteiausschluss bei Zusammenarbeit mit AfD an – Linke protestieren mit Banner „Schämt euch, CDU“",
+   "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-merz-kuendigt-parteiausschluss-bei-zusammenarbeit-mit-afd-an/100137034.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-09T13:46:35.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Merz erteilt der AfD eine Absage im Bund +++ CDU-Chef kündigt Parteiausschluss bei Zusammenarbeit mit Weidel-Partei an +++ Grüne machen Merz Vorwürfe nach Siegmund-Wahl +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -161,17 +238,6 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
-   "titel": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
-   "link": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-09T11:46:57.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The attack on Kingdom Tower was the latest in a string of Houthi strikes on the Saudi capital of Riyadh. The militia says they are retaliation for Saudi attacks in Yemen.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
    "titel": "Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government",
    "link": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
@@ -268,6 +334,17 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "95 Flüge zum Mond und zurück - so viele Extra-Kilometer haben Fluggesellschaften laut einer Studie wegen des Iran-Kriegs zurücklegen müssen. Das hat auch Folgen für die Emissionen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/fachkraeftemangel-warum-muss-ein-lkw-fahrer-deutsch-auf-b1-niveau-sprechen-accg-201733597.html",
+   "titel": "Fachkräftemangel: „Warum muss ein Lkw-Fahrer Deutsch auf B1-Niveau sprechen?“",
+   "link": "https://www.faz.net/aktuell/wirtschaft/fachkraeftemangel-warum-muss-ein-lkw-fahrer-deutsch-auf-b1-niveau-sprechen-accg-201733597.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-09T09:39:34.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Es kommen schon heute weniger Zuwanderer nach Deutschland. Die Rechnung wird das Land bald bekommen. Und die Wahl von Ulrich Siegmund in Sachsen-Anhalt hat womöglich einen doppelten Effekt.",
    "sprache": "de"
   },
   {
@@ -928,93 +1005,16 @@
    "maerkte": [],
    "text": "Ukraine-Hilfen gestrichen, Medien und Kulturschaffende unter Druck gesetzt: Seit knapp einem Jahr regiert in Tschechien wieder der Rechtspopulist Babis. Kritiker werfen seiner Koalition vor, ein illiberales System aufzubauen. Von Marianne A",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/sachsen-anhalt-afd-kandidat-siegmund-scheitert-im-ersten-wahlgang/a-80164266",
-   "titel": "Sachsen-Anhalt: AfD-Kandidat Siegmund scheitert im ersten Wahlgang",
-   "link": "https://www.dw.com/de/sachsen-anhalt-afd-kandidat-siegmund-scheitert-im-ersten-wahlgang/a-80164266?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-08T09:59:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Nur eine Stimme fehlt Ulrich Siegmund im ersten Wahlgang zur Wahl als Ministerpräsident. Auch die Kandidatinnen von CDU und Linken erreichen keine Mehrheit. Wie es im Landtag von Magdeburg weitergeht, ist noch offen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/eeg-reform-koalition-einigt-sich-offenbar-bei-oekostrom-foerderung/100275945.html",
-   "titel": "EEG-Reform: Koalition einigt sich offenbar bei Ökostrom-Förderung",
-   "link": "https://www.handelsblatt.com/politik/deutschland/eeg-reform-koalition-einigt-sich-offenbar-bei-oekostrom-foerderung/100275945.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-08T09:14:57.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die schwarz-rote Koalition hatte bis zuletzt darum gestritten, wie Strom aus Wind und Sonne künftig gefördert wird. Nun steht wohl ein Kompromiss. Was sich ändern soll.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo",
-   "titel": "'I was frustrated at times but our set-up works': The couples whose careers seesaw",
-   "link": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-08T08:53:27.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/swiss-brutalism-so-vielfaeltig-ist-der-schweizer-betonbau-accg-201733071.html",
-   "titel": "Swiss Brutalism: Die Schweiz als Betonland",
-   "link": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/swiss-brutalism-so-vielfaeltig-ist-der-schweizer-betonbau-accg-201733071.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-08T08:41:59.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Einfamilienhäuser und viel mehr: Ein neuer Bildband zeigt die Vielfalt Schweizer Betonbauten. Zum Klotzen war das Material vielen Architekten zu schade.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/swiss-brutalism-bildband-zeigt-die-vielfalt-des-schweizer-betonbaus-accg-201733071.html",
-   "titel": "Swiss Brutalism: Die Schweiz als Betonland",
-   "link": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/swiss-brutalism-bildband-zeigt-die-vielfalt-des-schweizer-betonbaus-accg-201733071.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-08T08:41:59.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Einfamilienhäuser und viel mehr: Ein neuer Bildband zeigt die Vielfalt Schweizer Betonbauten. Zum Klotzen war das Material vielen Architekten zu schade.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/ulrich-siegmund-saxony-anhalt",
-   "titel": "Who is Ulrich Siegmund?",
-   "link": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/ulrich-siegmund-saxony-anhalt",
-   "quelle": "NYT World",
-   "zeit": "2026-12-08T08:29:38.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Ulrich Siegmund, 36, once sold air fresheners. Now his far-right party is the favorite to win a state election in eastern Germany on Sunday.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/innenpolitik/minsterpraesident-sachsen-anhalt-wahl-100.html",
-   "titel": "So läuft die Ministerpräsidentenwahl in Sachsen-Anhalt ab",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/minsterpraesident-sachsen-anhalt-wahl-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-08T08:24:07.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Der Landtag von Sachsen-Anhalt ist zur Ministerpräsidentenwahl zusammengekommen. Wie läuft die Wahl ab? Welche Mehrheiten sind erforderlich? Und was passiert, falls kein Kandidat gewählt wird? Von Kolja Schwartz und Frank Bräutigam.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 14,
-  "DW": 5,
+  "tagesschau": 13,
+  "DW": 6,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 4,
-  "Handelsblatt": 3,
+  "Handelsblatt": 4,
   "BBC World": 15,
-  "NYT World": 25,
+  "NYT World": 26,
   "EIA Today in Energy": 1
  }
 }
