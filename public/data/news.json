@@ -1,7 +1,64 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-09T12:24:12.869Z",
+ "lastUpdated": "2026-12-09T13:24:10.693Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
+   "titel": "Liveblog Sachsen-Anhalt:++ Steinmeier warnt AfD vor Verstößen gegen Grundgesetz ++",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-09T13:23:52.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Bundespräsident Steinmeier hat die neue AfD-Landesregierung in Sachsen-Anhalt erneut an ihre Pflichten aus dem Grundgesetz erinnert und sie vor Verstößen gewarnt.Nach der Siegmund-Wahl werfen die Grünen Bundeskanzler Merz Passivität vor.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-fed-100.html",
+   "titel": "Marktbericht: Trump attackiert US-Notenbank vor Zinsentscheid",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-fed-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-09T13:22:13.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "An den Kapitalmärkten gibt es keine Zweifel: Die US-Notenbank Federal Reserve (Fed) wird am Abend die Zinsen weiter erhöhen. Störfeuer kommt aber weiter aus dem politischen Washington. Von Robert Minde.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
+   "titel": "Anthropic tries to block Claude AI from being used to crack security systems",
+   "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-09T13:08:04.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o",
+   "titel": "Iran in public shutdown over flu outbreak and gas shortages",
+   "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-09T12:49:43.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/wirtschaft/konjunktur/diw-prognose-steigende-inflation-wachstum-100.html",
+   "titel": "DIW erwartet weniger Wachstum für Deutschland",
+   "link": "https://www.tagesschau.de/wirtschaft/konjunktur/diw-prognose-steigende-inflation-wachstum-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-09T12:36:58.000Z",
+   "kategorie": "energie",
+   "maerkte": [],
+   "text": "Das Deutsche Institut für Wirtschaftsforschung hat seine Wachstumsprognosen für die deutsche Wirtschaft für die kommenden Jahre gesenkt. Gründe dafür sind hohe Energiepreise und Zinsen. Die aktuelle Erholung werde vom Staat getragen.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html",
    "titel": "Trump Insists Putin Wants Peace. Europe Isn’t Buying It.",
@@ -14,14 +71,14 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
-   "titel": "Liveblog Sachsen-Anhalt: ++ Grüne machen Bundeskanzler Merz Vorwürfe ++",
-   "link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-09T11:53:56.000Z",
+   "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-jetzt-live-kanzler-merz-stellt-sich-fragen-der-abgeordneten/100137034.html",
+   "titel": "+++ Sachsen-Anhalt +++: Jetzt live – Kanzler Merz stellt sich Fragen der Abgeordneten",
+   "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-jetzt-live-kanzler-merz-stellt-sich-fragen-der-abgeordneten/100137034.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-09T12:12:36.000Z",
    "kategorie": "politik",
    "maerkte": [],
-   "text": "Nach der Siegmund-Wahl in Sachsen-Anhalt werfen die Grünen Bundeskanzler Merz Passivität vor. AfD-Co-Chefin Weidel kündigte drastische Kürzungen für das Bundesland an. Außerdem forderte sie die anderen Parteien zur Zusammenarbeit auf.",
+   "text": "Die Linke protestieren bei Rede von Friedrich Merz mit Banner +++ Grüne machen Merz Vorwürfe nach Siegmund-Wahl +++ Lies: Werden keine sensiblen Infos mit Sachsen-Anhalt teilen +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -146,17 +203,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
-   "titel": "Anthropic tries to block Claude AI from being used to crack security systems",
-   "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-09T09:49:37.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.tagesschau.de/wirtschaft/luftfahrt-umwege-irankrieg-100.html",
    "titel": "Airlines fliegen wegen Iran-Krieg 73 Millionen Kilometer Umweg",
    "link": "https://www.tagesschau.de/wirtschaft/luftfahrt-umwege-irankrieg-100.html",
@@ -210,17 +256,6 @@
    "maerkte": [],
    "text": "Die vom Iran unterstützte Huthi-Miliz attackiert weiter Saudi-Arabien. Bundeskanzler Friedrich Merz nennt Regierungswechsel in Sachsen-Anhalt \"tiefe Zäsur\". Der DW-Nachrichtenüberblick.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o",
-   "titel": "Iran in public shutdown over flu outbreak and gas shortages",
-   "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-09T07:55:55.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
-   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/inland/innenpolitik/afd-ministerpraesident-sachsen-anhalt-folgen-100.html",
@@ -333,6 +368,17 @@
    "maerkte": [],
    "text": "Facing steep U.S. tariffs again, Vietnam is favoring a project in Hanoi that enriches the Trump family, on land linked to the developer of a Trump golf course.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.spiegel.de/wirtschaft/service/strompreise-warum-strom-in-deutschland-so-teuer-ist-a-d59c44ef-4abd-483f-999f-758565a36cef",
+   "titel": "Strompreise: Warum Strom in Deutschland so teuer ist",
+   "link": "https://www.spiegel.de/wirtschaft/service/strompreise-warum-strom-in-deutschland-so-teuer-ist-a-d59c44ef-4abd-483f-999f-758565a36cef#ref=rss",
+   "quelle": "Spiegel Wirtschaft",
+   "zeit": "2026-12-09T00:23:00.000Z",
+   "kategorie": "energie",
+   "maerkte": [],
+   "text": "Viele Versorger erhöhen dieser Tage die Strompreise, sogar der Atomausstieg macht wieder Schlagzeilen. Tatsächlich ist Elektrizität nur in einem anderen EU-Staat noch teurer als in Deutschland. Das hat vor allem drei Gründe.",
+   "sprache": "de"
   },
   {
    "id": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-anthropic-verbietet-einsatz-von-claude-zum-knacken-von-verschluesselung/100276172.html",
@@ -960,60 +1006,14 @@
    "maerkte": [],
    "text": "Kurzbesuch in Peking: Bei Gesprächen von Außenminister Wadephul ging es um Chinas Einfluss auf Russland im Krieg gegen die Ukraine. Themen außerdem: Das Ungleichgewicht im Handel - und der Schnee. Von Nicole Markwald.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/russland-krieg-verluste-100.html",
-   "titel": "Laut NATO 700.000 gefallene russische Soldaten seit Kriegsbeginn",
-   "link": "https://www.tagesschau.de/ausland/europa/russland-krieg-verluste-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-08T07:17:33.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "Weder Russland noch die Ukraine machen Angaben zu gefallenen Soldaten. NATO-Generalsekretär Rutte geht davon aus, dass bislang 700.000 russische Soldaten starben. Chancen für baldige Friedensverhandlungen sieht er aber nicht.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-erste-demonstranten-in-magdeburg-wahl-beginnt-um-930-uhr/100137034.html",
-   "titel": "+++ Sachsen-Anhalt +++: Erste Demonstranten in Magdeburg – Wahlgang beginnt um 9:30 Uhr",
-   "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-erste-demonstranten-in-magdeburg-wahl-beginnt-um-930-uhr/100137034.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-08T07:13:26.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Linke geht mit eigener Kandidatin in ersten Wahlgang +++ SPD und Grüne wollen CDU-Kandidatin wählen +++ Frei und Hoppermann warnen CDU-Abgeordnete vor Siegmund-Wahl +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/us-haushalt-trump-droht-mit-truppenabzug-aus-europa/100275885.html",
-   "titel": "US-Haushalt: Trump droht mit Truppenabzug aus Europa",
-   "link": "https://www.handelsblatt.com/politik/international/us-haushalt-trump-droht-mit-truppenabzug-aus-europa/100275885.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-08T06:21:25.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Im Streit um den Haushalt in den USA droht in Kürze wieder eine Finanzierungslücke. Trump macht deshalb Druck auf die Demokraten – und will notfalls die Unterstützung für die Ukraine einstellen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html",
-   "titel": "Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa",
-   "link": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-08T06:03:14.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "In den USA verhandeln Republikaner und Demokraten über einen neuen Haushalt. Sollte bis Freitag keine Einigung gefunden werden, könnten US-Truppen aus Europa abgezogen werden, droht Präsident Trump.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 13,
+  "tagesschau": 15,
   "DW": 6,
-  "Spiegel Wirtschaft": 2,
-  "FAZ Wirtschaft": 5,
-  "Handelsblatt": 4,
+  "Spiegel Wirtschaft": 3,
+  "FAZ Wirtschaft": 4,
+  "Handelsblatt": 2,
   "BBC World": 14,
   "NYT World": 25,
   "EIA Today in Energy": 1
