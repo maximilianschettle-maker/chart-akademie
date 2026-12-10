@@ -1,13 +1,24 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-10T22:24:29.016Z",
+ "lastUpdated": "2026-12-10T23:24:07.268Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o",
+   "titel": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+   "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-10T23:23:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
    "titel": "Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote",
    "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
    "quelle": "NYT World",
-   "zeit": "2026-12-10T22:21:10.000Z",
+   "zeit": "2026-12-10T23:22:25.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.",
@@ -18,21 +29,21 @@
    "titel": "Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister",
    "link": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-10T22:09:25.000Z",
+   "zeit": "2026-12-10T23:21:45.000Z",
    "kategorie": "politik",
    "maerkte": [],
    "text": "Mr. Eisenkot, a center-right opposition leader, denied Benjamin Netanyahu’s far-right government another term by forming an unwieldy coalition and vowing to close a chapter “of rupture and division.”",
    "sprache": "en"
   },
   {
-   "id": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o",
-   "titel": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
-   "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-10T21:51:00.000Z",
-   "kategorie": "konflikte",
+   "id": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/itamar-ben-gvir-pulled-israel-to-the-far-right-hes-out-but-his-influence-lingers",
+   "titel": "Itamar Ben-Gvir pulled Israel to the far right. He’s out, but his influence lingers.",
+   "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/itamar-ben-gvir-pulled-israel-to-the-far-right-hes-out-but-his-influence-lingers",
+   "quelle": "NYT World",
+   "zeit": "2026-12-10T23:00:05.000Z",
+   "kategorie": "politik",
    "maerkte": [],
-   "text": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
+   "text": "Itamar Ben-Gvir, Israel’s hard-line national security minister, did not make gains in the national elections and will sit out the next coalition. A government without him would be more moderate, experts say.",
    "sprache": "en"
   },
   {
@@ -1006,17 +1017,6 @@
    "maerkte": [],
    "text": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-das-scheitern-der-cdu-und-ihres-vorsitzenden-friedrich-merz/100276107.html",
-   "titel": "Kommentar: Das Scheitern der CDU und ihres Vorsitzenden Friedrich Merz",
-   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-das-scheitern-der-cdu-und-ihres-vorsitzenden-friedrich-merz/100276107.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-09T12:53:54.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die CDU geht wie die SPD den Weg des Abstiegs. Die Wahl des AfD-Ministerpräsidenten ist nur ein Symptom. Die Partei muss wieder das Ohr am Volk haben, will sie eine Volkspartei bleiben.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1026,7 +1026,7 @@
   "FAZ Wirtschaft": 5,
   "Handelsblatt": 3,
   "BBC World": 13,
-  "NYT World": 22,
+  "NYT World": 23,
   "EIA Today in Energy": 1
  }
 }
