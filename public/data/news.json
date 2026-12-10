@@ -1,17 +1,52 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-10T01:24:13.154Z",
+ "lastUpdated": "2026-12-10T03:24:12.782Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-afd-machtuebernahme-setzt-merz-unter-druck/100276136.html",
+   "titel": "Sachsen-Anhalt: AfD-Machtübernahme setzt Merz unter Druck",
+   "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-afd-machtuebernahme-setzt-merz-unter-druck/100276136.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-10T03:08:42.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die SPD sieht die Regierungskoalition mit der Union nach der Siegmund-Wahl belastet. Parteienforscher warnen vor einem Autoritätsverlust des Bundeskanzlers und einer „Erosion der Brandmauer“.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
    "titel": "Colombia’s President Says He Was Targeted in a Drone Attack",
    "link": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-10T00:55:22.000Z",
+   "zeit": "2026-12-10T03:05:38.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "President Abelardo De La Espriella said a drone armed with explosives had targeted his helicopter. Instead, it killed a woman blocks from the landing pad.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/unternehmen/energie/energie-experten-halten-kuerzung-bei-gasversorgung-im-februar-fuer-realistisch/100273808.html",
+   "titel": "Energie: Experten halten Kürzung bei Gasversorgung im Februar für realistisch",
+   "link": "https://www.handelsblatt.com/unternehmen/energie/energie-experten-halten-kuerzung-bei-gasversorgung-im-februar-fuer-realistisch/100273808.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-10T03:02:39.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "gas"
+   ],
+   "text": "Die Gasspeicher leeren sich schneller als prognostiziert. Die Gefahr wächst, dass am Ende des Winters nicht mehr alle versorgt werden können – selbst, wenn noch Gas in den Speichern ist.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/usa-trump-beraet-mit-konzernchefs-ueber-cyberrisiken-durch-ki/29669594.html",
+   "titel": "+++ USA unter Trump +++: Trump berät mit Konzernchefs über Cyberrisiken durch KI",
+   "link": "https://www.handelsblatt.com/politik/international/usa-trump-beraet-mit-konzernchefs-ueber-cyberrisiken-durch-ki/29669594.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-10T01:23:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "KI-Angriffe auf Arbeitslosenhilfe in mindestens 17 US-Staaten +++ US-Senat blockiert Veto gegen Trumps Atomabkommen mit Saudi-Arabien nur knapp +++ Kommunikationsdirektor des Weißen Hauses geht +++ Der Newsblog.",
+   "sprache": "de"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/usa-us-repraesentantenhaus-billigt-uebergangshaushalt-senatspaket-scheitert/100276562.html",
@@ -692,7 +727,7 @@
    "titel": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
    "link": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-09T03:38:55.000Z",
+   "zeit": "2026-12-09T03:38:56.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Prime Minister Donald Tusk of Poland joined a parade of European leaders meeting with top Chinese officials, hoping to alter Beijing’s approach to the war in Ukraine and to trade.",
@@ -974,47 +1009,14 @@
    "maerkte": [],
    "text": "Since the Iran-backed Houthis took control of the Bab al-Mandab Strait, every trip out to sea has become a gamble for Yemeni fishermen who have made a living on the water for generations. Even if they return without being shot, most locals ",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/video/world/middleeast/100000011289970/israel-government-eisenkot-coalition.html",
-   "titel": "Why Israel’s Emerging Government Appears Fragile",
-   "link": "https://www.nytimes.com/video/world/middleeast/100000011289970/israel-government-eisenkot-coalition.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-08T16:04:26.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Gadi Eisenkot announced that he was ready to form Israel’s next government, aiming to fulfill his pledge to oust Benjamin Netanyahu. Our reporter Aaron Boxerman, who covers Israel and the broader Middle East, explains the coalition’s fragil",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/fintech-branche-unter-druck-hacker-greifen-deutsche-fintechs-an/100275700.html",
-   "titel": "Cyberangriffe: Finanzbranche unter Druck: Hacker greifen deutsche Fintechs und Konzerne an",
-   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/fintech-branche-unter-druck-hacker-greifen-deutsche-fintechs-an/100275700.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-08T15:48:53.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "KI erhöht die Gefahren für die Finanzbranche: Hacker attackieren zwei deutsche Start-ups. Auch Munich Re registriert einen Angriff – und reagiert drastisch.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/meinung/kolumnen/kolumne-out-of-the-box-macht-schamlosigkeit-erfolgreicher/100275807.html",
-   "titel": "Kolumne „Out of the box“: Macht Schamlosigkeit erfolgreicher?",
-   "link": "https://www.handelsblatt.com/meinung/kolumnen/kolumne-out-of-the-box-macht-schamlosigkeit-erfolgreicher/100275807.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-08T15:46:37.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Früher war die öffentliche Bloßstellung eine Strafe, heute wird sie einkalkuliert. Verantwortung und Scham verlieren an Kraft – nicht nur bei Jensen Huang.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 12,
+  "tagesschau": 11,
   "DW": 7,
   "Spiegel Wirtschaft": 1,
   "FAZ Wirtschaft": 5,
-  "Handelsblatt": 7,
+  "Handelsblatt": 8,
   "BBC World": 12,
   "NYT World": 25,
   "EIA Today in Energy": 1
