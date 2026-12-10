@@ -1,17 +1,63 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-10T18:24:16.328Z",
+ "lastUpdated": "2026-12-10T19:24:14.773Z",
  "eintraege": [
   {
    "id": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
    "titel": "Live Updates: Eisenkot Makes Case to Israel’s Parliament Before Vote on New Government",
    "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
    "quelle": "NYT World",
-   "zeit": "2026-12-10T18:21:16.000Z",
+   "zeit": "2026-12-10T19:20:56.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Gadi Eisenkot told lawmakers he would “change the direction” of the country before a vote that could allow him to replace Benjamin Netanyahu, who defended his record as prime minister and attacked his rival’s coalition.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.dw.com/de/afd-in-sachsen-anhalt-wie-setzt-das-die-bundesregierung-unter-druck/a-80190186",
+   "titel": "AfD in Sachsen-Anhalt: Wie setzt das die Bundesregierung unter Druck?",
+   "link": "https://www.dw.com/de/afd-in-sachsen-anhalt-wie-setzt-das-die-bundesregierung-unter-druck/a-80190186?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-10T18:58:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die Wahl eines AfD-Ministerpräsidenten in Sachsen-Anhalt erschüttert auch die Regierungskoalition in Berlin. Ministerpräsident Siegmund kam zum ersten Treffen mit seinen Länderkollegen nach Berlin.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html",
+   "titel": "Twin Drone Attacks in Colombia Signal Growing Targeting of Cities",
+   "link": "https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-10T18:57:04.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Cheap explosive drones, once concentrated on rural battlefields, are increasingly threatening civilians in cities and towns.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-china-zollstreit-pause-trump-100.html",
+   "titel": "Trump will Zollpause mit China verlängern - weitere Gespräche geplant",
+   "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-china-zollstreit-pause-trump-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-10T18:37:29.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Im Zollstreit zwischen den USA und China gilt derzeit noch eine Pause, doch die Frist dafür endet im Januar. US-Präsident Trump hat nun eine Verlängerung in Aussicht gestellt. Beim G20-Gipfel will er mit Präsident Xi über das Thema beraten.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/nvidia-legt-quartalsbericht-in-letzter-sekunde-vor-wie-das-bei-investoren-in-der-vergangenheit-ankam-201758970.html",
+   "titel": "Nvidia legt Quartalsbericht vor: Harmlos oder Warnsignal?",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/nvidia-legt-quartalsbericht-in-letzter-sekunde-vor-wie-das-bei-investoren-in-der-vergangenheit-ankam-201758970.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-10T18:17:25.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "halbleiter"
+   ],
+   "text": "Das Verschieben von Quartalsbilanzen sorgt immer für Unsicherheit unter Investoren. So wie jetzt bei Nvidia kriegen auch andere Unternehmen manchmal noch die Kurve – und manche nicht.",
+   "sprache": "de"
   },
   {
    "id": "https://www.handelsblatt.com/politik/deutschland/interview-die-mitte-ist-nicht-gescheitert-aber-sie-kann-scheitern/100276453.html",
@@ -971,60 +1017,16 @@
    "maerkte": [],
    "text": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/unternehmen/dienstleister/reisebranche-tourismusjahr-2026-ein-ausreisser-oder-neue-realitaet/100275596.html",
-   "titel": "Reisebranche: Tourismusjahr 2026 – Ausnahme oder die neue Realität?",
-   "link": "https://www.handelsblatt.com/unternehmen/dienstleister/reisebranche-tourismusjahr-2026-ein-ausreisser-oder-neue-realitaet/100275596.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-09T10:19:03.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "2026 war für die Reisebranche schwierig, vor allem wegen des Irankriegs. Tui spricht von einem Ausnahmejahr und will sich 2027 wieder den Rekordwerten von 2025 annähern.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/08/world/europe/southport-attack-george-cross-awarded.html",
-   "titel": "Girl, 7, Receives U.K.’s Top Civilian Honor for Bravery in Southport Attack",
-   "link": "https://www.nytimes.com/2026/12/08/world/europe/southport-attack-george-cross-awarded.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-09T10:14:52.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The girl was awarded the George Cross for shielding two other young children during the attack, which left three others dead in 2024.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/mobilitaet/ratgeber-service/eu-importvorgabe-werden-importierte-hybride-jetzt-knapp/100276304.html",
-   "titel": "EU-Importvorgabe: Werden importierte Hybride jetzt knapp?",
-   "link": "https://www.handelsblatt.com/mobilitaet/ratgeber-service/eu-importvorgabe-werden-importierte-hybride-jetzt-knapp/100276304.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-09T10:00:58.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Nach den E-Auto-Zöllen kommt nun die Hybrid-Quote: Die EU will die eigene Autoindustrie vor China schützen. Das wird den Markt mindestens kurzfristig aufwirbeln.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/luftfahrt-irankrieg-zwingt-airlines-zu-millionen-extra-kilometern/a-80175716",
-   "titel": "Luftfahrt: Irankrieg zwingt Airlines zu Millionen Extra-Kilometern",
-   "link": "https://www.dw.com/de/luftfahrt-irankrieg-zwingt-airlines-zu-millionen-extra-kilometern/a-80175716?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-09T09:54:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Lufträume über Kriegsgebieten sind für zivile Flugzeuge tabu. Das gilt für die Ukraine ebenso wie für den Iran. Und allein der Krieg am Golf hat die Airlines zu Umwegen von 73 Millionen Kilometern gezwungen.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 12,
+  "tagesschau": 11,
   "DW": 8,
   "Spiegel Wirtschaft": 0,
   "FAZ Wirtschaft": 4,
   "Handelsblatt": 4,
   "BBC World": 11,
-  "NYT World": 23,
+  "NYT World": 24,
   "EIA Today in Energy": 1
  }
 }
