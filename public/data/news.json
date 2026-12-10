@@ -1,16 +1,82 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-10T19:24:14.773Z",
+ "lastUpdated": "2026-12-10T20:24:15.187Z",
  "eintraege": [
   {
    "id": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
-   "titel": "Live Updates: Eisenkot Makes Case to Israel’s Parliament Before Vote on New Government",
+   "titel": "Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote",
    "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
    "quelle": "NYT World",
-   "zeit": "2026-12-10T19:20:56.000Z",
+   "zeit": "2026-12-10T20:21:48.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Gadi Eisenkot told lawmakers he would “change the direction” of the country before a vote that could allow him to replace Benjamin Netanyahu, who defended his record as prime minister and attacked his rival’s coalition.",
+   "text": "Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu, Israel’s longtime prime minister.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go",
+   "titel": "Gunmen kill teacher and abduct students in Nigeria school raid",
+   "link": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-10T20:21:05.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Three students have been rescued since Tuesday's attack, police say, while at least 23 remain in captivity.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-new-government-eisenkot-golan.html",
+   "titel": "Yair Golan Could Replace Itamar Ben-Gvir in Israel’s New Government",
+   "link": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-new-government-eisenkot-golan.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-10T19:51:22.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "The coalition partners expected to assume positions in an Eisenkot government include Avigdor Liberman, Liran Avisar Ben Horin, Yair Lapid, Yaakov Asher and Yair Golan.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/chinas-wto-beitritt-vor-25-jahren-ein-riesiger-strategischer-fehler-und-moralisch-dennoch-richtig-201759216.html",
+   "titel": "Chinas WTO-Beitritt: Ein riesiger strategischer Fehler und moralisch dennoch richtig",
+   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/chinas-wto-beitritt-vor-25-jahren-ein-riesiger-strategischer-fehler-und-moralisch-dennoch-richtig-201759216.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-10T19:50:50.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Vor 25 Jahren trat China der WTO bei. Kaum ein Datum steht so sehr für den Niedergang des Westens. Vielleicht war der Beitritt dennoch richtig.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/10/world/asia/korea-supreme-court-impeach.html",
+   "titel": "​In a First, South Korea’s Supreme Court Chief Justice Is Impeached",
+   "link": "https://www.nytimes.com/2026/12/10/world/asia/korea-supreme-court-impeach.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-10T19:44:30.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "​The push to remove Jo Hee-de illustrated the political polarization in South Korea. The Constitutional Court has the final say on his fate.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o",
+   "titel": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+   "link": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-10T19:23:11.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Nine people were still missing following the attack on Wednesday, local authorities said.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
+   "titel": "How the U.S. Economic War Broke Iran’s Once-Praised Health System",
+   "link": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-10T19:22:50.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "A U.S. push to isolate Iran with a naval blockade, punishing sanctions and other economic measures has led to shortages and soaring costs of medicines, vaccines and treatments.",
    "sprache": "en"
   },
   {
@@ -61,7 +127,7 @@
   },
   {
    "id": "https://www.handelsblatt.com/politik/deutschland/interview-die-mitte-ist-nicht-gescheitert-aber-sie-kann-scheitern/100276453.html",
-   "titel": "Interview: Peter Altmaier warnt CDU und Kanzler Merz: „Die Mitte kann scheitern“",
+   "titel": "Interview: Peter Altmaier zur Siegmund-Wahl: „Ich fürchte, wir müssen heute von einer Staatskrise sprechen“",
    "link": "https://www.handelsblatt.com/politik/deutschland/interview-die-mitte-ist-nicht-gescheitert-aber-sie-kann-scheitern/100276453.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-10T18:00:00.000Z",
@@ -169,17 +235,6 @@
    "maerkte": [],
    "text": "Siegmund schweigt bei erster Ministerpräsidentenkonferenz +++ Wagenknecht schlägt Moskau-Reise von Ulrich Siegmund vor +++ Sachsen-Anhalts Finanzminister Kurth erlässt Haushaltssperre +++ Der Newsblog.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
-   "titel": "How the U.S. Economic War Broke Iran’s Once-Praised Health System",
-   "link": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-10T14:50:54.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "A U.S. push to isolate Iran with a naval blockade, punishing sanctions and other economic measures has led to shortages and soaring costs of medicines, vaccines and treatments.",
-   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/eu-gipfel-eu-vertagt-entscheidung-ueber-haushalt-auf-januar/100276769.html",
@@ -292,17 +347,6 @@
    "maerkte": [],
    "text": "Die KI-Forschung produziert mehr Studien, als Menschen prüfen können. Also prüft die KI mit, oft heimlich. Auf der wichtigsten Konferenz des Fachs wird das selbst zum Forschungsgegenstand.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/10/world/asia/korea-supreme-court-impeach.html",
-   "titel": "​In a First, South Korea’s Supreme Court Chief Justice Is Impeached",
-   "link": "https://www.nytimes.com/2026/12/10/world/asia/korea-supreme-court-impeach.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-10T11:05:24.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "​The push to remove Jo Hee-de illustrated the political polarization in South Korea. The Constitutional Court has the final say on his fate.",
-   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/ausland/amerika/kolumbien-drohnenangriff-100.html",
@@ -973,59 +1017,15 @@
    "maerkte": [],
    "text": "Das Deutsche Institut für Wirtschaftsforschung hat seine Wachstumsprognosen für die deutsche Wirtschaft für die kommenden Jahre gesenkt. Gründe dafür sind hohe Energiepreise und Zinsen. Die aktuelle Erholung werde vom Staat getragen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html",
-   "titel": "Trump Insists Putin Wants Peace. Europe Isn’t Buying It.",
-   "link": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-09T12:17:18.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "European leaders are eager to end Russia’s war against Ukraine, but not on Moscow’s terms, so despite President Trump’s assurances, they are making plans for continued fighting.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/koalition-verschiebt-beschluss-zur-autobahn-gmbh-finanzreform-accg-201759385.html",
-   "titel": "Diese Woche Geplant: Koalition verschiebt Beschluss zur Autobahn-Reform",
-   "link": "https://www.faz.net/aktuell/wirtschaft/koalition-verschiebt-beschluss-zur-autobahn-gmbh-finanzreform-accg-201759385.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-09T11:11:58.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die Autobahngesellschaft des Bundes soll mehr finanzielle Spielräume bekommen. In der schwarz-roten Koalition aber gibt es noch Beratungsbedarf.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/12-uhr-regel-an-tankstellen-koalition-plant-abschaffung-zum-jahreswechsel-accg-201759192.html",
-   "titel": "Tankstellen: 12-Uhr-Regel soll schon wieder fallen",
-   "link": "https://www.faz.net/aktuell/wirtschaft/12-uhr-regel-an-tankstellen-koalition-plant-abschaffung-zum-jahreswechsel-accg-201759192.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-09T10:37:21.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Autofahrer müssen sich ab Januar wieder einmal umstellen. Das seit April geltende Gesetz war immer wieder scharf kritisiert worden.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
-   "titel": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-   "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-09T10:33:42.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
-   "sprache": "en"
   }
  ],
  "quellen": {
   "tagesschau": 11,
   "DW": 8,
   "Spiegel Wirtschaft": 0,
-  "FAZ Wirtschaft": 4,
-  "Handelsblatt": 4,
-  "BBC World": 11,
+  "FAZ Wirtschaft": 5,
+  "Handelsblatt": 3,
+  "BBC World": 12,
   "NYT World": 24,
   "EIA Today in Energy": 1
  }
