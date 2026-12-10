@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-10T09:24:11.218Z",
+ "lastUpdated": "2026-12-10T09:47:21.987Z",
  "eintraege": [
+  {
+   "id": "https://www.dw.com/de/h%C3%BCttenstadt-ohne-metallarbeiter-was-geschieht-in-krywyj-rih/a-80181573",
+   "titel": "Hüttenstadt ohne Metallarbeiter: Was geschieht in Krywyj Rih?",
+   "link": "https://www.dw.com/de/hüttenstadt-ohne-metallarbeiter-was-geschieht-in-krywyj-rih/a-80181573?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-10T09:41:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Metallindustrie-Giganten im ukrainischen Krywyj Rih drosseln ihre Produktion, einige Werke stehen still. Wie wirkt sich Russlands Krieg auf das dortige Leben aus? Die DW hat sich vor Ort umgeschaut.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
    "titel": "Colombia’s President Says He Was Targeted in a Drone Attack",
@@ -1000,22 +1011,11 @@
    "maerkte": [],
    "text": "Erstmals bekommt ein Bundesland in Deutschland mit Ulrich Siegmund einen Ministerpräsidenten aus den Reihen der AfD. Medien und Politiker im Ausland finden dafür klare Worte.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
-   "titel": "Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party",
-   "link": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-08T19:04:59.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Gadi Eisenkot has prioritized replacing Prime Minister Benjamin Netanyahu over the military drafting of ultra-Orthodox men. A vote to form a new government could come Thursday.",
-   "sprache": "en"
   }
  ],
  "quellen": {
   "tagesschau": 11,
-  "DW": 8,
+  "DW": 9,
   "Spiegel Wirtschaft": 0,
   "FAZ Wirtschaft": 4,
   "Handelsblatt": 5,
