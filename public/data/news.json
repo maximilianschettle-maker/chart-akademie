@@ -1,7 +1,73 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-10T11:24:11.311Z",
+ "lastUpdated": "2026-12-10T12:24:12.028Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/wirtschaft/finanzen/finanzkriminalitaet-vermoegen-100.html",
+   "titel": "Kriminelles Vermögen einziehen - warum ist es so schwer?",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/finanzkriminalitaet-vermoegen-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-10T12:17:54.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Kriminelle Clans sind trickreich bei der Geldwäsche. Der Staat scheitert oft am Nachweis, dass Vermögen aus Straftaten stammt. Das Land Berlin will die Beweislast umdrehen, der Bund setzt auf ein neues Zollgesetz. Was hilft? Von S. Kleine.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c60evy415n7eo",
+   "titel": "Nigeria demands justice after citizen is shot dead by South African police",
+   "link": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-10T12:14:04.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Xenophobic attacks targeting foreign nationals, including Nigerians, have risen in South Africa",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
+   "titel": "As Ukraine War Weighs on Russians, Putin Holds Marathon Annual News Conference",
+   "link": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-10T11:36:39.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "President Vladimir V. Putin used his annual news conference to issue a broadside against Ukraine’s European allies.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/meinung/gastbeitraege/gastkommentar-afd-erfolg-beruht-auf-problem-ueber-das-berlin-ungern-spricht/100276621.html",
+   "titel": "Gastkommentar: Hinter dem AfD-Erfolg steckt ein Problem, über das Berlin ungern spricht",
+   "link": "https://www.handelsblatt.com/meinung/gastbeitraege/gastkommentar-afd-erfolg-beruht-auf-problem-ueber-das-berlin-ungern-spricht/100276621.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-10T11:34:57.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Migration, Protest, Osten: Die üblichen Erklärungen greifen zu kurz. Ex-Finanzminister Christian Lindner sieht drei Lehren aus der Wahl, die der politischen Klasse nicht gefallen dürften.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/eu-militaertransporte-krisenfall-102.html",
+   "titel": "EU-Einigung: Militärtransporte haben im Krisenfall Vorfahrt",
+   "link": "https://www.tagesschau.de/ausland/europa/eu-militaertransporte-krisenfall-102.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-10T11:34:44.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die EU hat sich auf ein Notfallsystem für Militärtransporte geeinigt. Im Krisenfall sollen Züge mit Panzern Vorrang haben - Personenzüge müssten in dem Fall warten. Deutschland spielt dabei eine Schlüsselrolle.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/technik/ki/gipfeltreffen-der-ki-forscher-die-wissenschaft-ist-in-der-krise/100275662.html",
+   "titel": "NeurIPS-Konferenz: Gipfeltreffen der KI-Forscher: „Die Wissenschaft ist in der Krise“",
+   "link": "https://www.handelsblatt.com/technik/ki/gipfeltreffen-der-ki-forscher-die-wissenschaft-ist-in-der-krise/100275662.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-10T11:23:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Bei der wichtigsten Wissenschaftskonferenz für KI gibt es mehr Einreichungen denn je. Das bringt das etablierte Verfahren der Kontrolle ins Wanken – und Konflikte um die naheliegende Lösung.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/10/world/asia/korea-supreme-court-impeach.html",
    "titel": "​In a First, South Korea’s Supreme Court Chief Justice Is Impeached",
@@ -57,17 +123,6 @@
     "ruestung"
    ],
    "text": "At least 40 civilians have been killed as the war in Ukraine increasingly spills into European waters, endangering merchant seafarers and testing the Western military alliance.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
-   "titel": "As Ukraine War Weighs on Russians, Putin Holds Marathon Annual News Conference",
-   "link": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-10T09:57:41.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "President Vladimir V. Putin’s annual news conference is a centerpiece of the Kremlin’s domestic public relations effort.",
    "sprache": "en"
   },
   {
@@ -138,17 +193,6 @@
    "maerkte": [],
    "text": "Im Parlament in Jerusalem entscheidet sich, ob der frühere Militärchef Gadi Eisenkot neuer Ministerpräsident von Israel wird. Der Bundestag beschließt eine neue Regelung zur Organspende. Der DW-Nachrichtenüberblick.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c60evy415n7eo",
-   "titel": "Nigeria demands justice after citizen is shot dead by South African police",
-   "link": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-10T07:52:24.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Xenophobic attacks targeting foreign nationals, including Nigerians, have risen in South Africa",
-   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-erste-moskau-reise-seit-13-jahren-fbi-chef-patel-besuchte-russland/27982126.html",
@@ -972,50 +1016,6 @@
    "maerkte": [],
    "text": "Die AfD-Regierung in Sachsen-Anhalt wird zur Belastungsprobe für die schwarz-rote Koalition im Bund. Die Frage nach den Stimmen aus anderen Fraktionen und frühere CDU-Politiker im Regierungsteam erhöhen den Druck. Von T. Handel.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
-   "titel": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
-   "link": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-09T03:38:56.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Prime Minister Donald Tusk of Poland joined a parade of European leaders meeting with top Chinese officials, hoping to alter Beijing’s approach to the war in Ukraine and to trade.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-102.html",
-   "titel": "Angriff der Huthi-Miliz auf Riad: Kingdom-Tower-Wolkenkratzer getroffen",
-   "link": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-102.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-09T03:38:24.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Der Kingdom-Tower in Saudi-Arabien wurde bei einem Angriff der Huthi-Miliz beschädigt. Es handelt sich dabei um den dritten Anschlag der pro-iranischen Terrorgruppe auf ein saudisches Wahrzeichen in dieser Woche.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
-   "titel": "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower",
-   "link": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-09T02:26:45.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Facing steep U.S. tariffs again, Vietnam is favoring a project in Hanoi that enriches the Trump family, on land linked to the developer of a Trump golf course.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/service/strompreise-warum-strom-in-deutschland-so-teuer-ist-a-d59c44ef-4abd-483f-999f-758565a36cef",
-   "titel": "Strompreise: Warum Strom in Deutschland so teuer ist",
-   "link": "https://www.spiegel.de/wirtschaft/service/strompreise-warum-strom-in-deutschland-so-teuer-ist-a-d59c44ef-4abd-483f-999f-758565a36cef#ref=rss",
-   "quelle": "Spiegel Wirtschaft",
-   "zeit": "2026-12-09T00:23:00.000Z",
-   "kategorie": "energie",
-   "maerkte": [],
-   "text": "Viele Versorger erhöhen dieser Tage die Strompreise, sogar der Atomausstieg macht wieder Schlagzeilen. Tatsächlich ist Elektrizität nur in einem anderen EU-Staat noch teurer als in Deutschland. Das hat vor allem drei Gründe.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1024,8 +1024,8 @@
   "Spiegel Wirtschaft": 0,
   "FAZ Wirtschaft": 4,
   "Handelsblatt": 4,
-  "BBC World": 11,
-  "NYT World": 26,
+  "BBC World": 10,
+  "NYT World": 25,
   "EIA Today in Energy": 1
  }
 }
