@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-10T05:24:16.400Z",
+ "lastUpdated": "2026-12-10T06:24:09.246Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-was-die-neue-spd-chefin-lieber-fuer-sich-behaelt/100276545.html",
+   "titel": "Morning Briefing: Was die neue SPD-Chefin lieber für sich behält",
+   "link": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-was-die-neue-spd-chefin-lieber-fuer-sich-behaelt/100276545.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-10T05:22:58.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Manuela Schwesig greift nach der SPD‑Führung – am liebsten im Team. Einen Wechsel nach Berlin strebt sie nicht an – eine große inhaltliche Offensive offenbar auch nicht.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
    "titel": "The U.S.’s Economic War Is Driving a Medical Care Crisis in Iran",
@@ -32,7 +43,7 @@
    "zeit": "2026-12-10T04:05:59.000Z",
    "kategorie": "politik",
    "maerkte": [],
-   "text": "Netanjahu könnte heute nach Jahren an der Macht in Israel abgelöst werden. Vor der entscheidenden Abstimmung konnte Oppositionschef Eisenkot seine Koalition erweitern. Doch eine Minderheitsregierung stünde vor schwierigen Kompromissen. Von ",
+   "text": "Premier Netanjahu könnte heute nach Jahren an der Macht in Israel abgelöst werden. Vor der entscheidenden Abstimmung konnte Oppositionschef Eisenkot seine Koalition erweitern. Doch eine Minderheitsregierung stünde vor schwierigen Kompromiss",
    "sprache": "de"
   },
   {
@@ -91,6 +102,17 @@
    "maerkte": [],
    "text": "Die US-Bundesbehörden sind nur bis Freitag finanziert. Der Streit um Mittel für den Iran-Krieg erschwert eine Einigung im Kongress.",
    "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o",
+   "titel": "'No more dresses from Dubai' - Goma finds glamour amid DR Congo war",
+   "link": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-10T00:28:17.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Bridal fashion show on wheels seeks to showcase local talent amid years of conflict in eastern Congo.",
+   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/meinung/kommentare/us-notenbank-der-truegerische-vergleich-mit-dem-weihnachtscrash-von-2018/100276082.html",
@@ -985,37 +1007,13 @@
    "maerkte": [],
    "text": "Die Koalition will mehrere wichtige Energiegesetze noch in diesem Jahr verabschieden. Die Fraktionsvorsitzenden von SPD und CDU hatten sich geeinigt, es fehlte noch das Ja der Unionsfraktion.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po",
-   "titel": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
-   "link": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-08T17:18:43.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
-   "titel": "AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II",
-   "link": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-08T17:18:32.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The Alternative for Germany, or AfD, won the premiership of the small state of Saxony-Anhalt, breaking eight decades of centrist party dominance of state and federal politics.",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 11,
+  "tagesschau": 10,
   "DW": 7,
   "Spiegel Wirtschaft": 1,
-  "FAZ Wirtschaft": 5,
+  "FAZ Wirtschaft": 4,
   "Handelsblatt": 7,
   "BBC World": 12,
   "NYT World": 26,
