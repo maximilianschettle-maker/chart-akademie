@@ -1,16 +1,38 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-10T20:24:15.187Z",
+ "lastUpdated": "2026-12-10T21:24:14.894Z",
  "eintraege": [
   {
    "id": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
    "titel": "Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote",
    "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
    "quelle": "NYT World",
-   "zeit": "2026-12-10T20:21:48.000Z",
+   "zeit": "2026-12-10T21:20:45.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu, Israel’s longtime prime minister.",
+   "text": "Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html",
+   "titel": "Twin Drone Attacks in Colombia Signal Growing Targeting of Cities",
+   "link": "https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-10T21:05:52.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Cheap explosive drones, once concentrated on rural battlefields, are increasingly threatening civilians in cities and towns.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
+   "titel": "Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War",
+   "link": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-10T20:40:48.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "President Vladimir V. Putin of Russia used his annual news conference to issue a broadside against Ukraine’s European allies.",
    "sprache": "en"
   },
   {
@@ -29,7 +51,7 @@
    "titel": "Yair Golan Could Replace Itamar Ben-Gvir in Israel’s New Government",
    "link": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-new-government-eisenkot-golan.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-10T19:51:22.000Z",
+   "zeit": "2026-12-10T19:51:23.000Z",
    "kategorie": "politik",
    "maerkte": [],
    "text": "The coalition partners expected to assume positions in an Eisenkot government include Avigdor Liberman, Liran Avisar Ben Horin, Yair Lapid, Yaakov Asher and Yair Golan.",
@@ -89,17 +111,6 @@
    "maerkte": [],
    "text": "Die Wahl eines AfD-Ministerpräsidenten in Sachsen-Anhalt erschüttert auch die Regierungskoalition in Berlin. Ministerpräsident Siegmund kam zum ersten Treffen mit seinen Länderkollegen nach Berlin.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html",
-   "titel": "Twin Drone Attacks in Colombia Signal Growing Targeting of Cities",
-   "link": "https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-10T18:57:04.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Cheap explosive drones, once concentrated on rural battlefields, are increasingly threatening civilians in cities and towns.",
-   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-china-zollstreit-pause-trump-100.html",
@@ -256,17 +267,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
-   "titel": "Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War",
-   "link": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-10T13:42:04.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "President Vladimir V. Putin of Russia used his annual news conference to issue a broadside against Ukraine’s European allies.",
    "sprache": "en"
   },
   {
@@ -1020,13 +1020,13 @@
   }
  ],
  "quellen": {
-  "tagesschau": 11,
+  "tagesschau": 10,
   "DW": 8,
   "Spiegel Wirtschaft": 0,
   "FAZ Wirtschaft": 5,
   "Handelsblatt": 3,
   "BBC World": 12,
-  "NYT World": 24,
+  "NYT World": 21,
   "EIA Today in Energy": 1
  }
 }
