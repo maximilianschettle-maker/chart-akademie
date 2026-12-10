@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-10T08:24:07.038Z",
+ "lastUpdated": "2026-12-10T09:24:11.218Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
+   "titel": "Colombia’s President Says He Was Targeted in a Drone Attack",
+   "link": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-10T08:24:59.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "President Abelardo De La Espriella said a drone armed with explosives had targeted his helicopter. Instead, it killed a woman blocks from the landing pad.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.tagesschau.de/wissen/klima/eu-klimadienst-copernicus-klima-100.html",
    "titel": "November laut EU-Klimadienst global erstmals über Zwei-Grad-Marke",
@@ -58,6 +69,19 @@
    ],
    "text": "Kevin Warsh war der Wunschkandidat von US-Präsident Trump für die Notenbank. Doch anders als von Trump gewünscht, senkt der Fed-Chef den Leitzins nicht, sondern erhöht ihn. Trumps Reaktion: eine Schimpftirade. Von Martin Ganslmeier.",
    "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo",
+   "titel": "Colombian president says his helicopter was targeted in fatal drone attack",
+   "link": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-10T06:07:39.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "aktien"
+   ],
+   "text": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
+   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-was-die-zukuenftige-spd-chefin-lieber-fuer-sich-behaelt/100276545.html",
@@ -124,17 +148,6 @@
    "maerkte": [],
    "text": "Die SPD sieht die Regierungskoalition mit der Union nach der Siegmund-Wahl belastet. Parteienforscher warnen vor einem Autoritätsverlust des Bundeskanzlers und einer „Erosion der Brandmauer“.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
-   "titel": "Colombia’s President Says He Was Targeted in a Drone Attack",
-   "link": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-10T03:05:39.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "President Abelardo De La Espriella said a drone armed with explosives had targeted his helicopter. Instead, it killed a woman blocks from the landing pad.",
-   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/unternehmen/energie/energie-experten-halten-kuerzung-bei-gasversorgung-im-februar-fuer-realistisch/100273808.html",
@@ -998,27 +1011,16 @@
    "maerkte": [],
    "text": "Gadi Eisenkot has prioritized replacing Prime Minister Benjamin Netanyahu over the military drafting of ultra-Orthodox men. A vote to form a new government could come Thursday.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.dw.com/de/wie-russlands-ukraine-krieg-das-leben-in-kaliningrad-ver%C3%A4ndert/a-80169026",
-   "titel": "Wie Russlands Ukraine-Krieg das Leben in Kaliningrad verändert",
-   "link": "https://www.dw.com/de/wie-russlands-ukraine-krieg-das-leben-in-kaliningrad-verändert/a-80169026?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-08T19:01:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Kaliningrad galt lange als die europäischste Region Russlands. Doch seit Beginn des Krieges gegen die Ukraine nimmt ihre Isolation zu. Viele Bewohner haben Angst, wie ein Blick auf Social Media verrät.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 12,
+  "tagesschau": 11,
   "DW": 8,
   "Spiegel Wirtschaft": 0,
   "FAZ Wirtschaft": 4,
-  "Handelsblatt": 6,
+  "Handelsblatt": 5,
   "BBC World": 11,
-  "NYT World": 26,
+  "NYT World": 25,
   "EIA Today in Energy": 1
  }
 }
