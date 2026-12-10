@@ -1,17 +1,28 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-10T00:24:16.178Z",
+ "lastUpdated": "2026-12-10T01:24:13.154Z",
  "eintraege": [
   {
    "id": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
    "titel": "Colombia’s President Says He Was Targeted in a Drone Attack",
    "link": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-09T23:46:20.000Z",
+   "zeit": "2026-12-10T00:55:22.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "President Abelardo De La Espriella said a drone armed with explosives had targeted his helicopter, killing a woman blocks from the landing pad.",
+   "text": "President Abelardo De La Espriella said a drone armed with explosives had targeted his helicopter. Instead, it killed a woman blocks from the landing pad.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/usa-us-repraesentantenhaus-billigt-uebergangshaushalt-senatspaket-scheitert/100276562.html",
+   "titel": "USA: US-Repräsentantenhaus billigt Übergangshaushalt – Senatspaket scheitert",
+   "link": "https://www.handelsblatt.com/politik/international/usa-us-repraesentantenhaus-billigt-uebergangshaushalt-senatspaket-scheitert/100276562.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-10T00:37:34.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die US-Bundesbehörden sind nur bis Freitag finanziert. Der Streit um Mittel für den Iran-Krieg erschwert eine Einigung im Kongress.",
+   "sprache": "de"
   },
   {
    "id": "https://www.handelsblatt.com/meinung/kommentare/us-notenbank-der-truegerische-vergleich-mit-dem-weihnachtscrash-von-2018/100276082.html",
@@ -995,17 +1006,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Früher war die öffentliche Bloßstellung eine Strafe, heute wird sie einkalkuliert. Verantwortung und Scham verlieren an Kraft – nicht nur bei Jensen Huang.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-siegmund-reaktionen-100.html",
-   "titel": "Internationale Pressestimmen: \"Alte Tabus sind gefallen, alles ist möglich\"",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-siegmund-reaktionen-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-08T15:28:41.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Medien im Ausland finden klare Worte für die Wahl des ersten AfD-Ministerpräsidenten. Tabus seien gefallen. Sie sehen einen historischen Bruch und stellen die Frage, ob das die erste Etappe auf dem Weg zur Machtübernahme im ganzen Land sei.",
    "sprache": "de"
   }
  ],
