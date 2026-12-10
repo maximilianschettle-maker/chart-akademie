@@ -1,7 +1,53 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-10T16:24:08.995Z",
+ "lastUpdated": "2026-12-10T17:24:13.471Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
+   "titel": "Live Updates: Eisenkot Makes Case to Israel’s Parliament Before Vote on New Government",
+   "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
+   "quelle": "NYT World",
+   "zeit": "2026-12-10T17:17:54.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Gadi Eisenkot told lawmakers he would “change the direction” of the country before a vote that could allow him to replace Benjamin Netanyahu, who defended his record as prime minister and attacked his rival’s coalition.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html",
+   "titel": "Drone Strikes in the Black Sea Imperil Civilian Ships and Test NATO",
+   "link": "https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-10T16:58:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "ruestung"
+   ],
+   "text": "At least 40 civilians have been killed as the war in Ukraine increasingly spills into European waters, endangering merchant seafarers and testing the Western military alliance.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c6y97r848515o",
+   "titel": "How much crime is there on the New York City subway?",
+   "link": "https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-10T16:46:44.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The death of Liang Jie Cai, who was attacked at a subway station, has led to a renewed focus on crime in the city's transit system.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html",
+   "titel": "Navi Pillay, a Nobel Peace Laureate, Condemns U.S. Sanctions on I.C.C.",
+   "link": "https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-10T16:43:10.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "In her acceptance speech, the South African jurist Navi Pillay said that the United States, like Russia, was attacking institutions intended to punish perpetrators of atrocities.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/eisenkot-compromises-on-ultra-orthodox-military-service-in-coalition-deal",
    "titel": "Eisenkot compromises on ultra-Orthodox military service in a coalition deal.",
@@ -46,17 +92,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
-   "titel": "Live Updates: Israel’s Parliament to Vote on New Government That Would Oust Netanyahu",
-   "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
-   "quelle": "NYT World",
-   "zeit": "2026-12-10T15:21:41.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Gadi Eisenkot, the opposition leader, signed a coalition deal on Wednesday, clearing the way for Prime Minister Benjamin Netanyahu to be driven from power.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-landtag-befasst-sich-mit-kuendigung-der-rundfunkvertraege/100137034.html",
    "titel": "+++ Sachsen-Anhalt +++: Landtag befasst sich mit Kündigung der Rundfunkverträge",
    "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-landtag-befasst-sich-mit-kuendigung-der-rundfunkvertraege/100137034.html",
@@ -99,17 +134,6 @@
    "maerkte": [],
    "text": "Ratspräsident Costa verschiebt kurzfristig das für kommende Woche angesetzte Treffen der Regierungschefs in Brüssel. Dabei wollte er eigentlich morgen einen neuen Vorschlag vorlegen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html",
-   "titel": "Nobel Peace Laureate Condemns U.S. Sanctions on International Court",
-   "link": "https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-10T14:42:49.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "In her acceptance speech, the South African jurist Navi Pillay said that the United States, like Russia, was attacking institutions intended to punish perpetrators of atrocities.",
-   "sprache": "en"
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo",
@@ -244,19 +268,6 @@
    "maerkte": [],
    "text": "Trotz internationaler Sanktionen setzt Nordkorea seine Raketentests fort. Am Vortag hatte eine Rakete mehr als 800 Kilometer zurückgelegt. Die Starts folgen auf einen Staatsbesuch von Machthaber Kim Jong Un in China.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html",
-   "titel": "Drone Strikes in the Black Sea Imperil Civilian Ships and Test NATO",
-   "link": "https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-10T10:02:09.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "At least 40 civilians have been killed as the war in Ukraine increasingly spills into European waters, endangering merchant seafarers and testing the Western military alliance.",
-   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-habt-ihr-schon-eure-koffer-gepackt-ihr-muesst-ja-bald-weg/100276384.html",
@@ -1004,17 +1015,6 @@
    "maerkte": [],
    "text": "95 Flüge zum Mond und zurück - so viele Extra-Kilometer haben Fluggesellschaften laut einer Studie wegen des Iran-Kriegs zurücklegen müssen. Das hat auch Folgen für die Emissionen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/fachkraeftemangel-warum-muss-ein-lkw-fahrer-deutsch-auf-b1-niveau-sprechen-accg-201733597.html",
-   "titel": "Fachkräftemangel: „Warum muss ein Lkw-Fahrer Deutsch auf B1-Niveau sprechen?“",
-   "link": "https://www.faz.net/aktuell/wirtschaft/fachkraeftemangel-warum-muss-ein-lkw-fahrer-deutsch-auf-b1-niveau-sprechen-accg-201733597.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-09T09:39:34.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Es kommen schon heute weniger Zuwanderer nach Deutschland. Die Rechnung wird das Land bald bekommen. Und die Wahl von Ulrich Siegmund in Sachsen-Anhalt hat womöglich einen doppelten Effekt.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1022,9 +1022,9 @@
   "DW": 8,
   "Spiegel Wirtschaft": 0,
   "FAZ Wirtschaft": 5,
-  "Handelsblatt": 4,
+  "Handelsblatt": 3,
   "BBC World": 11,
-  "NYT World": 25,
+  "NYT World": 24,
   "EIA Today in Energy": 1
  }
 }
