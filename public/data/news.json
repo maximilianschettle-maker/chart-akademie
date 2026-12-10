@@ -1,16 +1,38 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-10T17:24:13.471Z",
+ "lastUpdated": "2026-12-10T18:24:16.328Z",
  "eintraege": [
   {
    "id": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
    "titel": "Live Updates: Eisenkot Makes Case to Israel’s Parliament Before Vote on New Government",
    "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
    "quelle": "NYT World",
-   "zeit": "2026-12-10T17:17:54.000Z",
+   "zeit": "2026-12-10T18:21:16.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Gadi Eisenkot told lawmakers he would “change the direction” of the country before a vote that could allow him to replace Benjamin Netanyahu, who defended his record as prime minister and attacked his rival’s coalition.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/interview-die-mitte-ist-nicht-gescheitert-aber-sie-kann-scheitern/100276453.html",
+   "titel": "Interview: Peter Altmaier warnt CDU und Kanzler Merz: „Die Mitte kann scheitern“",
+   "link": "https://www.handelsblatt.com/politik/deutschland/interview-die-mitte-ist-nicht-gescheitert-aber-sie-kann-scheitern/100276453.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-10T18:00:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Nach der Wahl des ersten AfD-Ministerpräsidenten spricht der langjährige CDU-Spitzenpolitiker im Interview von einer Staatskrise. Er mache sich große Sorgen um seine Partei und das Land.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro",
+   "titel": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+   "link": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-10T17:31:39.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
    "sprache": "en"
   },
   {
@@ -111,17 +133,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "A U.S. push to isolate Iran with a naval blockade, punishing sanctions and other economic measures has led to shortages and soaring costs of medicines, vaccines and treatments.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro",
-   "titel": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
-   "link": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-10T14:49:33.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
    "sprache": "en"
   },
   {
@@ -1004,27 +1015,16 @@
    "maerkte": [],
    "text": "Lufträume über Kriegsgebieten sind für zivile Flugzeuge tabu. Das gilt für die Ukraine ebenso wie für den Iran. Und allein der Krieg am Golf hat die Airlines zu Umwegen von 73 Millionen Kilometern gezwungen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/wirtschaft/luftfahrt-umwege-irankrieg-100.html",
-   "titel": "Airlines fliegen wegen Iran-Krieg 73 Millionen Kilometer Umweg",
-   "link": "https://www.tagesschau.de/wirtschaft/luftfahrt-umwege-irankrieg-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-09T09:41:41.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "95 Flüge zum Mond und zurück - so viele Extra-Kilometer haben Fluggesellschaften laut einer Studie wegen des Iran-Kriegs zurücklegen müssen. Das hat auch Folgen für die Emissionen.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 13,
+  "tagesschau": 12,
   "DW": 8,
   "Spiegel Wirtschaft": 0,
-  "FAZ Wirtschaft": 5,
-  "Handelsblatt": 3,
+  "FAZ Wirtschaft": 4,
+  "Handelsblatt": 4,
   "BBC World": 11,
-  "NYT World": 24,
+  "NYT World": 23,
   "EIA Today in Energy": 1
  }
 }
