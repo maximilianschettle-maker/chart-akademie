@@ -1,7 +1,50 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-10T15:24:10.107Z",
+ "lastUpdated": "2026-12-10T16:24:08.995Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/eisenkot-compromises-on-ultra-orthodox-military-service-in-coalition-deal",
+   "titel": "Eisenkot compromises on ultra-Orthodox military service in a coalition deal.",
+   "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/eisenkot-compromises-on-ultra-orthodox-military-service-in-coalition-deal",
+   "quelle": "NYT World",
+   "zeit": "2026-12-10T15:50:38.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/putin-donbass-100.html",
+   "titel": "Jahrespressekonferenz: Putin gibt sich siegessicher und schwört Volk ein",
+   "link": "https://www.tagesschau.de/ausland/asien/putin-donbass-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-10T15:50:03.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Russlands Präsident Putin zeigt sich bei seiner Jahrespressekonferenz siegessicher: Die Einnahme des Donbass sei \"unausweichlich\". Doch sogar bei diesem streng kontrollierten Medienereignis fragten die Bürger mehrfach, wann der Krieg vorbei",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/trump-werden-pause-im-handelsstreit-mit-china-verlaengern-201764627.html",
+   "titel": "Zeit für Gespräche: Trump: Werden Pause im Handelsstreit mit China verlängern",
+   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/trump-werden-pause-im-handelsstreit-mit-china-verlaengern-201764627.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-10T15:49:30.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Zwischen China und den USA gilt aktuell noch ein Handelsfrieden, doch nicht mehr lang, es sei denn, beide Seiten einigen sich auf eine Verlängerung. Trump sendet nun ein eindeutiges Signal.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/innenpolitik/kurth-haushaltssperre-100.html",
+   "titel": "Neue AfD-Regierung: Sachsen-Anhalts Finanzminister erlässt Haushaltssperre",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/kurth-haushaltssperre-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-10T15:24:56.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Der neue Finanzminister bezeichnete die Lage des Haushalts als \"ernst\" - und will sämtliche Ausgaben stoppen, die nicht \"aus rechtlichen Gründen zwingend\" seien. Das betrifft auch die Übernahme von Anwärtern und Auszubildenden.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
    "titel": "Live Updates: Israel’s Parliament to Vote on New Government That Would Oust Netanyahu",
@@ -69,6 +112,17 @@
    "sprache": "en"
   },
   {
+   "id": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo",
+   "titel": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+   "link": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-10T13:44:50.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory.",
+   "sprache": "en"
+  },
+  {
    "id": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
    "titel": "Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War",
    "link": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
@@ -77,16 +131,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "President Vladimir V. Putin of Russia used his annual news conference to issue a broadside against Ukraine’s European allies.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/eisenkot-compromises-on-ultra-orthodox-military-service-in-coalition-deal",
-   "titel": "Eisenkot compromises on ultra-Orthodox military service in coalition deal.",
-   "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/eisenkot-compromises-on-ultra-orthodox-military-service-in-coalition-deal",
-   "quelle": "NYT World",
-   "zeit": "2026-12-10T13:40:46.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
    "sprache": "en"
   },
   {
@@ -971,50 +1015,6 @@
    "maerkte": [],
    "text": "Es kommen schon heute weniger Zuwanderer nach Deutschland. Die Rechnung wird das Land bald bekommen. Und die Wahl von Ulrich Siegmund in Sachsen-Anhalt hat womöglich einen doppelten Effekt.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/nach-siegmund-wahl-in-sachsen-anhalt-der-preis-der-migrationswende-accg-201733597.html",
-   "titel": "Fachkräftemangel: „Warum muss ein Lkw-Fahrer Deutsch auf B1-Niveau sprechen?“",
-   "link": "https://www.faz.net/aktuell/wirtschaft/nach-siegmund-wahl-in-sachsen-anhalt-der-preis-der-migrationswende-accg-201733597.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-09T09:39:34.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Es kommen schon heute weniger Zuwanderer nach Deutschland. Die Rechnung wird das Land bald bekommen. Und die Wahl von Ulrich Siegmund in Sachsen-Anhalt hat womöglich einen doppelten Effekt.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/spritpreise-tankstellen-preiserhoehungen-100.html",
-   "titel": "12-Uhr-Regel an Tankstellen wird wieder abgeschafft",
-   "link": "https://www.tagesschau.de/inland/spritpreise-tankstellen-preiserhoehungen-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-09T09:31:22.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Angesichts der gestiegenen Spritpreise durch den Iran-Krieg hatte die Bundesregierung die 12-Uhr-Regel eingeführt: Tankstellen dürfen demnach die Preise nur noch einmal pro Tag anheben. Doch nun steht die Regel vor dem Aus. Von J. Pentz.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do",
-   "titel": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
-   "link": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-09T09:31:05.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The BBC's Sarah Rainsford traces the stories of those killed in one of Russia's deadliest strikes on Ukraine.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.dw.com/de/news-kompakt-13-verletzte-durch-huthi-angriff-auf-riad/a-80175288",
-   "titel": "News kompakt: 13 Verletzte durch Huthi-Angriff auf Riad",
-   "link": "https://www.dw.com/de/news-kompakt-13-verletzte-durch-huthi-angriff-auf-riad/a-80175288?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-09T08:04:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die vom Iran unterstützte Huthi-Miliz attackiert weiter Saudi-Arabien. Bundeskanzler Friedrich Merz nennt Regierungswechsel in Sachsen-Anhalt \"tiefe Zäsur\". Der DW-Nachrichtenüberblick.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1023,8 +1023,8 @@
   "Spiegel Wirtschaft": 0,
   "FAZ Wirtschaft": 5,
   "Handelsblatt": 4,
-  "BBC World": 10,
-  "NYT World": 26,
+  "BBC World": 11,
+  "NYT World": 25,
   "EIA Today in Energy": 1
  }
 }
