@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-09T23:24:09.263Z",
+ "lastUpdated": "2026-12-10T00:24:16.178Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
+   "titel": "Colombia’s President Says He Was Targeted in a Drone Attack",
+   "link": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-09T23:46:20.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "President Abelardo De La Espriella said a drone armed with explosives had targeted his helicopter, killing a woman blocks from the landing pad.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.handelsblatt.com/meinung/kommentare/us-notenbank-der-truegerische-vergleich-mit-dem-weihnachtscrash-von-2018/100276082.html",
    "titel": "US-Notenbank: Der trügerische Vergleich mit dem Weihnachtscrash von 2018",
@@ -24,17 +35,6 @@
    "kategorie": "politik",
    "maerkte": [],
    "text": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
-   "titel": "Colombia’s President Says He Was Targeted in a Drone Attack",
-   "link": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-09T21:38:48.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "President Abelardo De La Espriella said an explosive drone had targeted his helicopter, killing a person several blocks from the landing pad.",
    "sprache": "en"
   },
   {
