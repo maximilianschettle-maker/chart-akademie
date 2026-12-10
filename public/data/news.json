@@ -1,16 +1,16 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-10T14:24:14.372Z",
+ "lastUpdated": "2026-12-10T15:24:10.107Z",
  "eintraege": [
   {
-   "id": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro",
-   "titel": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
-   "link": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-10T14:21:23.000Z",
-   "kategorie": "konflikte",
+   "id": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
+   "titel": "Live Updates: Israel’s Parliament to Vote on New Government That Would Oust Netanyahu",
+   "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
+   "quelle": "NYT World",
+   "zeit": "2026-12-10T15:21:41.000Z",
+   "kategorie": "politik",
    "maerkte": [],
-   "text": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
+   "text": "Gadi Eisenkot, the opposition leader, signed a coalition deal on Wednesday, clearing the way for Prime Minister Benjamin Netanyahu to be driven from power.",
    "sprache": "en"
   },
   {
@@ -18,23 +18,54 @@
    "titel": "+++ Sachsen-Anhalt +++: Landtag befasst sich mit Kündigung der Rundfunkverträge",
    "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-landtag-befasst-sich-mit-kuendigung-der-rundfunkvertraege/100137034.html",
    "quelle": "Handelsblatt",
-   "zeit": "2026-12-10T14:21:19.000Z",
+   "zeit": "2026-12-10T14:56:00.000Z",
    "kategorie": "politik",
-   "maerkte": [
-    "anleihen"
-   ],
-   "text": "Wagenknecht schlägt Moskau-Reise von Ulrich Siegmund vor +++ Sachsen-Anhalts Finanzminister Kurth erlässt Haushaltssperre +++ AfD will gegen Bundeshaushalt klagen +++ Der Newsblog.",
+   "maerkte": [],
+   "text": "Siegmund schweigt bei erster Ministerpräsidentenkonferenz +++ Wagenknecht schlägt Moskau-Reise von Ulrich Siegmund vor +++ Sachsen-Anhalts Finanzminister Kurth erlässt Haushaltssperre +++ Der Newsblog.",
    "sprache": "de"
   },
   {
    "id": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
-   "titel": "How the War Broke Iran’s Once-Praised Health System",
+   "titel": "How the U.S. Economic War Broke Iran’s Once-Praised Health System",
    "link": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-10T14:08:49.000Z",
+   "zeit": "2026-12-10T14:50:54.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Iran’s medical system was once considered one of the best in the Middle East. But now war with the United States and Israel, sanctions and blockades have left it reeling.",
+   "text": "A U.S. push to isolate Iran with a naval blockade, punishing sanctions and other economic measures has led to shortages and soaring costs of medicines, vaccines and treatments.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro",
+   "titel": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+   "link": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-10T14:49:33.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/eu-gipfel-eu-vertagt-entscheidung-ueber-haushalt-auf-januar/100276769.html",
+   "titel": "EU-Gipfel: EU vertagt Entscheidung über Haushalt – und sagt Gipfeltreffen ab",
+   "link": "https://www.handelsblatt.com/politik/international/eu-gipfel-eu-vertagt-entscheidung-ueber-haushalt-auf-januar/100276769.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-10T14:47:08.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Ratspräsident Costa verschiebt kurzfristig das für kommende Woche angesetzte Treffen der Regierungschefs in Brüssel. Dabei wollte er eigentlich morgen einen neuen Vorschlag vorlegen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html",
+   "titel": "Nobel Peace Laureate Condemns U.S. Sanctions on International Court",
+   "link": "https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-10T14:42:49.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "In her acceptance speech, the South African jurist Navi Pillay said that the United States, like Russia, was attacking institutions intended to punish perpetrators of atrocities.",
    "sprache": "en"
   },
   {
@@ -69,17 +100,6 @@
     "halbleiter"
    ],
    "text": "Die Nvidia-Affäre hat Folgen: Washington will die Schlupflöcher in den Exportkontrollen schließen. Chinesische KI-Unternehmen fallen zurück.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/eu-gipfel-eu-vertagt-entscheidung-ueber-haushalt-auf-januar/100276769.html",
-   "titel": "EU-Gipfel: EU vertagt Entscheidung über Haushalt – und auch EU-Gipfel",
-   "link": "https://www.handelsblatt.com/politik/international/eu-gipfel-eu-vertagt-entscheidung-ueber-haushalt-auf-januar/100276769.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-10T13:20:48.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "EU-Ratspräsident Costa verschiebt kurzfristig das für kommende Woche angesetzte Treffen der Regierungschefs in Brüssel. Dabei wollte er eigentlich morgen einen neuen Vorschlag vorlegen.",
    "sprache": "de"
   },
   {
@@ -186,7 +206,7 @@
    "titel": "Drone Strikes in the Black Sea Imperil Civilian Ships and Test NATO",
    "link": "https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-10T10:02:08.000Z",
+   "zeit": "2026-12-10T10:02:09.000Z",
    "kategorie": "konflikte",
    "maerkte": [
     "ruestung"
@@ -995,40 +1015,16 @@
    "maerkte": [],
    "text": "Die vom Iran unterstützte Huthi-Miliz attackiert weiter Saudi-Arabien. Bundeskanzler Friedrich Merz nennt Regierungswechsel in Sachsen-Anhalt \"tiefe Zäsur\". Der DW-Nachrichtenüberblick.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/innenpolitik/afd-ministerpraesident-sachsen-anhalt-folgen-100.html",
-   "titel": "Nach Siegmund-Wahl: \"AfD wird in Sachsen-Anhalt ein Modell sehen\"",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/afd-ministerpraesident-sachsen-anhalt-folgen-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-09T07:37:14.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Der AfD-Politiker Siegmund ist zum Regierungschef Sachsen-Anhalts gewählt worden. Für den Rechtsextremismus-Experten Begrich ist das ein \"tiefer zeitgeschichtlicher Einschnitt\". Das Land könnte zum Modellfall für die künftige AfD-Politik we",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/technik/it-internet/nvidia-megaspeed-ermoeglicht-us-ermittlern-zufolge-chip-schmuggel/100276248.html",
-   "titel": "Nvidia: Megaspeed ermöglicht US-Ermittlern zufolge Chip-Schmuggel nach China",
-   "link": "https://www.handelsblatt.com/technik/it-internet/nvidia-megaspeed-ermoeglicht-us-ermittlern-zufolge-chip-schmuggel/100276248.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-09T07:13:44.000Z",
-   "kategorie": "handel",
-   "maerkte": [
-    "halbleiter"
-   ],
-   "text": "Dem Unternehmen wird vom US-Justizministerium vorgeworfen, unter Exportkontrollen stehende Technologie nach China umzuleiten. Dabei geht es insbesondere um die Chips eines Unternehmens.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 13,
-  "DW": 10,
+  "DW": 8,
   "Spiegel Wirtschaft": 0,
   "FAZ Wirtschaft": 5,
-  "Handelsblatt": 5,
+  "Handelsblatt": 4,
   "BBC World": 10,
-  "NYT World": 25,
+  "NYT World": 26,
   "EIA Today in Energy": 1
  }
 }
