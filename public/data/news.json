@@ -1,7 +1,40 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-10T07:24:14.389Z",
+ "lastUpdated": "2026-12-10T08:24:07.038Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/wissen/klima/eu-klimadienst-copernicus-klima-100.html",
+   "titel": "November laut EU-Klimadienst global erstmals über Zwei-Grad-Marke",
+   "link": "https://www.tagesschau.de/wissen/klima/eu-klimadienst-copernicus-klima-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-10T08:13:04.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "In Deutschland war der November kalt, global gesehen war das völlig anders: Die Durchschnittstemperatur lag um 2,05 Grad über dem Referenzwert aus vorindustrieller Zeit. Laut EU-Klimadienst ein \"Vorgeschmack\" auf das künftige Klima.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/news-kompakt-israel-steht-vor-einem-m%C3%B6glichen-machtwechsel/a-80186298",
+   "titel": "News kompakt: Israel steht vor einem möglichen Machtwechsel",
+   "link": "https://www.dw.com/de/news-kompakt-israel-steht-vor-einem-möglichen-machtwechsel/a-80186298?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-10T08:00:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Im Parlament in Jerusalem entscheidet sich, ob der frühere Militärchef Gadi Eisenkot neuer Ministerpräsident von Israel wird. Der Bundestag beschließt eine neue Regelung zur Organspende. Der DW-Nachrichtenüberblick.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-erste-moskau-reise-seit-13-jahren-fbi-chef-patel-besuchte-russland/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Erste Moskau-Reise seit 13 Jahren – FBI-Chef Patel besuchte Russland",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-erste-moskau-reise-seit-13-jahren-fbi-chef-patel-besuchte-russland/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-10T07:15:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Rubio rechnet nicht mit baldigem Durchbruch bei Ukraine-Gesprächen +++ Merz kündigt schärfere Kontrollen von Russlands Schattenflotte in der Ostsee an +++ Der Newsblog.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/09/world/world-war-ukraine-iran-saudi.html",
    "titel": "Is World War III Closer Than We Think?",
@@ -64,7 +97,7 @@
    "titel": "Behind World War II’s Big Code-Breaking Secret, Hidden Polish Hands",
    "link": "https://www.nytimes.com/2026/12/10/world/europe/world-war-enigma-polish-turing-nazis.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-10T05:01:06.000Z",
+   "zeit": "2026-12-10T05:01:07.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Who beat Enigma, Germany’s wartime encryption system? Britain takes pride in the accomplishment, but some experts say other mathematicians should share more of the credit.",
@@ -263,7 +296,7 @@
   },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/nach-wahl-von-ulrich-siegmund-afd-will-regierungsmacht-nutzen-und-gegen-den-bundeshaushalt-klagen-201759282.html",
-   "titel": "Erster AfD-Ministerpräsident: AfD will Regierungsmacht nutzen – und gegen den Bundeshaushalt klagen",
+   "titel": "Erster AfD-Ministerpräsident: So will die AfD gegen den Bundeshaushalt klagen",
    "link": "https://www.faz.net/aktuell/wirtschaft/nach-wahl-von-ulrich-siegmund-afd-will-regierungsmacht-nutzen-und-gegen-den-bundeshaushalt-klagen-201759282.html",
    "quelle": "FAZ Wirtschaft",
    "zeit": "2026-12-09T19:17:15.000Z",
@@ -271,7 +304,7 @@
    "maerkte": [
     "anleihen"
    ],
-   "text": "Die AfD will schon länger gegen den Haushalt klagen und erhöht nach der Machtübernahme in Sachsen-Anhalt den Druck auf Berlin. Ihr Vorbild dabei ist ausgerechnet der heutige Bundeskanzler.",
+   "text": "Die AfD erhöht nach der Machtübernahme in Sachsen-Anhalt den Druck auf Berlin. Ihr Vorbild dabei ist ausgerechnet der heutige Bundeskanzler.",
    "sprache": "de"
   },
   {
@@ -976,48 +1009,15 @@
    "maerkte": [],
    "text": "Kaliningrad galt lange als die europäischste Region Russlands. Doch seit Beginn des Krieges gegen die Ukraine nimmt ihre Isolation zu. Viele Bewohner haben Angst, wie ein Blick auf Social Media verrät.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/eu-reaktionen-afd-100.html",
-   "titel": "EU-Reaktionen auf Siegmund-Wahl: \"Zweifellos die letzte Warnstufe\"",
-   "link": "https://www.tagesschau.de/ausland/europa/eu-reaktionen-afd-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-08T18:42:12.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Im EU-Parlament ist nach der Siegmund-Wahl von einem historischen Ereignis die Rede. Abgeordnete erinnern die neue AfD-Landesregierung zugleich daran, wie viel Geld das Bundesland aus dem EU-Haushalt bekommt. Von K. Schmid.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/eu-kaempft-gegen-tachobetrug-doch-schlupfloecher-bleiben-201745436.html",
-   "titel": "Schaden in Milliardenhöhe: EU kämpft gegen Tachobetrug, doch Schlupflöcher bleiben",
-   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/eu-kaempft-gegen-tachobetrug-doch-schlupfloecher-bleiben-201745436.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-08T18:15:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Ein manipulierter Tacho kann Gebrauchtwagenkäufer auch nach dem Kauf teuer zu stehen kommen. Bisher war dieser Betrug noch einfach. Die EU will nun einschreiten.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-merz-sieht-in-afd-wahl-tiefe-zaesur-fuer-unser-land/100276063.html",
-   "titel": "Sachsen-Anhalt: Merz sieht in AfD-Wahl „tiefe Zäsur für unser Land“",
-   "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-merz-sieht-in-afd-wahl-tiefe-zaesur-fuer-unser-land/100276063.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-08T18:00:40.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Erst ein Video, dann ein Brief: Der Bundeskanzler fordert die neue Landesregierung auf, sich an demokratische Regeln zu halten. Die CDU versucht, die Debatte um mögliche Überläufer abzuwehren.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 11,
-  "DW": 7,
+  "tagesschau": 12,
+  "DW": 8,
   "Spiegel Wirtschaft": 0,
-  "FAZ Wirtschaft": 5,
-  "Handelsblatt": 7,
-  "BBC World": 12,
+  "FAZ Wirtschaft": 4,
+  "Handelsblatt": 6,
+  "BBC World": 11,
   "NYT World": 26,
   "EIA Today in Energy": 1
  }
