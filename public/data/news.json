@@ -1,16 +1,27 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-11T15:24:09.858Z",
+ "lastUpdated": "2026-12-11T16:24:13.335Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/spd-klingbeil-kandidiert-nicht-wieder-als-spd-chef/100277168.html",
+   "titel": "SPD: Klingbeil kandidiert nicht wieder als SPD-Chef",
+   "link": "https://www.handelsblatt.com/politik/deutschland/spd-klingbeil-kandidiert-nicht-wieder-als-spd-chef/100277168.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-11T16:13:14.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Lars Klingbeil zieht sich im kommenden Jahr vom SPD-Vorsitz zurück. In einem Video kündigte er an bei den anstehenden Wahlen nicht erneut kandidieren zu wollen.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/deutschland/spd-spd-fraktion-draengt-auf-afd-pruefverfahren/100277122.html",
    "titel": "SPD: SPD-Fraktion drängt auf AfD-Prüfverfahren",
    "link": "https://www.handelsblatt.com/politik/deutschland/spd-spd-fraktion-draengt-auf-afd-pruefverfahren/100277122.html",
    "quelle": "Handelsblatt",
-   "zeit": "2026-12-11T15:10:52.000Z",
+   "zeit": "2026-12-11T16:05:25.000Z",
    "kategorie": "politik",
    "maerkte": [],
-   "text": "Die SPD-Fraktion reagiert auf die Wahl Siegmunds mit einem Acht-Punkte-Papier und drängt auf ein AfD‑Prüfverfahren. Miersch fordert die Union auf, die Vorgänge in Magdeburg aufzuarbeiten.",
+   "text": "Die Sozialdemokraten reagieren auf die Wahl Siegmunds mit einem Acht-Punkte-Papier und drängen auf ein AfD‑Prüfverfahren. Sie fordern die Union auf, die Vorgänge in Magdeburg aufzuarbeiten.",
    "sprache": "de"
   },
   {
@@ -18,13 +29,36 @@
    "titel": "+++ Ukraine-Krieg +++: 25 Tote nach russischem Angriff auf Busse in Saporischschja",
    "link": "https://www.handelsblatt.com/politik/international/ukraine-25-tote-nach-russischem-angriff-auf-busse-in-saporischschja/27982126.html",
    "quelle": "Handelsblatt",
-   "zeit": "2026-12-11T15:10:00.000Z",
+   "zeit": "2026-12-11T16:02:00.000Z",
    "kategorie": "konflikte",
    "maerkte": [
-    "eurusd",
-    "halbleiter"
+    "eurusd"
    ],
-   "text": "Ukrainischer Notenbankchef tritt zurück +++ Verkehr in Lettland und Litauen nach Grenzschließungen in Estland unverändert +++ Ukraine greift Chip-Fabrik an +++ Der Newsblog.",
+   "text": "Russische Teams werden von Sportwettbewerben in EU verbannt +++ Ukrainischer Notenbankchef tritt zurück +++ Verkehr in Lettland und Litauen nach Grenzschließungen unverändert +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-stabilisiert-sich-nach-ausverkauf/100277033.html",
+   "titel": "Wall Street: Wall Street stabilisiert sich nach Ausverkauf – Gamestop-Aktie fällt zweistellig",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-stabilisiert-sich-nach-ausverkauf/100277033.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-11T15:50:59.000Z",
+   "kategorie": "politik",
+   "maerkte": [
+    "aktien"
+   ],
+   "text": "Einige Chipwerte können sich an den US-Börsen erholen. Auf Anleger könnte allerdings bereits die nächste Belastung warten. In den USA droht ein Shutdown.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/ukraine-bus-explosion-kiew-100.html",
+   "titel": "Ukraine: Tote bei Angriff auf Bus - Autoexplosion in Kiew",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-bus-explosion-kiew-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-11T15:31:26.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Bei russischen Angriffen auf Busse in der ukrainischen Stadt Saporischschja sind mindestens 25 Menschen getötet worden. Im Zentrum Kiews starben bei einer Autoexplosion vier Menschen, die Justiz geht von Terror aus.",
    "sprache": "de"
   },
   {
@@ -988,50 +1022,14 @@
    "maerkte": [],
    "text": "In Kolumbien ist bei einem Besuch des Präsidenten eine Drohne explodiert, eine Frau soll dabei getötet worden sein. Präsident de la Espriella spricht von einem versuchten Attentat auf ihn. Verantwortlich seien ehemalige FARC-Rebellen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/nordkorea-feuert-zweiten-tag-in-folge-kurzstreckenraketen-ab/a-80187768",
-   "titel": "Nordkorea feuert zweiten Tag in Folge Kurzstreckenraketen ab",
-   "link": "https://www.dw.com/de/nordkorea-feuert-zweiten-tag-in-folge-kurzstreckenraketen-ab/a-80187768?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-10T10:23:00.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Trotz internationaler Sanktionen setzt Nordkorea seine Raketentests fort. Am Vortag hatte eine Rakete mehr als 800 Kilometer zurückgelegt. Die Starts folgen auf einen Staatsbesuch von Machthaber Kim Jong Un in China.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-habt-ihr-schon-eure-koffer-gepackt-ihr-muesst-ja-bald-weg/100276384.html",
-   "titel": "Sachsen-Anhalt: Für sie hat die Siegmund-Wahl Konsequenzen: „Habt ihr schon eure Koffer gepackt? Ihr müsst ja bald weg“",
-   "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-habt-ihr-schon-eure-koffer-gepackt-ihr-muesst-ja-bald-weg/100276384.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-10T09:57:12.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Beratungsstellen gegen Rassismus sind überlaufen, Vereine bangen um Förderung, im Harz fliegen Sprengkörper auf ein Kulturzentrum. Es gibt allerdings auch eine Gegenbewegung.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-november-endgueltig-100.html",
-   "titel": "Verbraucherpreise: Teure Eier, günstige Butter",
-   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-november-endgueltig-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-10T09:49:09.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "oel",
-    "eurusd"
-   ],
-   "text": "Der staatliche Tankrabatt und sinkende Ölpreise haben die Inflation im November gedämpft. Viele Lebensmittel verteuerten sich hingegen, vor allem Eier. Anders bei Butter. Sie wurde günstiger.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 9,
+  "tagesschau": 8,
   "DW": 9,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 5,
-  "Handelsblatt": 10,
+  "Handelsblatt": 9,
   "BBC World": 7,
   "NYT World": 19,
   "EIA Today in Energy": 1
