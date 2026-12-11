@@ -1,10 +1,87 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-11T09:24:10.877Z",
+ "lastUpdated": "2026-12-11T10:24:11.133Z",
  "eintraege": [
   {
+   "id": "https://www.dw.com/de/usa-hackerangriffe-auf-pentagon-milit%C3%A4r-und-geheimdienste/a-80197917",
+   "titel": "USA: Hackerangriffe auf Pentagon, Militär und Geheimdienste",
+   "link": "https://www.dw.com/de/usa-hackerangriffe-auf-pentagon-militär-und-geheimdienste/a-80197917?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-11T10:21:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Eine Serie von Cyberangriffen sorgt in den USA für Sicherheitsbedenken. Auch das Pentagon ist betroffen. In einer wichtigen Software-Sammlung des Militärs wurden Programmteile aus China und Russland entdeckt.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
+   "titel": "Eisenkot Topples Netanyahu in Landmark Israeli Vote",
+   "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
+   "quelle": "NYT World",
+   "zeit": "2026-12-11T10:18:13.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/10/world/middleeast/here-are-some-of-the-challenges-eisenkots-minority-government-will-face.html",
+   "titel": "Eisenkot’s Fragile Minority Government Will Face Challenges",
+   "link": "https://www.nytimes.com/2026/12/10/world/middleeast/here-are-some-of-the-challenges-eisenkots-minority-government-will-face.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-11T10:05:27.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Prime Minister Gadi Eisenkot of Israel helms a governing coalition that is already contending with deep divisions, analysts say.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html",
+   "titel": "India and Britain Are in a Standoff Over Scotch. Here’s a Taste.",
+   "link": "https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-11T10:04:24.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "There is a stubborn dispute over tariffs on the spirits in India, one of the world’s biggest whisky markets, despite its sweeping trade deal with Britain.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/bauen-kaufen/magdeburg-warum-investoren-trotz-afd-und-intel-absage-auf-die-stadt-setzen-accg-201756090.html",
+   "titel": "Wohnen nach der Wahl: Wer noch auf Magdeburg setzt",
+   "link": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/bauen-kaufen/magdeburg-warum-investoren-trotz-afd-und-intel-absage-auf-die-stadt-setzen-accg-201756090.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-11T10:01:04.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die AfD stellt jetzt den Ministerpräsidenten in Sachsen-Anhalt. Dennoch glauben manche Investoren an Immobilien in Magdeburg. Intel hatte sich jedoch zurückgezogen, und schon heute stehen Wohnungen leer.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/ukraine-russland-finnland-100.html",
+   "titel": "Südbrücke in Kiew bei russischem Raketenangriff getroffen",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-finnland-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-11T09:50:15.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Erneut hat Russland vor allem die Infrastruktur in mehreren ukrainischen Regionen ins Visier genommen. In Kiew wurde die Südbrücke getroffen. Mehrere Menschen wurden bei Angriffen getötet.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/china-25-jahre-welthandelsorganisation-100.html",
+   "titel": "China 25 Jahre nach WTO-Beitritt weiter schwieriger Handelspartner",
+   "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/china-25-jahre-welthandelsorganisation-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-11T09:49:47.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Vor 25 Jahren trat China der Welthandelsorganisation bei. Doch ausländische Unternehmen werden nach wie vor benachteiligt - und auch im internationalen Handel kämpft Peking mit harten Bandagen. Von Eva Lamby-Schmitt.",
+   "sprache": "de"
+  },
+  {
    "id": "https://www.dw.com/de/russland-exportiert-wieder-mehr-diesel-ein-echter-boom/a-80191175",
-   "titel": "Russland exportiert wieder mehr Diesel. Ein echter \"Boom\"?",
+   "titel": "Russland exportiert wieder mehr Diesel - ein echter Boom?",
    "link": "https://www.dw.com/de/russland-exportiert-wieder-mehr-diesel-ein-echter-boom/a-80191175?maca=de-rss-de-all-1119-xml-mrss",
    "quelle": "DW",
    "zeit": "2026-12-11T09:12:00.000Z",
@@ -40,25 +117,28 @@
    "sprache": "de"
   },
   {
+   "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-leitindex-faellt-zeitweise-unter-marke-von-25.000-punkten/100277000.html",
+   "titel": "Dax aktuell: Dax rutscht zeitweise unter die Marke von 25.000 Punkten",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-leitindex-faellt-zeitweise-unter-marke-von-25.000-punkten/100277000.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-11T08:30:57.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "oel",
+    "aktien"
+   ],
+   "text": "Zinssorgen und Zweifel an der Finanzierung von KI-Projekten belasten die Börsen weltweit. Trotz fallender Ölpreise verliert der Dax am Morgen mehr als 600 Zähler.",
+   "sprache": "de"
+  },
+  {
    "id": "https://www.tagesschau.de/investigativ/rbb/abschiebehaft-deutschland-100.html",
-   "titel": "27.000 Menschen in Deutschland in Abschiebehaft",
+   "titel": "27.000 Menschen waren 2021 bis 2025 in Deutschland in Abschiebehaft",
    "link": "https://www.tagesschau.de/investigativ/rbb/abschiebehaft-deutschland-100.html",
    "quelle": "tagesschau",
    "zeit": "2026-12-11T08:18:24.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "27.000 Menschen befanden sich zwischen 2021 und 2025 in deutscher Abschiebehaft. Europaweit waren es mehr als 600.000. Doch häufig war die Haft in Deutschland rechtswidrig. Von Adrian Bartocha und Jan Wiese.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html",
-   "titel": "India and Britain Are in a Standoff Over Scotch. Here’s a Taste.",
-   "link": "https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-11T08:17:35.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "There is a stubborn dispute over tariffs on the spirits in India, one of the world’s biggest whisky markets, despite its sweeping trade deal with Britain.",
    "sprache": "en"
   },
   {
@@ -84,17 +164,6 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
-   "titel": "Eisenkot Topples Netanyahu in Landmark Israeli Vote",
-   "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
-   "quelle": "NYT World",
-   "zeit": "2026-12-11T07:59:31.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.handelsblatt.com/meinung/kommentare/editorial-die-afd-regiert-schwarz-rot-vertagt/100276604.html",
    "titel": "Editorial: Die AfD regiert, Schwarz-Rot vertagt",
    "link": "https://www.handelsblatt.com/meinung/kommentare/editorial-die-afd-regiert-schwarz-rot-vertagt/100276604.html",
@@ -103,6 +172,17 @@
    "kategorie": "politik",
    "maerkte": [],
    "text": "In Magdeburg übernimmt die AfD die Macht, in Berlin verschiebt die Koalition ihre wichtigste Reform. Ein stärkeres Symbol des Versagens der politischen Mitte gibt es kaum. Wo ist der Ausweg?",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/bundesregierung-wie-union-und-spd-der-afd-die-arbeit-abnehmen/100276437.html",
+   "titel": "Analyse: Wie sich Union und SPD nach dem Siegmund-Schock selbst zerlegen",
+   "link": "https://www.handelsblatt.com/politik/deutschland/bundesregierung-wie-union-und-spd-der-afd-die-arbeit-abnehmen/100276437.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-11T07:53:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Ein kampfbereiter Kanzler, eine angriffslustige SPD: Die Ministerpräsidenten-Wahl von Magdeburg rüttelt die Koalition durch. Findet sie noch einmal einen Weg, der AfD etwas entgegenzusetzen?",
    "sprache": "de"
   },
   {
@@ -126,17 +206,6 @@
    "maerkte": [],
    "text": "Prime Minister Anthony Albanese said he would raise concerns with artificial intelligence leaders next week at the Group of 20 after a wave of attacks.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/ukraine-russland-finnland-100.html",
-   "titel": "Südbrücke in Kiew bei russischem Raketenangriff getroffen",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-finnland-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-11T06:08:38.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Erneut hat Russland vor allem die Infrastruktur in mehreren ukrainischen Regionen ins Visier genommen. In Kiew wurde die Südbrücke getroffen. Finnland verhängte vorübergehend Beschränkungen für den Luftraum.",
-   "sprache": "de"
   },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/rechte-parteien-in-europa-was-afd-le-pen-und-meloni-eint-und-trennt-accg-201762485.html",
@@ -310,7 +379,7 @@
   },
   {
    "id": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-new-government-eisenkot-golan.html",
-   "titel": "Yair Golan Could Replace Itamar Ben-Gvir in Israel’s New Government",
+   "titel": "Yair Golan Replaces Itamar Ben-Gvir in Israel’s New Government",
    "link": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-new-government-eisenkot-golan.html",
    "quelle": "NYT World",
    "zeit": "2026-12-10T21:41:00.000Z",
@@ -950,82 +1019,16 @@
    "maerkte": [],
    "text": "An insurgent attack on Pakistan’s most ambitious mining project inflamed tensions between the two countries, expanding their ‘open war’ to a new region.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/banken-diederich-rueckt-in-deutsche-bank-vorstand-auf/100276522.html",
-   "titel": "Banken: Diederich rückt in Deutsche-Bank-Vorstand auf",
-   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/banken-diederich-rueckt-in-deutsche-bank-vorstand-auf/100276522.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-09T19:47:50.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Michael Diederich wird Deutschland-Chef der Deutschen Bank. Zuletzt war er auch für die Spitze der Commerzbank im Gespräch.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
-   "titel": "Eisenkot Clinches Key Deal for Israeli Government Without Netanyahu",
-   "link": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-09T19:38:42.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Gadi Eisenkot’s agreement with an ultra-Orthodox Jewish party sets the stage for a vote in Parliament on the coalition on Thursday.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html",
-   "titel": "Shakedowns and Threats: A Revived Hamas Tries to Show Who’s Boss",
-   "link": "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-09T19:28:17.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Though badly weakened by the war with Israel, Hamas is reasserting its rule in Gaza and using heavy-handed tactics to get funds, residents and officials say.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
-   "titel": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
-   "link": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-09T19:27:05.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The attack on Kingdom Tower was the latest in a string of aerial assaults on Riyadh, the Saudi capital. The militia said the strikes were retaliation for Saudi attacks in Yemen.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c68943jnvq82o",
-   "titel": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-   "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-09T19:25:51.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
-   "titel": "Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government",
-   "link": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-09T19:20:32.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The showdown has entered a second week, heightening concerns that the tensions could fuel broader instability across the country.",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 10,
-  "DW": 8,
+  "tagesschau": 11,
+  "DW": 7,
   "Spiegel Wirtschaft": 0,
-  "FAZ Wirtschaft": 5,
-  "Handelsblatt": 7,
-  "BBC World": 11,
-  "NYT World": 22,
+  "FAZ Wirtschaft": 6,
+  "Handelsblatt": 8,
+  "BBC World": 10,
+  "NYT World": 18,
   "EIA Today in Energy": 1
  }
 }
