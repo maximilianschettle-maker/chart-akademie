@@ -1,7 +1,64 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-11T12:24:09.688Z",
+ "lastUpdated": "2026-12-11T13:24:12.325Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-stimmen-siegmund-100.html",
+   "titel": "AfD-Ministerpräsident: Landtagsvize für Abschaffung der geheimen Wwahl",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-stimmen-siegmund-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-11T13:21:06.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Seit der Wahl Siegmunds zum ersten AfD-Ministerpräsidenten wird darüber diskutiert, woher die zusätzlichen Stimmen kamen. Eine solche Debatte würde sich Landtagsvizepräsident Borchert (CDU) in Zukunft lieber sparen. Von R. Bongen und S. Fri",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
+   "titel": "Car Bomb Explodes in Kyiv, a New Type of Attack in Ukraine’s Capital",
+   "link": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-11T13:05:37.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The unusual sabotage attack raised questions of new tactics on Russia’s part to strike at Ukraine.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/tabak-freimenge-sinkt-was-deutsche-raucher-jetzt-wissen-muessen-201766077.html",
+   "titel": "Tabak-Freimenge sinkt: Neue EU-Steuerregeln treffen auch deutsche Raucher",
+   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/tabak-freimenge-sinkt-was-deutsche-raucher-jetzt-wissen-muessen-201766077.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-11T12:49:51.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Die EU erhöht die Mindeststeuer auf Tabakwaren und verringert die Mengen, die Reisende zollfrei einführen dürfen. Die großen Steuerunterschiede zwischen den Mitgliedstaaten bleiben aber vorerst bestehen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-russische-oelproduktion-bricht-wegen-ukrainischer-angriffe-ein/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Russische Ölproduktion bricht im November wegen ukrainischer Angriffe ein",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-russische-oelproduktion-bricht-wegen-ukrainischer-angriffe-ein/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-11T12:27:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "halbleiter"
+   ],
+   "text": "Ukraine greift Chip-Fabrik an +++ Explosion in Kiew tötet vier Menschen +++ Finnland schränkt Luftraum über Finnischem Meerbusen ein +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/nach-putins-jahrespressekonferenz-heftige-angriffe-auf-ukraine/a-80199622",
+   "titel": "Nach Putins Jahrespressekonferenz: Heftige Angriffe auf Ukraine",
+   "link": "https://www.dw.com/de/nach-putins-jahrespressekonferenz-heftige-angriffe-auf-ukraine/a-80199622?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-11T12:24:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Der russische Machthaber Wladimir Putin will weiterhin die Ost-Ukraine erobern. Am Tag nach der Ankündigung greift Russlands Armee das Nachbarland massiv an.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-leitindex-folgt-negativen-vorgaben-aus-asien-und-usa/100277000.html",
    "titel": "Dax aktuell: Dax folgt negativen Vorgaben aus Asien und USA",
@@ -13,19 +70,8 @@
     "oel",
     "aktien"
    ],
-   "text": "Zinssorgen und Zweifel an der Finanzierung von KI-Projekten belasten die Börsen weltweit. Trotz fallender Ölpreise notiert der Dax zeitweise unter der Marke von 25.000 Punkten.",
+   "text": "Zinssorgen und Zweifel an der Finanzierung von KI-Projekten belasten die Börsen weltweit. Der Dax notiert zeitweise unter der Marke von 25.000 Punkten. Auch der Ölpreis fällt deutlich.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
-   "titel": "Car Bomb Explodes in Kyiv, a New Type of Attack in Ukraine’s Capital",
-   "link": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-11T12:10:30.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The unusual sabotage attack raised questions of new tactics on Russia’s part to strike at Ukraine.",
-   "sprache": "en"
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
@@ -103,17 +149,6 @@
    "maerkte": [],
    "text": "Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-russische-oelproduktion-bricht-wegen-ukrainischer-angriffe-ein/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Russische Ölproduktion bricht im November wegen ukrainischer Angriffe ein",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-russische-oelproduktion-bricht-wegen-ukrainischer-angriffe-ein/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-11T10:48:11.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Explosion in Kiew tötet vier Menschen +++ Finnland schränkt Luftraum über Finnischem Meerbusen ein +++ Tote und Verletzte nach Angriffen auf Kiew und Dnipro +++ Der Newsblog.",
-   "sprache": "de"
   },
   {
    "id": "https://www.dw.com/de/usa-hackerangriffe-auf-pentagon-milit%C3%A4r-und-geheimdienste/a-80197917",
@@ -336,7 +371,7 @@
   },
   {
    "id": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html",
-   "titel": "Israel’s Eisenkot Plans a Sharp Course Change. He’ll Need to Work Fast.",
+   "titel": "Eisenkot, Israel’s New Prime Minister, Faces Pressure to Change Course Quickly",
    "link": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html",
    "quelle": "NYT World",
    "zeit": "2026-12-11T05:01:08.000Z",
@@ -985,48 +1020,15 @@
    "maerkte": [],
    "text": "Manuela Schwesig greift nach der SPD‑Führung – am liebsten im Team. Einen Wechsel nach Berlin strebt sie nicht an – eine große inhaltliche Offensive offenbar auch nicht.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/10/world/europe/world-war-enigma-polish-turing-nazis.html",
-   "titel": "Behind World War II’s Big Code-Breaking Secret, Hidden Polish Hands",
-   "link": "https://www.nytimes.com/2026/12/10/world/europe/world-war-enigma-polish-turing-nazis.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-10T05:01:07.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Who beat Enigma, Germany’s wartime encryption system? Britain takes pride in the accomplishment, but some experts say other mathematicians should share more of the credit.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-machtwechsel-abstimmung-100.html",
-   "titel": "Abstimmung in der Knesset: Kommt es zum Machtwechsel in Israel?",
-   "link": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-machtwechsel-abstimmung-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-10T04:05:59.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Premier Netanjahu könnte heute nach Jahren an der Macht in Israel abgelöst werden. Vor der Abstimmung konnte Oppositionschef Eisenkot seine Koalition erweitern. Doch eine Minderheitsregierung stünde vor schwierigen Kompromissen. Von B. Meie",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-afd-machtuebernahme-setzt-merz-unter-druck/100276136.html",
-   "titel": "Bundesregierung: „Schwere Belastung der Koalition“ – AfD-Machtübernahme setzt Merz unter Druck",
-   "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-afd-machtuebernahme-setzt-merz-unter-druck/100276136.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-10T03:08:42.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die SPD sieht die Regierungskoalition mit der Union nach der Siegmund-Wahl belastet. Parteienforscher warnen vor einem Autoritätsverlust des Bundeskanzlers und einer „Erosion der Brandmauer“.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 10,
-  "DW": 7,
+  "tagesschau": 11,
+  "DW": 8,
   "Spiegel Wirtschaft": 0,
   "FAZ Wirtschaft": 5,
   "Handelsblatt": 8,
-  "BBC World": 7,
+  "BBC World": 6,
   "NYT World": 18,
   "EIA Today in Energy": 1
  }
