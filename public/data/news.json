@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-11T21:01:43.287Z",
+ "lastUpdated": "2026-12-11T21:24:11.993Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
+   "titel": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+   "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-11T21:09:39.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
+   "titel": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
+   "link": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-11T21:05:26.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The Kremlin and President Trump also announced a temporary holiday cease-fire in Ukraine and details of a large prisoner swap. Ukraine’s president, Volodymyr Zelensky, said he supports the pause in fighting.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html",
    "titel": "Putin stimmt laut Trump zwei Feuerpausen zu",
@@ -22,17 +44,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Prime Minister Anthony Albanese said he would raise concerns with artificial intelligence leaders next week at the Group of 20 after a wave of attacks.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
-   "titel": "Putin Says Trump Freed Russian State News Journalist Held by ICE",
-   "link": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-11T19:37:14.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The Kremlin and President Trump also announced a temporary holiday cease-fire in Ukraine and details of a large prisoner swap.",
    "sprache": "en"
   },
   {
@@ -102,17 +113,6 @@
    "maerkte": [],
    "text": "Rundfunkstaatsverträge, Haushaltssperre, Migration: Siegmund hat sich bei einer Pressekonferenz zu den ersten größeren Vorhaben seiner AfD-Regierung geäußert. Nicht alles läuft nach Plan.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
-   "titel": "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'",
-   "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-11T18:47:24.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
-   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/ausland/europa/russland-sportler-eu-sanktionen-100.html",
@@ -1034,7 +1034,7 @@
   "DW": 9,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 8,
-  "Handelsblatt": 5,
+  "Handelsblatt": "fetch failed",
   "BBC World": 7,
   "NYT World": 18,
   "EIA Today in Energy": 1
