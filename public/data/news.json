@@ -1,7 +1,64 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-11T13:24:12.325Z",
+ "lastUpdated": "2026-12-11T14:24:10.236Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
+   "titel": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+   "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-11T14:22:47.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Brig Gen Serhiy Sirchenko is the highest-ranking Ukrainian soldier figure killed for 12 years, in a series of deadly attacks on Ukraine.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-russische-oelproduktion-bricht-wegen-ukrainischer-angriffe-ein/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Russische Ölproduktion bricht im November wegen ukrainischer Angriffe ein",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-russische-oelproduktion-bricht-wegen-ukrainischer-angriffe-ein/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-11T14:17:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "halbleiter"
+   ],
+   "text": "Verkehr in Lettland und Litauen nach Grenzschließungen in Estland unverändert +++ Ukraine greift Chip-Fabrik an +++ Explosion in Kiew tötet vier Menschen +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
+   "titel": "Cyberattacks Hit Australia Every Six Minutes, Authorities Say",
+   "link": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-11T13:57:34.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Prime Minister Anthony Albanese said he would raise concerns with artificial intelligence leaders next week at the Group of 20 after a wave of attacks.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.spiegel.de/wirtschaft/service/strompreis-ihre-kosten-steigen-das-sollten-sie-jetzt-wissen-a-b9e8b5d0-bafc-4193-8799-a8eb6ccabf0e",
+   "titel": "Strompreis: Ihre Kosten steigen? Das sollten Sie jetzt wissen",
+   "link": "https://www.spiegel.de/wirtschaft/service/strompreis-ihre-kosten-steigen-das-sollten-sie-jetzt-wissen-a-b9e8b5d0-bafc-4193-8799-a8eb6ccabf0e#ref=rss",
+   "quelle": "Spiegel Wirtschaft",
+   "zeit": "2026-12-11T13:55:00.000Z",
+   "kategorie": "energie",
+   "maerkte": [],
+   "text": "Viele Versorger erhöhen ihre Preise für die Kilowattstunde Strom. Was Verbraucherinnen und Verbraucher dagegen tun können, wie man am besten spart und was eigentlich aus der Stromsteuersenkung geworden ist.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/wieso-donald-trump-s%C3%BCdafrika-vom-g20-gipfel-ausschlie%C3%9Ft/a-80121251",
+   "titel": "Wieso Donald Trump Südafrika vom G20-Gipfel ausschließt",
+   "link": "https://www.dw.com/de/wieso-donald-trump-südafrika-vom-g20-gipfel-ausschließt/a-80121251?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-11T13:49:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Letztes Jahr Gastgeber, dieses Jahr Zaungast: Das G20-Mitglied Südafrika hat vom Ausrichter Donald Trump keine Gipfel-Einladung nach Miami erhalten. Die Geschichte eines beispiellosen Eklats.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-stimmen-siegmund-100.html",
    "titel": "AfD-Ministerpräsident: Landtagsvize für Abschaffung der geheimen Wwahl",
@@ -36,19 +93,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-russische-oelproduktion-bricht-wegen-ukrainischer-angriffe-ein/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Russische Ölproduktion bricht im November wegen ukrainischer Angriffe ein",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-russische-oelproduktion-bricht-wegen-ukrainischer-angriffe-ein/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-11T12:27:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "halbleiter"
-   ],
-   "text": "Ukraine greift Chip-Fabrik an +++ Explosion in Kiew tötet vier Menschen +++ Finnland schränkt Luftraum über Finnischem Meerbusen ein +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
    "id": "https://www.dw.com/de/nach-putins-jahrespressekonferenz-heftige-angriffe-auf-ukraine/a-80199622",
    "titel": "Nach Putins Jahrespressekonferenz: Heftige Angriffe auf Ukraine",
    "link": "https://www.dw.com/de/nach-putins-jahrespressekonferenz-heftige-angriffe-auf-ukraine/a-80199622?maca=de-rss-de-all-1119-xml-mrss",
@@ -58,6 +102,17 @@
    "maerkte": [],
    "text": "Der russische Machthaber Wladimir Putin will weiterhin die Ost-Ukraine erobern. Am Tag nach der Ankündigung greift Russlands Armee das Nachbarland massiv an.",
    "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko",
+   "titel": "'No siren, no warning': At scene of Kyiv car bomb attack",
+   "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-11T12:20:40.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "BBC correspondent Dan Johnson was reporting on a car explosion in Kyiv when Ukrainian officials ordered everyone to take shelter.",
+   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-leitindex-folgt-negativen-vorgaben-aus-asien-und-usa/100277000.html",
@@ -72,17 +127,6 @@
    ],
    "text": "Zinssorgen und Zweifel an der Finanzierung von KI-Projekten belasten die Börsen weltweit. Der Dax notiert zeitweise unter der Marke von 25.000 Punkten. Auch der Ölpreis fällt deutlich.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
-   "titel": "Car bomb rocks central Kyiv, killing four in apparent targeted attack",
-   "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-11T12:07:21.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Officials say the explosion in central Kyiv is being classed as a \"terrorist act\" and the circumstances are under investigation.",
-   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/ausland/europa/ukraine-russland-finnland-100.html",
@@ -332,17 +376,6 @@
    "maerkte": [],
    "text": "Die Ministerpräsidenten-Wahl von Magdeburg rüttelt die Koalition durch. Das Regierungsbündnis blockiert sich selbst. Finden Union und SPD noch einmal einen Weg, der AfD etwas entgegenzusetzen?",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
-   "titel": "Australia Under Siege as Cyberattacks Spread to Banking, Retail and Government",
-   "link": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-11T06:29:28.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Prime Minister Anthony Albanese said he would raise concerns with artificial intelligence leaders next week at the Group of 20 after a wave of attacks.",
-   "sprache": "en"
   },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/rechte-parteien-in-europa-was-afd-le-pen-und-meloni-eint-und-trennt-accg-201762485.html",
@@ -828,6 +861,19 @@
    "sprache": "en"
   },
   {
+   "id": "https://www.spiegel.de/wirtschaft/nvidia-affaere-wie-die-ki-chips-trotz-sanktionen-nach-china-gelangen-a-d514615a-0414-4a66-bfe5-e259047ed670",
+   "titel": "Nvidia-Affäre: Wie die KI-Chips trotz Sanktionen nach China gelangen",
+   "link": "https://www.spiegel.de/wirtschaft/nvidia-affaere-wie-die-ki-chips-trotz-sanktionen-nach-china-gelangen-a-d514615a-0414-4a66-bfe5-e259047ed670#ref=rss",
+   "quelle": "Spiegel Wirtschaft",
+   "zeit": "2026-12-10T12:00:00.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "halbleiter"
+   ],
+   "text": "SPIEGEL-Recherchen zeigen, dass Nvidias KI-Chips in China weitverbreitet sind. Trotz seit Jahren bestehender Sanktionen. Steckt Schmuggel dahinter – oder Strategie?",
+   "sprache": "de"
+  },
+  {
    "id": "https://www.handelsblatt.com/meinung/gastbeitraege/gastkommentar-afd-erfolg-beruht-auf-problem-ueber-das-berlin-ungern-spricht/100276621.html",
    "titel": "Gastkommentar: Hinter dem AfD-Erfolg steckt ein Problem, über das Berlin ungern spricht",
    "link": "https://www.handelsblatt.com/meinung/gastbeitraege/gastkommentar-afd-erfolg-beruht-auf-problem-ueber-das-berlin-ungern-spricht/100276621.html",
@@ -972,63 +1018,15 @@
    "maerkte": [],
    "text": "Separate regional conflicts like the ones in Ukraine and Iran are threatening to merge. Some experts say the risks are too big to ignore.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/leitzinserhoehung-trump-us-notenbank-100.html",
-   "titel": "Nach Leitzinserhöhung - Trump schimpft über US-Notenbank",
-   "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/leitzinserhoehung-trump-us-notenbank-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-10T06:36:19.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "eurusd"
-   ],
-   "text": "Kevin Warsh war der Wunschkandidat von US-Präsident Trump für die Notenbank. Doch anders als von Trump gewünscht, senkt der Fed-Chef den Leitzins nicht, sondern erhöht ihn. Trumps Reaktion: eine Schimpftirade. Von Martin Ganslmeier.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo",
-   "titel": "Colombian president says his helicopter was targeted in drone attack that killed woman",
-   "link": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-10T06:07:39.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "aktien"
-   ],
-   "text": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-was-die-zukuenftige-spd-chefin-lieber-fuer-sich-behaelt/100276545.html",
-   "titel": "Morning Briefing: Was die zukünftige SPD-Chefin lieber für sich behält",
-   "link": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-was-die-zukuenftige-spd-chefin-lieber-fuer-sich-behaelt/100276545.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-10T05:22:58.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Manuela Schwesig greift nach der SPD‑Führung – am liebsten im Team. Einen Wechsel nach Berlin strebt sie nicht an – eine große inhaltliche Offensive offenbar auch nicht.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-was-die-neue-spd-chefin-lieber-fuer-sich-behaelt/100276545.html",
-   "titel": "Morning Briefing: Was die neue SPD-Chefin lieber für sich behält",
-   "link": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-was-die-neue-spd-chefin-lieber-fuer-sich-behaelt/100276545.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-10T05:22:58.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Manuela Schwesig greift nach der SPD‑Führung – am liebsten im Team. Einen Wechsel nach Berlin strebt sie nicht an – eine große inhaltliche Offensive offenbar auch nicht.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 11,
-  "DW": 8,
-  "Spiegel Wirtschaft": 0,
+  "tagesschau": 9,
+  "DW": 9,
+  "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 5,
   "Handelsblatt": 8,
-  "BBC World": 6,
+  "BBC World": 8,
   "NYT World": 18,
   "EIA Today in Energy": 1
  }

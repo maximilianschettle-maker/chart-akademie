@@ -1,16 +1,7 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-11T11:24:18.765Z",
+ "lastUpdated": "2026-12-11T14:24:10.236Z",
  "termine": [
-  {
-   "id": "us:cpi:2026-12-10",
-   "region": "us",
-   "indikator": "cpi",
-   "titel": "Verbraucherpreise (CPI)",
-   "zeitUtc": "2026-12-10T13:30:00.000Z",
-   "quelle": "FRED",
-   "link": "https://fred.stlouisfed.org/release?rid=10"
-  },
   {
    "id": "ez:cpi:2026-12-17:36",
    "region": "ez",
