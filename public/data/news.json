@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-11T05:24:11.269Z",
+ "lastUpdated": "2026-12-11T06:24:10.113Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/ukraine-russland-finnland-100.html",
+   "titel": "Südbrücke in Kiew bei russischem Raketenangriff getroffen",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-finnland-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-11T06:08:38.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Erneut hat Russland vor allem die Infrastruktur in mehreren ukrainischen Regionen ins Visier genommen. In Kiew wurde die Südbrücke getroffen. Finnland verhängte vorübergehend Beschränkungen für den Luftraum.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/rechte-parteien-in-europa-was-afd-le-pen-und-meloni-eint-und-trennt-accg-201762485.html",
    "titel": "Nach Wahlen in Sachsen-Anhalt: Was die rechten Aufsteiger in Europa eint und trennt",
@@ -11,6 +22,20 @@
    "kategorie": "politik",
    "maerkte": [],
    "text": "Rechtsgerichtete Parteien sind im Aufwind. Mit dem Wechsel von der Oppositionsbank in die Regierung entsteht jedoch eine neue Dynamik, die nicht unbedingt eint.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-und-boerse-aktuell-sechs-punkte-die-fuer-anleger-heute-wichtig-sind/100002161.html",
+   "titel": "Börse am 11. Dezember: Dax vorbörslich im Minus – Sechs Punkte, die für Anleger heute wichtig sind",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-und-boerse-aktuell-sechs-punkte-die-fuer-anleger-heute-wichtig-sind/100002161.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-11T05:10:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [
+    "eurusd",
+    "aktien"
+   ],
+   "text": "Ein drohender Shutdown in den USA und die Aussicht auf weitere Zinserhöhungen dürften zum Wochenausklang auch den deutschen Aktienmarkt belasten. Hinzu kommen Konjunkturdaten aus Europa.",
    "sprache": "de"
   },
   {
@@ -48,13 +73,13 @@
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o",
-   "titel": "PM reassures Australians as cyber-attack targets government and retail giant stays offline",
+   "titel": "Anthony Albanese reassures Australians after high profile cyber attacks",
    "link": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
    "quelle": "BBC World",
    "zeit": "2026-12-11T03:11:04.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Anthony Albanese says he is working \"to protect Australian customers and to protect infrastructure\".",
+   "text": "The Australian prime minister says he will raise the issue with tech leaders at the G20 summit in Miami.",
    "sprache": "en"
   },
   {
@@ -69,14 +94,16 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.handelsblatt.com/politik/deutschland/deutschland-wie-kanzler-und-koalition-um-ihr-politisches-ueberleben-kaempfen/100276437.html",
-   "titel": "Deutschland: „Merz würde auf Parteitag keine 50 Prozent mehr bekommen\" – wie Kanzler und Koalition sich retten wollen",
-   "link": "https://www.handelsblatt.com/politik/deutschland/deutschland-wie-kanzler-und-koalition-um-ihr-politisches-ueberleben-kaempfen/100276437.html",
+   "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-trump-reizt-seine-macht-aus-finanzkrise-nicht-ausgeschlossen/100275965.html",
+   "titel": "Kommentar: Trump reizt seine Macht aus – Finanzkrise nicht ausgeschlossen",
+   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-trump-reizt-seine-macht-aus-finanzkrise-nicht-ausgeschlossen/100275965.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-11T03:00:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Ein kampfbereiter Kanzler, eine angriffslustige SPD: Der Dienstag von Sachsen-Anhalt rüttelt die Koalition durch. Findet sie noch einmal einen Weg, der AfD etwas entgegenzusetzen?",
+   "kategorie": "politik",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "Drohender Shutdown, ausufernde Schulden, hartnäckige Inflation – in den USA braut sich ein gefährliches finanzpolitisches Gemisch zusammen. Hält das Vertrauen in die Notenbank?",
    "sprache": "de"
   },
   {
@@ -91,16 +118,14 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-trump-reizt-seine-macht-aus-finanzkrise-nicht-ausgeschlossen/100275965.html",
-   "titel": "Kommentar: Trump reizt seine Macht aus – Finanzkrise nicht ausgeschlossen",
-   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-trump-reizt-seine-macht-aus-finanzkrise-nicht-ausgeschlossen/100275965.html",
+   "id": "https://www.handelsblatt.com/politik/deutschland/deutschland-wie-kanzler-und-koalition-um-ihr-politisches-ueberleben-kaempfen/100276437.html",
+   "titel": "Deutschland: „Merz würde auf Parteitag keine 50 Prozent mehr bekommen\" – wie Kanzler und Koalition sich retten wollen",
+   "link": "https://www.handelsblatt.com/politik/deutschland/deutschland-wie-kanzler-und-koalition-um-ihr-politisches-ueberleben-kaempfen/100276437.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-11T03:00:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [
-    "eurusd"
-   ],
-   "text": "Drohender Shutdown, ausufernde Schulden, hartnäckige Inflation – in den USA braut sich ein gefährliches finanzpolitisches Gemisch zusammen. Hält das Vertrauen in die Notenbank?",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Ein kampfbereiter Kanzler, eine angriffslustige SPD: Der Dienstag von Sachsen-Anhalt rüttelt die Koalition durch. Findet sie noch einmal einen Weg, der AfD etwas entgegenzusetzen?",
    "sprache": "de"
   },
   {
@@ -245,6 +270,17 @@
    "maerkte": [],
    "text": "A U.S. push to isolate Iran with a naval blockade, punishing sanctions and other economic measures has led to shortages and soaring costs of medicines, vaccines and treatments.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.dw.com/de/afd-in-sachsen-anhalt-bundesregierung-unter-druck/a-80190186",
+   "titel": "AfD in Sachsen-Anhalt: Bundesregierung unter Druck",
+   "link": "https://www.dw.com/de/afd-in-sachsen-anhalt-bundesregierung-unter-druck/a-80190186?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-10T18:58:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die Wahl eines AfD-Ministerpräsidenten in Sachsen-Anhalt erschüttert auch die Regierungskoalition in Berlin. Ministerpräsident Siegmund kam zum ersten Treffen mit seinen Länderkollegen nach Berlin.",
+   "sprache": "de"
   },
   {
    "id": "https://www.dw.com/de/afd-in-sachsen-anhalt-wie-setzt-das-die-bundesregierung-unter-druck/a-80190186",
@@ -982,47 +1018,14 @@
    "maerkte": [],
    "text": "Künstliche Intelligenz kommt zunehmend in militärischen Systemen zum Einsatz. Über die Folgen für nukleare Risiken wird bislang überraschend wenig diskutiert.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/eisenkot-israel-koalition-100.html",
-   "titel": "Israel: Eisenkot schließt Koalitionsvereinbarung mit Ultraorthodoxen",
-   "link": "https://www.tagesschau.de/ausland/europa/eisenkot-israel-koalition-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-09T15:59:01.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Israels Oppositionsführer Eisenkot hat sich mit den Ultraorthodoxen auf eine Regierungsbeteiligung geeinigt. Am Donnerstag soll das Parlament über die Koalition abstimmen. Doch Eisenkots Mehrheit ist dünn - und auch im eigenen Lager gibt es",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/bundestag-merz-weist-vorwuerfe-gegen-cdu-nach-siegmund-wahl-zurueck/100276268.html",
-   "titel": "Bundestag: „Demokratie kann nicht abgewählt werden“ – Merz weist Vorwürfe gegen CDU nach Siegmund-Wahl zurück",
-   "link": "https://www.handelsblatt.com/politik/deutschland/bundestag-merz-weist-vorwuerfe-gegen-cdu-nach-siegmund-wahl-zurueck/100276268.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-09T15:41:08.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die Wahl des ersten Ministerpräsidenten der AfD dominiert die Regierungsbefragung am Mittwoch im Bundestag. Grüne und Linke üben scharfe Kritik am Kanzler und seiner Partei.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/koalition-in-der-spd-schlaegt-die-fassungslosigkeit-in-wut-um/100276377.html",
-   "titel": "Koalition: „Merz hat den Schuss bis heute nicht gehört“: In der SPD schlägt die Fassungslosigkeit in Wut um",
-   "link": "https://www.handelsblatt.com/politik/deutschland/koalition-in-der-spd-schlaegt-die-fassungslosigkeit-in-wut-um/100276377.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-09T14:30:38.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die Verteidigungslinie nach der Wahl in Magdeburg von Merz und der CDU irritiert den Koalitionspartner. Die SPD sieht sich in ihren schlimmsten Befürchtungen bestätigt.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 10,
+  "tagesschau": 11,
   "DW": 8,
   "Spiegel Wirtschaft": 0,
   "FAZ Wirtschaft": 6,
-  "Handelsblatt": 6,
+  "Handelsblatt": 4,
   "BBC World": 13,
   "NYT World": 21,
   "EIA Today in Energy": 1
