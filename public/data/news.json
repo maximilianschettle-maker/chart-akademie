@@ -1,7 +1,53 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-11T17:24:17.243Z",
+ "lastUpdated": "2026-12-11T18:24:09.161Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-krieg-putin-stimmt-laut-trump-zwei-zeitlich-begrenzten-waffenruhen-zu/100277194.html",
+   "titel": "Ukraine-Krieg: Putin stimmt laut Trump zwei zeitlich begrenzten Waffenruhen zu",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-putin-stimmt-laut-trump-zwei-zeitlich-begrenzten-waffenruhen-zu/100277194.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-11T18:11:50.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Rund um den Jahreswechsel sollen im Ukraine-Krieg die Waffen still stehen. Es ist nicht die einzige Neuigkeit, die Trump nach einem Gespräch mit Putin verkündet.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html",
+   "titel": "Putin stimmt laut Trump zwei Feuerpausen zu",
+   "link": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-11T18:04:42.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Kremlchef Putin hat nach Angaben von US-Präsident Trump zwei zeitlich begrenzten Feuerpausen im Krieg gegen die Ukraine zugestimmt. Die beiden hätten ein \"sehr produktives\" Telefonat geführt, erklärte Trump.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-legt-nach-ausverkauf-zu-gamestop-aktie-faellt/100277033.html",
+   "titel": "Wall Street: Wall Street legt nach Ausverkauf zu – Gamestop-Aktie verliert zweistellig",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-legt-nach-ausverkauf-zu-gamestop-aktie-faellt/100277033.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-11T18:03:55.000Z",
+   "kategorie": "politik",
+   "maerkte": [
+    "aktien"
+   ],
+   "text": "Die Stimmung hellt sich zum Wochenende an den US-Börsen wieder auf. Auf Anleger könnte allerdings bereits die nächste Belastung warten. In den USA droht ein Shutdown.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/afd-regiert-sachsen-anhalt-neuer-finanzminister-peter-kurth-verhaengt-haushaltssperre-und-nennt-ausnahmen-201766244.html",
+   "titel": "Sachsen-Anhalt: „Es ist richtig, ein Zeichen zu setzen“",
+   "link": "https://www.faz.net/aktuell/wirtschaft/afd-regiert-sachsen-anhalt-neuer-finanzminister-peter-kurth-verhaengt-haushaltssperre-und-nennt-ausnahmen-201766244.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-11T17:58:42.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Der Finanzminister von Sachsen-Anhalt erlässt als erste Amtshandlung eine Haushaltssperre. Der Landesrechnungshof hielt das schon im Sommer für dringend geboten.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-putin-stimmt-laut-trump-zwei-zeitlich-begrenzten-waffenruhen-zu/27982126.html",
    "titel": "+++ Ukraine-Krieg +++: Putin stimmt laut Trump zwei zeitlich begrenzten Waffenruhen zu",
@@ -981,60 +1027,14 @@
    ],
    "text": "Die Nvidia-Affäre hat Folgen: Washington will die Schlupflöcher in den Exportkontrollen schließen. Chinesische KI-Unternehmen fallen zurück.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/bauen-soll-schneller-gehen-100.html",
-   "titel": "Schneller Wohnungen planen: Bundestag beschließt neues Baurecht",
-   "link": "https://www.tagesschau.de/inland/bauen-soll-schneller-gehen-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-10T12:42:53.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Der Wohnungsbau in Deutschland soll vereinfacht werden und schneller gehen. Die schwarz-rote Koalition hat eine entsprechende Änderung des Baurechts beschlossen. Umweltschützer haben Einwände - und auch die Opposition ist unzufrieden.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/wirtschaft/finanzen/finanzkriminalitaet-vermoegen-100.html",
-   "titel": "Kriminelles Vermögen einziehen - warum ist es so schwer?",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/finanzkriminalitaet-vermoegen-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-10T12:17:54.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Kriminelle Clans sind trickreich bei der Geldwäsche. Der Staat scheitert oft am Nachweis, dass Vermögen aus Straftaten stammt. Das Land Berlin will die Beweislast umdrehen, der Bund setzt auf ein neues Zollgesetz. Was hilft? Von S. Kleine.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c60evy415n7eo",
-   "titel": "Nigeria demands justice after citizen is shot dead by South African police",
-   "link": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-10T12:14:04.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Xenophobic attacks targeting foreign nationals, including Nigerians, have risen in South Africa",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/nvidia-affaere-wie-die-ki-chips-trotz-sanktionen-nach-china-gelangen-a-d514615a-0414-4a66-bfe5-e259047ed670",
-   "titel": "Nvidia-Affäre: Wie die KI-Chips trotz Sanktionen nach China gelangen",
-   "link": "https://www.spiegel.de/wirtschaft/nvidia-affaere-wie-die-ki-chips-trotz-sanktionen-nach-china-gelangen-a-d514615a-0414-4a66-bfe5-e259047ed670#ref=rss",
-   "quelle": "Spiegel Wirtschaft",
-   "zeit": "2026-12-10T12:00:00.000Z",
-   "kategorie": "handel",
-   "maerkte": [
-    "halbleiter"
-   ],
-   "text": "SPIEGEL-Recherchen zeigen, dass Nvidias KI-Chips in China weitverbreitet sind. Trotz seit Jahren bestehender Sanktionen. Steckt Schmuggel dahinter – oder Strategie?",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 8,
+  "tagesschau": 9,
   "DW": 9,
   "Spiegel Wirtschaft": 3,
-  "FAZ Wirtschaft": 5,
-  "Handelsblatt": 9,
+  "FAZ Wirtschaft": 6,
+  "Handelsblatt": 6,
   "BBC World": 7,
   "NYT World": 19,
   "EIA Today in Energy": 1
