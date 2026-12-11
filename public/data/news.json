@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-11T19:24:16.106Z",
+ "lastUpdated": "2026-12-11T20:24:07.497Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html",
+   "titel": "Putin stimmt laut Trump zwei Feuerpausen zu",
+   "link": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-11T19:56:04.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Kremlchef Putin hat nach Angaben von US-Präsident Trump zwei zeitlich begrenzten Feuerpausen im Krieg gegen die Ukraine zugestimmt. Die beiden hätten ein \"sehr produktives\" Telefonat geführt, erklärte Trump.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
+   "titel": "Putin Says Trump Freed Russian State News Journalist Held by ICE",
+   "link": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-11T19:37:14.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The Kremlin and President Trump also announced a temporary holiday cease-fire in Ukraine and details of a large prisoner swap.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-legt-nach-ausverkauf-zu-gamestop-aktie-faellt/100277033.html",
    "titel": "Wall Street: Wall Street legt nach Ausverkauf zu – Gamestop-Aktie verliert zweistellig",
@@ -78,7 +100,7 @@
    "zeit": "2026-12-11T18:47:24.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Ukraine's President Volodymyr Zelensky condemns Russia's actions as \"absolutely insane, savage\".",
+   "text": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
    "sprache": "en"
   },
   {
@@ -125,17 +147,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Rund um den Jahreswechsel sollen im Ukraine-Krieg die Waffen still stehen. Es ist nicht die einzige Neuigkeit, die Trump nach einem Gespräch mit Putin verkündet.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html",
-   "titel": "Putin stimmt laut Trump zwei Feuerpausen zu",
-   "link": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-11T18:04:42.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Kremlchef Putin hat nach Angaben von US-Präsident Trump zwei zeitlich begrenzten Feuerpausen im Krieg gegen die Ukraine zugestimmt. Die beiden hätten ein \"sehr produktives\" Telefonat geführt, erklärte Trump.",
    "sprache": "de"
   },
   {
@@ -1015,17 +1026,6 @@
    "kategorie": "handel",
    "maerkte": [],
    "text": "Zwischen China und den USA gilt aktuell noch ein Handelsfrieden, doch nicht mehr lang, es sei denn, beide Seiten einigen sich auf eine Verlängerung. Trump sendet nun ein eindeutiges Signal.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/innenpolitik/kurth-haushaltssperre-100.html",
-   "titel": "Neue AfD-Regierung: Sachsen-Anhalts Finanzminister erlässt Haushaltssperre",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/kurth-haushaltssperre-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-10T15:24:56.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Der neue Finanzminister bezeichnete die Lage des Haushalts als \"ernst\" - und will sämtliche Ausgaben stoppen, die nicht \"aus rechtlichen Gründen zwingend\" seien. Das betrifft auch die Übernahme von Anwärtern und Auszubildenden.",
    "sprache": "de"
   }
  ],
