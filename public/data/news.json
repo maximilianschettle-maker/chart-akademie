@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-11T06:24:10.113Z",
+ "lastUpdated": "2026-12-11T07:24:13.318Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
+   "titel": "Australia Under Siege as Cyberattacks Spread to Banking, Retail and Government",
+   "link": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-11T06:29:27.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Prime Minister Anthony Albanese said he would raise concerns with artificial intelligence leaders next week at the Group of 20 after a wave of attacks.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/europa/ukraine-russland-finnland-100.html",
    "titel": "Südbrücke in Kiew bei russischem Raketenangriff getroffen",
@@ -26,7 +37,7 @@
   },
   {
    "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-und-boerse-aktuell-sechs-punkte-die-fuer-anleger-heute-wichtig-sind/100002161.html",
-   "titel": "Börse am 11. Dezember: Dax vorbörslich im Minus – Sechs Punkte, die für Anleger heute wichtig sind",
+   "titel": "Börse am 11. Dezember: Dax vorbörslich unter Druck – Sechs Punkte, die für Anleger heute wichtig sind",
    "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-und-boerse-aktuell-sechs-punkte-die-fuer-anleger-heute-wichtig-sind/100002161.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-11T05:10:00.000Z",
@@ -59,6 +70,17 @@
    "maerkte": [],
    "text": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister, and was congratulated by Trump.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ukraine-unternehmen-aufrechterhaltung-produktion-100.html",
+   "titel": "Produzieren unter Beschuss: Wirtschaft in der Ukraine",
+   "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ukraine-unternehmen-aufrechterhaltung-produktion-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-11T04:15:57.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Luftangriffe, Ausfall von Zulieferern, zerstörte Transportwege: Unternehmen in der Ukraine mussten sich mit ganz neuen Strategien an die Produktion unter Beschuss einstellen. Dazu zählt auch engere Kooperation untereinander. Von Florian Kel",
+   "sprache": "de"
   },
   {
    "id": "https://www.tagesschau.de/ausland/europa/ukraine-unternehmen-aufrechterhaltung-produktion-100.html",
@@ -181,6 +203,17 @@
    "kategorie": "politik",
    "maerkte": [],
    "text": "Itamar Ben-Gvir, Israel’s hard-line national security minister, did not make gains in the national elections and will sit out the next coalition. A government without him would be more moderate, experts say.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo",
+   "titel": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+   "link": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-10T22:12:55.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country.",
    "sprache": "en"
   },
   {
@@ -985,49 +1018,16 @@
    "maerkte": [],
    "text": "Kaum gilt der britisch-indische Handelsdeal, zanken sich die Regierungen. Hunderttausende Liter Whisky hängen fest, weil Indien höhere Zölle fordert. Die Lösung gilt nur vorläufig.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-die-eu-kommt-im-geopolitischen-zeitalter-an/100276171.html",
-   "titel": "Kommentar: „Kill Switch“ gegen China – die EU kommt im geopolitischen Zeitalter an",
-   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-die-eu-kommt-im-geopolitischen-zeitalter-an/100276171.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-09T16:28:28.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Die EU muss beweisen, dass sie ihre Interessen auch gegen Xi Jinping und Donald Trump verteidigen kann. Der neue „Kill Switch“ für Handelskonflikte ist dafür ein wichtiger Schritt.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/innenpolitik/merz-befragung-tumulte-100.html",
-   "titel": "Nach Siegmund-Wahl in Sachsen-Anhalt: Tumulte im Bundestag",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/merz-befragung-tumulte-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-09T16:28:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die Ministerpräsidentenwahl in Sachsen-Anhalt hat auch den Bundestag beschäftigt. Die Befragung von Bundeskanzler Merz nutzte die Linke zu scharfen Attacken gegen die CDU. Merz hielt dagegen und nannte die Vorwürfe \"infam\".",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/kuenstliche-intelligenz/anthropic-openai-und-co-warnen-vor-ihren-systemen-duerfen-atomwaffen-von-ki-gesteuert-werden-201760007.html",
-   "titel": "IT-Sicherheit: Die militärische KI und die Atomwaffen",
-   "link": "https://www.faz.net/aktuell/wirtschaft/kuenstliche-intelligenz/anthropic-openai-und-co-warnen-vor-ihren-systemen-duerfen-atomwaffen-von-ki-gesteuert-werden-201760007.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-09T16:07:39.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Künstliche Intelligenz kommt zunehmend in militärischen Systemen zum Einsatz. Über die Folgen für nukleare Risiken wird bislang überraschend wenig diskutiert.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 11,
+  "tagesschau": 10,
   "DW": 8,
   "Spiegel Wirtschaft": 0,
-  "FAZ Wirtschaft": 6,
+  "FAZ Wirtschaft": 5,
   "Handelsblatt": 4,
-  "BBC World": 13,
-  "NYT World": 21,
+  "BBC World": 11,
+  "NYT World": 22,
   "EIA Today in Energy": 1
  }
 }
