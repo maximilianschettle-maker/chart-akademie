@@ -1,7 +1,78 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-11T16:24:13.335Z",
+ "lastUpdated": "2026-12-11T17:24:17.243Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-putin-stimmt-laut-trump-zwei-zeitlich-begrenzten-waffenruhen-zu/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Putin stimmt laut Trump zwei zeitlich begrenzten Waffenruhen zu",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-putin-stimmt-laut-trump-zwei-zeitlich-begrenzten-waffenruhen-zu/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-11T17:24:44.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "25 Tote nach russischem Angriff auf Busse in Saporischschja +++ Ukrainischer Notenbankchef tritt zurück +++ Verkehr in Lettland und Litauen nach Grenzschließungen unverändert +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html",
+   "titel": "Israel’s New Government Vows to Reinstate Key Tool to Curb Settler Violence",
+   "link": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-11T16:57:32.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The defense minister said he would bring back the military’s ability to carry out administrative detentions against extremist settlers in the West Bank.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/iran-krieg-israelischer-botschafter-in-usa-kuendigt-ruecktritt-an/100136895.html",
+   "titel": "+++ Iran-Krieg +++: Israelischer Botschafter in den USA kündigt Rücktritt nach Eisenkot-Wahl an",
+   "link": "https://www.handelsblatt.com/politik/international/iran-krieg-israelischer-botschafter-in-usa-kuendigt-ruecktritt-an/100136895.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-11T16:49:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Vorwurf der Terrorunterstützung – Prozess um Medienplattform „Gaza Now“ +++ Staatsoberhäupter laden Eisenkot ein +++ Israels neuer Regierungschef warnt Feinde +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko",
+   "titel": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+   "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-11T16:43:48.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.spiegel.de/wirtschaft/unternehmen/evonik-chemiekonzern-will-raketentreibstoff-in-deutschland-herstellen-a-a265596c-086b-4985-b557-c71a9745c464",
+   "titel": "Evonik: Chemiekonzern will Raketentreibstoff in Deutschland herstellen",
+   "link": "https://www.spiegel.de/wirtschaft/unternehmen/evonik-chemiekonzern-will-raketentreibstoff-in-deutschland-herstellen-a-a265596c-086b-4985-b557-c71a9745c464#ref=rss",
+   "quelle": "Spiegel Wirtschaft",
+   "zeit": "2026-12-11T16:31:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Luft- und Raumfahrtbranche ist ein Wachstumsmarkt: Der Chemiekonzern Evonik plant deshalb in Deutschland eine Anlage für eine Komponente von Raketentreibstoffen. Binnen drei Jahren soll der Betrieb losgehen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-notiert-im-minus-oelpreis-faellt-deutlich/100277000.html",
+   "titel": "Dax aktuell: Dax notiert im Minus – Ölpreis fällt deutlich",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-notiert-im-minus-oelpreis-faellt-deutlich/100277000.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-11T16:30:43.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "oel",
+    "aktien"
+   ],
+   "text": "Zinssorgen und Zweifel an der Finanzierung von KI-Projekten belasten die Börsen weltweit. Der Dax notiert zeitweise unter der Marke von 25.000 Punkten.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/deutschland/spd-klingbeil-kandidiert-nicht-wieder-als-spd-chef/100277168.html",
    "titel": "SPD: Klingbeil kandidiert nicht wieder als SPD-Chef",
@@ -74,17 +145,6 @@
    ],
    "text": "Einige Chipwerte erholen sich zum Wochenende. Der Preis für Brent sinkt auf den tiefsten Stand seit August. Den USA droht ein Shutdown, falls der Senat den Übergangshaushalt nicht billigt.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html",
-   "titel": "Eisenkot Chairs First Cabinet Meeting After Ousting Netanyahu",
-   "link": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-11T14:40:37.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The defense minister said he would bring back the military’s ability to carry out administrative detentions against extremist settlers in the West Bank.",
-   "sprache": "en"
   },
   {
    "id": "https://www.dw.com/de/nach-putins-jahrespressekonferenz-heftige-angriffe-auf-ukraine/a-80199622",
@@ -208,17 +268,6 @@
    "maerkte": [],
    "text": "Die EU erhöht die Mindeststeuer auf Tabakwaren und verringert die Mengen, die Reisende zollfrei einführen dürfen. Die großen Steuerunterschiede zwischen den Mitgliedstaaten bleiben aber vorerst bestehen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko",
-   "titel": "'No siren, no warning': At scene of Kyiv car bomb attack",
-   "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-11T12:20:40.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "BBC correspondent Dan Johnson was reporting on a car explosion in Kyiv when Ukrainian officials ordered everyone to take shelter.",
-   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-leitindex-folgt-negativen-vorgaben-aus-asien-und-usa/100277000.html",
@@ -978,56 +1027,12 @@
    ],
    "text": "SPIEGEL-Recherchen zeigen, dass Nvidias KI-Chips in China weitverbreitet sind. Trotz seit Jahren bestehender Sanktionen. Steckt Schmuggel dahinter – oder Strategie?",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/meinung/gastbeitraege/gastkommentar-afd-erfolg-beruht-auf-problem-ueber-das-berlin-ungern-spricht/100276621.html",
-   "titel": "Gastkommentar: Hinter dem AfD-Erfolg steckt ein Problem, über das Berlin ungern spricht",
-   "link": "https://www.handelsblatt.com/meinung/gastbeitraege/gastkommentar-afd-erfolg-beruht-auf-problem-ueber-das-berlin-ungern-spricht/100276621.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-10T11:34:57.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Migration, Protest, Osten: Die üblichen Erklärungen greifen zu kurz. Ex-Finanzminister Christian Lindner sieht drei Lehren aus der Wahl, die der politischen Klasse nicht gefallen dürften.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/eu-militaertransporte-krisenfall-102.html",
-   "titel": "EU-Einigung: Militärtransporte haben im Krisenfall Vorfahrt",
-   "link": "https://www.tagesschau.de/ausland/europa/eu-militaertransporte-krisenfall-102.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-10T11:34:44.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die EU hat sich auf ein Notfallsystem für Militärtransporte geeinigt. Im Krisenfall sollen Züge mit Panzern Vorrang haben - Personenzüge müssten in dem Fall warten. Deutschland spielt dabei eine Schlüsselrolle.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/technik/ki/gipfeltreffen-der-ki-forscher-die-wissenschaft-ist-in-der-krise/100275662.html",
-   "titel": "NeurIPS-Konferenz: Gipfeltreffen der KI-Forscher: „Die Wissenschaft ist in der Krise“",
-   "link": "https://www.handelsblatt.com/technik/ki/gipfeltreffen-der-ki-forscher-die-wissenschaft-ist-in-der-krise/100275662.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-10T11:23:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die KI-Forschung produziert mehr Studien, als Menschen prüfen können. Also prüft die KI mit, oft heimlich. Auf der wichtigsten Konferenz des Fachs wird das selbst zum Forschungsgegenstand.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/kolumbien-drohnenangriff-100.html",
-   "titel": "Offenbar Attentatsversuch auf Kolumbiens Präsident",
-   "link": "https://www.tagesschau.de/ausland/amerika/kolumbien-drohnenangriff-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-10T10:44:22.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "In Kolumbien ist bei einem Besuch des Präsidenten eine Drohne explodiert, eine Frau soll dabei getötet worden sein. Präsident de la Espriella spricht von einem versuchten Attentat auf ihn. Verantwortlich seien ehemalige FARC-Rebellen.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 8,
   "DW": 9,
-  "Spiegel Wirtschaft": 2,
+  "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 5,
   "Handelsblatt": 9,
   "BBC World": 7,
