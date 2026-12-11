@@ -1,13 +1,90 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-11T07:24:13.318Z",
+ "lastUpdated": "2026-12-11T08:24:17.759Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/investigativ/rbb/abschiebehaft-deutschland-100.html",
+   "titel": "27.000 Menschen in Deutschland in Abschiebehaft",
+   "link": "https://www.tagesschau.de/investigativ/rbb/abschiebehaft-deutschland-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-11T08:18:24.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "27.000 Menschen befanden sich zwischen 2021 und 2025 in deutscher Abschiebehaft. Europaweit waren es mehr als 600.000. Doch häufig war die Haft in Deutschland rechtswidrig. Von Adrian Bartocha und Jan Wiese.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html",
+   "titel": "India and Britain Are in a Standoff Over Scotch. Here’s a Taste.",
+   "link": "https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-11T08:17:35.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "There is a stubborn dispute over tariffs on the spirits in India, one of the world’s biggest whisky markets, despite its sweeping trade deal with Britain.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html",
+   "titel": "Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister",
+   "link": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-11T08:06:14.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Mr. Eisenkot, a center-right opposition leader, denied Benjamin Netanyahu’s far-right government another term by forming an unwieldy coalition and vowing to close a chapter “of rupture and division.”",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
+   "titel": "Eisenkot Topples Netanyahu in Landmark Israeli Vote",
+   "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
+   "quelle": "NYT World",
+   "zeit": "2026-12-11T07:59:31.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/meinung/kommentare/editorial-die-afd-regiert-schwarz-rot-vertagt/100276604.html",
+   "titel": "Editorial: Die AfD regiert, Schwarz-Rot vertagt",
+   "link": "https://www.handelsblatt.com/meinung/kommentare/editorial-die-afd-regiert-schwarz-rot-vertagt/100276604.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-11T07:56:34.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "In Magdeburg übernimmt die AfD die Macht, in Berlin verschiebt die Koalition ihre wichtigste Reform. Ein stärkeres Symbol des Versagens der politischen Mitte gibt es kaum. Wo ist der Ausweg?",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/bundesregierung-wie-kanzler-und-koalition-um-ihr-politisches-ueberleben-kaempfen/100276437.html",
+   "titel": "Analyse: Kampfbereiter Kanzler, offensive SPD: Schwarz-rot ist angriffslustig – und trifft dabei nur sich selbst",
+   "link": "https://www.handelsblatt.com/politik/deutschland/bundesregierung-wie-kanzler-und-koalition-um-ihr-politisches-ueberleben-kaempfen/100276437.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-11T07:53:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Ministerpräsidenten-Wahl von Magdeburg rüttelt die Koalition durch. Das Regierungsbündnis blockiert sich selbst. Finden Union und SPD noch einmal einen Weg, der AfD etwas entgegenzusetzen?",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-cdu-entzieht-mike-mohring-die-mitgliedsrechte/100137034.html",
+   "titel": "+++ Bundespolitik +++: CDU-Bundesvorstand beschließt Parteiausschluss von Mike Mohring",
+   "link": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-cdu-entzieht-mike-mohring-die-mitgliedsrechte/100137034.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-11T07:44:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "CDU-Bundesvorstand beschließt Parteiausschluss von Mike Mohring +++ Merz: MPK mit Siegmund war „Zäsur“ +++ Bundestag reformiert das Kartellrecht +++ Der Newsblog.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
    "titel": "Australia Under Siege as Cyberattacks Spread to Banking, Retail and Government",
    "link": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-11T06:29:27.000Z",
+   "zeit": "2026-12-11T06:29:28.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Prime Minister Anthony Albanese said he would raise concerns with artificial intelligence leaders next week at the Group of 20 after a wave of attacks.",
@@ -105,17 +182,6 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
-   "titel": "Eisenkot Topples Netanyahu in Landmark Israeli Vote",
-   "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
-   "quelle": "NYT World",
-   "zeit": "2026-12-11T03:09:44.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-trump-reizt-seine-macht-aus-finanzkrise-nicht-ausgeschlossen/100275965.html",
    "titel": "Kommentar: Trump reizt seine Macht aus – Finanzkrise nicht ausgeschlossen",
    "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-trump-reizt-seine-macht-aus-finanzkrise-nicht-ausgeschlossen/100275965.html",
@@ -181,17 +247,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Cheap explosive drones, once concentrated on rural battlefields, are increasingly threatening civilians in cities and towns.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html",
-   "titel": "Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister",
-   "link": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-10T23:36:17.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Mr. Eisenkot, a center-right opposition leader, denied Benjamin Netanyahu’s far-right government another term by forming an unwieldy coalition and vowing to close a chapter “of rupture and division.”",
    "sprache": "en"
   },
   {
@@ -961,71 +1016,14 @@
    ],
    "text": "Neue Standorte, mehr militärische Posten, moderne Waffensysteme: In Berlin hat Verteidigungsminister Pistorius die künftige Struktur der Bundeswehr vorgestellt. Ein ambitionierter Plan, der nicht alle überzeugt. Von C. Nagel.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/esa-plant-eigene-bemannte-raumfahrt-gesamtkosten-von-zehn-milliarden-euro-201758842.html",
-   "titel": "Europas Bemannte Raumfahrt: Für zehn Milliarden Euro ins All",
-   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/esa-plant-eigene-bemannte-raumfahrt-gesamtkosten-von-zehn-milliarden-euro-201758842.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-09T18:10:23.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "eurusd"
-   ],
-   "text": "In Rom entscheiden die Europäer über den Startschuss für eine eigene astronautische Raumfahrt. Die ESA trommelt. In zehn Jahren soll die erste Rakete abheben.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/meinung/global-challenges/gastkommentar-global-challenges-kann-neu-delhi-helfen-globale-konflikte-zu-loesen/100276280.html",
-   "titel": "Gastkommentar – Global Challenges: Kann Neu-Delhi helfen, globale Konflikte zu lösen?",
-   "link": "https://www.handelsblatt.com/meinung/global-challenges/gastkommentar-global-challenges-kann-neu-delhi-helfen-globale-konflikte-zu-loesen/100276280.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-09T18:02:43.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Indien leidet stärker als der Westen unter den Kriegen im Nahen Osten. Europa sollte das Land als relevanten Akteur sehen, statt nur auf die USA zu achten, meint Indien-Experte Leo Wigger.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
-   "titel": "Iran Shuts Down to Contend With Flu and Energy Crisis",
-   "link": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-09T16:46:34.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "The impromptu announcement of a one-day national shutdown underscored the challenges the country faces heading into winter.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.dw.com/de/die-wahl-des-ersten-afd-ministerpr%C3%A4sidenten-besorgt-j%C3%BCdinnen-und-juden/a-80180300",
-   "titel": "Die Wahl des ersten AfD-Ministerpräsidenten besorgt Jüdinnen und Juden",
-   "link": "https://www.dw.com/de/die-wahl-des-ersten-afd-ministerpräsidenten-besorgt-jüdinnen-und-juden/a-80180300?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-09T16:38:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Sorgen, Ängste, schwindende Zuversicht, Zynismus: Die jüdische Gemeinschaft in Deutschland reagiert auf die Regierungsübernahme der AfD in Sachsen-Anhalt.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/meinung/kolumnen/handel-indien-und-grossbritannien-streiten-sich-die-eu-schaut-genau-hin/100276238.html",
-   "titel": "Asia Techonomics: Indien und Großbritannien streiten sich um Whisky – und die EU schaut genau hin",
-   "link": "https://www.handelsblatt.com/meinung/kolumnen/handel-indien-und-grossbritannien-streiten-sich-die-eu-schaut-genau-hin/100276238.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-09T16:29:31.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Kaum gilt der britisch-indische Handelsdeal, zanken sich die Regierungen. Hunderttausende Liter Whisky hängen fest, weil Indien höhere Zölle fordert. Die Lösung gilt nur vorläufig.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 10,
-  "DW": 8,
+  "tagesschau": 11,
+  "DW": 7,
   "Spiegel Wirtschaft": 0,
   "FAZ Wirtschaft": 5,
-  "Handelsblatt": 4,
+  "Handelsblatt": 6,
   "BBC World": 11,
   "NYT World": 22,
   "EIA Today in Energy": 1
