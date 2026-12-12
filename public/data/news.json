@@ -1,7 +1,55 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-12T01:24:18.288Z",
+ "lastUpdated": "2026-12-12T02:24:14.703Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html",
+   "titel": "Indian Prime Minister Modi Holds Rally in Toronto, Drawing Thousands",
+   "link": "https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-12T02:13:21.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "aktien"
+   ],
+   "text": "Prime Minister Narendra Modi of India began his first bilateral trip to Canada since 2015 with a rally that drew thousands. On Saturday, he will seek a trade deal in Ottawa.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/iran-krieg-trump-macht-atomdeal-mit-riad-von-israel-annaeherung-abhaengig/100136895.html",
+   "titel": "+++ Iran-Krieg +++: Trump macht Atomdeal mit Riad von Israel-Annäherung abhängig",
+   "link": "https://www.handelsblatt.com/politik/international/iran-krieg-trump-macht-atomdeal-mit-riad-von-israel-annaeherung-abhaengig/100136895.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-12T02:11:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "Tanker in Straße von Hormus von Geschoss getroffen +++ Israelischer Botschafter in USA kündigt Rücktritt an +++ Vorwurf der Terrorunterstützung – Prozess um Medienplattform „Gaza Now“ +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/verbotsverfahren-unterstuetzung-aus-der-cdu-fuer-gruenen-vorstoss-zu-afd-verbot/100277209.html",
+   "titel": "Verbotsverfahren: „Worauf wollen wir noch warten?“ – Unterstützung aus der CDU für Grünen-Vorstoß zu AfD-Verbot",
+   "link": "https://www.handelsblatt.com/politik/deutschland/verbotsverfahren-unterstuetzung-aus-der-cdu-fuer-gruenen-vorstoss-zu-afd-verbot/100277209.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-12T01:58:22.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die Grünen suchen im Bundestag eine Mehrheit für einen AfD‑Verbotsantrag. Unterstützung kommt aus den Koalitionsfraktionen. Doch die Unionsspitze bremst.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro",
+   "titel": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+   "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-12T01:25:30.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/iran-krieg-israelischer-botschafter-in-usa-kuendigt-ruecktritt-an/100136895.html",
    "titel": "+++ Iran-Krieg +++: Israelischer Botschafter in den USA kündigt Rücktritt nach Eisenkot-Wahl an",
@@ -23,17 +71,6 @@
    "maerkte": [],
    "text": "Probleme eines Lizenzpartners belasten das Ergebnis von Puma +++ Evonik will Raketentreibstoff-Komponente herstellen +++ alle Neuigkeiten im Unternehmen-Liveblog",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro",
-   "titel": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-   "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-11T23:53:09.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
-   "sprache": "en"
   },
   {
    "id": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
@@ -176,7 +213,7 @@
    "titel": "Car Bomb Attack, a First in Kyiv, Unnerves Ukraine’s Capital",
    "link": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-11T18:52:52.000Z",
+   "zeit": "2026-12-11T18:52:53.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The unusual sabotage attack raised questions of new tactics on Russia’s part to strike at Ukraine.",
@@ -995,51 +1032,16 @@
    ],
    "text": "Das Verschieben von Quartalsbilanzen sorgt immer für Unsicherheit unter Investoren. So wie jetzt bei Nvidia kriegen auch andere Unternehmen manchmal noch die Kurve – und manche nicht.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/interview-die-mitte-ist-nicht-gescheitert-aber-sie-kann-scheitern/100276453.html",
-   "titel": "Interview: Peter Altmaier zur Siegmund-Wahl: „Ich fürchte, wir müssen heute von einer Staatskrise sprechen“",
-   "link": "https://www.handelsblatt.com/politik/deutschland/interview-die-mitte-ist-nicht-gescheitert-aber-sie-kann-scheitern/100276453.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-10T18:00:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Nach der Wahl des ersten AfD-Ministerpräsidenten spricht der langjährige CDU-Spitzenpolitiker im Interview von einer Staatskrise. Er mache sich große Sorgen um seine Partei und das Land.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro",
-   "titel": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
-   "link": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-10T17:31:39.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html",
-   "titel": "Drone Strikes in the Black Sea Imperil Civilian Ships and Test NATO",
-   "link": "https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-10T16:58:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "At least 40 civilians have been killed as the war in Ukraine increasingly spills into European waters, endangering merchant seafarers and testing the Western military alliance.",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 9,
+  "tagesschau": "fetch failed",
   "DW": 9,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 8,
   "Handelsblatt": 5,
   "BBC World": 9,
-  "NYT World": 16,
+  "NYT World": 17,
   "EIA Today in Energy": 1
  }
 }
