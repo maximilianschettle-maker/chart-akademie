@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-12T04:24:10.154Z",
+ "lastUpdated": "2026-12-12T05:24:22.045Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html",
+   "titel": "From the French Riviera, the Mayor of Cannes Shakes Up France’s Election",
+   "link": "https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-12T05:01:16.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "David Lisnard, a conservative, has shot up in the polls for next year’s presidential election. Supporters say he is the candidate likeliest to defeat the far right.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
    "titel": "Senate passes funding bill to avert US government shutdown",
@@ -1018,17 +1029,6 @@
    "kategorie": "politik",
    "maerkte": [],
    "text": "​The push to remove Jo Hee-de illustrated the political polarization in South Korea. The Constitutional Court has the final say on his fate.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o",
-   "titel": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
-   "link": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-10T19:23:11.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Nine people were still missing following the attack on Wednesday, local authorities said.",
    "sprache": "en"
   }
  ],
