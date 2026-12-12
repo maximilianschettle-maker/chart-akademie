@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-12T14:24:14.785Z",
+ "lastUpdated": "2026-12-12T15:24:17.606Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/international/regierungskrise-haushalt-gescheitert-belgiens-regierung-tritt-zurueck/100277298.html",
+   "titel": "Regierungskrise: Haushalt gescheitert – Belgiens Regierung tritt zurück",
+   "link": "https://www.handelsblatt.com/politik/international/regierungskrise-haushalt-gescheitert-belgiens-regierung-tritt-zurueck/100277298.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-12T14:45:43.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Schon die Regierungsbildung war kompliziert, nun konnten sich die fünf Parteien seit Monaten nicht auf den kommenden belgischen Haushalt einigen. Regierungschef und König ziehen Konsequenzen.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro",
    "titel": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
@@ -144,6 +155,17 @@
     "halbleiter"
    ],
    "text": "New U.S. chip restrictions and tariffs are squeezing Southeast Asia over concerns about China. Mexico hopes to gain.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html",
+   "titel": "A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul.",
+   "link": "https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-12T10:01:33.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Neiry, a Moscow neuroscience firm, claims its neural implants turn the birds into remote-controlled photography drones. Scientists are skeptical that the technology is real.",
    "sprache": "en"
   },
   {
@@ -1008,41 +1030,16 @@
    "maerkte": [],
    "text": "Die Ministerpräsidenten-Wahl von Magdeburg rüttelt die Koalition durch. Das Regierungsbündnis blockiert sich selbst. Finden Union und SPD noch einmal einen Weg, der AfD etwas entgegenzusetzen?",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/rechte-parteien-in-europa-was-afd-le-pen-und-meloni-eint-und-trennt-accg-201762485.html",
-   "titel": "Nach Wahlen in Sachsen-Anhalt: Was die rechten Aufsteiger in Europa eint und trennt",
-   "link": "https://www.faz.net/aktuell/wirtschaft/rechte-parteien-in-europa-was-afd-le-pen-und-meloni-eint-und-trennt-accg-201762485.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-11T05:13:15.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Rechtsgerichtete Parteien sind im Aufwind. Mit dem Wechsel von der Oppositionsbank in die Regierung entsteht jedoch eine neue Dynamik, die nicht unbedingt eint.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-und-boerse-aktuell-sechs-punkte-die-fuer-anleger-heute-wichtig-sind/100002161.html",
-   "titel": "Börse am 11. Dezember: Dax vorbörslich unter Druck – Sechs Punkte, die für Anleger heute wichtig sind",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-und-boerse-aktuell-sechs-punkte-die-fuer-anleger-heute-wichtig-sind/100002161.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-11T05:10:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [
-    "eurusd",
-    "aktien"
-   ],
-   "text": "Ein drohender Shutdown in den USA und die Aussicht auf weitere Zinserhöhungen dürften zum Wochenausklang auch den deutschen Aktienmarkt belasten. Hinzu kommen Konjunkturdaten aus Europa.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 9,
-  "DW": 8,
+  "DW": 7,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 5,
-  "Handelsblatt": 3,
+  "Handelsblatt": 4,
   "BBC World": 10,
-  "NYT World": 18,
+  "NYT World": 17,
   "EIA Today in Energy": 0
  }
 }
