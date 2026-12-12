@@ -1,7 +1,40 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-12T18:24:13.869Z",
+ "lastUpdated": "2026-12-12T19:24:09.482Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html",
+   "titel": "Serbia’s Arms Industry Sold to Ukraine For Years, Audit Shows",
+   "link": "https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-12T18:38:47.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Serbia has long been allied with Russia, but it’s arms makers still sold to the Ukrainian military through intermediaries, the audit showed.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/puigdemont-katalonien-spanien-100.html",
+   "titel": "Puigdemont will weiter für Unabhängigkeit Kataloniens kämpfen",
+   "link": "https://www.tagesschau.de/ausland/europa/puigdemont-katalonien-spanien-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-12T18:36:06.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Als Regionalpräsident rief er 2017 die Unabhängigkeit Kataloniens aus, wurde dafür seines Amtes enthoben und floh nach Belgien. Jetzt ist Carles Puigdemont zurück in Spanien. Dort wurde er von Tausenden jubelnden Anhängern begrüßt. Von J. M",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
+   "titel": "Senate passes funding bill to avert US government shutdown",
+   "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-12T18:35:31.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\".",
+   "sprache": "en"
+  },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/markus-braun-schlussakt-fuer-mister-wirecard-201759977.html",
    "titel": "Markus Braun: Schlussakt für Mister Wirecard",
@@ -207,7 +240,7 @@
    "titel": "U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening",
    "link": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-12T10:01:37.000Z",
+   "zeit": "2026-12-12T10:01:38.000Z",
    "kategorie": "handel",
    "maerkte": [
     "halbleiter"
@@ -316,17 +349,6 @@
    "kategorie": "politik",
    "maerkte": [],
    "text": "David Lisnard, a conservative, has shot up in the polls for next year’s presidential election. Supporters say he is the candidate likeliest to defeat the far right.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
-   "titel": "Senate passes funding bill to avert US government shutdown",
-   "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-12T03:54:14.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
    "sprache": "en"
   },
   {
@@ -1003,32 +1025,6 @@
    "kategorie": "handel",
    "maerkte": [],
    "text": "Im Sommer verhängte Russland noch ein Exportverbot für Diesel. Inzwischen verkauft es den Kraftstoff wieder auf dem Weltmarkt. Doch mit den gelockerten US-Sanktionen gegenüber Russland hat das wenig zu tun.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-cdu-entzieht-mike-mohring-die-mitgliedsrechte/100137034.html",
-   "titel": "+++ Bundespolitik +++: CDU-Bundesvorstand beschließt Parteiausschluss von Mike Mohring",
-   "link": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-cdu-entzieht-mike-mohring-die-mitgliedsrechte/100137034.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-11T08:53:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "eurusd"
-   ],
-   "text": "Klingbeil: Digitaler Euro ist wichtiger Meilenstein zu europäischer Souveränität +++ Merz: MPK mit Siegmund war „Zäsur“ +++ Bundestag reformiert das Kartellrecht +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/meinung/wirtschaftsforum/der-chefoekonom-finanzpolitik-im-bund-mehr-schulden-weniger-transparenz/100276014.html",
-   "titel": "Bert Rürup: Finanzpolitik im Halbschatten – mehr Schulden, weniger Transparenz",
-   "link": "https://www.handelsblatt.com/meinung/wirtschaftsforum/der-chefoekonom-finanzpolitik-im-bund-mehr-schulden-weniger-transparenz/100276014.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-11T08:39:54.000Z",
-   "kategorie": "politik",
-   "maerkte": [
-    "anleihen"
-   ],
-   "text": "Der Bundeshaushalt soll dokumentieren, für welche Zwecke die Regierung Geld ausgibt. Allerdings prägen Sondervermögen und Buchungstricks den Etat. Aussagekraft und Vertrauen schwinden.",
    "sprache": "de"
   }
  ],
