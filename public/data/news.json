@@ -1,7 +1,50 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-12T11:24:18.383Z",
+ "lastUpdated": "2026-12-12T12:24:06.743Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/weeks-after-an-election-serbia-is-still-awaiting-a-new-government",
+   "titel": "Weeks after an election, Serbia is still awaiting a new government.",
+   "link": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/weeks-after-an-election-serbia-is-still-awaiting-a-new-government",
+   "quelle": "NYT World",
+   "zeit": "2026-12-12T12:04:38.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.dw.com/de/feuerpausen-im-ukraine-krieg-r%C3%BCcken-n%C3%A4her/a-80207805",
+   "titel": "Feuerpausen im Ukraine-Krieg rücken näher",
+   "link": "https://www.dw.com/de/feuerpausen-im-ukraine-krieg-rücken-näher/a-80207805?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-12T11:39:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Russland wie auch die Ukraine zeigen sich offen, über die Festtage die Waffen schweigen zu lassen. Eine genaue Vereinbarung gibt es noch nicht. US-Präsident Trump hatte mit den Staatschefs beider Länder telefoniert.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
+   "titel": "Strike on Yemen Prison Kills Dozens, Houthi Health Ministry Says",
+   "link": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-12T11:34:42.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The Houthis blamed Saudi Arabia for the deadly attack, which occurred days after the Iran-backed group struck a major skyscraper in the heart of the Saudi capital.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo",
+   "titel": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+   "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-12T11:25:39.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-nach-autoexplosion-kiew-verdaechtigt-ukrainischen-ex-soldaten/27982126.html",
    "titel": "+++ Ukraine-Krieg +++: Nach Autoexplosion – Kiew verdächtigt ukrainischen Ex-Soldaten",
@@ -990,62 +1033,16 @@
    "maerkte": [],
    "text": "Luftangriffe, Ausfall von Zulieferern, zerstörte Transportwege: Unternehmen in der Ukraine mussten sich mit ganz neuen Strategien an die Produktion unter Beschuss einstellen. Dazu zählt auch engere Kooperation untereinander. Von Florian Kel",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o",
-   "titel": "Anthony Albanese reassures Australians after high profile cyber attacks",
-   "link": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-11T03:11:04.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The Australian prime minister says he will raise the issue with tech leaders at the G20 summit in Miami.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-trump-reizt-seine-macht-aus-finanzkrise-nicht-ausgeschlossen/100275965.html",
-   "titel": "Kommentar: Trump reizt seine Macht aus – Finanzkrise nicht ausgeschlossen",
-   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-trump-reizt-seine-macht-aus-finanzkrise-nicht-ausgeschlossen/100275965.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-11T03:00:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [
-    "eurusd"
-   ],
-   "text": "Drohender Shutdown, ausufernde Schulden, hartnäckige Inflation – in den USA braut sich ein gefährliches finanzpolitisches Gemisch zusammen. Hält das Vertrauen in die Notenbank?",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/interview-mit-carsten-schneider-je-mehr-wir-elektrifizieren-desto-geringer-werden-die-kosten/100275991.html",
-   "titel": "Interview mit Carsten Schneider: „Je mehr wir elektrifizieren, desto geringer werden die Kosten“",
-   "link": "https://www.handelsblatt.com/politik/deutschland/interview-mit-carsten-schneider-je-mehr-wir-elektrifizieren-desto-geringer-werden-die-kosten/100275991.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-11T03:00:00.000Z",
-   "kategorie": "energie",
-   "maerkte": [],
-   "text": "Der Umweltminister spricht im Handelsblatt-Interview über hohe Strompreise, die Reform des Emissionshandels, Deutschlands Rolle im internationalen Klimaschutz – und den Umgang mit der AfD.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/deutschland-wie-kanzler-und-koalition-um-ihr-politisches-ueberleben-kaempfen/100276437.html",
-   "titel": "Deutschland: „Merz würde auf Parteitag keine 50 Prozent mehr bekommen\" – wie Kanzler und Koalition sich retten wollen",
-   "link": "https://www.handelsblatt.com/politik/deutschland/deutschland-wie-kanzler-und-koalition-um-ihr-politisches-ueberleben-kaempfen/100276437.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-11T03:00:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Ein kampfbereiter Kanzler, eine angriffslustige SPD: Der Dienstag von Sachsen-Anhalt rüttelt die Koalition durch. Findet sie noch einmal einen Weg, der AfD etwas entgegenzusetzen?",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 10,
+  "tagesschau": 9,
   "DW": 7,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 7,
-  "Handelsblatt": 4,
-  "BBC World": 8,
-  "NYT World": 18,
+  "Handelsblatt": 3,
+  "BBC World": 9,
+  "NYT World": 19,
   "EIA Today in Energy": 1
  }
 }
