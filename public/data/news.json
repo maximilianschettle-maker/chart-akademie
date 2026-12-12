@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-12T10:24:07.332Z",
+ "lastUpdated": "2026-12-12T11:14:01.132Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/12/world/canada/canadas-national-security-spy-defense.html",
+   "titel": "Canada’s National Security Shifts to Meet a Brave New World",
+   "link": "https://www.nytimes.com/2026/12/12/world/canada/canadas-national-security-spy-defense.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-12T11:00:10.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "A spy service, a turn toward Europe, and U.S. military pressure show how quickly Canada’s place in the world is changing.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/ozeanien/australien-cyberattacken-staatliche-einrichtungen-unternehmen-100.html",
+   "titel": "Cyberangriffe in Australien: Millionen Datensätze erbeutet",
+   "link": "https://www.tagesschau.de/ausland/ozeanien/australien-cyberattacken-staatliche-einrichtungen-unternehmen-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-12T10:32:55.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Hacker haben in Australien Ministerien, eine Bank, die staatliche Post und diverse Firmen attackiert und wohl Millionen Datensätze erbeutet. Viele Menschen sind verunsichert. Wer steckt dahinter? Von Christoph Kober.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
    "titel": "U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening",
@@ -1016,38 +1038,16 @@
    "maerkte": [],
    "text": "Ein kampfbereiter Kanzler, eine angriffslustige SPD: Der Dienstag von Sachsen-Anhalt rüttelt die Koalition durch. Findet sie noch einmal einen Weg, der AfD etwas entgegenzusetzen?",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po",
-   "titel": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-   "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-11T00:12:22.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go",
-   "titel": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
-   "link": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-10T23:43:05.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 11,
-  "DW": 8,
+  "tagesschau": 10,
+  "DW": 7,
   "Spiegel Wirtschaft": 2,
-  "FAZ Wirtschaft": 10,
-  "Handelsblatt": 5,
+  "FAZ Wirtschaft": 7,
+  "Handelsblatt": 4,
   "BBC World": 8,
-  "NYT World": 17,
+  "NYT World": 18,
   "EIA Today in Energy": 1
  }
 }
