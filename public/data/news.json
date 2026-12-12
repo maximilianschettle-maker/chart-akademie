@@ -1,7 +1,57 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-12T09:24:10.689Z",
+ "lastUpdated": "2026-12-12T10:24:07.332Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
+   "titel": "U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening",
+   "link": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-12T10:01:37.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "halbleiter"
+   ],
+   "text": "New U.S. chip restrictions and tariffs are squeezing Southeast Asia over concerns about China. Mexico hopes to gain.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/12/world/europe/a-company-says-it-has-turned-pigeons-into-drones-scientists-are-crying-foul.html",
+   "titel": "A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul.",
+   "link": "https://www.nytimes.com/2026/12/12/world/europe/a-company-says-it-has-turned-pigeons-into-drones-scientists-are-crying-foul.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-12T10:01:33.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Neiry, a Moscow neuroscience firm, claims its neural implants turn the birds into remote-controlled photography drones. Scientists are skeptical that the technology is real.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/bernd-lucke-sind-sie-besorgt-dass-ulrich-siegmund-der-erste-afd-ministerpraesident-ist-accg-201769424.html",
+   "titel": "Wahl von Ulrich Siegmund: Sind Sie besorgt über den ersten AfD-Ministerpräsidenten, Herr Lucke?",
+   "link": "https://www.faz.net/aktuell/wirtschaft/bernd-lucke-sind-sie-besorgt-dass-ulrich-siegmund-der-erste-afd-ministerpraesident-ist-accg-201769424.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-12T09:46:38.000Z",
+   "kategorie": "politik",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "Bernd Lucke gründete 2013 die AfD mit, weil er die Euro-Rettungspolitik für falsch hielt. Zwei Jahre führte er sie, trat dann wieder aus. Hier spricht der Wirtschaftsprofessor über die Wahl Ulrich Siegmunds, die Bundesregierung – und ob er ",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-nach-autoexplosion-kiew-verdaechtigt-ukrainischen-ex-soldaten/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Nach Autoexplosion – Kiew verdächtigt ukrainischen Ex-Soldaten",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-nach-autoexplosion-kiew-verdaechtigt-ukrainischen-ex-soldaten/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-12T09:33:27.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "Moskauer Bürgermeister: Weit über 100 ukrainische Drohnen abgefangen +++ 25 Tote nach russischem Angriff auf Busse in Saporischschja +++ Ukrainischer Notenbankchef tritt zurück +++ Der Newsblog.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-anthropic-kommt-kurz-vor-weihnachten-in-den-nasdaq-100-faz-200452404.html",
    "titel": "Business-Ticker: Anthropic kommt kurz vor Weihnachten in den Nasdaq 100",
@@ -988,57 +1038,13 @@
    "maerkte": [],
    "text": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html",
-   "titel": "Twin Drone Attacks in Colombia Signal Growing Targeting of Cities",
-   "link": "https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-10T23:40:01.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Cheap explosive drones, once concentrated on rural battlefields, are increasingly threatening civilians in cities and towns.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/itamar-ben-gvir-pulled-israel-to-the-far-right-hes-out-but-his-influence-lingers",
-   "titel": "Itamar Ben-Gvir pulled Israel to the far right. He’s out, but his influence lingers.",
-   "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/itamar-ben-gvir-pulled-israel-to-the-far-right-hes-out-but-his-influence-lingers",
-   "quelle": "NYT World",
-   "zeit": "2026-12-10T23:00:05.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Itamar Ben-Gvir, Israel’s hard-line national security minister, did not make gains in the national elections and will sit out the next coalition. A government without him would be more moderate, experts say.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo",
-   "titel": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
-   "link": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-10T22:12:55.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-new-government-eisenkot-golan.html",
-   "titel": "Yair Golan Replaces Itamar Ben-Gvir in Israel’s New Government",
-   "link": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-new-government-eisenkot-golan.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-10T21:41:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "The coalition partners assuming positions in Gadi Eisenkot’s government include Avigdor Liberman, Liran Avisar Ben Horin, Yair Lapid and Yair Golan.",
-   "sprache": "en"
   }
  ],
  "quellen": {
   "tagesschau": 11,
   "DW": 8,
   "Spiegel Wirtschaft": 2,
-  "FAZ Wirtschaft": 9,
+  "FAZ Wirtschaft": 10,
   "Handelsblatt": 5,
   "BBC World": 8,
   "NYT World": 17,
