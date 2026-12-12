@@ -1,7 +1,53 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-12T15:24:17.606Z",
+ "lastUpdated": "2026-12-12T16:24:11.887Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
+   "titel": "Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says",
+   "link": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-12T16:03:04.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The Houthis blamed Saudi Arabia for the deadly attack, which occurred days after the Iran-backed group struck a major skyscraper in the heart of the Saudi capital.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-tausende-demonstrieren-deutschlandweit-gegen-die-afd/100137034.html",
+   "titel": "+++ Bundespolitik +++: Nach Wahl Siegmunds: Tausende demonstrieren deutschlandweit gegen die AfD",
+   "link": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-tausende-demonstrieren-deutschlandweit-gegen-die-afd/100137034.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-12T15:38:42.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Baerbock spricht von finanzieller Unterstützung der AfD durch Russland +++ Lars Klingbeil kandidiert nicht erneut als SPD-Chef +++ Wohngelderhöhung zum Januar fällt aus +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/belgien-ruecktritt-regierung-haushalt-100.html",
+   "titel": "Belgien: Regierung von De Wever tritt nach Haushaltsstreit zurück",
+   "link": "https://www.tagesschau.de/ausland/europa/belgien-ruecktritt-regierung-haushalt-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-12T15:33:55.000Z",
+   "kategorie": "politik",
+   "maerkte": [
+    "anleihen"
+   ],
+   "text": "Monatelang hat die Fünf-Parteien-Koalition von Premier De Wever über ein Sparpaket gestritten, nun gibt sie auf. König Philippe nahm den Rücktritt an. Ob es Neuwahlen gibt, ist offen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/cyberangriffe-auf-zahlreiche-fluglinien/a-80208836",
+   "titel": "Cyberangriffe auf zahlreiche Fluglinien",
+   "link": "https://www.dw.com/de/cyberangriffe-auf-zahlreiche-fluglinien/a-80208836?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-12T15:27:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Daten von Hunderttausenden Passagieren könnten abgeflossen sein, schreibt die \"Financial Times\". Auch die britische Atomenergiebehörde war Ziel einer Attacke.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/regierungskrise-haushalt-gescheitert-belgiens-regierung-tritt-zurueck/100277298.html",
    "titel": "Regierungskrise: Haushalt gescheitert – Belgiens Regierung tritt zurück",
@@ -55,17 +101,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The Kremlin has announced a military buildup in Kaliningrad, a Russian exclave on the Baltic Sea, after accusing Europe of plotting to annex or cut it off. Western officials insist there are no such plans.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
-   "titel": "Strike on Yemen Prison Kills Dozens, Houthi Health Ministry Says",
-   "link": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-12T13:07:34.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The Houthis blamed Saudi Arabia for the deadly attack, which occurred days after the Iran-backed group struck a major skyscraper in the heart of the Saudi capital.",
    "sprache": "en"
   },
   {
@@ -997,48 +1032,15 @@
    "maerkte": [],
    "text": "27.000 Menschen befanden sich zwischen 2021 und 2025 in deutscher Abschiebehaft. Europaweit waren es mehr als 600.000. Doch häufig war die Haft in Deutschland rechtswidrig. Von Adrian Bartocha und Jan Wiese.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/meinung/kommentare/editorial-die-afd-regiert-schwarz-rot-vertagt/100276604.html",
-   "titel": "Editorial: Die AfD regiert, Schwarz-Rot vertagt",
-   "link": "https://www.handelsblatt.com/meinung/kommentare/editorial-die-afd-regiert-schwarz-rot-vertagt/100276604.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-11T07:56:34.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "In Magdeburg übernimmt die AfD die Macht, in Berlin verschiebt die Koalition ihre wichtigste Reform. Ein stärkeres Symbol des Versagens der politischen Mitte gibt es kaum. Wo ist der Ausweg?",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/bundesregierung-wie-union-und-spd-der-afd-die-arbeit-abnehmen/100276437.html",
-   "titel": "Analyse: Wie sich Union und SPD nach dem Siegmund-Schock selbst zerlegen",
-   "link": "https://www.handelsblatt.com/politik/deutschland/bundesregierung-wie-union-und-spd-der-afd-die-arbeit-abnehmen/100276437.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-11T07:53:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Ein kampfbereiter Kanzler, eine angriffslustige SPD: Die Ministerpräsidenten-Wahl von Magdeburg rüttelt die Koalition durch. Findet sie noch einmal einen Weg, der AfD etwas entgegenzusetzen?",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/bundesregierung-wie-kanzler-und-koalition-um-ihr-politisches-ueberleben-kaempfen/100276437.html",
-   "titel": "Analyse: Kampfbereiter Kanzler, offensive SPD: Schwarz-rot ist angriffslustig – und trifft dabei nur sich selbst",
-   "link": "https://www.handelsblatt.com/politik/deutschland/bundesregierung-wie-kanzler-und-koalition-um-ihr-politisches-ueberleben-kaempfen/100276437.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-11T07:53:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die Ministerpräsidenten-Wahl von Magdeburg rüttelt die Koalition durch. Das Regierungsbündnis blockiert sich selbst. Finden Union und SPD noch einmal einen Weg, der AfD etwas entgegenzusetzen?",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 9,
-  "DW": 7,
+  "tagesschau": 10,
+  "DW": 8,
   "Spiegel Wirtschaft": 2,
-  "FAZ Wirtschaft": 5,
-  "Handelsblatt": 4,
-  "BBC World": 10,
+  "FAZ Wirtschaft": 6,
+  "Handelsblatt": 5,
+  "BBC World": 9,
   "NYT World": 17,
   "EIA Today in Energy": 0
  }
