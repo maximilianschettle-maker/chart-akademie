@@ -1,7 +1,53 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-13T09:24:11.196Z",
+ "lastUpdated": "2026-12-13T10:24:14.644Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/international/usa-us-vizepraesident-vance-ruft-ende-des-globalismus-aus/29669594.html",
+   "titel": "+++ USA unter Trump +++: US-Vizepräsident Vance ruft „Ende des Globalismus“ aus",
+   "link": "https://www.handelsblatt.com/politik/international/usa-us-vizepraesident-vance-ruft-ende-des-globalismus-aus/29669594.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-13T10:05:48.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Shutdown abgewendet – Trump unterschreibt Übergangshaushalt +++ Merz-Delegation erwartet „America first“-Agenda bei G20 +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
+   "titel": "Trump Is Expected to Push Xi on Detained U.S. Scholars, as U.S. Arrests Chinese Scientists",
+   "link": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-13T10:01:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "The men will meet on Monday at the Group of 20 summit in Miami. Despite each country’s efforts to court the other’s scientists, they are both arresting scholars on sometimes seemingly fabricated charges.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.dw.com/de/belgiens-regierung-bricht-wegen-haushaltsstreit-auseinander/a-80211531",
+   "titel": "Belgiens Regierung bricht wegen Haushaltsstreit auseinander",
+   "link": "https://www.dw.com/de/belgiens-regierung-bricht-wegen-haushaltsstreit-auseinander/a-80211531?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-13T09:53:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [
+    "anleihen"
+   ],
+   "text": "Fünf Parteien in der Regierung und keine Einigkeit beim Etat: Belgiens Ministerpräsident Bart De Wever wirft erneut das Handtuch. Und König Philippe nimmt den Rücktritt diesmal an.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/kaempfende-froesche-und-tote-rotkehlchen-die-bizarre-welt-viktorianischer-grusskarten-zu-weihnachten-accg-201729700.html",
+   "titel": "Alte Weihnachtskarten: O du Schreckliche!",
+   "link": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/kaempfende-froesche-und-tote-rotkehlchen-die-bizarre-welt-viktorianischer-grusskarten-zu-weihnachten-accg-201729700.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-13T09:51:59.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Käfer beim Kartenspiel, kämpfende Frösche und tote Rotkehlchen: ein kleiner Exkurs in die bizarre Welt viktorianischer Weihnachtskarten.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-interkontinentalrakete-sarmat-laut-putin-in-dienst-gestellt/27982126.html",
    "titel": "+++ Ukraine-Krieg +++: Neue Interkontinentalrakete Sarmat laut Russlands Präsident Putin in Dienst gestellt",
@@ -984,57 +1030,13 @@
    ],
    "text": "Zinssorgen und Zweifel an der Finanzierung von KI-Projekten belasten die Börsen weltweit. Der Dax notiert zeitweise unter der Marke von 25.000 Punkten. Auch der Ölpreis fällt deutlich.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/ukraine-russland-finnland-100.html",
-   "titel": "Südbrücke in Kiew bei russischem Raketenangriff getroffen",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-finnland-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-11T11:48:15.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Erneut hat Russland vor allem die Infrastruktur in mehreren ukrainischen Regionen ins Visier genommen. In Kiew wurde die Südbrücke getroffen. Mehrere Menschen wurden bei Angriffen getötet.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/innenpolitik/bundestag-pflegereform-100.html",
-   "titel": "Bundestag beschließt schwarz-rote Pflegereform",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/bundestag-pflegereform-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-11T11:27:09.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Der Bundestag hat die Pflegereform der schwarz-roten Koalition beschlossen. Das Gesetz soll eine Milliardenlücke bei der Pflegeversicherung schließen, um den allgemeinen Pflegebeitrag stabil zu halten.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/strompreis-hoehere-entgelte-drohen-reform-schreckt-mittelstand-auf/100276879.html",
-   "titel": "Strompreis: Höhere Netzentgelte drohen: Reform schreckt industriellen Mittelstand auf",
-   "link": "https://www.handelsblatt.com/politik/deutschland/strompreis-hoehere-entgelte-drohen-reform-schreckt-mittelstand-auf/100276879.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-11T11:22:57.000Z",
-   "kategorie": "energie",
-   "maerkte": [],
-   "text": "Die Bundesnetzagentur treibt die Reform der Netzentgelte voran. Vielen Industriefirmen drohen höhere Strompreise. Kritiker sehen ein grundsätzliches Problem. Hat die Agentur zu viel Macht?",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/innenpolitik/eilmeldung-bundestag-pflegereform-100.html",
-   "titel": "Bundestag beschließt schwarz-rote Pflegereform",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/eilmeldung-bundestag-pflegereform-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-11T11:01:06.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Der Bundestag hat die Pflegereform der schwarz-roten Koalition beschlossen. Das Gesetz soll eine Milliardenlücke bei der Pflegeversicherung schließen, um den allgemeinen Pflegebeitrag stabil zu halten.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 11,
-  "DW": 9,
+  "DW": 10,
   "Spiegel Wirtschaft": 2,
-  "FAZ Wirtschaft": 6,
+  "FAZ Wirtschaft": 5,
   "Handelsblatt": 3,
   "BBC World": 9,
   "NYT World": 19,
