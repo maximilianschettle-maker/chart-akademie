@@ -1,7 +1,42 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-13T16:24:18.989Z",
+ "lastUpdated": "2026-12-13T17:24:12.333Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/international/usa-g20-gipfel-in-florida-beginnt/29669594.html",
+   "titel": "+++ USA unter Trump +++: G20-Gipfel in Florida beginnt",
+   "link": "https://www.handelsblatt.com/politik/international/usa-g20-gipfel-in-florida-beginnt/29669594.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-13T17:00:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "Vance ruft vor G20-Gipfel „Ende des Globalismus“ aus +++ Fed-Gouverneur: Habe Trumps E-Mail gelesen und gelöscht +++ Shutdown abgewendet +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/gadi-eisenkot-will-verantwortung-f%C3%BCr-7-oktober-untersuchen-lassen/a-80212658",
+   "titel": "Gadi Eisenkot will Verantwortung für 7. Oktober untersuchen lassen",
+   "link": "https://www.dw.com/de/gadi-eisenkot-will-verantwortung-für-7-oktober-untersuchen-lassen/a-80212658?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-13T16:56:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Es war der schlimmste Anschlag in Israels Geschichte. Doch eine staatliche Untersuchungskommission gab es bislang nicht. Das soll sich nun ändern.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-eu-aussenminister-wollen-neue-russland-sanktionen-beschliessen/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: EU-Außenminister wollen neue Russland-Sanktionen beschließen",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-eu-aussenminister-wollen-neue-russland-sanktionen-beschliessen/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-13T16:50:00.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Interkontinentalrakete Sarmat laut Putin in Dienst gestellt +++ Putin nimmt per Liveschalte an G20-Gipfel teil, Selenskyj nicht eingeladen +++ Der Newsblog.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html",
    "titel": "Serbian Factory Blasts Fit a Pattern of Mayhem",
@@ -90,6 +125,17 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Der Winter hat Einzug in Norddeutschland gehalten, auf vielen Straßen ist es glatt. Auf der schneebedeckten Autobahn 24 verunglückt ein Reisebus, der auf dem Weg von Litauen nach Paris war.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/iran-krieg-israels-regierung-will-untersuchungskommission-zu-7.-oktober/100136895.html",
+   "titel": "+++ Iran-Krieg +++: Israels neue Regierung will Untersuchungskommission zu 7. Oktober",
+   "link": "https://www.handelsblatt.com/politik/international/iran-krieg-israels-regierung-will-untersuchungskommission-zu-7.-oktober/100136895.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-13T12:19:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Auslandspresseverband fordert Zutritt zum Gazastreifen +++ Zusammenstöße zwischen Demonstranten und Polizei in Israel +++ Trump macht Atomdeal mit Riad von Israel abhängig +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -975,64 +1021,15 @@
    "maerkte": [],
    "text": "Die Luft- und Raumfahrtbranche ist ein Wachstumsmarkt: Der Chemiekonzern Evonik plant deshalb in Deutschland eine Anlage für eine Komponente von Raketentreibstoffen. Binnen drei Jahren soll der Betrieb losgehen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-notiert-im-minus-oelpreis-faellt-deutlich/100277000.html",
-   "titel": "Dax aktuell: Dax notiert im Minus – Ölpreis fällt deutlich",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-notiert-im-minus-oelpreis-faellt-deutlich/100277000.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-11T16:30:43.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "oel",
-    "aktien"
-   ],
-   "text": "Zinssorgen und Zweifel an der Finanzierung von KI-Projekten belasten die Börsen weltweit. Der Dax notiert zeitweise unter der Marke von 25.000 Punkten.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/spd-klingbeil-kandidiert-nicht-wieder-als-spd-chef/100277168.html",
-   "titel": "SPD: Klingbeil kandidiert nicht wieder als SPD-Chef",
-   "link": "https://www.handelsblatt.com/politik/deutschland/spd-klingbeil-kandidiert-nicht-wieder-als-spd-chef/100277168.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-11T16:13:14.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Lars Klingbeil zieht sich im kommenden Jahr vom SPD-Vorsitz zurück. In einem Video kündigte er an bei den anstehenden Wahlen nicht erneut kandidieren zu wollen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/spd-spd-fraktion-draengt-auf-afd-pruefverfahren/100277122.html",
-   "titel": "SPD: SPD-Fraktion drängt auf AfD-Prüfverfahren",
-   "link": "https://www.handelsblatt.com/politik/deutschland/spd-spd-fraktion-draengt-auf-afd-pruefverfahren/100277122.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-11T16:05:25.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die Sozialdemokraten reagieren auf die Wahl Siegmunds mit einem Acht-Punkte-Papier und drängen auf ein AfD‑Prüfverfahren. Sie fordern die Union auf, die Vorgänge in Magdeburg aufzuarbeiten.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-25-tote-nach-russischem-angriff-auf-busse-in-saporischschja/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: 25 Tote nach russischem Angriff auf Busse in Saporischschja",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-25-tote-nach-russischem-angriff-auf-busse-in-saporischschja/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-11T16:02:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "eurusd"
-   ],
-   "text": "Russische Teams werden von Sportwettbewerben in EU verbannt +++ Ukrainischer Notenbankchef tritt zurück +++ Verkehr in Lettland und Litauen nach Grenzschließungen unverändert +++ Der Newsblog.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 11,
-  "DW": 11,
+  "tagesschau": 10,
+  "DW": 12,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 6,
-  "Handelsblatt": 3,
-  "BBC World": 11,
+  "Handelsblatt": 4,
+  "BBC World": 9,
   "NYT World": 19,
   "EIA Today in Energy": 0
  }
