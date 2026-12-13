@@ -1,7 +1,40 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-13T10:24:14.644Z",
+ "lastUpdated": "2026-12-13T11:24:10.399Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html",
+   "titel": "How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe",
+   "link": "https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-13T11:03:41.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The Kremlin has announced a military buildup in Kaliningrad, a Russian exclave on the Baltic Sea, after accusing Europe of plotting to annex or cut it off. Western officials insist there are no such plans.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/palantir-ersetzen-deutsche-firmen-wie-celonis-und-helsing-machen-es-moeglich-accg-201755032.html",
+   "titel": "Digital aufrüsten: Es geht auch ohne Palantir",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/palantir-ersetzen-deutsche-firmen-wie-celonis-und-helsing-machen-es-moeglich-accg-201755032.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-13T10:32:07.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Überwachungssoftware des US-Unternehmens Palantir hilft Polizei und Militär bei der Arbeit. Doch die Firma ist umstritten. Deutsche Unternehmen können sie bald ersetzen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/usa-vance-ruft-vor-g20-gipfel-ende-des-globalismus-aus/29669594.html",
+   "titel": "+++ USA unter Trump +++: US-Vizepräsident Vance ruft vor G20-Gipfel „Ende des Globalismus“ aus",
+   "link": "https://www.handelsblatt.com/politik/international/usa-vance-ruft-vor-g20-gipfel-ende-des-globalismus-aus/29669594.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-13T10:05:48.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Shutdown abgewendet – Trump unterschreibt Übergangshaushalt +++ Merz-Delegation erwartet „America first“-Agenda bei G20 +++ Der Newsblog.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/usa-us-vizepraesident-vance-ruft-ende-des-globalismus-aus/29669594.html",
    "titel": "+++ USA unter Trump +++: US-Vizepräsident Vance ruft „Ende des Globalismus“ aus",
@@ -39,13 +72,13 @@
   },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/kaempfende-froesche-und-tote-rotkehlchen-die-bizarre-welt-viktorianischer-grusskarten-zu-weihnachten-accg-201729700.html",
-   "titel": "Alte Weihnachtskarten: O du Schreckliche!",
+   "titel": "O du Schreckliche!: Die bizarre Welt viktorianischer Weihnachtskarten",
    "link": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/kaempfende-froesche-und-tote-rotkehlchen-die-bizarre-welt-viktorianischer-grusskarten-zu-weihnachten-accg-201729700.html",
    "quelle": "FAZ Wirtschaft",
    "zeit": "2026-12-13T09:51:59.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Käfer beim Kartenspiel, kämpfende Frösche und tote Rotkehlchen: ein kleiner Exkurs in die bizarre Welt viktorianischer Weihnachtskarten.",
+   "text": "Käfer beim Kartenspiel, kämpfende Frösche und tote Rotkehlchen: ein kleiner Exkurs in ein letztes Relikt aus der jahrhundertealten Ära der Briefkultur.",
    "sprache": "de"
   },
   {
@@ -113,6 +146,17 @@
    "maerkte": [],
    "text": "Die AfD gewinnt an Einfluss, die Linke sucht nach einer Antwort. Mit einem Antifaschismus-Plan will die Parteispitze verlorenes Terrain zurückgewinnen - vor allem im ländlichen Raum. Dort will sie wieder zur Kümmererpartei werden. Von A. Bu",
    "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo",
+   "titel": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+   "link": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-13T03:36:30.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
+   "sprache": "en"
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o",
@@ -280,17 +324,6 @@
    "kategorie": "politik",
    "maerkte": [],
    "text": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html",
-   "titel": "How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe",
-   "link": "https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-12T13:38:58.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The Kremlin has announced a military buildup in Kaliningrad, a Russian exclave on the Baltic Sea, after accusing Europe of plotting to annex or cut it off. Western officials insist there are no such plans.",
    "sprache": "en"
   },
   {
@@ -994,51 +1027,15 @@
    "maerkte": [],
    "text": "Letztes Jahr Gastgeber, dieses Jahr Zaungast: Das G20-Mitglied Südafrika hat vom Ausrichter Donald Trump keine Gipfel-Einladung nach Miami erhalten. Die Geschichte eines beispiellosen Eklats.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-stimmen-siegmund-100.html",
-   "titel": "AfD-Ministerpräsident: Landtagsvize für Abschaffung der geheimen Wahl",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-stimmen-siegmund-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-11T13:21:06.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Seit der Wahl Siegmunds zum ersten AfD-Ministerpräsidenten wird diskutiert, woher die zusätzlichen Stimmen kamen. Eine solche Debatte würde sich Landtagsvizepräsident Borchert von der CDU in Zukunft lieber sparen. Von R. Bongen und S. Fried",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/tabak-freimenge-sinkt-was-deutsche-raucher-jetzt-wissen-muessen-201766077.html",
-   "titel": "Tabak-Freimenge sinkt: Neue EU-Steuerregeln treffen auch deutsche Raucher",
-   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/tabak-freimenge-sinkt-was-deutsche-raucher-jetzt-wissen-muessen-201766077.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-11T12:49:51.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Die EU erhöht die Mindeststeuer auf Tabakwaren und verringert die Mengen, die Reisende zollfrei einführen dürfen. Die großen Steuerunterschiede zwischen den Mitgliedstaaten bleiben aber vorerst bestehen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-leitindex-folgt-negativen-vorgaben-aus-asien-und-usa/100277000.html",
-   "titel": "Dax aktuell: Dax folgt negativen Vorgaben aus Asien und USA",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-leitindex-folgt-negativen-vorgaben-aus-asien-und-usa/100277000.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-11T12:18:26.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "oel",
-    "aktien"
-   ],
-   "text": "Zinssorgen und Zweifel an der Finanzierung von KI-Projekten belasten die Börsen weltweit. Der Dax notiert zeitweise unter der Marke von 25.000 Punkten. Auch der Ölpreis fällt deutlich.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 11,
   "DW": 10,
   "Spiegel Wirtschaft": 2,
-  "FAZ Wirtschaft": 5,
+  "FAZ Wirtschaft": 6,
   "Handelsblatt": 3,
-  "BBC World": 9,
+  "BBC World": 10,
   "NYT World": 19,
   "EIA Today in Energy": 0
  }
