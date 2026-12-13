@@ -1,7 +1,42 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-13T13:24:11.035Z",
+ "lastUpdated": "2026-12-13T14:24:09.777Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/international/g20-us-vizepraesident-vance-die-aera-des-globalismus-ist-vorbei/100277377.html",
+   "titel": "G20: US-Vizepräsident Vance mit deutlichen Worten vor G20-Gipfel: „Die Ära des Globalismus ist vorbei“",
+   "link": "https://www.handelsblatt.com/politik/international/g20-us-vizepraesident-vance-die-aera-des-globalismus-ist-vorbei/100277377.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-13T14:01:12.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Vor dem Beginn des G20-Gipfels in Florida verlangt J.D. Vance, mehr Industrieproduktion zurück in die USA zu holen. Bei dem Treffen dürfte es eine klare „America-first-Agenda“ geben.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-untersuchungskommission-7-oktober-100.html",
+   "titel": "Israels Regierung plant Untersuchung des 7. Oktobers",
+   "link": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-untersuchungskommission-7-oktober-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-13T13:43:08.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Israels neue Regierung will die Hintergründe des Hamas-Überfalls vom 7. Oktober 2023 untersuchen lassen - eine Forderung, die Hinterbliebene der Opfer lange vergeblich hatten. Auch ins Ausland gehen Signale der Versöhnung.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/moderne-lieferketten-fuer-die-zeitenwende-accg-201683452.html",
+   "titel": "Verteidigung und Produktion: Moderne Lieferketten für die Zeitenwende",
+   "link": "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/moderne-lieferketten-fuer-die-zeitenwende-accg-201683452.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-13T13:22:16.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "ruestung"
+   ],
+   "text": "Das Sondervermögen allein wird nicht für Verteidigungsfähigkeit sorgen. Nötig sind auch leistungsfähige Lieferketten. Politik und Rüstungsindustrie können viel von anderen Branchen lernen.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/amerika/g20-deutsche-erwartungen-100.html",
    "titel": "G20-Gipfel: Viele Schwerpunkte - aber der Ukraine-Krieg fehlt offiziell",
@@ -994,48 +1029,13 @@
    ],
    "text": "Einige Chipwerte erholen sich zum Wochenende. Der Preis für Brent sinkt auf den tiefsten Stand seit August. Den USA droht ein Shutdown, falls der Senat den Übergangshaushalt nicht billigt.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/nach-putins-jahrespressekonferenz-heftige-angriffe-auf-ukraine/a-80199622",
-   "titel": "Nach Putins Jahrespressekonferenz: Heftige Angriffe auf Ukraine",
-   "link": "https://www.dw.com/de/nach-putins-jahrespressekonferenz-heftige-angriffe-auf-ukraine/a-80199622?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-11T14:33:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Der russische Machthaber Wladimir Putin will weiterhin die Ost-Ukraine erobern. Am Tag nach der Ankündigung greift Russlands Armee das Nachbarland massiv an.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/weltraum-leonardo-und-iceye-wollen-europas-spacex-schmieden-201766841.html",
-   "titel": "Geschäfte im Weltraum: Leonardo und Iceye wollen Europas SpaceX schmieden",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/weltraum-leonardo-und-iceye-wollen-europas-spacex-schmieden-201766841.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-11T14:32:09.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Das finnische Unternehmen Iceye will den italienischen Raketenkonstrukteur Avio übernehmen. Ministerpräsidentin Giorgia Meloni bremst, ohne jedoch eine Zusammenarbeit auszuschließen. Avio-Aktionär Leonardo will im Spiel bleiben.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-russische-oelproduktion-bricht-wegen-ukrainischer-angriffe-ein/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Russische Ölproduktion bricht im November wegen ukrainischer Angriffe ein",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-russische-oelproduktion-bricht-wegen-ukrainischer-angriffe-ein/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-11T14:17:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "halbleiter"
-   ],
-   "text": "Verkehr in Lettland und Litauen nach Grenzschließungen in Estland unverändert +++ Ukraine greift Chip-Fabrik an +++ Explosion in Kiew tötet vier Menschen +++ Der Newsblog.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 11,
   "DW": 11,
   "Spiegel Wirtschaft": 2,
-  "FAZ Wirtschaft": 6,
+  "FAZ Wirtschaft": 7,
   "Handelsblatt": 3,
   "BBC World": 11,
   "NYT World": 18,
