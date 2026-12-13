@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-13T12:24:12.343Z",
+ "lastUpdated": "2026-12-13T13:24:11.035Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/g20-deutsche-erwartungen-100.html",
+   "titel": "G20-Gipfel: Viele Schwerpunkte - aber der Ukraine-Krieg fehlt offiziell",
+   "link": "https://www.tagesschau.de/ausland/amerika/g20-deutsche-erwartungen-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-13T13:19:14.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Der Kanzler reist heute zum G20-Gipfel in Miami. Wachstum, Energiesicherheit und Deregulierung sind aus US-Sicht die Themen. Der Ukraine-Krieg fehlt zumindest auf der offiziellen Themenliste - noch? Von Tim Aßmann.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/zwei-tote-bei-busungl%C3%BCck-auf-a24-in-norddeutschland/a-80212332",
+   "titel": "Zwei Tote bei Busunglück auf A24 in Norddeutschland",
+   "link": "https://www.dw.com/de/zwei-tote-bei-busunglück-auf-a24-in-norddeutschland/a-80212332?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-13T12:51:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Der Winter hat Einzug in Norddeutschland gehalten, auf vielen Straßen ist es glatt. Auf der schneebedeckten Autobahn 24 verunglückt ein Reisebus, der auf dem Weg von Litauen nach Paris war.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o",
    "titel": "Republicans win last two House seats of midterms following Louisiana runoffs",
@@ -1007,33 +1029,11 @@
    ],
    "text": "Verkehr in Lettland und Litauen nach Grenzschließungen in Estland unverändert +++ Ukraine greift Chip-Fabrik an +++ Explosion in Kiew tötet vier Menschen +++ Der Newsblog.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/service/strompreis-ihre-kosten-steigen-tipps-fuer-verbraucher-a-b9e8b5d0-bafc-4193-8799-a8eb6ccabf0e",
-   "titel": "Strompreis: Ihre Kosten steigen? Tipps für Verbraucher",
-   "link": "https://www.spiegel.de/wirtschaft/service/strompreis-ihre-kosten-steigen-tipps-fuer-verbraucher-a-b9e8b5d0-bafc-4193-8799-a8eb6ccabf0e#ref=rss",
-   "quelle": "Spiegel Wirtschaft",
-   "zeit": "2026-12-11T13:55:00.000Z",
-   "kategorie": "energie",
-   "maerkte": [],
-   "text": "Viele Versorger erhöhen ihre Preise für die Kilowattstunde Strom. Was Verbraucherinnen und Verbraucher dagegen tun können, wie man am besten spart und was eigentlich aus der Stromsteuersenkung geworden ist.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/service/strompreis-ihre-kosten-steigen-das-sollten-sie-jetzt-wissen-a-b9e8b5d0-bafc-4193-8799-a8eb6ccabf0e",
-   "titel": "Strompreis: Ihre Kosten steigen? Das sollten Sie jetzt wissen",
-   "link": "https://www.spiegel.de/wirtschaft/service/strompreis-ihre-kosten-steigen-das-sollten-sie-jetzt-wissen-a-b9e8b5d0-bafc-4193-8799-a8eb6ccabf0e#ref=rss",
-   "quelle": "Spiegel Wirtschaft",
-   "zeit": "2026-12-11T13:55:00.000Z",
-   "kategorie": "energie",
-   "maerkte": [],
-   "text": "Viele Versorger erhöhen ihre Preise für die Kilowattstunde Strom. Was Verbraucherinnen und Verbraucher dagegen tun können, wie man am besten spart und was eigentlich aus der Stromsteuersenkung geworden ist.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 11,
-  "DW": 10,
+  "DW": 11,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 6,
   "Handelsblatt": 3,
