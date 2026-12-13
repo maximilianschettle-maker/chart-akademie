@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-13T06:24:15.626Z",
+ "lastUpdated": "2026-12-13T07:24:16.305Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html",
+   "titel": "For Teenage Hero of Bondi, a Year of Recovery and Rediscovery",
+   "link": "https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-13T07:06:34.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Chaya Dadon, 15, ran to save young children during the terrorist attack in Australia as bullets rained down. She is still processing the events.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.dw.com/de/g20-gipfel-ist-eine-provokation-f%C3%BCr-merz/a-80199323",
    "titel": "G20-Gipfel ist eine Provokation für Merz",
@@ -1017,25 +1028,14 @@
    "maerkte": [],
    "text": "Eine Serie von Cyberangriffen sorgt in den USA für Sicherheitsbedenken. Auch das Pentagon ist betroffen. In einer wichtigen Software-Sammlung des Militärs wurden Programmteile aus China und Russland entdeckt.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/10/world/middleeast/here-are-some-of-the-challenges-eisenkots-minority-government-will-face.html",
-   "titel": "Eisenkot’s Fragile Minority Government Will Face Challenges",
-   "link": "https://www.nytimes.com/2026/12/10/world/middleeast/here-are-some-of-the-challenges-eisenkots-minority-government-will-face.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-11T10:05:27.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Prime Minister Gadi Eisenkot of Israel helms a governing coalition that is already contending with deep divisions, analysts say.",
-   "sprache": "en"
   }
  ],
  "quellen": {
   "tagesschau": 11,
   "DW": 9,
   "Spiegel Wirtschaft": 2,
-  "FAZ Wirtschaft": 6,
-  "Handelsblatt": 5,
+  "FAZ Wirtschaft": 5,
+  "Handelsblatt": 3,
   "BBC World": 9,
   "NYT World": 19,
   "EIA Today in Energy": 0
