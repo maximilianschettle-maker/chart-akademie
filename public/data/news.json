@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-13T17:58:57.605Z",
+ "lastUpdated": "2026-12-13T19:24:18.131Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/serbien-sicherheitsvorkehrungen-sprengstofffabrik-explosionen-100.html",
+   "titel": "Serbien verstärkt Sicherheitsvorkehrungen an Militäreinrichtungen",
+   "link": "https://www.tagesschau.de/ausland/europa/serbien-sicherheitsvorkehrungen-sprengstofffabrik-explosionen-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-13T18:45:19.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Schock und Trauer nach der Explosion in einer Sprengstofffabrik in Serbien. Inzwischen wurden die Sicherheitsvorkehrungen für militärische und industrielle Einrichtungen erhöht. Die Ursache für das Unglück ist aber weiterhin unklar.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html",
    "titel": "India and Britain Are in a Standoff Over Scotch. Here’s a Taste.",
@@ -1010,22 +1021,11 @@
    ],
    "text": "25 Tote nach russischem Angriff auf Busse in Saporischschja +++ Ukrainischer Notenbankchef tritt zurück +++ Verkehr in Lettland und Litauen nach Grenzschließungen unverändert +++ Der Newsblog.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko",
-   "titel": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
-   "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-11T16:43:48.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 10,
-  "DW": 12,
+  "tagesschau": 11,
+  "DW": 11,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 6,
   "Handelsblatt": 4,
