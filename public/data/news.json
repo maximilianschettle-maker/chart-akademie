@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-13T20:24:14.534Z",
+ "lastUpdated": "2026-12-13T21:24:11.561Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html",
+   "titel": "Serbian Factory Blasts Fit a Pattern of Mayhem",
+   "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-13T20:46:43.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "But investigators have no answers yet as to what caused the explosions at an explosives site or the fire at a military vehicle plant.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.dw.com/de/wie-chinas-eintritt-in-die-wto-die-welt-ver%C3%A4ndert-hat/a-80212953",
    "titel": "Wie Chinas Eintritt in die WTO die Welt verändert hat",
@@ -80,17 +91,6 @@
    "maerkte": [],
    "text": "Interkontinentalrakete Sarmat laut Putin in Dienst gestellt +++ Putin nimmt per Liveschalte an G20-Gipfel teil, Selenskyj nicht eingeladen +++ Der Newsblog.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html",
-   "titel": "Serbian Factory Blasts Fit a Pattern of Mayhem",
-   "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-13T15:50:21.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "But investigators have no answers yet as to what caused the explosions at an explosives site or the fire at a military vehicle plant.",
-   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/ausland/europa/papst-kardinaele-100.html",
@@ -179,7 +179,7 @@
    "zeit": "2026-12-13T12:19:00.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Auslandspresseverband fordert Zutritt zum Gazastreifen +++ Zusammenstöße zwischen Demonstranten und Polizei in Israel +++ Trump macht Atomdeal mit Riad von Israel abhängig +++ Der Newsblog.",
+   "text": "Israel will Botschaften in Irland und Spanien wieder öffnen +++ Auslandspresseverband fordert Zutritt zum Gazastreifen +++ Zusammenstöße zwischen Demonstranten und Polizei in Israel +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -1025,7 +1025,7 @@
   "tagesschau": 11,
   "DW": 12,
   "Spiegel Wirtschaft": 2,
-  "FAZ Wirtschaft": 5,
+  "FAZ Wirtschaft": 4,
   "Handelsblatt": 4,
   "BBC World": 9,
   "NYT World": 19,
