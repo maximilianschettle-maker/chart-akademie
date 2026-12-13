@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-13T17:24:12.333Z",
+ "lastUpdated": "2026-12-13T17:58:57.605Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html",
+   "titel": "India and Britain Are in a Standoff Over Scotch. Here’s a Taste.",
+   "link": "https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-13T17:56:46.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "There is a stubborn dispute over tariffs on the spirits in India, one of the world’s biggest whisky markets, despite its sweeping trade deal with Britain.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/usa-g20-gipfel-in-florida-beginnt/29669594.html",
    "titel": "+++ USA unter Trump +++: G20-Gipfel in Florida beginnt",
@@ -1010,17 +1021,6 @@
    "maerkte": [],
    "text": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/unternehmen/evonik-chemiekonzern-will-raketentreibstoff-in-deutschland-herstellen-a-a265596c-086b-4985-b557-c71a9745c464",
-   "titel": "Evonik: Chemiekonzern will Raketentreibstoff in Deutschland herstellen",
-   "link": "https://www.spiegel.de/wirtschaft/unternehmen/evonik-chemiekonzern-will-raketentreibstoff-in-deutschland-herstellen-a-a265596c-086b-4985-b557-c71a9745c464#ref=rss",
-   "quelle": "Spiegel Wirtschaft",
-   "zeit": "2026-12-11T16:31:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die Luft- und Raumfahrtbranche ist ein Wachstumsmarkt: Der Chemiekonzern Evonik plant deshalb in Deutschland eine Anlage für eine Komponente von Raketentreibstoffen. Binnen drei Jahren soll der Betrieb losgehen.",
-   "sprache": "de"
   }
  ],
  "quellen": {
