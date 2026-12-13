@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-13T00:24:06.983Z",
+ "lastUpdated": "2026-12-13T01:24:07.102Z",
  "eintraege": [
   {
    "id": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
@@ -407,6 +407,19 @@
    ],
    "text": "Prime Minister Narendra Modi of India began his first bilateral trip to Canada since 2015 with a rally that drew thousands. On Saturday, he will seek a trade deal in Ottawa.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/iran-krieg-zusammenstoesse-zwischen-demonstranten-und-polizei-in-israel/100136895.html",
+   "titel": "+++ Iran-Krieg +++: Zusammenstöße zwischen Demonstranten und Polizei in Israel",
+   "link": "https://www.handelsblatt.com/politik/international/iran-krieg-zusammenstoesse-zwischen-demonstranten-und-polizei-in-israel/100136895.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-12T02:11:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "Trump macht Atomdeal mit Riad von Israel-Annäherung abhängig +++ Tanker in Straße von Hormus von Geschoss getroffen +++ Israelischer Botschafter in USA kündigt Rücktritt an +++ Der Newsblog.",
+   "sprache": "de"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/iran-krieg-trump-macht-atomdeal-mit-riad-von-israel-annaeherung-abhaengig/100136895.html",
@@ -1014,17 +1027,6 @@
    "kategorie": "politik",
    "maerkte": [],
    "text": "Die AfD stellt jetzt den Ministerpräsidenten in Sachsen-Anhalt. Dennoch glauben manche Investoren an Immobilien in Magdeburg. Intel hatte sich jedoch zurückgezogen, und schon heute stehen Wohnungen leer.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/china-25-jahre-welthandelsorganisation-100.html",
-   "titel": "China bleibt 25 Jahre nach WTO-Beitritt ein schwieriger Handelspartner",
-   "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/china-25-jahre-welthandelsorganisation-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-11T09:49:47.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Vor 25 Jahren trat China der Welthandelsorganisation WTO bei. Doch ausländische Unternehmen werden nach wie vor benachteiligt - und auch im internationalen Handel kämpft Peking mit harten Bandagen. Von Eva Lamby-Schmitt.",
    "sprache": "de"
   }
  ],
