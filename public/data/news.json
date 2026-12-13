@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-13T11:24:10.399Z",
+ "lastUpdated": "2026-12-13T12:24:12.343Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o",
+   "titel": "Republicans win last two House seats of midterms following Louisiana runoffs",
+   "link": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-13T11:33:40.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html",
    "titel": "How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe",
@@ -31,8 +42,10 @@
    "quelle": "Handelsblatt",
    "zeit": "2026-12-13T10:05:48.000Z",
    "kategorie": "politik",
-   "maerkte": [],
-   "text": "Shutdown abgewendet – Trump unterschreibt Übergangshaushalt +++ Merz-Delegation erwartet „America first“-Agenda bei G20 +++ Der Newsblog.",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "Fed-Gouverneur: Habe Trumps E-Mail gelesen und gelöscht +++ Shutdown abgewendet +++ Merz-Delegation erwartet „America first“-Agenda bei G20 +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -1016,17 +1029,6 @@
    "maerkte": [],
    "text": "Viele Versorger erhöhen ihre Preise für die Kilowattstunde Strom. Was Verbraucherinnen und Verbraucher dagegen tun können, wie man am besten spart und was eigentlich aus der Stromsteuersenkung geworden ist.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/wieso-donald-trump-s%C3%BCdafrika-vom-g20-gipfel-ausschlie%C3%9Ft/a-80121251",
-   "titel": "Wieso Donald Trump Südafrika vom G20-Gipfel ausschließt",
-   "link": "https://www.dw.com/de/wieso-donald-trump-südafrika-vom-g20-gipfel-ausschließt/a-80121251?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-11T13:49:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Letztes Jahr Gastgeber, dieses Jahr Zaungast: Das G20-Mitglied Südafrika hat vom Ausrichter Donald Trump keine Gipfel-Einladung nach Miami erhalten. Die Geschichte eines beispiellosen Eklats.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1035,8 +1037,8 @@
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 6,
   "Handelsblatt": 3,
-  "BBC World": 10,
-  "NYT World": 19,
+  "BBC World": 11,
+  "NYT World": 18,
   "EIA Today in Energy": 0
  }
 }
