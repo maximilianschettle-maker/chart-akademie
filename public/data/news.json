@@ -1,17 +1,41 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-14T20:24:11.185Z",
+ "lastUpdated": "2026-12-14T21:24:10.583Z",
  "eintraege": [
   {
    "id": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
    "titel": "G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit",
    "link": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
    "quelle": "NYT World",
-   "zeit": "2026-12-14T20:24:43.000Z",
+   "zeit": "2026-12-14T21:23:04.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-schliesst-mit-verlusten/100277649.html",
+   "titel": "Wall Street: Wall Street schließt mit Verlusten – Bristol Myers Squibb enttäuscht Anleger",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-schliesst-mit-verlusten/100277649.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-14T21:14:47.000Z",
+   "kategorie": "politik",
+   "maerkte": [
+    "aktien"
+   ],
+   "text": "Die Abwendung eines US-Shutdowns sorgt zunächst für Erleichterung bei den Anlegern. Doch zum Handelsschluss überwiegen abermals die Sorgen im KI-Sektor.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/der-internationale-strafgerichtshof-bekommt-den-sacharow-preis/a-80218028",
+   "titel": "Der Internationale Strafgerichtshof bekommt den Sacharow-Preis",
+   "link": "https://www.dw.com/de/der-internationale-strafgerichtshof-bekommt-den-sacharow-preis/a-80218028?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-14T20:41:00.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Das EU-Parlament würdigt den Internationalen Strafgerichtshof mit dem Sacharow-Preis. Die Auszeichnung erfolgt zu einer Zeit, in der US-Sanktionen die Arbeitsfähigkeit des Gerichts bedrohen.",
+   "sprache": "de"
   },
   {
    "id": "https://www.nytimes.com/2026/12/14/world/africa/stick-fighting-zulu-kwazulu-natal.html",
@@ -23,6 +47,17 @@
    "maerkte": [],
    "text": "Young men in South Africa are maintaining a centuries-old practice, uniting their communities and history, even as unemployment dims their future.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-krieg-neue-eu-sanktionen-werden-wohl-ex-kanzler-schroeder-treffen/100277741.html",
+   "titel": "Ukraine-Krieg: Kallas bestätigt: Neue EU-Sanktionen werden wohl auch Ex-Kanzler Schröder treffen",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-neue-eu-sanktionen-werden-wohl-ex-kanzler-schroeder-treffen/100277741.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-14T19:52:36.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Globus gibt es auch in Russland. Der ehemalige Bundeskanzler Gerhard Schröder sitzt beim dortigen Ableger des Unternehmens im Aufsichtsrat. Muss er diesen Posten wegen EU-Sanktionen bald räumen?",
+   "sprache": "de"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/strafmassnahmen-neue-eu-sanktionen-werden-wohl-ex-kanzler-schroeder-treffen/100277741.html",
@@ -998,44 +1033,11 @@
    "maerkte": [],
    "text": "Israel will Botschaften in Irland und Spanien wieder öffnen +++ Auslandspresseverband fordert Zutritt zum Gazastreifen +++ Zusammenstöße zwischen Demonstranten und Polizei in Israel +++ Der Newsblog.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o",
-   "titel": "Republicans win last two House seats of midterms following Louisiana runoffs",
-   "link": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-13T11:33:40.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html",
-   "titel": "How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe",
-   "link": "https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-13T11:03:41.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The Kremlin has announced a military buildup in Kaliningrad, a Russian exclave on the Baltic Sea, after accusing Europe of plotting to annex or cut it off. Western officials insist there are no such plans.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/palantir-ersetzen-deutsche-firmen-wie-celonis-und-helsing-machen-es-moeglich-accg-201755032.html",
-   "titel": "Digital aufrüsten: Es geht auch ohne Palantir",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/palantir-ersetzen-deutsche-firmen-wie-celonis-und-helsing-machen-es-moeglich-accg-201755032.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-13T10:32:07.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die Überwachungssoftware des US-Unternehmens Palantir hilft Polizei und Militär bei der Arbeit. Doch die Firma ist umstritten. Deutsche Unternehmen können sie bald ersetzen.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 14,
-  "DW": 10,
+  "DW": 11,
   "Spiegel Wirtschaft": 0,
   "FAZ Wirtschaft": 9,
   "Handelsblatt": 6,
