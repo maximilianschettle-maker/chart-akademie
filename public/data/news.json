@@ -1,7 +1,84 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-14T13:24:12.640Z",
+ "lastUpdated": "2026-12-14T14:24:12.674Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/afrika/suedafrika-gipfel-industriestaaten-ausschluss-100.html",
+   "titel": "Südafrika von G20-Gipfel ausgeladen: Frust beim Gründungsmitglied",
+   "link": "https://www.tagesschau.de/ausland/afrika/suedafrika-gipfel-industriestaaten-ausschluss-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-14T14:23:04.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "1999 wurden die G20 gegründet - auch von Südafrika. Doch vom aktuellen Gipfel der Mitglieder wurde das Land ausgeladen. Zu groß sind die Zerwürfnisse mit der Regierung von US-Präsident Trump. Experten sehen auch noch andere Gründe. Von S. U",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/finanzen/banken-versicherungen/jp-morgan-banker-was-ihr-habt-wollen-wir-und-was-wir-haben-wollt-ihr/100274575.html",
+   "titel": "US-Zollstreit: JP-Morgan-Banker über das Deutschland-Geschäft: „Was ihr habt, wollen wir – und was wir haben, wollt ihr“",
+   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/jp-morgan-banker-was-ihr-habt-wollen-wir-und-was-wir-haben-wollt-ihr/100274575.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-14T14:15:48.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Trotz Zolldiskussionen laufen die Geschäfte zwischen Deutschland und den USA weiter. Die beiden JP-Morgan-Topbanker Blessing und Roddy erklären, warum beide Seiten an ihrem Kurs festhalten.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o",
+   "titel": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+   "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-14T14:14:09.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o",
+   "titel": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+   "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-14T14:11:36.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-russland-kuendigt-waffenruhe-ueber-weihnachten-an/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Russland kündigt Waffenruhe über Weihnachten an",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-russland-kuendigt-waffenruhe-ueber-weihnachten-an/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-14T13:37:07.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "EU-Außenminister stimmen Sport-Sanktionen gegen Russland zu +++ Merz bittet Xi, auf Moskau einzuwirken +++ Russland greift vier Schiffe im Schwarzen Meer an +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/eu-sanktionen-gef%C3%A4hrden-m%C3%BCnchens-olympiabewerbung/a-80218284",
+   "titel": "EU-Sanktionen gefährden Münchens Olympiabewerbung",
+   "link": "https://www.dw.com/de/eu-sanktionen-gefährden-münchens-olympiabewerbung/a-80218284?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-14T13:34:00.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Die EU untersagt russischen Teams künftig den Start bei Sportwettbewerben in Europa - ein Verstoß gegen IOC-Regeln. Das IOC hat wegen eines ähnlichen Falls bereits eine Olympia-Bewerbung gestoppt.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/afd-regierung-in-sachsen-anhalt-wie-menschen-mit-migrationshintergrund-reagieren-accg-201765092.html",
+   "titel": "Nach Siegmund-Wahl: Aus der Heimat sind sie teils ganz anderes gewohnt",
+   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/afd-regierung-in-sachsen-anhalt-wie-menschen-mit-migrationshintergrund-reagieren-accg-201765092.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-14T13:28:59.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Blanke Panik, Flucht oder Entspannung: Was geht in einer tschechischen Pflegerin, einem indischen Studenten und einem halb libanesischen Unternehmer nach der Siegmund-Wahl vor? Ein Besuch vor Ort.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
    "titel": "U.K. Leader Blames Russia for Cyber Attack on Energy Sector",
@@ -42,10 +119,8 @@
    "quelle": "BBC World",
    "zeit": "2026-12-14T12:36:25.000Z",
    "kategorie": "konflikte",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "Sir Richard Knighton tells the BBC the UK faces increased threats from Russia but it is \"very clear\" Putin wants to avoid a war with Nato.",
+   "maerkte": [],
+   "text": "Sir Richard Knighton tells the BBC intelligence also suggests Russia is highly likely to intensify pressure on Ukraine next year.",
    "sprache": "en"
   },
   {
@@ -119,17 +194,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o",
-   "titel": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-   "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-14T11:03:53.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.tagesschau.de/ausland/eu-sanktionspaket-russland-104.html",
    "titel": "EU einigt sich auf Sanktionen gegen russischen Sport",
    "link": "https://www.tagesschau.de/ausland/eu-sanktionspaket-russland-104.html",
@@ -171,17 +235,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Young men in South Africa are maintaining a centuries-old practice, uniting their communities and history, even as unemployment dims their future.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o",
-   "titel": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
-   "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-14T10:00:36.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Violence has also raised concerns ahead of the January 2027 presidential election.",
    "sprache": "en"
   },
   {
@@ -968,70 +1021,16 @@
    "maerkte": [],
    "text": "Ein Shutdown hätte auch Chaos an Flughäfen verursacht - in der Hauptreisezeit rund um die Weihnachtstage. Dieses Szenario ist nun abgewendet. Doch das Ringen um eine längerfristige Finanzierung steht noch aus.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko",
-   "titel": "Ex-Catalan president renews independence call after returning to Spain from exile",
-   "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-12T13:56:31.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/ukraine-getreideexporte-100.html",
-   "titel": "Blockade im Schwarzen Meer: Ukrainischen Landwirten droht die Pleite",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-getreideexporte-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-12T13:05:49.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Wegen der russischen Angriffe auf Frachtschiffe kann die Ukraine kaum noch Getreide exportieren. Viele Landwirte drohen pleitezugehen. Die EU will helfen - doch alternative Handelswege sind teuer. Von Florian Kellermann.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo",
-   "titel": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-   "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-12T12:44:39.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/weeks-after-an-election-serbia-is-still-awaiting-a-new-government",
-   "titel": "Weeks after an election, Serbia is still awaiting a new government.",
-   "link": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/weeks-after-an-election-serbia-is-still-awaiting-a-new-government",
-   "quelle": "NYT World",
-   "zeit": "2026-12-12T12:04:38.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.dw.com/de/feuerpausen-im-ukraine-krieg-r%C3%BCcken-n%C3%A4her/a-80207805",
-   "titel": "Feuerpausen im Ukraine-Krieg rücken näher",
-   "link": "https://www.dw.com/de/feuerpausen-im-ukraine-krieg-rücken-näher/a-80207805?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-12T11:39:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Russland wie auch die Ukraine zeigen sich offen, über die Festtage die Waffen schweigen zu lassen. Eine genaue Vereinbarung gibt es noch nicht. US-Präsident Trump hatte mit den Staatschefs beider Länder telefoniert.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 14,
+  "tagesschau": 15,
   "DW": 11,
   "Spiegel Wirtschaft": 1,
-  "FAZ Wirtschaft": 4,
+  "FAZ Wirtschaft": 5,
   "Handelsblatt": 6,
   "BBC World": 8,
-  "NYT World": 20,
+  "NYT World": 18,
   "EIA Today in Energy": 0
  }
 }
