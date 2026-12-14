@@ -1,7 +1,53 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-14T12:24:08.952Z",
+ "lastUpdated": "2026-12-14T13:24:12.640Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
+   "titel": "U.K. Leader Blames Russia for Cyber Attack on Energy Sector",
+   "link": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-14T13:05:57.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The announcement came amid warnings that the Kremlin is likely to increase so-called hybrid attacks in 2027.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
+   "titel": "Israel Starts Long-Anticipated Inquiry Into Oct. 7 Attacks",
+   "link": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-14T12:45:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Prime Minister Gadi Eisenkot moved quickly to fulfill a top campaign promise. The investigation will examine, in part, Benjamin Netanyahu’s actions in office.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do",
+   "titel": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
+   "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-14T12:38:03.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Sunday's attacks come days after Colombian President Abelardo de la Espriella said his helicopter was targeted in a drone strike last week.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo",
+   "titel": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
+   "link": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-14T12:36:25.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "ruestung"
+   ],
+   "text": "Sir Richard Knighton tells the BBC the UK faces increased threats from Russia but it is \"very clear\" Putin wants to avoid a war with Nato.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/g20-gipfel-in-miami-xis-seltenes-eingestaendnis-im-handelsstreit-mit-der-eu/100277528.html",
    "titel": "G20-Gipfel in Miami: Xis seltenes Eingeständnis im Handelsstreit mit der EU",
@@ -25,17 +71,6 @@
    ],
    "text": "Die Wirtschaftsministerin will sicherstellen, dass Gasspeicher verlässlicher gefüllt werden. Allerdings will sie zunächst auf Vorgaben aus Brüssel warten. Die Opposition überzeugt das nicht.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
-   "titel": "Israel Starts Long-Anticipated Inquiry Into Oct. 7 Attacks",
-   "link": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-14T11:57:13.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Prime Minister Gadi Eisenkot moved quickly to fulfill a top campaign promise. The investigation will examine, in part, Benjamin Netanyahu’s actions in office.",
-   "sprache": "en"
   },
   {
    "id": "https://www.nytimes.com/video/world/middleeast/100000011301234/yemen-war-aden-mother-saudi-arabia-houthis.html",
@@ -390,19 +425,6 @@
    "maerkte": [],
    "text": "Die EU will den wirtschaftlichen Druck auf Moskau langfristig aufrechterhalten. Dazu sind neue Sanktionen geplant. Das hätte auch Folgen für die Eishockey-WM im kommenden Jahr in Deutschland.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
-   "titel": "Russia Aims to Intensify Sabotage Attacks on Europe, U.K. Defense Chief To Warn",
-   "link": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-14T00:01:05.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "A declassified British intelligence assessment says that the Kremlin will continue to try to undermine NATO support for Ukraine in the coming year.",
-   "sprache": "en"
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o",
@@ -1000,28 +1022,6 @@
    "maerkte": [],
    "text": "Russland wie auch die Ukraine zeigen sich offen, über die Festtage die Waffen schweigen zu lassen. Eine genaue Vereinbarung gibt es noch nicht. US-Präsident Trump hatte mit den Staatschefs beider Länder telefoniert.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-nach-autoexplosion-kiew-verdaechtigt-ukrainischen-ex-soldaten/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Nach Autoexplosion – Kiew verdächtigt ukrainischen Ex-Soldaten",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-nach-autoexplosion-kiew-verdaechtigt-ukrainischen-ex-soldaten/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-12T11:16:14.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Selenskyj lädt Trump erneut zu Besuch in der Ukraine ein +++ Russland: Haben fast 900 ukrainische Drohnen abgefangen +++ 25 Tote nach russischem Angriff auf Busse in Saporischschja +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/12/world/canada/canadas-national-security-spy-defense.html",
-   "titel": "Canada’s National Security Shifts to Meet a Brave New World",
-   "link": "https://www.nytimes.com/2026/12/12/world/canada/canadas-national-security-spy-defense.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-12T11:00:10.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "A spy service, a turn toward Europe, and U.S. military pressure show how quickly Canada’s place in the world is changing.",
-   "sprache": "en"
   }
  ],
  "quellen": {
@@ -1029,8 +1029,8 @@
   "DW": 11,
   "Spiegel Wirtschaft": 1,
   "FAZ Wirtschaft": 4,
-  "Handelsblatt": 9,
-  "BBC World": 6,
+  "Handelsblatt": 6,
+  "BBC World": 8,
   "NYT World": 20,
   "EIA Today in Energy": 0
  }
