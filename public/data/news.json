@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-14T07:24:06.345Z",
+ "lastUpdated": "2026-12-14T08:02:00.949Z",
  "eintraege": [
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-russland-greift-vier-schiffe-im-schwarzen-meer-an/27982126.html",
@@ -1028,10 +1028,10 @@
   }
  ],
  "quellen": {
-  "tagesschau": 13,
-  "DW": 13,
+  "tagesschau": 12,
+  "DW": 12,
   "Spiegel Wirtschaft": 2,
-  "FAZ Wirtschaft": 6,
+  "FAZ Wirtschaft": 5,
   "Handelsblatt": 6,
   "BBC World": 11,
   "NYT World": 19,
