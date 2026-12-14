@@ -1,7 +1,32 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-14T16:24:15.720Z",
+ "lastUpdated": "2026-12-14T17:24:13.041Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-notieren-im-plus-halbleiterwerte-erholen-sich/100277649.html",
+   "titel": "Wall Street: US-Börsen notieren im Plus – Halbleiterwerte erholen sich",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-notieren-im-plus-halbleiterwerte-erholen-sich/100277649.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-14T16:26:05.000Z",
+   "kategorie": "politik",
+   "maerkte": [
+    "halbleiter",
+    "aktien"
+   ],
+   "text": "Die Abwendung eines US-Shutdowns sorgt für Erleichterung an den Börsen. Doch die Ruhe in Washington dürfte nicht lange anhalten. Schon bald könnte das nächste Haushaltsproblem drohen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o",
+   "titel": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+   "link": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-14T16:23:19.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/abhoerskandal-in-griechenland-mitsotakis-geraet-unter-druck-201774229.html",
    "titel": "Überwachung der Opposition: Abhörskandal erschüttert Griechenland",
@@ -1003,39 +1028,15 @@
    "maerkte": [],
    "text": "Als Regionalpräsident rief er 2017 die Unabhängigkeit Kataloniens aus, wurde dafür seines Amtes enthoben und floh nach Belgien. Jetzt ist Carles Puigdemont zurück in Spanien. Dort wurde er von Tausenden jubelnden Anhängern begrüßt. Von J. M",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
-   "titel": "Senate passes funding bill to avert US government shutdown",
-   "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-12T18:35:31.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\".",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/markus-braun-schlussakt-fuer-mister-wirecard-201759977.html",
-   "titel": "Markus Braun: Schlussakt für Mister Wirecard",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/markus-braun-schlussakt-fuer-mister-wirecard-201759977.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-12T17:31:25.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "aktien"
-   ],
-   "text": "Einst war Markus Braun der charismatische Chef eines Dax-Konzerns. Jetzt steht er im größten Betrugsfall der deutschen Wirtschaftsgeschichte vor dem Urteil.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 14,
-  "DW": 11,
-  "Spiegel Wirtschaft": 1,
+  "DW": 10,
+  "Spiegel Wirtschaft": 0,
   "FAZ Wirtschaft": 7,
   "Handelsblatt": 4,
-  "BBC World": 9,
+  "BBC World": 10,
   "NYT World": 19,
   "EIA Today in Energy": 0
  }
