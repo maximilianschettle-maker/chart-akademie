@@ -1,7 +1,77 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-14T15:24:15.509Z",
+ "lastUpdated": "2026-12-14T16:24:15.720Z",
  "eintraege": [
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/abhoerskandal-in-griechenland-mitsotakis-geraet-unter-druck-201774229.html",
+   "titel": "Überwachung der Opposition: Abhörskandal erschüttert Griechenland",
+   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/abhoerskandal-in-griechenland-mitsotakis-geraet-unter-druck-201774229.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-14T16:12:30.000Z",
+   "kategorie": "politik",
+   "maerkte": [
+    "aktien"
+   ],
+   "text": "Ministerpräsident Mitsotakis wird zu Neuwahlen gedrängt. Auf der Regierung lastet der Verdacht, dass sie illegale Software auf Handys installieren ließ. Die Athener Börse gibt nach, weil sie politische Instabilität befürchtet.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o",
+   "titel": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+   "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-14T16:03:02.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do",
+   "titel": "At least 13 killed in armed attack in Colombia, president says",
+   "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-14T15:59:13.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "No group has claimed responsibility for the shooting - the latest in a wave of separate attacks across the country.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/14/world/asia/japans-leader-seeks-to-talk-defense-with-trump.html",
+   "titel": "Japan’s Leader Seeks to Talk Defense With Trump",
+   "link": "https://www.nytimes.com/2026/12/14/world/asia/japans-leader-seeks-to-talk-defense-with-trump.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-14T15:58:08.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "ruestung"
+   ],
+   "text": "Prime Minister Sanae Takaichi wants to highlight her plans to raise Japan’s military spending about 50 percent in the next five years.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/14/world/asia/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs.html",
+   "titel": "Vietnam’s Leader Courts Trump to Try to Head Off Steep Tariffs",
+   "link": "https://www.nytimes.com/2026/12/14/world/asia/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-14T15:54:59.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Vietnamese officials have been trying to secure a trade deal that would preserve Vietnam’s edge over other manufacturing hubs in Southeast Asia.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/russland-feuerpause-feiertage-ukraine-100.html",
+   "titel": "Putin kündigt mehrere Feuerpausen im Krieg gegen die Ukraine an",
+   "link": "https://www.tagesschau.de/ausland/europa/russland-feuerpause-feiertage-ukraine-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-14T15:53:01.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Dreimal sollen die Waffen im russischen Krieg gegen die Ukraine ruhen: Nach Feuerpausen zum Jahreswechsel hat Präsident Putin nun auch eine über das westliche Weihnachten angekündigt - unter der Bedingung, dass die Ukraine mitmacht.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-indizes-legen-zum-handelsstart-zu/100277649.html",
    "titel": "Wall Street: US-Indizes legen zum Handelsstart zu",
@@ -72,17 +142,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o",
-   "titel": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-   "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-14T14:14:09.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o",
    "titel": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
    "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
@@ -101,7 +160,7 @@
    "zeit": "2026-12-14T13:37:07.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "EU-Außenminister stimmen Sport-Sanktionen gegen Russland zu +++ Merz bittet Xi, auf Moskau einzuwirken +++ Russland greift vier Schiffe im Schwarzen Meer an +++ Der Newsblog.",
+   "text": "Politische Einigung: 22. Sanktionspaket gegen Russland steht +++ Merz bittet Xi, auf Moskau einzuwirken +++ Russland greift vier Schiffe im Schwarzen Meer an +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -146,17 +205,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Prime Minister Gadi Eisenkot moved quickly to fulfill a top campaign promise. The investigation will examine, in part, Benjamin Netanyahu’s actions in office.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do",
-   "titel": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
-   "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-14T12:38:03.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Sunday's attacks come days after Colombian President Abelardo de la Espriella said his helicopter was targeted in a drone strike last week.",
    "sprache": "en"
   },
   {
@@ -979,59 +1027,14 @@
    ],
    "text": "Einst war Markus Braun der charismatische Chef eines Dax-Konzerns. Jetzt steht er im größten Betrugsfall der deutschen Wirtschaftsgeschichte vor dem Urteil.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/serbias-arms-industry-for-years-sold-to-ukraines-military-an-audit-shows",
-   "titel": "Serbia’s arms industry for years sold to Ukraine’s military, an audit shows.",
-   "link": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/serbias-arms-industry-for-years-sold-to-ukraines-military-an-audit-shows",
-   "quelle": "NYT World",
-   "zeit": "2026-12-12T17:06:36.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
-   "titel": "Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says",
-   "link": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-12T16:03:04.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The Houthis blamed Saudi Arabia for the deadly attack, which occurred days after the Iran-backed group struck a major skyscraper in the heart of the Saudi capital.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-tausende-demonstrieren-deutschlandweit-gegen-die-afd/100137034.html",
-   "titel": "+++ Bundespolitik +++: Nach Wahl Siegmunds: Tausende demonstrieren deutschlandweit gegen die AfD",
-   "link": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-tausende-demonstrieren-deutschlandweit-gegen-die-afd/100137034.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-12T15:38:42.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Baerbock spricht von finanzieller Unterstützung der AfD durch Russland +++ Lars Klingbeil kandidiert nicht erneut als SPD-Chef +++ Wohngelderhöhung zum Januar fällt aus +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/belgien-ruecktritt-regierung-haushalt-100.html",
-   "titel": "Belgien: Regierung von De Wever tritt nach Haushaltsstreit zurück",
-   "link": "https://www.tagesschau.de/ausland/europa/belgien-ruecktritt-regierung-haushalt-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-12T15:33:55.000Z",
-   "kategorie": "politik",
-   "maerkte": [
-    "anleihen"
-   ],
-   "text": "Monatelang hat die Fünf-Parteien-Koalition von Premier De Wever über ein Sparpaket gestritten, nun gibt sie auf. König Philippe nahm den Rücktritt an. Ob es Neuwahlen gibt, ist offen.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 14,
   "DW": 11,
   "Spiegel Wirtschaft": 1,
-  "FAZ Wirtschaft": 6,
-  "Handelsblatt": 5,
+  "FAZ Wirtschaft": 7,
+  "Handelsblatt": 4,
   "BBC World": 9,
   "NYT World": 19,
   "EIA Today in Energy": 0
