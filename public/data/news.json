@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-14T00:24:14.859Z",
+ "lastUpdated": "2026-12-14T01:24:07.476Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-machtkampf-ausschreitungen-100.html",
+   "titel": "Ausschreitungen im Libanon: Eine erbitterte Machtprobe",
+   "link": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-machtkampf-ausschreitungen-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-14T01:11:40.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Im Libanon herrscht derzeit Ausnahmezustand: Die Hisbollah führt auf den Straßen einen erbitterten Machtkampf gegen die Regierung. Die von Iran unterstützte Miliz steht massiv unter Druck. Droht ein neuer Bürgerkrieg? Von Anna Osius.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/europa/eu-aussenminister-treffen-ukraine-102.html",
    "titel": "EU-Außenministertreffen planen neues Sanktionspaket",
@@ -110,11 +121,24 @@
    "titel": "India and Britain Are in a Standoff Over Scotch. Here’s a Taste.",
    "link": "https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-13T17:56:46.000Z",
+   "zeit": "2026-12-13T17:56:47.000Z",
    "kategorie": "handel",
    "maerkte": [],
    "text": "There is a stubborn dispute over tariffs on the spirits in India, one of the world’s biggest whisky markets, despite its sweeping trade deal with Britain.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/usa-us-demokraten-waehlen-philadelphia-fuer-nominierungsparteitag-2028/29669594.html",
+   "titel": "+++ USA unter Trump +++: US-Demokraten wählen Philadelphia für Nominierungsparteitag 2028",
+   "link": "https://www.handelsblatt.com/politik/international/usa-us-demokraten-waehlen-philadelphia-fuer-nominierungsparteitag-2028/29669594.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-13T17:00:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "G20-Gipfel in Florida beginnt +++ Vance ruft vor G20-Gipfel „Ende des Globalismus“ aus +++ Fed-Gouverneur: Habe Trumps E-Mail gelesen und gelöscht +++ Der Newsblog.",
+   "sprache": "de"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/usa-g20-gipfel-in-florida-beginnt/29669594.html",
@@ -426,7 +450,7 @@
    "titel": "Canada and India Reach Sweeping Trade Deal",
    "link": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-12T23:22:38.000Z",
+   "zeit": "2026-12-12T23:22:39.000Z",
    "kategorie": "handel",
    "maerkte": [],
    "text": "Prime Minister Mark Carney of Canada said the “historic” trade agreement would decrease or remove tariffs on 95 percent of mutual trade.",
@@ -999,32 +1023,10 @@
    "maerkte": [],
    "text": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
-   "titel": "Car Bomb Attack, a First in Kyiv, Unnerves Ukraine’s Capital",
-   "link": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-11T18:52:53.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The unusual sabotage attack raised questions of new tactics on Russia’s part to strike at Ukraine.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/afd-wie-siegmunds-afd-regierung-in-sachsen-anhalt-loslegt/100277200.html",
-   "titel": "AfD: Wie Siegmunds AfD-Regierung in Sachsen-Anhalt loslegt",
-   "link": "https://www.handelsblatt.com/politik/deutschland/afd-wie-siegmunds-afd-regierung-in-sachsen-anhalt-loslegt/100277200.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-11T18:49:30.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Rundfunkstaatsverträge, Haushaltssperre, Migration: Siegmund hat sich bei einer Pressekonferenz zu den ersten größeren Vorhaben seiner AfD-Regierung geäußert. Nicht alles läuft nach Plan.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 12,
+  "tagesschau": 13,
   "DW": 12,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 4,
