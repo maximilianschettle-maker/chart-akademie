@@ -1,7 +1,53 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-14T18:24:15.281Z",
+ "lastUpdated": "2026-12-14T19:24:06.272Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-miami-auftakt-100.html",
+   "titel": "G20-Gipfel in Miami: Opulenter Auftakt, umstrittene Tagesordnung",
+   "link": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-miami-auftakt-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-14T19:03:17.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "gold"
+   ],
+   "text": "Eine Gold-Statue und US-Kampfjets: US-Präsident Trump fährt beim G20-Treffen groß auf. Im Mittelpunkt steht vor allem China. Der Ukraine-Krieg ist nur am Rande Thema. Kanzler Merz findet dennoch deutliche Worte für Putin. Von S. Jackisch.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html",
+   "titel": "A Teenage Hero of a Terrorist Attack Seeks a New Mission and Purpose",
+   "link": "https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-14T19:00:15.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Chaya Dadon, 15, ran to save young children on Bondi Beach in Australia as bullets rained down. She is still processing the events.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
+   "titel": "U.K. Leader Blames Russia for Cyber Attack on Energy Sector",
+   "link": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-14T18:46:08.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The announcement came amid warnings that the Kremlin is likely to increase so-called hybrid attacks next year.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/g20-gipfel-putin-rechnet-mit-der-eu-ab-und-bietet-gespraeche-an/100277610.html",
+   "titel": "G20-Gipfel: Der Ukraine-Krieg sei „keine Invasion“: Putin rechnet mit der EU ab und nennt neue Voraussetzung für Frieden",
+   "link": "https://www.handelsblatt.com/politik/international/g20-gipfel-putin-rechnet-mit-der-eu-ab-und-bietet-gespraeche-an/100277610.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-14T18:30:01.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Der Kremlchef wird per Video in Florida zugeschaltet, bietet neue Gespräche an – und kritisiert die EU und die Ukraine scharf. Bundeskanzler Merz schlägt umgehend zurück.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-dreht-ins-minus/100277649.html",
    "titel": "Wall Street: Wall Street dreht ins Minus – Bristol Myers Squibb enttäuscht Anleger",
@@ -14,6 +60,17 @@
    ],
    "text": "Die Abwendung eines US-Shutdowns sorgt für Erleichterung bei den Anlegern. Doch die Ruhe in Washington dürfte nicht lange anhalten. Schon bald könnte das nächste Haushaltsproblem drohen.",
    "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo",
+   "titel": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+   "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-14T18:17:42.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+   "sprache": "en"
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do",
@@ -46,6 +103,17 @@
    "kategorie": "politik",
    "maerkte": [],
    "text": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o",
+   "titel": "Teenager pleads not guilty to murder of chef in New York subway attack",
+   "link": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-14T17:53:10.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "A judge also rules that Naizaya Gaddist's case will stay in criminal court rather than family court, where sentencing is less severe.",
    "sprache": "en"
   },
   {
@@ -118,6 +186,17 @@
    "maerkte": [],
    "text": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/joachim-starbatty-erinnerungen-des-oekonomen-zwischen-hoersaal-und-politik-201752276.html",
+   "titel": "Wirtschaftsbücher: Ökonomische Trampelpfade",
+   "link": "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/joachim-starbatty-erinnerungen-des-oekonomen-zwischen-hoersaal-und-politik-201752276.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-14T16:00:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Er war Assistent bei Alfred Müller-Armack, später Kritiker der Eurorettung und zeitweise Mitglied der AfD: Der Wirtschaftswissenschaftler Joachim Starbatty blickt in seinen Erinnerungen zurück auf ein Leben zwischen Hörsaal und Politik.",
+   "sprache": "de"
   },
   {
    "id": "https://www.nytimes.com/2026/12/14/world/asia/japans-leader-seeks-to-talk-defense-with-trump.html",
@@ -255,17 +334,6 @@
    "maerkte": [],
    "text": "Blanke Panik, Flucht oder Entspannung: Was geht in einer tschechischen Pflegerin, einem indischen Studenten und einem halb libanesischen Unternehmer nach der Siegmund-Wahl vor? Ein Besuch vor Ort.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
-   "titel": "U.K. Leader Blames Russia for Cyber Attack on Energy Sector",
-   "link": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-14T13:05:57.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The announcement came amid warnings that the Kremlin is likely to increase so-called hybrid attacks in 2027.",
-   "sprache": "en"
   },
   {
    "id": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
@@ -964,81 +1032,15 @@
    "maerkte": [],
    "text": "Käfer beim Kartenspiel, kämpfende Frösche und tote Rotkehlchen: ein kleiner Exkurs in ein letztes Relikt aus der jahrhundertealten Ära der Briefkultur.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-interkontinentalrakete-sarmat-laut-putin-in-dienst-gestellt/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Neue Interkontinentalrakete Sarmat laut Russlands Präsident Putin in Dienst gestellt",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-interkontinentalrakete-sarmat-laut-putin-in-dienst-gestellt/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-13T08:41:29.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Putin nimmt per Liveschalte an G20-Gipfel teil, Selenskyj nicht eingeladen +++ Selenskyj lädt Trump erneut zu Besuch in der Ukraine ein +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/die-bizarre-welt-viktorianischer-grusskarten-accg-201729700.html",
-   "titel": "Alte Weihnachtskarten: O du Schreckliche",
-   "link": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/die-bizarre-welt-viktorianischer-grusskarten-accg-201729700.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-13T08:35:39.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Käfer beim Kartenspiel, kämpfende Frösche und tote Rotkehlchen: ein kleiner Exkurs in die bizarre Welt viktorianischer Weihnachtskarten.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/trump-putin-virtuelle-teilnahme-g20-100.html",
-   "titel": "Putin soll laut Trump virtuell am G20-Gipfel in Florida teilnehmen",
-   "link": "https://www.tagesschau.de/ausland/amerika/trump-putin-virtuelle-teilnahme-g20-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-13T08:28:25.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Zum G20-Gipfel in Florida in der kommenden Woche hat der US-Präsident auch Kremlchef Putin eingeladen. Der russische Präsident wird nicht persönlich dabei sein - wohl aber virtuell, wie Trump nun bekannt gab.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html",
-   "titel": "For Teenage Hero of Bondi, a Year of Recovery and Rediscovery",
-   "link": "https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-13T07:06:34.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Chaya Dadon, 15, ran to save young children during the terrorist attack in Australia as bullets rained down. She is still processing the events.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.dw.com/de/g20-gipfel-ist-eine-provokation-f%C3%BCr-merz/a-80199323",
-   "titel": "G20-Gipfel ist eine Provokation für Merz",
-   "link": "https://www.dw.com/de/g20-gipfel-ist-eine-provokation-für-merz/a-80199323?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-13T05:43:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die Gästeliste und die Agenda des G20-Treffens in Florida sind für den Bundeskanzler ein Ärgernis. Und dann lobt Donald Trump auch noch die AfD.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/innenpolitik/linke-schwerdtner-pantisano-afd-siegmund-100.html",
-   "titel": "Die Linke beschließt Anti-AfD-Plan nach Siegmund-Wahl",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/linke-schwerdtner-pantisano-afd-siegmund-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-13T05:03:32.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die AfD gewinnt an Einfluss, die Linke sucht nach einer Antwort. Mit einem Antifaschismus-Plan will die Parteispitze verlorenes Terrain zurückgewinnen - vor allem im ländlichen Raum. Dort will sie wieder zur Kümmererpartei werden. Von A. Bu",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 15,
   "DW": 10,
   "Spiegel Wirtschaft": 0,
-  "FAZ Wirtschaft": 8,
+  "FAZ Wirtschaft": 9,
   "Handelsblatt": 3,
-  "BBC World": 9,
+  "BBC World": 11,
   "NYT World": 19,
   "EIA Today in Energy": 0
  }
