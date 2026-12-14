@@ -1,7 +1,54 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-14T14:24:12.674Z",
+ "lastUpdated": "2026-12-14T15:24:15.509Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-indizes-legen-zum-handelsstart-zu/100277649.html",
+   "titel": "Wall Street: US-Indizes legen zum Handelsstart zu",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-indizes-legen-zum-handelsstart-zu/100277649.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-14T15:18:56.000Z",
+   "kategorie": "politik",
+   "maerkte": [
+    "aktien"
+   ],
+   "text": "Die Abwendung eines US-Shutdowns sorgt für Erleichterung an den Börsen. Doch die Ruhe in Washington dürfte nicht lange anhalten. Schon bald könnte das nächste Haushaltsproblem drohen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs",
+   "titel": "Vietnam’s leader courts Trump to try to head off steep tariffs.",
+   "link": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs",
+   "quelle": "NYT World",
+   "zeit": "2026-12-14T15:06:47.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
+   "titel": "Families of Detained Scholars in China Look to Trump",
+   "link": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-14T15:06:15.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "President Trump and Xi Jinping will meet on Monday at the Group of 20 summit in Miami. Despite each country’s efforts to court the other’s scientists, they are both arresting scholars on seemingly flimsy charges.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/was-ist-aus-den-eu-coronafonds-geworden-573-milliarden-euro-mit-gemischter-bilanz-201694400.html",
+   "titel": "Corona-Schulden der EU: Die Politik maximaler Ausgaben",
+   "link": "https://www.faz.net/aktuell/wirtschaft/was-ist-aus-den-eu-coronafonds-geworden-573-milliarden-euro-mit-gemischter-bilanz-201694400.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-14T14:37:33.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "Es war eine Premiere: Für Nothilfen in der Corona-Pandemie nahm die Europäische Union erstmals gemeinsam Kredite auf, mehr als 570 Milliarden Euro. Was hat der Corona-Fonds gebracht?",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/afrika/suedafrika-gipfel-industriestaaten-ausschluss-100.html",
    "titel": "Südafrika von G20-Gipfel ausgeladen: Frust beim Gründungsmitglied",
@@ -15,7 +62,7 @@
   },
   {
    "id": "https://www.handelsblatt.com/finanzen/banken-versicherungen/jp-morgan-banker-was-ihr-habt-wollen-wir-und-was-wir-haben-wollt-ihr/100274575.html",
-   "titel": "US-Zollstreit: JP-Morgan-Banker über das Deutschland-Geschäft: „Was ihr habt, wollen wir – und was wir haben, wollt ihr“",
+   "titel": "US-Zollstreit: JP-Morgan-Banker zum Deutschland-Geschäft: „Was ihr habt, wollen wir – und was wir haben, wollt ihr“",
    "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/jp-morgan-banker-was-ihr-habt-wollen-wir-und-was-wir-haben-wollt-ihr/100274575.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-14T14:15:48.000Z",
@@ -203,6 +250,17 @@
    "maerkte": [],
    "text": "Kurz vor dem Start des G20-Treffens in den USA hat sich die EU auf ein weiteres Sanktionspaket gegen Russland geeinigt. Dazu gehören auch Maßnahmen gegen russische Sportler.",
    "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c820q7g14q55o",
+   "titel": "King Mohammed welcomes election of first Israeli PM with Moroccan roots",
+   "link": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-14T10:55:44.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Gadi Eisenkot is the first prime minister from the Moroccan-Jewish community who make up about 10% of Israelis.",
+   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-russland-greift-vier-schiffe-im-schwarzen-meer-an/27982126.html",
@@ -765,17 +823,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
-   "titel": "Trump Is Expected to Push Xi on Detained U.S. Scholars, as U.S. Arrests Chinese Scientists",
-   "link": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-13T10:01:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "The men will meet on Monday at the Group of 20 summit in Miami. Despite each country’s efforts to court the other’s scientists, they are both arresting scholars on sometimes seemingly fabricated charges.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.dw.com/de/belgiens-regierung-bricht-wegen-haushaltsstreit-auseinander/a-80211531",
    "titel": "Belgiens Regierung bricht wegen Haushaltsstreit auseinander",
    "link": "https://www.dw.com/de/belgiens-regierung-bricht-wegen-haushaltsstreit-auseinander/a-80211531?maca=de-rss-de-all-1119-xml-mrss",
@@ -977,60 +1024,16 @@
    ],
    "text": "Monatelang hat die Fünf-Parteien-Koalition von Premier De Wever über ein Sparpaket gestritten, nun gibt sie auf. König Philippe nahm den Rücktritt an. Ob es Neuwahlen gibt, ist offen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/cyberangriffe-auf-zahlreiche-fluglinien/a-80208836",
-   "titel": "Cyberangriffe auf zahlreiche Fluglinien",
-   "link": "https://www.dw.com/de/cyberangriffe-auf-zahlreiche-fluglinien/a-80208836?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-12T15:27:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Daten von Hunderttausenden Passagieren könnten abgeflossen sein, schreibt die \"Financial Times\". Auch die britische Atomenergiebehörde war Ziel einer Attacke.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/regierungskrise-haushalt-gescheitert-belgiens-regierung-tritt-zurueck/100277298.html",
-   "titel": "Regierungskrise: Haushalt gescheitert – Belgiens Regierung tritt zurück",
-   "link": "https://www.handelsblatt.com/politik/international/regierungskrise-haushalt-gescheitert-belgiens-regierung-tritt-zurueck/100277298.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-12T14:45:43.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Schon die Regierungsbildung war kompliziert, nun konnten sich die fünf Parteien seit Monaten nicht auf den kommenden belgischen Haushalt einigen. Regierungschef und König ziehen Konsequenzen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro",
-   "titel": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-   "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-12T14:21:38.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.dw.com/de/usa-schlittern-an-haushaltssperre-vorbei/a-80208474",
-   "titel": "USA schlittern an Haushaltssperre vorbei",
-   "link": "https://www.dw.com/de/usa-schlittern-an-haushaltssperre-vorbei/a-80208474?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-12T14:09:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Ein Shutdown hätte auch Chaos an Flughäfen verursacht - in der Hauptreisezeit rund um die Weihnachtstage. Dieses Szenario ist nun abgewendet. Doch das Ringen um eine längerfristige Finanzierung steht noch aus.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 15,
+  "tagesschau": 14,
   "DW": 11,
   "Spiegel Wirtschaft": 1,
-  "FAZ Wirtschaft": 5,
-  "Handelsblatt": 6,
-  "BBC World": 8,
-  "NYT World": 18,
+  "FAZ Wirtschaft": 6,
+  "Handelsblatt": 5,
+  "BBC World": 9,
+  "NYT World": 19,
   "EIA Today in Energy": 0
  }
 }
