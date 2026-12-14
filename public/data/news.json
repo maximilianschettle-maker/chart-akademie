@@ -1,7 +1,84 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-14T10:24:10.948Z",
+ "lastUpdated": "2026-12-14T11:24:09.905Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-konjunkturprognose-winter-100.html",
+   "titel": "Ifo Institut senkt Wachstumsprognose für Deutschland",
+   "link": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-konjunkturprognose-winter-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-14T11:17:30.000Z",
+   "kategorie": "energie",
+   "maerkte": [],
+   "text": "Hohe Energiepreise, schwacher Konsum: Die deutsche Wirtschaft erholt sich, kommt aber nur langsam in Schwung. Das ifo Institut senkt seine Wachstumsprognosen für dieses und die kommenden Jahre leicht.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/video/world/middleeast/100000011301234/yemen-war-aden-mother-saudi-arabia-houthis.html",
+   "titel": "Born Into Yemen’s War",
+   "link": "https://www.nytimes.com/video/world/middleeast/100000011301234/yemen-war-aden-mother-saudi-arabia-houthis.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-14T11:15:40.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Shaima Abdulrahman fled the front line of Yemen’s renewed war when she was nine months pregnant. Now her newborn son is fighting for his life in an incubator in the country’s provisional capital, Aden, cared for by nurses who have gone mont",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
+   "titel": "Israel Launches Long-Anticipated Inquiry Into Oct. 7 Attacks",
+   "link": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-14T11:12:57.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Prime Minister Gadi Eisenkot moved quickly to fulfill a top campaign promise. The investigation will examine, in part, Benjamin Netanyahu’s actions in office.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/israel-untersuchungskommission-ueberfall-hamas-gaza-krieg-100.html",
+   "titel": "Israels Regierung setzt Untersuchungskommission zu Hamas-Überfall ein",
+   "link": "https://www.tagesschau.de/ausland/asien/israel-untersuchungskommission-ueberfall-hamas-gaza-krieg-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-14T11:10:37.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Israels neue Regierung hat eine Untersuchungskommission eingesetzt, die sich mit dem Hamas-Überfall 2023, dessen Vorgeschichte und dem folgenden Gaza-Krieg befassen soll. Der ehemalige Premier Netanjahu hatte so ein Gremium abgelehnt.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o",
+   "titel": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+   "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-14T11:03:53.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/eu-sanktionspaket-russland-104.html",
+   "titel": "EU einigt sich auf Sanktionen gegen russischen Sport",
+   "link": "https://www.tagesschau.de/ausland/eu-sanktionspaket-russland-104.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-14T10:56:06.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Kurz vor dem Start des G20-Treffens in den USA hat sich die EU auf ein weiteres Sanktionspaket gegen Russland geeinigt. Dazu gehören auch Maßnahmen gegen russische Sportler.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-russland-greift-vier-schiffe-im-schwarzen-meer-an/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Russland greift vier Schiffe im Schwarzen Meer an",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-russland-greift-vier-schiffe-im-schwarzen-meer-an/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-14T10:27:40.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "EU-Außenminister stimmen Sport-Sanktionen gegen Russland zu +++ Merz bittet Xi, auf Moskau einzuwirken +++ Kreml: Putin spricht per Video auf G20‑Gipfel +++ Der Newsblog.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/deutschland/menschheitsverbrechen-polens-aussenminister-fordert-entschuldigung-von-weidel/100277534.html",
    "titel": "Zweiter Weltkrieg: „Ihr SS-Großvater war wahrscheinlich stolz“: Polens Außenminister fordert Entschuldigung von Weidel",
@@ -12,28 +89,6 @@
    "maerkte": [],
    "text": "Die AfD-Chefin spricht von „Menschheitsverbrechen“, die die Alliierten während des Zweiten Weltkriegs in Deutschland begangen hätten. Polens Außenminister ist schockiert.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-russland-greift-vier-schiffe-im-schwarzen-meer-an/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Russland greift vier Schiffe im Schwarzen Meer an",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-russland-greift-vier-schiffe-im-schwarzen-meer-an/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-14T10:02:13.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Kreml: Putin spricht per Video auf G20‑Gipfel +++ Interkontinentalrakete Sarmat laut Putin in Dienst gestellt +++ Selenskyj nicht zu G20 eingeladen +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/video/world/middleeast/100000011301234/yemen-war-aden-mother-saudi-arabia-houthis.html",
-   "titel": "Born Into Yemen’s War",
-   "link": "https://www.nytimes.com/video/world/middleeast/100000011301234/yemen-war-aden-mother-saudi-arabia-houthis.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-14T10:01:30.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Shaima Abdulrahman fled the front line of Yemen’s renewed war when she was nine months pregnant. Now her newborn son is fighting for his life in an incubator in the country’s provisional capital, Aden, cared for by nurses who have gone mont",
-   "sprache": "en"
   },
   {
    "id": "https://www.nytimes.com/2026/12/14/world/africa/stick-fighting-zulu-kwazulu-natal.html",
@@ -48,7 +103,7 @@
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o",
-   "titel": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
+   "titel": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
    "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
    "quelle": "BBC World",
    "zeit": "2026-12-14T10:00:36.000Z",
@@ -71,17 +126,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o",
-   "titel": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-   "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-14T09:52:37.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/meta-stoerungen-bei-instagram-und-whatsapp-behoben-das-war-der-grund-accg-201773104.html",
    "titel": "Meta: Störungen bei Instagram und Whatsapp mittlerweile behoben",
    "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/meta-stoerungen-bei-instagram-und-whatsapp-behoben-das-war-der-grund-accg-201773104.html",
@@ -90,6 +134,20 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Nutzer von Instagram, Facebook und Whatsapp meldeten seit dem frühen Morgen zahlreiche Störungen bei den Messenger-Diensten. Was war da los?",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-startet-unveraendert-in-die-woche-puma-aktie-bricht-ein/100277524.html",
+   "titel": "Dax aktuell: Dax startet unverändert in die Woche – Puma-Aktie bricht ein",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-startet-unveraendert-in-die-woche-puma-aktie-bricht-ein/100277524.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-14T09:47:00.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "oel",
+    "aktien"
+   ],
+   "text": "Die Zinssorgen aus der vergangenen Woche beschäftigen Anleger auch zum Wochenbeginn. Rund um die KI-Branche hält die Verunsicherung an. Der Ölpreis legt zu.",
    "sprache": "de"
   },
   {
@@ -116,7 +174,7 @@
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo",
-   "titel": "Burnham will call out Putin if he joins G20 via video",
+   "titel": "Burnham says he will call out Putin if he joins G20 via video",
    "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
    "quelle": "BBC World",
    "zeit": "2026-12-14T09:15:49.000Z",
@@ -134,6 +192,19 @@
    "kategorie": "politik",
    "maerkte": [],
    "text": "G20-Gipfel in Florida beginnt +++ Vance ruft vor G20-Gipfel „Ende des Globalismus“ aus +++ US-Demokraten wählen Philadelphia für Nominierungsparteitag 2028 +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/unternehmen/industrie/volkswagen-indisches-gericht-weist-vw-klage-im-milliarden-zollstreit-ab/100277504.html",
+   "titel": "Volkswagen: Indisches Gericht weist VW-Klage im Milliarden-Zollstreit ab",
+   "link": "https://www.handelsblatt.com/unternehmen/industrie/volkswagen-indisches-gericht-weist-vw-klage-im-milliarden-zollstreit-ab/100277504.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-14T06:38:29.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "Bei dem 1,2-Milliarden-Dollar-Verfahren geht es laut VW-Anwälten um das Überleben der Indien-Tochter. Die Niederlage belastet auch die geplante Allianz mit einem indischen Konglomerat.",
    "sprache": "de"
   },
   {
@@ -951,80 +1022,10 @@
    ],
    "text": "New U.S. chip restrictions and tariffs are squeezing Southeast Asia over concerns about China. Mexico hopes to gain.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html",
-   "titel": "A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul.",
-   "link": "https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-12T10:01:33.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Neiry, a Moscow neuroscience firm, claims its neural implants turn the birds into remote-controlled photography drones. Scientists are skeptical that the technology is real.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/12/world/europe/a-company-says-it-has-turned-pigeons-into-drones-scientists-are-crying-foul.html",
-   "titel": "A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul.",
-   "link": "https://www.nytimes.com/2026/12/12/world/europe/a-company-says-it-has-turned-pigeons-into-drones-scientists-are-crying-foul.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-12T10:01:33.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Neiry, a Moscow neuroscience firm, claims its neural implants turn the birds into remote-controlled photography drones. Scientists are skeptical that the technology is real.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/bernd-lucke-sind-sie-besorgt-dass-ulrich-siegmund-der-erste-afd-ministerpraesident-ist-accg-201769424.html",
-   "titel": "Wahl von Ulrich Siegmund: Sind Sie besorgt über den ersten AfD-Ministerpräsidenten, Herr Lucke?",
-   "link": "https://www.faz.net/aktuell/wirtschaft/bernd-lucke-sind-sie-besorgt-dass-ulrich-siegmund-der-erste-afd-ministerpraesident-ist-accg-201769424.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-12T09:46:38.000Z",
-   "kategorie": "politik",
-   "maerkte": [
-    "eurusd"
-   ],
-   "text": "Bernd Lucke gründete 2013 die AfD mit, weil er die Euro-Rettungspolitik für falsch hielt. Zwei Jahre führte er sie, trat dann wieder aus. Hier spricht der Wirtschaftsprofessor über die Wahl Ulrich Siegmunds, die Bundesregierung – und ob er ",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-anthropic-kommt-kurz-vor-weihnachten-in-den-nasdaq-100-faz-200452404.html",
-   "titel": "Business-Ticker: Anthropic kommt kurz vor Weihnachten in den Nasdaq 100",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-anthropic-kommt-kurz-vor-weihnachten-in-den-nasdaq-100-faz-200452404.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-12T08:15:43.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "aktien"
-   ],
-   "text": "Philips verklagt Gillette in den USA wegen limettengrüner Rasierer +++ Evonik will Raketentreibstoff-Komponente herstellen +++ alle Neuigkeiten im Unternehmen-Liveblog",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-plus-ein-besonderer-tag-in-magdeburg-auch-fuer-journalisten/100276856.html",
-   "titel": "Morning Briefing Plus: Ein besonderer Tag in Magdeburg – auch für Journalisten",
-   "link": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-plus-ein-besonderer-tag-in-magdeburg-auch-fuer-journalisten/100276856.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-12T07:35:34.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Vier Kollegen berichteten über die historische Wahl eines AfD-Politikers zum Ministerpräsidenten. Sie erlebten eine überforderte Verwaltung und eine Mischung aus Jubel und Fassungslosigkeit.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/usa-israel-beziehungen-trump-eisenkot-100.html",
-   "titel": "Israel: Die USA setzen auf Eisenkot - selbst Trump lobt ihn",
-   "link": "https://www.tagesschau.de/ausland/amerika/usa-israel-beziehungen-trump-eisenkot-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-12T07:30:06.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "US-Präsident Trump hatte im israelischen Wahlkampf noch Netanjahu unterstützt. Dessen Nachfolger Eisenkot hat Trump jetzt in die USA eingeladen. Wie gut verstehen sich die beiden? Von Anne Schneider.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 13,
+  "tagesschau": 14,
   "DW": 12,
   "Spiegel Wirtschaft": 1,
   "FAZ Wirtschaft": 4,
