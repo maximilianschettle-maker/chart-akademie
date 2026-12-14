@@ -1,7 +1,66 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-14T02:24:04.866Z",
+ "lastUpdated": "2026-12-14T03:24:20.127Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-krieg-nato-plant-raketen-pool-fuer-kiew/100274510.html",
+   "titel": "Ukraine-Krieg: Abwehrschirm: Nato plant Raketen-Pool für Kiew",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-nato-plant-raketen-pool-fuer-kiew/100274510.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-14T03:06:36.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "ruestung"
+   ],
+   "text": "Gegen die ballistischen Raketen Russlands ist die Ukraine weitgehend wehrlos. Eine geheime Nato-Initiative soll das ändern. Das Handelsblatt enthüllt die Details.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
+   "titel": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
+   "link": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-14T03:06:06.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "halbleiter"
+   ],
+   "text": "Prices for some metals have soared to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia’s advanced chips.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/g20-die-trump-show-wie-der-us-praesident-die-g20-zur-farce-macht/100277418.html",
+   "titel": "G20: Die Trump-Show – wie der US-Präsident die G20 zur Farce macht",
+   "link": "https://www.handelsblatt.com/politik/international/g20-die-trump-show-wie-der-us-praesident-die-g20-zur-farce-macht/100277418.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-14T03:00:14.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Schon bevor der Gipfel in Miami losgeht, hat Trump die G20 brüskiert. Und das nicht nur, weil Putin per Video zugeschaltet werden soll. Für Merz lautet das Gipfel-Motto: Augen zu und durch.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/g20-miami-perspektive-china-100.html",
+   "titel": "G20-Treffen in Miami: Hoffnung auf Wachstum, Sorge vor Eskalation",
+   "link": "https://www.tagesschau.de/ausland/amerika/g20-miami-perspektive-china-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-14T02:25:18.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die G20-Staaten wollen die schwache Weltkonjunktur ankurbeln. Doch China und die USA stehen in strategischem Wettbewerb. Das wachsende Misstrauen könnte beim heutigen Treffen in Miami zum Problem werden. Von E. Lamby-Schmitt.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo",
+   "titel": "Watch: Bondi surf lifesavers reflect on first anniversary of shooting",
+   "link": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-14T01:45:17.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The attack on 14 December 2025, which was Australia's worst mass shooting in almost three decades, killed 15 people. A 16th person died from her injuries last month.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo",
    "titel": "Burnham will call out Putin if he joins G20 via video",
@@ -57,19 +116,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
-   "titel": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
-   "link": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-13T22:44:26.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "halbleiter"
-   ],
-   "text": "Prices for some metals have soared to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia’s advanced chips.",
    "sprache": "en"
   },
   {
@@ -263,6 +309,19 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Der Winter hat Einzug in Norddeutschland gehalten, auf vielen Straßen ist es glatt. Auf der schneebedeckten Autobahn 24 verunglückt ein Reisebus, der auf dem Weg von Litauen nach Paris war.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/iran-krieg-tanker-an-strasse-von-hormus-von-geschoss-getroffen/100136895.html",
+   "titel": "+++ Iran-Krieg +++: Tanker an Straße von Hormus von Geschoss getroffen",
+   "link": "https://www.handelsblatt.com/politik/international/iran-krieg-tanker-an-strasse-von-hormus-von-geschoss-getroffen/100136895.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-13T12:19:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "Israels Regierung will Untersuchungskommission zu 7. Oktober +++ Israel will Botschaften in Irland und Spanien wieder öffnen +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -964,74 +1023,15 @@
    "maerkte": [],
    "text": "The Kremlin and President Trump also announced a temporary holiday cease-fire in Ukraine and details of a large prisoner swap. Ukraine’s president, Volodymyr Zelensky, said he supports the pause in fighting.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
-   "titel": "Cyberattacks Hit Australia Every Six Minutes, Authorities Say",
-   "link": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-11T20:26:30.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Prime Minister Anthony Albanese said he would raise concerns with artificial intelligence leaders next week at the Group of 20 after a wave of attacks.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-schliesst-uneinheitlich-gamestop-aktie-faellt/100277033.html",
-   "titel": "Wall Street: Wall Street schließt uneinheitlich – Gamestop-Aktie verliert zweistellig",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-schliesst-uneinheitlich-gamestop-aktie-faellt/100277033.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-11T19:24:50.000Z",
-   "kategorie": "politik",
-   "maerkte": [
-    "aktien"
-   ],
-   "text": "Die Stimmung hellt sich zum Wochenende an den US-Börsen wieder auf. Auf Anleger könnte allerdings bereits die nächste Belastung warten. In den USA droht ein Shutdown.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-legt-nach-ausverkauf-zu-gamestop-aktie-faellt/100277033.html",
-   "titel": "Wall Street: Wall Street legt nach Ausverkauf zu – Gamestop-Aktie verliert zweistellig",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-legt-nach-ausverkauf-zu-gamestop-aktie-faellt/100277033.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-11T19:24:50.000Z",
-   "kategorie": "politik",
-   "maerkte": [
-    "aktien"
-   ],
-   "text": "Die Stimmung hellt sich zum Wochenende an den US-Börsen wieder auf. Auf Anleger könnte allerdings bereits die nächste Belastung warten. In den USA droht ein Shutdown.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html",
-   "titel": "Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister",
-   "link": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-11T19:06:10.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Mr. Eisenkot, a center-right opposition leader, denied Benjamin Netanyahu’s far-right government another term by forming an unwieldy coalition and vowing to close a chapter “of rupture and division.”",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html",
-   "titel": "Israel’s New Government Vows to Reinstate Key Tool to Curb Settler Violence",
-   "link": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-11T19:06:06.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The defense minister said he would bring back the military’s ability to carry out administrative detentions against extremist settlers in the West Bank.",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 12,
+  "tagesschau": 13,
   "DW": 12,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 4,
-  "Handelsblatt": 4,
-  "BBC World": 11,
+  "Handelsblatt": 6,
+  "BBC World": 12,
   "NYT World": 20,
   "EIA Today in Energy": 0
  }
