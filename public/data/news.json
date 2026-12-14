@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-14T08:02:00.949Z",
+ "lastUpdated": "2026-12-14T08:24:12.659Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo",
+   "titel": "Burnham will call out Putin if he joins G20 via video",
+   "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-14T08:13:56.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-russland-greift-vier-schiffe-im-schwarzen-meer-an/27982126.html",
    "titel": "+++ Ukraine-Krieg +++: Russland greift vier Schiffe im Schwarzen Meer an",
@@ -149,17 +160,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The attack on 14 December 2025, which was Australia's worst mass shooting in almost three decades, killed 15 people. A 16th person died from her injuries last month.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo",
-   "titel": "Burnham will call out Putin if he joins G20 via video",
-   "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-14T01:18:38.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
    "sprache": "en"
   },
   {
