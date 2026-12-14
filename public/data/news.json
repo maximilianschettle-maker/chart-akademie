@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-14T01:24:07.476Z",
+ "lastUpdated": "2026-12-14T02:24:04.866Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo",
+   "titel": "Burnham will call out Putin if he joins G20 via video",
+   "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-14T01:18:38.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-machtkampf-ausschreitungen-100.html",
    "titel": "Ausschreitungen im Libanon: Eine erbitterte Machtprobe",
@@ -1012,26 +1023,15 @@
    "maerkte": [],
    "text": "The defense minister said he would bring back the military’s ability to carry out administrative detentions against extremist settlers in the West Bank.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cm894225d17zo",
-   "titel": "Eritreans flee to the mountains as military call-up intensifies",
-   "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-11T18:56:18.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 13,
+  "tagesschau": 12,
   "DW": 12,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 4,
   "Handelsblatt": 4,
-  "BBC World": 10,
+  "BBC World": 11,
   "NYT World": 20,
   "EIA Today in Energy": 0
  }
