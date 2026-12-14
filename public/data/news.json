@@ -1,17 +1,39 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-14T08:24:12.659Z",
+ "lastUpdated": "2026-12-14T09:24:20.647Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/wirtschaft/unternehmen/meta-stoerungen-100.html",
+   "titel": "Störungen bei Meta-Diensten wie Facebook und WhatsApp offenbar behoben",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/meta-stoerungen-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-14T09:24:20.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Nutzer von Meta-Diensten wie WhatsApp oder Facebook hatten am Morgen weltweit mit Störungen zu kämpfen. Mittlerweile scheinen die Funktionen wieder zu laufen. Auch beim Microsoft-Dienst Azure gab es Probleme.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo",
    "titel": "Burnham will call out Putin if he joins G20 via video",
    "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
    "quelle": "BBC World",
-   "zeit": "2026-12-14T08:13:56.000Z",
+   "zeit": "2026-12-14T09:15:49.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/usa-ivanka-trump-will-keine-un-botschafterin-werden/29669594.html",
+   "titel": "+++ USA unter Trump +++: Ivanka Trump weist Idee ihres Vater zurück und will keine UN-Botschafterin werden",
+   "link": "https://www.handelsblatt.com/politik/international/usa-ivanka-trump-will-keine-un-botschafterin-werden/29669594.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-14T08:20:28.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "G20-Gipfel in Florida beginnt +++ Vance ruft vor G20-Gipfel „Ende des Globalismus“ aus +++ US-Demokraten wählen Philadelphia für Nominierungsparteitag 2028 +++ Der Newsblog.",
+   "sprache": "de"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-russland-greift-vier-schiffe-im-schwarzen-meer-an/27982126.html",
@@ -34,6 +56,17 @@
    "maerkte": [],
    "text": "VW soll komplette Bausätze als Einzelteile deklariert haben, um in Indien Zölle zu sparen. In einem Streit um eine milliardenschwere Nachzahlung unterliegt der Autobauer nun vor Gericht.",
    "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o",
+   "titel": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
+   "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-14T06:38:01.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/iran-krieg-iran-meldet-angriffe-auf-us-militaerbasis-in-kuwait/100136895.html",
@@ -153,7 +186,7 @@
   },
   {
    "id": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo",
-   "titel": "Watch: Bondi surf lifesavers reflect on first anniversary of shooting",
+   "titel": "Bondi surf lifesavers reflect on first anniversary of shooting",
    "link": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
    "quelle": "BBC World",
    "zeit": "2026-12-14T01:45:17.000Z",
@@ -988,53 +1021,16 @@
    ],
    "text": "Prime Minister Narendra Modi of India began his first bilateral trip to Canada since 2015 with a rally that drew thousands. On Saturday, he will seek a trade deal in Ottawa.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/iran-krieg-zusammenstoesse-zwischen-demonstranten-und-polizei-in-israel/100136895.html",
-   "titel": "+++ Iran-Krieg +++: Zusammenstöße zwischen Demonstranten und Polizei in Israel",
-   "link": "https://www.handelsblatt.com/politik/international/iran-krieg-zusammenstoesse-zwischen-demonstranten-und-polizei-in-israel/100136895.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-12T02:11:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "Trump macht Atomdeal mit Riad von Israel-Annäherung abhängig +++ Tanker in Straße von Hormus von Geschoss getroffen +++ Israelischer Botschafter in USA kündigt Rücktritt an +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/iran-krieg-trump-macht-atomdeal-mit-riad-von-israel-annaeherung-abhaengig/100136895.html",
-   "titel": "+++ Iran-Krieg +++: Trump macht Atomdeal mit Riad von Israel-Annäherung abhängig",
-   "link": "https://www.handelsblatt.com/politik/international/iran-krieg-trump-macht-atomdeal-mit-riad-von-israel-annaeherung-abhaengig/100136895.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-12T02:11:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "Tanker in Straße von Hormus von Geschoss getroffen +++ Israelischer Botschafter in USA kündigt Rücktritt an +++ Vorwurf der Terrorunterstützung – Prozess um Medienplattform „Gaza Now“ +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/verbotsverfahren-unterstuetzung-aus-der-cdu-fuer-gruenen-vorstoss-zu-afd-verbot/100277209.html",
-   "titel": "Verbotsverfahren: „Worauf wollen wir noch warten?“ – Unterstützung aus der CDU für Grünen-Vorstoß zu AfD-Verbot",
-   "link": "https://www.handelsblatt.com/politik/deutschland/verbotsverfahren-unterstuetzung-aus-der-cdu-fuer-gruenen-vorstoss-zu-afd-verbot/100277209.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-12T01:58:22.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die Grünen suchen im Bundestag eine Mehrheit für einen AfD‑Verbotsantrag. Unterstützung kommt aus den Koalitionsfraktionen. Doch die Unionsspitze bremst.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 12,
-  "DW": 12,
+  "tagesschau": 13,
+  "DW": 11,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 5,
-  "Handelsblatt": 6,
-  "BBC World": 11,
-  "NYT World": 19,
+  "Handelsblatt": 7,
+  "BBC World": 6,
+  "NYT World": 18,
   "EIA Today in Energy": 0
  }
 }
