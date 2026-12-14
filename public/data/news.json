@@ -1,7 +1,108 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-14T09:24:20.647Z",
+ "lastUpdated": "2026-12-14T10:24:10.948Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/menschheitsverbrechen-polens-aussenminister-fordert-entschuldigung-von-weidel/100277534.html",
+   "titel": "Zweiter Weltkrieg: „Ihr SS-Großvater war wahrscheinlich stolz“: Polens Außenminister fordert Entschuldigung von Weidel",
+   "link": "https://www.handelsblatt.com/politik/deutschland/menschheitsverbrechen-polens-aussenminister-fordert-entschuldigung-von-weidel/100277534.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-14T10:10:59.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die AfD-Chefin spricht von „Menschheitsverbrechen“, die die Alliierten während des Zweiten Weltkriegs in Deutschland begangen hätten. Polens Außenminister ist schockiert.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-russland-greift-vier-schiffe-im-schwarzen-meer-an/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Russland greift vier Schiffe im Schwarzen Meer an",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-russland-greift-vier-schiffe-im-schwarzen-meer-an/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-14T10:02:13.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Kreml: Putin spricht per Video auf G20‑Gipfel +++ Interkontinentalrakete Sarmat laut Putin in Dienst gestellt +++ Selenskyj nicht zu G20 eingeladen +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/video/world/middleeast/100000011301234/yemen-war-aden-mother-saudi-arabia-houthis.html",
+   "titel": "Born Into Yemen’s War",
+   "link": "https://www.nytimes.com/video/world/middleeast/100000011301234/yemen-war-aden-mother-saudi-arabia-houthis.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-14T10:01:30.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Shaima Abdulrahman fled the front line of Yemen’s renewed war when she was nine months pregnant. Now her newborn son is fighting for his life in an incubator in the country’s provisional capital, Aden, cared for by nurses who have gone mont",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/14/world/africa/stick-fighting-zulu-kwazulu-natal.html",
+   "titel": "Honor, Shields and Swagger: The Legend of Zulu Stick Fighting in South Africa",
+   "link": "https://www.nytimes.com/2026/12/14/world/africa/stick-fighting-zulu-kwazulu-natal.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-14T10:01:23.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Young men in South Africa are maintaining a centuries-old practice, uniting their communities and history, even as unemployment dims their future.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o",
+   "titel": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
+   "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-14T10:00:36.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.dw.com/de/cyberattacke-kostet-woolworths-in-australien-109-millionen-euro/a-80215904",
+   "titel": "Cyberattacke kostet Woolworths in Australien 109 Millionen Euro",
+   "link": "https://www.dw.com/de/cyberattacke-kostet-woolworths-in-australien-109-millionen-euro/a-80215904?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-14T09:55:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "Ein Hackerangriff legt den Online-Shop des größten australischen Handelskonzerns weiterhin lahm. Es ist die bislang schwerwiegendste Attacke auf die Wirtschaft des Landes. Die Regierung ist alarmiert.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o",
+   "titel": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+   "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-14T09:52:37.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/meta-stoerungen-bei-instagram-und-whatsapp-behoben-das-war-der-grund-accg-201773104.html",
+   "titel": "Meta: Störungen bei Instagram und Whatsapp mittlerweile behoben",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/meta-stoerungen-bei-instagram-und-whatsapp-behoben-das-war-der-grund-accg-201773104.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-14T09:49:08.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Nutzer von Instagram, Facebook und Whatsapp meldeten seit dem frühen Morgen zahlreiche Störungen bei den Messenger-Diensten. Was war da los?",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/wie-russlands-ukraine-krieg-baltische-athleten-zu-soldaten-macht/a-80047782",
+   "titel": "Wie Russlands Ukraine-Krieg baltische Athleten zu Soldaten macht",
+   "link": "https://www.dw.com/de/wie-russlands-ukraine-krieg-baltische-athleten-zu-soldaten-macht/a-80047782?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-14T09:37:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Lettland, Litauen, Estland: Für junge Sportler an der Ostflanke der EU endet Training längst nicht mehr an der Ziellinie. Militärdienst, Freiwilligenmiliz und Wehrpflicht formen eine neue Generation.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/wirtschaft/unternehmen/meta-stoerungen-100.html",
    "titel": "Störungen bei Meta-Diensten wie Facebook und WhatsApp offenbar behoben",
@@ -36,17 +137,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-russland-greift-vier-schiffe-im-schwarzen-meer-an/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Russland greift vier Schiffe im Schwarzen Meer an",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-russland-greift-vier-schiffe-im-schwarzen-meer-an/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-14T06:45:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Interkontinentalrakete Sarmat laut Putin in Dienst gestellt +++ Putin nimmt per Liveschalte an G20-Gipfel teil, Selenskyj nicht eingeladen +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
    "id": "https://www.handelsblatt.com/unternehmen/industrie/vw-indisches-gericht-weist-klage-im-milliarden-zollstreit-ab/100277504.html",
    "titel": "Volkswagen: Indisches Gericht weist VW-Klage im Milliarden-Zollstreit ab",
    "link": "https://www.handelsblatt.com/unternehmen/industrie/vw-indisches-gericht-weist-klage-im-milliarden-zollstreit-ab/100277504.html",
@@ -56,17 +146,6 @@
    "maerkte": [],
    "text": "VW soll komplette Bausätze als Einzelteile deklariert haben, um in Indien Zölle zu sparen. In einem Streit um eine milliardenschwere Nachzahlung unterliegt der Autobauer nun vor Gericht.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o",
-   "titel": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
-   "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-14T06:38:01.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Violence has also raised concerns ahead of the January 2027 presidential election.",
-   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/iran-krieg-iran-meldet-angriffe-auf-us-militaerbasis-in-kuwait/100136895.html",
@@ -942,95 +1021,16 @@
    "maerkte": [],
    "text": "US-Präsident Trump hatte im israelischen Wahlkampf noch Netanjahu unterstützt. Dessen Nachfolger Eisenkot hat Trump jetzt in die USA eingeladen. Wie gut verstehen sich die beiden? Von Anne Schneider.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/bahnstrecke-hamburg-berlin-zuege-werden-auf-sanierter-strecke-unpuenktlicher-accg-201769349.html",
-   "titel": "Trotz hoher Kosten: Bahn wird auf sanierter Strecke Hamburg-Berlin unpünktlicher",
-   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/bahnstrecke-hamburg-berlin-zuege-werden-auf-sanierter-strecke-unpuenktlicher-accg-201769349.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-12T07:22:38.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Zehn Monate lang war die Verbindung zwischen den beiden größten Städten Deutschlands komplett gesperrt. Seit mehreren Monaten fahren die Züge wieder – und verlieren weiterhin Zeit.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
-   "titel": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-   "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-12T06:02:14.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html",
-   "titel": "From the French Riviera, the Mayor of Cannes Shakes Up France’s Election",
-   "link": "https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-12T05:01:17.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "David Lisnard, a conservative, has shot up in the polls for next year’s presidential election. Supporters say he is the candidate likeliest to defeat the far right.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/usa-kein-shutdown-100.html",
-   "titel": "US-Kongress verabschiedet Haushaltsgesetz und wendet Shutdown ab",
-   "link": "https://www.tagesschau.de/ausland/amerika/usa-kein-shutdown-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-12T03:46:39.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "In letzter Sekunde ein Haushaltsgesetz verabschiedet: Der von Republikanern geführte US-Senat hat einen drohenden Stillstand der Regierungsgeschäfte verhindert. Von Präsident Trump gibt es schon eine Reaktion.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/usa-us-kongress-beschliesst-haushalt-kurz-vor-ablauf-der-frist/100277226.html",
-   "titel": "USA: US-Kongress beschließt Haushalt – Kurz vor Ablauf der Frist",
-   "link": "https://www.handelsblatt.com/politik/international/usa-us-kongress-beschliesst-haushalt-kurz-vor-ablauf-der-frist/100277226.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-12T02:55:11.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "In der Nacht läuft die Finanzierung der US-Regierungsgeschäfte aus. Kurz zuvor einigt sich der Kongress auf einen Übergangshaushalt. Um einen Shutdown zu verhindern, fehlt nun noch ein Schritt.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/milwaukee-islamisches-zentrum-schuesse-100.html",
-   "titel": "\"Gezielter Angriff auf Muslime\": Anschlag auf islamisches Zentrum in den USA",
-   "link": "https://www.tagesschau.de/ausland/amerika/milwaukee-islamisches-zentrum-schuesse-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-12T02:24:01.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "In Milwaukee im US-Bundesstaat Wisconsin hat ein Bewaffneter mit einer Hakenkreuzweste einen Menschen vor einer Moschee getötet. Eine weitere Person wurde verletzt. Die Polizei spricht von einem gezielten Angriff auf Muslime.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html",
-   "titel": "Indian Prime Minister Modi Holds Rally in Toronto, Drawing Thousands",
-   "link": "https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-12T02:13:21.000Z",
-   "kategorie": "handel",
-   "maerkte": [
-    "aktien"
-   ],
-   "text": "Prime Minister Narendra Modi of India began his first bilateral trip to Canada since 2015 with a rally that drew thousands. On Saturday, he will seek a trade deal in Ottawa.",
-   "sprache": "en"
   }
  ],
  "quellen": {
   "tagesschau": 13,
-  "DW": 11,
-  "Spiegel Wirtschaft": 2,
-  "FAZ Wirtschaft": 5,
+  "DW": 12,
+  "Spiegel Wirtschaft": 1,
+  "FAZ Wirtschaft": 4,
   "Handelsblatt": 7,
   "BBC World": 6,
-  "NYT World": 18,
+  "NYT World": 20,
   "EIA Today in Energy": 0
  }
 }
