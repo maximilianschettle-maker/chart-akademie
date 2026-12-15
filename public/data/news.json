@@ -1,17 +1,50 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-15T17:24:09.041Z",
+ "lastUpdated": "2026-12-15T18:24:17.344Z",
  "eintraege": [
   {
    "id": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-   "titel": "G20 Live Updates: Energy and A.I. at Center of Summit’s Final Day",
+   "titel": "G20 Live Updates: Russia Defends War Against Ukraine on Final Day of Summit",
    "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
    "quelle": "NYT World",
-   "zeit": "2026-12-15T17:22:58.000Z",
+   "zeit": "2026-12-15T18:21:07.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Global leaders at the Group of 20 gathering have sharply criticized Russia, calling for it to end the fighting. President Trump is set to dine with China’s leader, Xi Jinping, after the two-day event.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/innenpolitik/steuerreform-108.html",
+   "titel": "Steuererleichterung und Arbeitsrecht: Regierung vertagt Reformen",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/steuerreform-108.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-15T18:06:51.000Z",
    "kategorie": "politik",
    "maerkte": [],
-   "text": "Some officials at the summit have expressed concerns about the conflict in the Middle East and its effect on fuel prices. President Trump is set to end the two-day event by dining with China’s leader, Xi Jinping.",
+   "text": "Nach der Rentenreform verschiebt die schwarz-rote Koalition zwei weitere wichtige Reformvorhaben in das kommende Jahr. Zu den neuen Regelungen bei der Einkommensteuer als auch beim Arbeitsrecht gab es keine Einigung.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+   "titel": "Russia and Ukraine begin largest prisoner exchange of the war",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-15T17:38:11.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.dw.com/de/krieg-im-sudan-eine-internationale-und-humanit%C3%A4re-trag%C3%B6die/a-80230531",
+   "titel": "Krieg im Sudan, eine internationale und humanitäre Tragödie",
+   "link": "https://www.dw.com/de/krieg-im-sudan-eine-internationale-und-humanitäre-tragödie/a-80230531?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-15T16:58:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Der Krieg im Sudan verschärft die humanitäre Katastrophe im Land. Zugleich wächst der Einfluss ausländischer Akteure: Die Emirate, Äthiopien, Libyen und Russland verfolgen eigene Interessen.",
+   "sprache": "de"
   },
   {
    "id": "https://www.dw.com/de/krieg-im-sudan-wie-internationale-akteure-die-katastrophe-nutzen/a-80230531",
@@ -58,17 +91,6 @@
    "maerkte": [],
    "text": "Es soll der größte Austausch seit Kriegsbeginn werden: Insgesamt mehr als 3.000 Kriegsgefangene wollen Russland und die Ukraine bis morgen übergeben. In einer ersten Phase wurden nun jeweils 500 Menschen freigelassen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
-   "titel": "Russia and Ukraine begin largest prisoner exchange of the war",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-15T15:28:02.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
-   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/g20-deutschland-und-usa-wollen-ukraine-verhandlungen-in-gang-bringen/100277865.html",
@@ -1021,36 +1043,11 @@
    "maerkte": [],
    "text": "Nutzer von Instagram, Facebook und Whatsapp meldeten seit dem frühen Morgen zahlreiche Störungen bei den Messenger-Diensten. Was war da los?",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-startet-unveraendert-in-die-woche-puma-aktie-bricht-ein/100277524.html",
-   "titel": "Dax aktuell: Dax startet unverändert in die Woche – Puma-Aktie bricht ein",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-startet-unveraendert-in-die-woche-puma-aktie-bricht-ein/100277524.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-14T09:47:00.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "oel",
-    "aktien"
-   ],
-   "text": "Die Zinssorgen aus der vergangenen Woche beschäftigen Anleger auch zum Wochenbeginn. Rund um die KI-Branche hält die Verunsicherung an. Der Ölpreis legt zu.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/wie-russlands-ukraine-krieg-baltische-athleten-zu-soldaten-macht/a-80047782",
-   "titel": "Wie Russlands Ukraine-Krieg baltische Athleten zu Soldaten macht",
-   "link": "https://www.dw.com/de/wie-russlands-ukraine-krieg-baltische-athleten-zu-soldaten-macht/a-80047782?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-14T09:37:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Lettland, Litauen, Estland: Für junge Sportler an der Ostflanke der EU endet Training längst nicht mehr an der Ziellinie. Militärdienst, Freiwilligenmiliz und Wehrpflicht formen eine neue Generation.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 11,
-  "DW": 11,
+  "DW": 10,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 4,
   "Handelsblatt": 3,
