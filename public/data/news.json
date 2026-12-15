@@ -1,17 +1,52 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-15T19:24:20.797Z",
+ "lastUpdated": "2026-12-15T20:24:14.967Z",
  "eintraege": [
+  {
+   "id": "https://www.dw.com/de/wie-die-ukraine-trotz-kriegsm%C3%BCdigkeit-die-mobilmachung-ankurbeln-will/a-80230525",
+   "titel": "Wie die Ukraine trotz Kriegsmüdigkeit die Mobilmachung ankurbeln will",
+   "link": "https://www.dw.com/de/wie-die-ukraine-trotz-kriegsmüdigkeit-die-mobilmachung-ankurbeln-will/a-80230525?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-15T20:21:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "In der Ukraine konnten wehrpflichtige Arbeitnehmer bislang einen Aufschub bei der Mobilmachung beantragen. Doch nun verschärft die Regierung die Kriterien dafür. Zehntausende Männer dürften davon betroffen sein.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
    "titel": "G20 Live Updates: Russia Defends War Against Ukraine on Final Day of Summit",
    "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
    "quelle": "NYT World",
-   "zeit": "2026-12-15T18:58:20.000Z",
+   "zeit": "2026-12-15T20:18:58.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Global leaders at the Group of 20 gathering have sharply criticized Russia, calling for it to end the fighting. President Trump is set to dine with China’s leader, Xi Jinping, after the two-day event.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.dw.com/de/kuba-bereitet-trump-den-n%C3%A4chsten-regimewechsel-vor/a-80231455",
+   "titel": "Kuba: Bereitet Trump den nächsten Regimewechsel vor?",
+   "link": "https://www.dw.com/de/kuba-bereitet-trump-den-nächsten-regimewechsel-vor/a-80231455?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-15T19:46:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Angeblich drängen die USA Kubas Führung zum Gang ins Exil. Gleichzeitig verdichten sich Hinweise auf eine Militäroperation. Will Donald Trump in Havanna wiederholen, was ihm in Caracas gelang? Fünf Fragen und Antworten.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/k%C3%B6nnen-die-usa-den-schmuggel-von-nvidia-chips-nach-china-verhindern/a-80223404",
+   "titel": "Können die USA den Schmuggel von Nvidia-Chips nach China verhindern?",
+   "link": "https://www.dw.com/de/können-die-usa-den-schmuggel-von-nvidia-chips-nach-china-verhindern/a-80223404?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-15T19:33:00.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "halbleiter"
+   ],
+   "text": "Wie gelangen Nvidias beste KI-Chips trotz US-Exportkontrollen nach China? Wo sind die Schwachstellen in der Nvidia-Lieferkette und wie können die USA den Fernzugriff auf KI-Chips unterbinden?",
+   "sprache": "de"
   },
   {
    "id": "https://www.tagesschau.de/inland/innenpolitik/steuerreform-108.html",
@@ -25,6 +60,17 @@
    "sprache": "de"
   },
   {
+   "id": "https://www.handelsblatt.com/politik/international/usa-lawrow-holt-zu-gegenattacke-gegen-merz-aus/29669594.html",
+   "titel": "+++ G20-Gipfel in USA +++: Lawrow holt zu Gegenattacke gegen Merz aus: Sende Ihnen Material über „Nazis“ in Ukraine",
+   "link": "https://www.handelsblatt.com/politik/international/usa-lawrow-holt-zu-gegenattacke-gegen-merz-aus/29669594.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-15T17:38:45.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Erstmals G20-Erklärung ohne ein Wort zum Klimawandel +++ Trump kritisiert Merkel-Ära bei G20-Gipfel +++USA dämpfen Erwartung zu China-Handelsstreitpause +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
    "id": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
    "titel": "Russia and Ukraine begin largest prisoner exchange of the war",
    "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
@@ -34,6 +80,17 @@
    "maerkte": [],
    "text": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/mieten-vermieten/investitionsschutzgesetz-bundesregierung-bremst-vergesellschaftungsplaene-in-berlin-201777242.html",
+   "titel": "Ecpunkte im Kabinett: Das zähe Ringen um Dobrindts Plan zum Schutz vor Vergesellschaftung",
+   "link": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/mieten-vermieten/investitionsschutzgesetz-bundesregierung-bremst-vergesellschaftungsplaene-in-berlin-201777242.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-15T17:38:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die Bundesregierung will Enteignungsplänen für den Berliner Wohnungsmarkt mit einem Investitionsschutzgesetz zuvorkommen. Die Meinungen dazu gehen auseinander – auch in der Koalition.",
+   "sprache": "de"
   },
   {
    "id": "https://www.dw.com/de/krieg-im-sudan-eine-internationale-und-humanit%C3%A4re-trag%C3%B6die/a-80230531",
@@ -94,7 +151,7 @@
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/g20-deutschland-und-usa-wollen-ukraine-verhandlungen-in-gang-bringen/100277865.html",
-   "titel": "G20: „Trump und ich haben ausführlich gesprochen“ – Deutschland und USA wollen Ukraine-Verhandlungen in Gang bringen",
+   "titel": "G20: „Trump und ich haben ausführlich gesprochen“ – Deutschland und USA starten Ukraine-Initiative",
    "link": "https://www.handelsblatt.com/politik/international/g20-deutschland-und-usa-wollen-ukraine-verhandlungen-in-gang-bringen/100277865.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-15T14:43:45.000Z",
@@ -986,72 +1043,15 @@
    "maerkte": [],
    "text": "Kurz vor dem Start des G20-Treffens in den USA hat sich die EU auf ein weiteres Sanktionspaket gegen Russland geeinigt. Dazu gehören auch Maßnahmen gegen russische Sportler.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c820q7g14q55o",
-   "titel": "King Mohammed welcomes election of first Israeli PM with Moroccan roots",
-   "link": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-14T10:55:44.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Gadi Eisenkot is the first prime minister from the Moroccan-Jewish community who make up about 10% of Israelis.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-russland-greift-vier-schiffe-im-schwarzen-meer-an/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Russland greift vier Schiffe im Schwarzen Meer an",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-russland-greift-vier-schiffe-im-schwarzen-meer-an/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-14T10:27:40.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "EU-Außenminister stimmen Sport-Sanktionen gegen Russland zu +++ Merz bittet Xi, auf Moskau einzuwirken +++ Kreml: Putin spricht per Video auf G20‑Gipfel +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/menschheitsverbrechen-polens-aussenminister-fordert-entschuldigung-von-weidel/100277534.html",
-   "titel": "Zweiter Weltkrieg: „Ihr SS-Großvater war wahrscheinlich stolz“: Polens Außenminister fordert Entschuldigung von Weidel",
-   "link": "https://www.handelsblatt.com/politik/deutschland/menschheitsverbrechen-polens-aussenminister-fordert-entschuldigung-von-weidel/100277534.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-14T10:10:59.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die AfD-Chefin spricht von „Menschheitsverbrechen“, die die Alliierten während des Zweiten Weltkriegs in Deutschland begangen hätten. Polens Außenminister ist schockiert.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/cyberattacke-kostet-woolworths-in-australien-109-millionen-euro/a-80215904",
-   "titel": "Cyberattacke kostet Woolworths in Australien 109 Millionen Euro",
-   "link": "https://www.dw.com/de/cyberattacke-kostet-woolworths-in-australien-109-millionen-euro/a-80215904?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-14T09:55:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "eurusd"
-   ],
-   "text": "Ein Hackerangriff legt den Online-Shop des größten australischen Handelskonzerns weiterhin lahm. Es ist die bislang schwerwiegendste Attacke auf die Wirtschaft des Landes. Die Regierung ist alarmiert.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/meta-stoerungen-bei-instagram-und-whatsapp-behoben-das-war-der-grund-accg-201773104.html",
-   "titel": "Meta: Störungen bei Instagram und Whatsapp mittlerweile behoben",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/meta-stoerungen-bei-instagram-und-whatsapp-behoben-das-war-der-grund-accg-201773104.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-14T09:49:08.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Nutzer von Instagram, Facebook und Whatsapp meldeten seit dem frühen Morgen zahlreiche Störungen bei den Messenger-Diensten. Was war da los?",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 11,
-  "DW": 10,
+  "DW": 13,
   "Spiegel Wirtschaft": 4,
-  "FAZ Wirtschaft": 4,
-  "Handelsblatt": "403 Forbidden für https://www.handelsblatt.com/contentexport/feed/top-themen",
-  "BBC World": 3,
+  "FAZ Wirtschaft": 5,
+  "Handelsblatt": 4,
+  "BBC World": 2,
   "NYT World": 15,
   "EIA Today in Energy": 0
  }
