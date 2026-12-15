@@ -1,13 +1,13 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-15T18:24:17.344Z",
+ "lastUpdated": "2026-12-15T19:24:20.797Z",
  "eintraege": [
   {
    "id": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
    "titel": "G20 Live Updates: Russia Defends War Against Ukraine on Final Day of Summit",
    "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
    "quelle": "NYT World",
-   "zeit": "2026-12-15T18:21:07.000Z",
+   "zeit": "2026-12-15T18:58:20.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Global leaders at the Group of 20 gathering have sharply criticized Russia, calling for it to end the fighting. President Trump is set to dine with China’s leader, Xi Jinping, after the two-day event.",
@@ -1050,7 +1050,7 @@
   "DW": 10,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 4,
-  "Handelsblatt": 3,
+  "Handelsblatt": "403 Forbidden für https://www.handelsblatt.com/contentexport/feed/top-themen",
   "BBC World": 3,
   "NYT World": 15,
   "EIA Today in Energy": 0
