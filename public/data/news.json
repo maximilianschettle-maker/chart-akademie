@@ -1,7 +1,33 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-15T08:24:09.403Z",
+ "lastUpdated": "2026-12-15T09:24:15.248Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-oracle-100.html",
+   "titel": "Marktbericht: Verhaltene Stimmung vor dem EZB-Zinsentscheid",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-oracle-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-15T09:13:13.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "oel",
+    "eurusd",
+    "aktien"
+   ],
+   "text": "Der DAX fällt zum Handelsstart leicht zurück. Dabei könnten gute Oracle-Zahlen und der niedrige Ölpreis eigentlich für positive Impulse sorgen. Offenbar bremst aber der EZB-Zinsentscheid.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/kai-wegner-ich-hoffe-dass-nicht-nur-tennis-bleibt/100277659.html",
+   "titel": "Berlin: Kai Wegner im Interview: „Ich hoffe, dass nicht nur Tennis bleibt“",
+   "link": "https://www.handelsblatt.com/politik/deutschland/kai-wegner-ich-hoffe-dass-nicht-nur-tennis-bleibt/100277659.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-15T08:51:28.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Während Rot-Grün-Rot über eine Koalition verhandelt, ist Kai Wegner weiterhin im Amt. Berlins Regierender Bürgermeister spricht über seine Bilanz und den Umgang mit der AfD.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko",
    "titel": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
@@ -10,7 +36,7 @@
    "zeit": "2026-12-15T08:08:27.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miam.",
+   "text": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
    "sprache": "en"
   },
   {
@@ -1009,36 +1035,14 @@
    "maerkte": [],
    "text": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of Liang Jie Cai, also known as Jacky.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/serbien-sicherheitsvorkehrungen-sprengstofffabrik-explosionen-100.html",
-   "titel": "Serbien verstärkt Sicherheitsvorkehrungen an Militäreinrichtungen",
-   "link": "https://www.tagesschau.de/ausland/europa/serbien-sicherheitsvorkehrungen-sprengstofffabrik-explosionen-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-13T18:45:19.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Schock und Trauer nach der Explosion in einer Sprengstofffabrik in Serbien. Inzwischen wurden die Sicherheitsvorkehrungen für militärische und industrielle Einrichtungen erhöht. Die Ursache für das Unglück ist aber weiterhin unklar.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html",
-   "titel": "India and Britain Are in a Standoff Over Scotch. Here’s a Taste.",
-   "link": "https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-13T17:56:47.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "There is a stubborn dispute over tariffs on the spirits in India, one of the world’s biggest whisky markets, despite its sweeping trade deal with Britain.",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 11,
+  "tagesschau": 12,
   "DW": 12,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 7,
-  "Handelsblatt": 3,
+  "Handelsblatt": 4,
   "BBC World": 6,
   "NYT World": 17,
   "EIA Today in Energy": 0
