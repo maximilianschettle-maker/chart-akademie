@@ -1,39 +1,50 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-15T21:24:19.331Z",
+ "lastUpdated": "2026-12-15T22:24:12.152Z",
  "eintraege": [
   {
-   "id": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
-   "titel": "Russia and Ukraine begin largest prisoner exchange of the war",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-15T21:20:37.000Z",
+   "id": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
+   "titel": "G20 Live Updates: Trump Answering Questions After Summit Ends",
+   "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
+   "quelle": "NYT World",
+   "zeit": "2026-12-15T22:19:11.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+   "text": "Global leaders at the Group of 20 gathering sharply criticized Russia, calling for it to stop the fighting. President Trump is set to dine later with China’s leader, Xi Jinping.",
    "sprache": "en"
   },
   {
-   "id": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-   "titel": "G20 Live Updates: Russia Defends War Against Ukraine on Final Day of Summit",
-   "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-   "quelle": "NYT World",
-   "zeit": "2026-12-15T20:59:26.000Z",
+   "id": "https://www.handelsblatt.com/politik/deutschland/g20-das-sind-die-fuenf-lehren-des-g20-gipfels-in-miami/100278093.html",
+   "titel": "G20: Die erwartete Trump-Show und einige unerwartet konkrete Ergebnisse: Fünf Lehren des G20-Gipfels in Miami",
+   "link": "https://www.handelsblatt.com/politik/deutschland/g20-das-sind-die-fuenf-lehren-des-g20-gipfels-in-miami/100278093.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-15T22:03:26.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Global leaders at the Group of 20 gathering sharply criticized Russia, calling for it to end the fighting. President Trump is set to dine with China’s leader, Xi Jinping, after the two-day event.",
-   "sprache": "en"
+   "text": "Der von US-Präsident Trump inszenierte G20-Gipfel in Miami war in mehrfacher Hinsicht denkwürdig. Für Kanzler Merz und die Europäer hält das Treffen interessante Schlussfolgerungen bereit.",
+   "sprache": "de"
   },
   {
    "id": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-usa-100.html",
    "titel": "Gipfel in Miami: KI und Energie dominieren G20-Abschluss",
    "link": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-usa-100.html",
    "quelle": "tagesschau",
-   "zeit": "2026-12-15T20:57:21.000Z",
+   "zeit": "2026-12-15T21:41:20.000Z",
    "kategorie": "politik",
    "maerkte": [],
-   "text": "Sichere Energiequellen - auch aus neuen Technologien - und der Umgang mit KI: Das waren die Themen des zweiten Tages beim G20-Gipfel. US-Präsident Trump empfängt zum Schluss noch einmal Chinas Präsident Xi. Von Samuel Jackisch.",
+   "text": "Sichere Energiequellen - auch aus neuen Technologien - und der Umgang mit KI: Das waren die Themen des zweiten Tages beim G20-Gipfel. Die Ukraine und das Klima hingegen fehlen in der Abschlusserklärung. Von Samuel Jackisch.",
    "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+   "titel": "Russia and Ukraine begin largest prisoner exchange of the war",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-15T21:32:38.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-bietet-rueckzug-bei-kriegsende-an/27982126.html",
@@ -1030,19 +1041,6 @@
    "maerkte": [],
    "text": "Shaima Abdulrahman fled the front line of Yemen’s renewed war when she was nine months pregnant. Now her newborn son is fighting for his life in an incubator in the country’s provisional capital, Aden, cared for by nurses who have gone mont",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/unternehmen/industrie/volkswagen-indisches-gericht-weist-vw-klage-im-milliarden-zollstreit-ab/100277504.html",
-   "titel": "Volkswagen: Indisches Gericht weist VW-Klage im Milliarden-Zollstreit ab",
-   "link": "https://www.handelsblatt.com/unternehmen/industrie/volkswagen-indisches-gericht-weist-vw-klage-im-milliarden-zollstreit-ab/100277504.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-14T11:26:13.000Z",
-   "kategorie": "handel",
-   "maerkte": [
-    "eurusd"
-   ],
-   "text": "Bei dem 1,2-Milliarden-Dollar-Verfahren geht es laut VW-Anwälten um das Überleben der Indien-Tochter. Die Niederlage belastet auch die geplante Allianz mit einem indischen Konglomerat.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1050,7 +1048,7 @@
   "DW": 13,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 5,
-  "Handelsblatt": 4,
+  "Handelsblatt": 5,
   "BBC World": 2,
   "NYT World": 15,
   "EIA Today in Energy": 0
