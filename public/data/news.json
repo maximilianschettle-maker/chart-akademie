@@ -1,7 +1,20 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-15T06:24:21.223Z",
+ "lastUpdated": "2026-12-15T07:24:11.916Z",
  "eintraege": [
+  {
+   "id": "https://www.spiegel.de/wirtschaft/usa-trump-schliesst-bei-g20-neue-handelsabkommen-mit-indien-und-vietnam-a-10f28121-e7a4-4660-b969-2fa8b03d33be",
+   "titel": "USA: Trump schließt bei G20 neue Handelsabkommen mit Indien und Vietnam",
+   "link": "https://www.spiegel.de/wirtschaft/usa-trump-schliesst-bei-g20-neue-handelsabkommen-mit-indien-und-vietnam-a-10f28121-e7a4-4660-b969-2fa8b03d33be#ref=rss",
+   "quelle": "Spiegel Wirtschaft",
+   "zeit": "2026-12-15T06:25:00.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "Es geht um Zölle und den Kauf von Flugzeugen: US-Präsident Donald Trump hat in Miami Handelsabkommen mit Indien und Vietnam abgeschlossen. Allein der Deal mit Indien soll mindestens 500 Milliarden US-Dollar umfassen.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html",
    "titel": "Merz attackiert russischen Außenminister Lawrow bei G20-Gipfel in Florida",
@@ -32,7 +45,7 @@
    "zeit": "2026-12-15T04:30:00.000Z",
    "kategorie": "handel",
    "maerkte": [],
-   "text": "Kanzler an Lawrow: „Wie viele Soldaten wollen Sie noch opfern für diesen Krieg?“ +++ USA schließen milliardenschwere Handelsabkommen mit Indien und Vietnam +++ Der Newsblog.",
+   "text": "Kanzler an Lawrow: „Sie kämpfen in der Ukraine nicht gegen Nazis“ +++ USA schließen milliardenschwere Handelsabkommen mit Indien und Vietnam +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -262,6 +275,17 @@
    "maerkte": [],
    "text": "The announcement came amid warnings that the Kremlin is likely to increase so-called hybrid attacks next year.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/g20-gipfel-merz-stellt-sich-gegen-putin-und-lawrow/100277610.html",
+   "titel": "G20-Gipfel: „Wie viele Soldaten wollen Sie denn noch opfern für diesen Krieg?“ Merz stellt sich gegen Putin und Lawrow",
+   "link": "https://www.handelsblatt.com/politik/international/g20-gipfel-merz-stellt-sich-gegen-putin-und-lawrow/100277610.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-14T18:30:01.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "In einer Videobotschaft wirft der russische Präsident der EU vor, Friedensverhandlungen für die Ukraine zu behindern. Bundeskanzler Merz widerspricht in Miami umgehend.",
+   "sprache": "de"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/g20-gipfel-putin-rechnet-mit-der-eu-ab-und-bietet-gespraeche-an/100277610.html",
@@ -1009,36 +1033,12 @@
    ],
    "text": "G20-Gipfel in Florida beginnt +++ Vance ruft vor G20-Gipfel „Ende des Globalismus“ aus +++ Fed-Gouverneur: Habe Trumps E-Mail gelesen und gelöscht +++ Der Newsblog.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/usa-g20-gipfel-in-florida-beginnt/29669594.html",
-   "titel": "+++ USA unter Trump +++: G20-Gipfel in Florida beginnt",
-   "link": "https://www.handelsblatt.com/politik/international/usa-g20-gipfel-in-florida-beginnt/29669594.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-13T17:00:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [
-    "eurusd"
-   ],
-   "text": "Vance ruft vor G20-Gipfel „Ende des Globalismus“ aus +++ Fed-Gouverneur: Habe Trumps E-Mail gelesen und gelöscht +++ Shutdown abgewendet +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/gadi-eisenkot-will-verantwortung-f%C3%BCr-7-oktober-untersuchen-lassen/a-80212658",
-   "titel": "Gadi Eisenkot will Verantwortung für 7. Oktober untersuchen lassen",
-   "link": "https://www.dw.com/de/gadi-eisenkot-will-verantwortung-für-7-oktober-untersuchen-lassen/a-80212658?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-13T16:56:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Es war der schlimmste Anschlag in Israels Geschichte. Doch eine staatliche Untersuchungskommission gab es bislang nicht. Das soll sich nun ändern.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 13,
+  "tagesschau": 12,
   "DW": 11,
-  "Spiegel Wirtschaft": 1,
+  "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 8,
   "Handelsblatt": 4,
   "BBC World": 11,
