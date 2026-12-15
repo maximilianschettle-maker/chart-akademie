@@ -1,7 +1,62 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-15T20:24:14.967Z",
+ "lastUpdated": "2026-12-15T21:24:19.331Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+   "titel": "Russia and Ukraine begin largest prisoner exchange of the war",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-15T21:20:37.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
+   "titel": "G20 Live Updates: Russia Defends War Against Ukraine on Final Day of Summit",
+   "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
+   "quelle": "NYT World",
+   "zeit": "2026-12-15T20:59:26.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Global leaders at the Group of 20 gathering sharply criticized Russia, calling for it to end the fighting. President Trump is set to dine with China’s leader, Xi Jinping, after the two-day event.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-usa-100.html",
+   "titel": "Gipfel in Miami: KI und Energie dominieren G20-Abschluss",
+   "link": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-usa-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-15T20:57:21.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Sichere Energiequellen - auch aus neuen Technologien - und der Umgang mit KI: Das waren die Themen des zweiten Tages beim G20-Gipfel. US-Präsident Trump empfängt zum Schluss noch einmal Chinas Präsident Xi. Von Samuel Jackisch.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-bietet-rueckzug-bei-kriegsende-an/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Selenskyj bietet Rückzug bei Kriegsende an",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-bietet-rueckzug-bei-kriegsende-an/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-15T20:54:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "US-Unterhändler reisen für Gefangenenaustausch nach Belarus +++ Macron und Selenskyj beraten über Raketenabwehrsystem +++ UN wirft Russland Kriegsverbrechen +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/ukraine-krieg-wie-kyjiw-die-mobilmachung-ankurbeln-will/a-80230525",
+   "titel": "Ukraine-Krieg: Wie Kyjiw die Mobilmachung ankurbeln will",
+   "link": "https://www.dw.com/de/ukraine-krieg-wie-kyjiw-die-mobilmachung-ankurbeln-will/a-80230525?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-15T20:21:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "In der Ukraine konnten wehrpflichtige Arbeitnehmer bislang einen Aufschub bei der Mobilmachung beantragen. Doch nun verschärft die Regierung die Kriterien dafür. Zehntausende Männer dürften davon betroffen sein.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.dw.com/de/wie-die-ukraine-trotz-kriegsm%C3%BCdigkeit-die-mobilmachung-ankurbeln-will/a-80230525",
    "titel": "Wie die Ukraine trotz Kriegsmüdigkeit die Mobilmachung ankurbeln will",
@@ -12,17 +67,6 @@
    "maerkte": [],
    "text": "In der Ukraine konnten wehrpflichtige Arbeitnehmer bislang einen Aufschub bei der Mobilmachung beantragen. Doch nun verschärft die Regierung die Kriterien dafür. Zehntausende Männer dürften davon betroffen sein.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-   "titel": "G20 Live Updates: Russia Defends War Against Ukraine on Final Day of Summit",
-   "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-   "quelle": "NYT World",
-   "zeit": "2026-12-15T20:18:58.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Global leaders at the Group of 20 gathering have sharply criticized Russia, calling for it to end the fighting. President Trump is set to dine with China’s leader, Xi Jinping, after the two-day event.",
-   "sprache": "en"
   },
   {
    "id": "https://www.dw.com/de/kuba-bereitet-trump-den-n%C3%A4chsten-regimewechsel-vor/a-80231455",
@@ -65,21 +109,10 @@
    "link": "https://www.handelsblatt.com/politik/international/usa-lawrow-holt-zu-gegenattacke-gegen-merz-aus/29669594.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-15T17:38:45.000Z",
-   "kategorie": "handel",
+   "kategorie": "politik",
    "maerkte": [],
-   "text": "Erstmals G20-Erklärung ohne ein Wort zum Klimawandel +++ Trump kritisiert Merkel-Ära bei G20-Gipfel +++USA dämpfen Erwartung zu China-Handelsstreitpause +++ Der Newsblog.",
+   "text": "Lawrow bestätigt Scheitern des Diesel-Deals mit den USA +++ Erstmals G20-Erklärung ohne ein Wort zum Klimawandel +++ Trump kritisiert Merkel-Ära bei G20-Gipfel +++ Der Newsblog.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
-   "titel": "Russia and Ukraine begin largest prisoner exchange of the war",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-15T17:38:11.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
-   "sprache": "en"
   },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/mieten-vermieten/investitionsschutzgesetz-bundesregierung-bremst-vergesellschaftungsplaene-in-berlin-201777242.html",
@@ -1009,39 +1042,6 @@
     "eurusd"
    ],
    "text": "Bei dem 1,2-Milliarden-Dollar-Verfahren geht es laut VW-Anwälten um das Überleben der Indien-Tochter. Die Niederlage belastet auch die geplante Allianz mit einem indischen Konglomerat.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-konjunkturprognose-winter-100.html",
-   "titel": "Ifo Institut senkt Wachstumsprognose für Deutschland",
-   "link": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-konjunkturprognose-winter-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-14T11:17:30.000Z",
-   "kategorie": "energie",
-   "maerkte": [],
-   "text": "Hohe Energiepreise, schwacher Konsum: Die deutsche Wirtschaft erholt sich, kommt aber nur langsam in Schwung. Das ifo Institut senkt seine Wachstumsprognosen für dieses und die kommenden Jahre leicht.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/asien/israel-untersuchungskommission-ueberfall-hamas-gaza-krieg-100.html",
-   "titel": "Israels Regierung setzt Untersuchungskommission zu Hamas-Überfall ein",
-   "link": "https://www.tagesschau.de/ausland/asien/israel-untersuchungskommission-ueberfall-hamas-gaza-krieg-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-14T11:10:37.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Israels neue Regierung hat eine Untersuchungskommission eingesetzt, die sich mit dem Hamas-Überfall 2023, dessen Vorgeschichte und dem folgenden Gaza-Krieg befassen soll. Der ehemalige Premier Netanjahu hatte so ein Gremium abgelehnt.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/eu-sanktionspaket-russland-104.html",
-   "titel": "EU einigt sich auf Sanktionen gegen russischen Sport",
-   "link": "https://www.tagesschau.de/ausland/eu-sanktionspaket-russland-104.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-14T10:56:06.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Kurz vor dem Start des G20-Treffens in den USA hat sich die EU auf ein weiteres Sanktionspaket gegen Russland geeinigt. Dazu gehören auch Maßnahmen gegen russische Sportler.",
    "sprache": "de"
   }
  ],
