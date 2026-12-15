@@ -1,16 +1,38 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-15T15:24:11.890Z",
+ "lastUpdated": "2026-12-15T16:24:06.552Z",
  "eintraege": [
   {
+   "id": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-128.html",
+   "titel": "Großer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-128.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-15T16:06:33.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Es soll der größte Austausch seit Kriegsbeginn werden: Insgesamt mehr als 3.000 Kriegsgefangene wollen Russland und die Ukraine bis morgen übergeben. In einer ersten Phase wurden nun jeweils 500 Menschen freigelassen.",
+   "sprache": "de"
+  },
+  {
    "id": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-   "titel": "G20 Live Updates: World Leaders to Focus on Energy Security and A.I.",
+   "titel": "G20 Live Updates: Energy and A.I. at Center of Summit’s Final Day",
    "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
    "quelle": "NYT World",
-   "zeit": "2026-12-15T15:11:50.000Z",
+   "zeit": "2026-12-15T15:44:30.000Z",
    "kategorie": "politik",
    "maerkte": [],
-   "text": "Some officials at the summit have expressed concerns about the conflict in the Middle East and its effect on fuel prices. President Trump is set to end the two-day event by dining with President Xi Jinping of China.",
+   "text": "Some officials at the summit have expressed concerns about the conflict in the Middle East and its effect on fuel prices. President Trump is set to end the two-day event by dining with China’s leader, Xi Jinping.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+   "titel": "Russia and Ukraine begin largest prisoner exchange of the war",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-15T15:28:02.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
    "sprache": "en"
   },
   {
@@ -75,17 +97,6 @@
    "maerkte": [],
    "text": "Bei einer Kundgebung in Zwickau rechnet Daniela Cavallo mit der VW-Führung ab. Kurz vor der zweiten Tarifrunde wirft sie dem Vorstand vor, Zusagen infrage zu stellen und Vertrauen zu zerstören.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
-   "titel": "Russia and Ukraine to swap 3,000 prisoners in largest exchange of war",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-15T13:18:32.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The exchange will take place in Belarus on Tuesday and Wednesday, after the swap was agreed during talks in Abu Dhabi last month.",
-   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/handelspolitik-indien-neue-handelsabkommen-mit-dem-westen/100276264.html",
@@ -1035,27 +1046,16 @@
    "maerkte": [],
    "text": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/usa-ivanka-trump-will-keine-un-botschafterin-werden/29669594.html",
-   "titel": "+++ USA unter Trump +++: Ivanka Trump weist Idee ihres Vater zurück und will keine UN-Botschafterin werden",
-   "link": "https://www.handelsblatt.com/politik/international/usa-ivanka-trump-will-keine-un-botschafterin-werden/29669594.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-14T08:20:28.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "G20-Gipfel in Florida beginnt +++ Vance ruft vor G20-Gipfel „Ende des Globalismus“ aus +++ US-Demokraten wählen Philadelphia für Nominierungsparteitag 2028 +++ Der Newsblog.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 11,
-  "DW": 11,
+  "tagesschau": 12,
+  "DW": 10,
   "Spiegel Wirtschaft": 4,
-  "FAZ Wirtschaft": 5,
+  "FAZ Wirtschaft": 4,
   "Handelsblatt": 4,
   "BBC World": 3,
-  "NYT World": 17,
+  "NYT World": 15,
   "EIA Today in Energy": 0
  }
 }
