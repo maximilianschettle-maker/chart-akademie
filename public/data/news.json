@@ -1,17 +1,55 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-15T14:24:15.144Z",
+ "lastUpdated": "2026-12-15T15:24:11.890Z",
  "eintraege": [
   {
    "id": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
    "titel": "G20 Live Updates: World Leaders to Focus on Energy Security and A.I.",
    "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
    "quelle": "NYT World",
-   "zeit": "2026-12-15T14:03:03.000Z",
+   "zeit": "2026-12-15T15:11:50.000Z",
    "kategorie": "politik",
    "maerkte": [],
    "text": "Some officials at the summit have expressed concerns about the conflict in the Middle East and its effect on fuel prices. President Trump is set to end the two-day event by dining with President Xi Jinping of China.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
+   "titel": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
+   "link": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-15T15:09:41.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "More than half a century of central planning left Cuba’s agriculture sector fragile. U.S. sanctions, and now an oil blockade, have collapsed food production to a wartime scale.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/g20-deutschland-und-usa-wollen-ukraine-verhandlungen-in-gang-bringen/100277865.html",
+   "titel": "G20: „Trump und ich haben ausführlich gesprochen“ – Deutschland und USA wollen Ukraine-Verhandlungen in Gang bringen",
+   "link": "https://www.handelsblatt.com/politik/international/g20-deutschland-und-usa-wollen-ukraine-verhandlungen-in-gang-bringen/100277865.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-15T14:43:45.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Donald Trump veranstaltet den G20-Gipfel als Ego-Show. Bis Kanzler Friedrich Merz auf den Plan tritt und Russland scharf attackiert. Nun soll eine neue Initiative starten.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/verteidigung-deutschland-schliesst-neuen-milliarden-ruestungsdeal-mit-israel/100277843.html",
+   "titel": "Verteidigung: 6,4 Milliarden Euro: Deutschland schließt den nächsten großen Rüstungsdeal mit Israel",
+   "link": "https://www.handelsblatt.com/politik/deutschland/verteidigung-deutschland-schliesst-neuen-milliarden-ruestungsdeal-mit-israel/100277843.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-15T14:32:23.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "eurusd",
+    "ruestung"
+   ],
+   "text": "Der israelische Rüstungskonzern Elbit soll der Bundeswehr beim Aufbau einer leistungsfähigen Raketenartillerie helfen. Davon profitieren auch deutsche Unternehmen.",
+   "sprache": "de"
   },
   {
    "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-ki-sorgen-druecken-dax-ins-minus-oelpreis-sinkt/100277833.html",
@@ -29,7 +67,7 @@
   },
   {
    "id": "https://www.spiegel.de/wirtschaft/unternehmen/volkswagen-vw-betriebsratschefin-cavallo-attackiert-vorstand-und-fordert-personelle-konsequenzen-a-7cae3baf-4661-4b51-b910-c0647608ccef",
-   "titel": "Volkswagen: VW-Betriebsratschefin Cavallo attackiert Vorstand und fordert personelle Konsequenzen",
+   "titel": "VW-Betriebsratschefin Cavallo attackiert Vorstand und fordert personelle Konsequenzen",
    "link": "https://www.spiegel.de/wirtschaft/unternehmen/volkswagen-vw-betriebsratschefin-cavallo-attackiert-vorstand-und-fordert-personelle-konsequenzen-a-7cae3baf-4661-4b51-b910-c0647608ccef#ref=rss",
    "quelle": "Spiegel Wirtschaft",
    "zeit": "2026-12-15T13:23:00.000Z",
@@ -59,19 +97,6 @@
    "maerkte": [],
    "text": "Erst Kanada, dann die USA – und am Mittwoch die EU. Premier Modi öffnet Indien so weit wie keiner seiner Vorgänger, um Schlüsselpartner des Westens zu werden. Doch es gibt noch Streitpunkte.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
-   "titel": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
-   "link": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-15T12:39:36.000Z",
-   "kategorie": "handel",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "More than half a century of central planning left Cuba’s agriculture sector fragile. U.S. sanctions, and now an oil blockade, have collapsed food production to a wartime scale.",
-   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/ausland/europa/nato-patriot-kauf-100.html",
@@ -1021,28 +1046,6 @@
    "maerkte": [],
    "text": "G20-Gipfel in Florida beginnt +++ Vance ruft vor G20-Gipfel „Ende des Globalismus“ aus +++ US-Demokraten wählen Philadelphia für Nominierungsparteitag 2028 +++ Der Newsblog.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/unternehmen/industrie/vw-indisches-gericht-weist-klage-im-milliarden-zollstreit-ab/100277504.html",
-   "titel": "Volkswagen: Indisches Gericht weist VW-Klage im Milliarden-Zollstreit ab",
-   "link": "https://www.handelsblatt.com/unternehmen/industrie/vw-indisches-gericht-weist-klage-im-milliarden-zollstreit-ab/100277504.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-14T06:38:29.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "VW soll komplette Bausätze als Einzelteile deklariert haben, um in Indien Zölle zu sparen. In einem Streit um eine milliardenschwere Nachzahlung unterliegt der Autobauer nun vor Gericht.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/iran-krieg-iran-meldet-angriffe-auf-us-militaerbasis-in-kuwait/100136895.html",
-   "titel": "+++ Iran-Krieg +++: Iran meldet Angriffe auf US-Militärbasis in Kuwait",
-   "link": "https://www.handelsblatt.com/politik/international/iran-krieg-iran-meldet-angriffe-auf-us-militaerbasis-in-kuwait/100136895.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-14T05:28:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Israels Regierung will Untersuchungskommission zu 7. Oktober +++ Israel will Botschaften in Irland und Spanien wieder öffnen +++ Der Newsblog.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1050,7 +1053,7 @@
   "DW": 11,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 5,
-  "Handelsblatt": 3,
+  "Handelsblatt": 4,
   "BBC World": 3,
   "NYT World": 17,
   "EIA Today in Energy": 0
