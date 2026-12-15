@@ -1,7 +1,40 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-15T07:24:11.916Z",
+ "lastUpdated": "2026-12-15T08:24:09.403Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko",
+   "titel": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+   "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-15T08:08:27.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miam.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/usa-trump-lobt-merz-staerkste-rede-bei-g20-gipfel/29669594.html",
+   "titel": "+++ G20-Gipfel in USA +++: Trump lobt Merz: Stärkste Rede bei G20-Gipfel",
+   "link": "https://www.handelsblatt.com/politik/international/usa-trump-lobt-merz-staerkste-rede-bei-g20-gipfel/29669594.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-15T08:05:52.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Kanzler an Lawrow: „Sie kämpfen in der Ukraine nicht gegen Nazis“ +++ USA schließen milliardenschwere Handelsabkommen mit Indien und Vietnam +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/news-kompakt-merz-kritisiert-putin-bei-g20-gipfel/a-80226272",
+   "titel": "News kompakt: Merz kritisiert Putin bei G20-Gipfel",
+   "link": "https://www.dw.com/de/news-kompakt-merz-kritisiert-putin-bei-g20-gipfel/a-80226272?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-15T08:01:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Auf dem G20-Gipfel in Miami hat es scharfe Kritik an Russlands Präsidenten Putin und dem russischen Krieg gegen die Ukraine gegeben. Der brasilianische Umweltaktivist Raoni ist tot. Der DW-Nachrichtenüberblick.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.spiegel.de/wirtschaft/usa-trump-schliesst-bei-g20-neue-handelsabkommen-mit-indien-und-vietnam-a-10f28121-e7a4-4660-b969-2fa8b03d33be",
    "titel": "USA: Trump schließt bei G20 neue Handelsabkommen mit Indien und Vietnam",
@@ -35,28 +68,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/usa-trump-lobt-merz-staerkste-rede-bei-g20-gipfel/29669594.html",
-   "titel": "+++ G20-Gipfel in USA +++: Trump lobt Merz: Stärkste Rede bei G20-Gipfel",
-   "link": "https://www.handelsblatt.com/politik/international/usa-trump-lobt-merz-staerkste-rede-bei-g20-gipfel/29669594.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-15T04:30:00.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Kanzler an Lawrow: „Sie kämpfen in der Ukraine nicht gegen Nazis“ +++ USA schließen milliardenschwere Handelsabkommen mit Indien und Vietnam +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko",
-   "titel": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-   "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-15T04:15:13.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event.",
    "sprache": "en"
   },
   {
@@ -1020,29 +1031,16 @@
    "maerkte": [],
    "text": "There is a stubborn dispute over tariffs on the spirits in India, one of the world’s biggest whisky markets, despite its sweeping trade deal with Britain.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/usa-us-demokraten-waehlen-philadelphia-fuer-nominierungsparteitag-2028/29669594.html",
-   "titel": "+++ USA unter Trump +++: US-Demokraten wählen Philadelphia für Nominierungsparteitag 2028",
-   "link": "https://www.handelsblatt.com/politik/international/usa-us-demokraten-waehlen-philadelphia-fuer-nominierungsparteitag-2028/29669594.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-13T17:00:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [
-    "eurusd"
-   ],
-   "text": "G20-Gipfel in Florida beginnt +++ Vance ruft vor G20-Gipfel „Ende des Globalismus“ aus +++ Fed-Gouverneur: Habe Trumps E-Mail gelesen und gelöscht +++ Der Newsblog.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 12,
-  "DW": 11,
+  "tagesschau": 11,
+  "DW": 12,
   "Spiegel Wirtschaft": 2,
-  "FAZ Wirtschaft": 8,
-  "Handelsblatt": 4,
-  "BBC World": 11,
-  "NYT World": 18,
+  "FAZ Wirtschaft": 7,
+  "Handelsblatt": 3,
+  "BBC World": 6,
+  "NYT World": 17,
   "EIA Today in Energy": 0
  }
 }
