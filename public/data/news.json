@@ -1,7 +1,91 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-15T10:24:13.995Z",
+ "lastUpdated": "2026-12-15T11:24:15.811Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/energie-expertenkommission-sorgt-sich-um-preise-und-versorgungssicherheit/100277841.html",
+   "titel": "Energiewende: Expertenkommission sorgt sich um Preise und Versorgungssicherheit",
+   "link": "https://www.handelsblatt.com/politik/deutschland/energie-expertenkommission-sorgt-sich-um-preise-und-versorgungssicherheit/100277841.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-15T11:02:57.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "gas"
+   ],
+   "text": "Niedrige Gasspeicher-Füllstände und die hohe Abhängigkeit von den USA sind aus Sicht von Regierungsberatern ein Problem. Im Kampf um Netzanschlüsse soll die Politik Verantwortung übernehmen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/milliardenauftrag-zur-patriot-raketenproduktion-in-bayern/a-80228301",
+   "titel": "Milliardenauftrag zur Patriot-Raketenproduktion in Bayern",
+   "link": "https://www.dw.com/de/milliardenauftrag-zur-patriot-raketenproduktion-in-bayern/a-80228301?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-15T11:02:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "ruestung"
+   ],
+   "text": "Nach fast fünf Jahren Ukraine-Krieg sind die Vorräte an Flugabwehrraketen in Europa beträchtlich zusammengeschrumpft. Die Beschaffungsagentur der NATO steuert gegen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/innenpolitik/siegmund-regierungserklaerung-afd-magdeburg-100.html",
+   "titel": "Sachsen-Anhalt: Siegmund will Gendersprache verbieten und viel sparen",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/siegmund-regierungserklaerung-afd-magdeburg-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-15T10:45:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Knappe Kassen, Lehrpläne, Remigration, Gendersprache: Sachsen-Anhalts AfD-Ministerpräsident Siegmund hat das Land auf erhebliche Veränderungen eingestimmt. Schwerpunkt seiner Regierungserklärung aber war die Haushaltslage.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/g20-tag-zwei-zu-energie-handel-und-ki-100.html",
+   "titel": "G20-Gipfel in Florida endet - Energie und Innovation im Fokus",
+   "link": "https://www.tagesschau.de/ausland/amerika/g20-tag-zwei-zu-energie-handel-und-ki-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-15T10:33:12.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Am zweiten Tag des Gipfeltreffens der G20 in Miami stehen zwei Arbeitssitzungen zu den Themen Energie und Innovation auf dem Plan. US-Präsident Trump wirbt dabei für Investitionen in fossile Brennstoffe.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko",
+   "titel": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+   "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-15T10:24:52.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/cea-wie-die-eu-die-abhaengigkeit-von-rohstoffen-verringern-will/100277112.html",
+   "titel": "EU: Wie Europa weniger abhängig von Rohstoffimporten werden will",
+   "link": "https://www.handelsblatt.com/politik/international/cea-wie-die-eu-die-abhaengigkeit-von-rohstoffen-verringern-will/100277112.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-15T10:22:01.000Z",
+   "kategorie": "energie",
+   "maerkte": [],
+   "text": "Die EU stellt am Dienstag ein Gesetz vor, mit dem durch Recycling Rohstofferhalt gefördert werden soll. Umweltkommissarin Roswall hat vorab mit dem Handelsblatt darüber gesprochen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-ki-sorgen-druecken-dax-ins-minus-oelpreis-sinkt/100277833.html",
+   "titel": "Dax aktuell: KI-Sorgen drücken Dax ins Minus – Ölpreis sinkt",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-ki-sorgen-druecken-dax-ins-minus-oelpreis-sinkt/100277833.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-15T10:18:00.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "oel",
+    "aktien"
+   ],
+   "text": "Oracle übertrifft die Erwartungen und beteuert, für den KI-Ausbau vorerst kein frisches Kapital zu brauchen. Anleger bleiben dennoch kritisch. Zudem belasten neue Konjunkturdaten den Dax.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
    "titel": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister",
@@ -97,17 +181,6 @@
    "maerkte": [],
    "text": "Während Rot-Grün-Rot über eine Koalition verhandelt, ist Kai Wegner weiterhin im Amt. Berlins Regierender Bürgermeister spricht über seine Bilanz und den Umgang mit der AfD.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko",
-   "titel": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-   "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-15T08:08:27.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
-   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/usa-trump-lobt-merz-staerkste-rede-bei-g20-gipfel/29669594.html",
@@ -969,86 +1042,16 @@
    "maerkte": [],
    "text": "In der Nähe von Miami beginnt heute der G20-Gipfel. US-Präsident Trump lädt in sein Golfresort Doral ein. Inhaltlich setzen die USA andere Schwerpunkte als die Gastgeber der Vorjahre. Von Nina Barth.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-krieg-nato-plant-raketen-pool-fuer-kiew/100274510.html",
-   "titel": "Ukraine-Krieg: Abwehrschirm: Nato plant Raketen-Pool für Kiew",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-nato-plant-raketen-pool-fuer-kiew/100274510.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-14T03:06:36.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "Gegen die ballistischen Raketen Russlands ist die Ukraine weitgehend wehrlos. Eine geheime Nato-Initiative soll das ändern. Das Handelsblatt enthüllt die Details.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
-   "titel": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
-   "link": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-14T03:06:06.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "halbleiter"
-   ],
-   "text": "Prices for some metals have soared to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia’s advanced chips.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/g20-die-trump-show-wie-der-us-praesident-die-g20-zur-farce-macht/100277418.html",
-   "titel": "G20: Die Trump-Show – wie der US-Präsident die G20 zur Farce macht",
-   "link": "https://www.handelsblatt.com/politik/international/g20-die-trump-show-wie-der-us-praesident-die-g20-zur-farce-macht/100277418.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-14T03:00:14.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Schon bevor der Gipfel in Miami losgeht, hat Trump die G20 brüskiert. Und das nicht nur, weil Putin per Video zugeschaltet werden soll. Für Merz lautet das Gipfel-Motto: Augen zu und durch.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/g20-miami-perspektive-china-100.html",
-   "titel": "G20-Treffen in Miami: Hoffnung auf Wachstum, Sorge vor Eskalation",
-   "link": "https://www.tagesschau.de/ausland/amerika/g20-miami-perspektive-china-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-14T02:25:18.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die G20-Staaten wollen die schwache Weltkonjunktur ankurbeln. Doch China und die USA stehen in strategischem Wettbewerb. Das wachsende Misstrauen könnte beim heutigen Treffen in Miami zum Problem werden. Von E. Lamby-Schmitt.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo",
-   "titel": "Bondi surf lifesavers reflect on first anniversary of shooting",
-   "link": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-14T01:45:17.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The attack on 14 December 2025, which was Australia's worst mass shooting in almost three decades, killed 15 people. A 16th person died from her injuries last month.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-machtkampf-ausschreitungen-100.html",
-   "titel": "Ausschreitungen im Libanon: Eine erbitterte Machtprobe",
-   "link": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-machtkampf-ausschreitungen-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-14T01:11:40.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Im Libanon herrscht derzeit Ausnahmezustand: Die Hisbollah führt auf den Straßen einen erbitterten Machtkampf gegen die Regierung. Die von Iran unterstützte Miliz steht massiv unter Druck. Droht ein neuer Bürgerkrieg? Von Anna Osius.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 12,
+  "tagesschau": 14,
   "DW": 13,
   "Spiegel Wirtschaft": 3,
-  "FAZ Wirtschaft": 6,
+  "FAZ Wirtschaft": 5,
   "Handelsblatt": 5,
-  "BBC World": 5,
-  "NYT World": 17,
+  "BBC World": 4,
+  "NYT World": 16,
   "EIA Today in Energy": 0
  }
 }
