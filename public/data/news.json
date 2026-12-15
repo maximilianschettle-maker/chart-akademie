@@ -1,7 +1,77 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-15T09:24:15.248Z",
+ "lastUpdated": "2026-12-15T10:24:13.995Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
+   "titel": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister",
+   "link": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-15T10:02:23.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Even Gadi Eisenkot thought the odds were against him after a disappointing election result. The former military chief overcame repeated hurdles to oust Benjamin Netanyahu.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
+   "titel": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
+   "link": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-15T10:01:44.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "More than half a century of central planning left Cuba’s agriculture sector fragile. U.S. sanctions, and now an oil blockade, have collapsed food production to a wartime scale.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/gefangenenaustausch-ukraine-russland-110.html",
+   "titel": "Russland und Ukraine tauschen mehr als 3.000 Gefangene aus",
+   "link": "https://www.tagesschau.de/ausland/europa/gefangenenaustausch-ukraine-russland-110.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-15T09:43:53.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Russland und die Ukraine planen einem Medienbericht zufolge ihren bislang größten Austausch von Kriegsgefangenen in Belarus. Das Vorhaben war von US-Präsident Trump in einem Gespräch mit Kremlchef Putin vereinbart worden.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.spiegel.de/wirtschaft/euro-war-kein-teuro-statistisches-bundesamt-widerspricht-preisschock-these-a-ccce6de1-8aa4-4f8b-8f4d-153ea8cffcc9",
+   "titel": "Euro war kein »Teuro« – Statistisches Bundesamt widerspricht Preisschock-These",
+   "link": "https://www.spiegel.de/wirtschaft/euro-war-kein-teuro-statistisches-bundesamt-widerspricht-preisschock-these-a-ccce6de1-8aa4-4f8b-8f4d-153ea8cffcc9#ref=rss",
+   "quelle": "Spiegel Wirtschaft",
+   "zeit": "2026-12-15T09:43:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "Kneipe, Friseur, Supermarkt: Nach der Einführung des Euro als Bargeld 2002 hatten viele den Eindruck, alles sei teurer geworden. Das Statistische Bundesamt hat nachgerechnet – und sieht dafür keine Belege.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/einkommenssteuer-union-rechnet-dieses-jahr-nicht-mehr-mit-einer-einigung/100277890.html",
+   "titel": "Koalition: Union rechnet nicht mehr mit Beschluss zur Einkommensteuerreform in diesem Jahr",
+   "link": "https://www.handelsblatt.com/politik/deutschland/einkommenssteuer-union-rechnet-dieses-jahr-nicht-mehr-mit-einer-einigung/100277890.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-15T09:34:09.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Union und SPD haben sich bislang nicht auf die geplanten Entlastungen für Millionen Bürger verständigt. Selbst eine abgespeckte Version der Reform dürfte in dieser Woche nicht mehr kommen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/g20-merz-verbindet-klartext-mit-dialog-angebot-an-russland/a-80226757",
+   "titel": "G20: Merz verbindet Klartext mit Dialog-Angebot an Russland",
+   "link": "https://www.dw.com/de/g20-merz-verbindet-klartext-mit-dialog-angebot-an-russland/a-80226757?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-15T09:30:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Mit Blick auf den Ukraine-Krieg geht der Kanzler beim G20-Gipfel in Florida den russischen Präsidenten Putin hart an - streckt aber auch die Hand aus.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-oracle-100.html",
    "titel": "Marktbericht: Verhaltene Stimmung vor dem EZB-Zinsentscheid",
@@ -63,7 +133,7 @@
   },
   {
    "id": "https://www.spiegel.de/wirtschaft/usa-trump-schliesst-bei-g20-neue-handelsabkommen-mit-indien-und-vietnam-a-10f28121-e7a4-4660-b969-2fa8b03d33be",
-   "titel": "USA: Trump schließt bei G20 neue Handelsabkommen mit Indien und Vietnam",
+   "titel": "Donald Trump schließt bei G20 neue Handelsabkommen mit Indien und Vietnam",
    "link": "https://www.spiegel.de/wirtschaft/usa-trump-schliesst-bei-g20-neue-handelsabkommen-mit-indien-und-vietnam-a-10f28121-e7a4-4660-b969-2fa8b03d33be#ref=rss",
    "quelle": "Spiegel Wirtschaft",
    "zeit": "2026-12-15T06:25:00.000Z",
@@ -969,81 +1039,15 @@
    "maerkte": [],
    "text": "Im Libanon herrscht derzeit Ausnahmezustand: Die Hisbollah führt auf den Straßen einen erbitterten Machtkampf gegen die Regierung. Die von Iran unterstützte Miliz steht massiv unter Druck. Droht ein neuer Bürgerkrieg? Von Anna Osius.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/eu-aussenminister-treffen-ukraine-102.html",
-   "titel": "EU-Außenministertreffen planen neues Sanktionspaket",
-   "link": "https://www.tagesschau.de/ausland/europa/eu-aussenminister-treffen-ukraine-102.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-14T00:14:17.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Die EU will den wirtschaftlichen Druck auf Moskau langfristig aufrechterhalten. Dazu sind neue Sanktionen geplant. Das hätte auch Folgen für die Eishockey-WM im kommenden Jahr in Deutschland.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o",
-   "titel": "Should India's bank customers be worried about their money?",
-   "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-13T23:34:11.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html",
-   "titel": "Serbian Factory Blasts Fit a Pattern of Mayhem",
-   "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-13T20:46:43.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "But investigators have no answers yet as to what caused the explosions at an explosives site or the fire at a military vehicle plant.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.dw.com/de/wie-chinas-eintritt-in-die-wto-die-welt-ver%C3%A4ndert-hat/a-80212953",
-   "titel": "Wie Chinas Eintritt in die WTO die Welt verändert hat",
-   "link": "https://www.dw.com/de/wie-chinas-eintritt-in-die-wto-die-welt-verändert-hat/a-80212953?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-13T20:11:00.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Der Globalisierungsschock nach Pekings Beitritt zur Welthandelsorganisation (WTO) vor 25 Jahren ist immer noch zu spüren. Wer hat am meisten vom wachsenden Welthandel profitiert: China oder der Westen?",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html",
-   "titel": "Serbia’s Arms Industry Sold to Ukraine for Years, Audit Shows",
-   "link": "https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-13T20:07:05.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Serbia has long been allied with Russia, but its arms makers still sold to the Ukrainian military through intermediaries, the audit showed.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o",
-   "titel": "Family of chef killed in NYC subway attack calls for unity as rallies honour him across US",
-   "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-13T19:22:18.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of Liang Jie Cai, also known as Jacky.",
-   "sprache": "en"
   }
  ],
  "quellen": {
   "tagesschau": 12,
-  "DW": 12,
-  "Spiegel Wirtschaft": 2,
-  "FAZ Wirtschaft": 7,
-  "Handelsblatt": 4,
-  "BBC World": 6,
+  "DW": 13,
+  "Spiegel Wirtschaft": 3,
+  "FAZ Wirtschaft": 6,
+  "Handelsblatt": 5,
+  "BBC World": 5,
   "NYT World": 17,
   "EIA Today in Energy": 0
  }
