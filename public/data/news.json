@@ -1,7 +1,42 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-16T08:24:20.385Z",
+ "lastUpdated": "2026-12-16T09:24:11.183Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
+   "titel": "Trump Ends G20 Summit With Criticism of Zelensky and Dinner With Xi",
+   "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
+   "quelle": "NYT World",
+   "zeit": "2026-12-16T09:07:54.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "President Trump blamed the Ukrainian president for the ongoing war against Russia and said he would discuss “A.I. guidelines” with the Chinese leader.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/versicherung-naturkatastrophen-verursachen-90-milliarden-dollar-schaden/100277952.html",
+   "titel": "Versicherung: Naturkatastrophen verursachen 90 Milliarden Dollar Schaden",
+   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/versicherung-naturkatastrophen-verursachen-90-milliarden-dollar-schaden/100277952.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-16T09:02:05.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "Eine außergewöhnlich ruhige Hurrikansaison lässt die Versicherer im Jahr 2026 glimpflich davonkommen. Europa war jedoch von verschiedenen Extremwetterereignissen betroffen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/russland-kaliningrad-militaer-100.html",
+   "titel": "Russland: Wie Putin in Kaliningrad eine Drohkulisse aufbaut",
+   "link": "https://www.tagesschau.de/ausland/europa/russland-kaliningrad-militaer-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-16T08:27:43.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Exklave Kaliningrad ist für Russland von großer strategischer Bedeutung. Präsident Putin behauptet, der Westen wolle sie Russland entreißen - und kündigt an, dort das Militär zu verstärken. Vor Ort zeigen sich die Menschen verunsichert.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-tote-und-verletzte-bei-gegenseitigen-angriffen/27982126.html",
    "titel": "+++ Ukraine-Krieg +++: Tote und Verletzte bei gegenseitigen Angriffen von Russland und der Ukraine",
@@ -25,17 +60,6 @@
    ],
    "text": "Beim G20-Gipfel vereinbaren Trump und Xi Jinping eine engere Zusammenarbeit im Halbleitersektor. Kuba will zu Weihnachten mehr als 700 Häftlinge begnadigen, darunter politische Gefangene. Der DW-Nachrichtenüberblick.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-   "titel": "G20 Live Updates: Trump Ends Summit With Criticism of Zelensky and Dinner With Xi",
-   "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-   "quelle": "NYT World",
-   "zeit": "2026-12-16T07:51:09.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "President Trump blamed the Ukrainian president for the ongoing war against Russia and said he would discuss “A.I. guidelines” with the Chinese leader.",
-   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html",
@@ -314,6 +338,17 @@
    "kategorie": "politik",
    "maerkte": [],
    "text": "Lawrow bestätigt Scheitern des Diesel-Deals mit den USA +++ Erstmals G20-Erklärung ohne ein Wort zum Klimawandel +++ Trump kritisiert Merkel-Ära bei G20-Gipfel +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/mieten-vermieten/wie-die-bundesregierung-die-vergesellschaftungsplaene-in-berlin-bremst-201777242.html",
+   "titel": "Ecpunkte im Kabinett: Das zähe Ringen um Dobrindts Plan zum Schutz vor Vergesellschaftung",
+   "link": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/mieten-vermieten/wie-die-bundesregierung-die-vergesellschaftungsplaene-in-berlin-bremst-201777242.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-15T17:38:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die Bundesregierung will Enteignungsplänen für den Berliner Wohnungsmarkt mit einem Investitionsschutzgesetz zuvorkommen. Die Meinungen dazu gehen auseinander – auch in der Koalition.",
    "sprache": "de"
   },
   {
@@ -1000,52 +1035,14 @@
    "maerkte": [],
    "text": "Israels neuer Premier Eisenkot setzt um, wogegen sich die Netanjahu-Regierung sträubte: eine Untersuchungskommission zu Hamas-Überfall und Gaza-Krieg. Ob die Spaltung im Land so überwunden wird, bleibt abzuwarten. Von Meret Reh.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-notieren-im-plus-halbleiterwerte-erholen-sich/100277649.html",
-   "titel": "Wall Street: US-Börsen notieren im Plus – Halbleiterwerte erholen sich",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-notieren-im-plus-halbleiterwerte-erholen-sich/100277649.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-14T16:26:05.000Z",
-   "kategorie": "politik",
-   "maerkte": [
-    "halbleiter",
-    "aktien"
-   ],
-   "text": "Die Abwendung eines US-Shutdowns sorgt für Erleichterung an den Börsen. Doch die Ruhe in Washington dürfte nicht lange anhalten. Schon bald könnte das nächste Haushaltsproblem drohen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o",
-   "titel": "Russia confirms Christmas and New Year ceasefires in Ukraine",
-   "link": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-14T16:23:19.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/abhoerskandal-in-griechenland-mitsotakis-geraet-unter-druck-201774229.html",
-   "titel": "Überwachung der Opposition: Abhörskandal erschüttert Griechenland",
-   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/abhoerskandal-in-griechenland-mitsotakis-geraet-unter-druck-201774229.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-14T16:12:30.000Z",
-   "kategorie": "politik",
-   "maerkte": [
-    "aktien"
-   ],
-   "text": "Ministerpräsident Mitsotakis wird zu Neuwahlen gedrängt. Auf der Regierung lastet der Verdacht, dass sie illegale Software auf Handys installieren ließ. Die Athener Börse gibt nach, weil sie politische Instabilität befürchtet.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 12,
-  "DW": 13,
-  "Spiegel Wirtschaft": "fetch failed",
-  "FAZ Wirtschaft": 5,
-  "Handelsblatt": 5,
+  "DW": 12,
+  "Spiegel Wirtschaft": 4,
+  "FAZ Wirtschaft": 4,
+  "Handelsblatt": 6,
   "BBC World": 5,
   "NYT World": 16,
   "EIA Today in Energy": 0
