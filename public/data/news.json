@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-16T10:24:12.752Z",
+ "lastUpdated": "2026-12-16T11:24:09.814Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-china-und-die-usa-driften-immer-weiter-auseinander/100277763.html",
+   "titel": "Kommentar: China und die USA driften immer weiter auseinander",
+   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-china-und-die-usa-driften-immer-weiter-auseinander/100277763.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-16T11:08:22.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Beim G20-Gipfel in Miami inszeniert sich Chinas Staatschef als Partner des US‑Präsidenten. Aber die schwache Konsumnachfrage zu Hause zwingt ihn, die Europäer nicht zu verprellen.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html",
    "titel": "On Trump’s G20 Stage, Europe Remained in the Wings",
@@ -68,6 +79,20 @@
     "eurusd"
    ],
    "text": "Eine außergewöhnlich ruhige Hurrikansaison lässt die Versicherer im Jahr 2026 glimpflich davonkommen. Europa war jedoch von verschiedenen Extremwetterereignissen betroffen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-nach-schwachen-konjunkturdaten-im-minus/100278181.html",
+   "titel": "Dax aktuell: Dax startet mit leichten Verlusten",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-nach-schwachen-konjunkturdaten-im-minus/100278181.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-16T08:35:53.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "oel",
+    "aktien"
+   ],
+   "text": "Ein Rückgang der Einkaufsmanagerindizes lastet auf der ohnehin schwachen Börsenstimmung. Die Ölpreise stabilisieren sich derweil auf vergleichsweise niedrigem Niveau.",
    "sprache": "de"
   },
   {
@@ -1010,36 +1035,14 @@
    "maerkte": [],
    "text": "No group has claimed responsibility for the shooting - the latest in a wave of separate attacks across the country.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/dicht-besiedeltes-ruhrgebiet-verwundbar-durch-angriffe-auf-infrastruktur-201711829.html",
-   "titel": "Resilienz-Bündnis im Ruhrgebiet: „Bei Drohnenangriffen 110 anzurufen, ist nicht die Lösung“",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/dicht-besiedeltes-ruhrgebiet-verwundbar-durch-angriffe-auf-infrastruktur-201711829.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-14T18:11:38.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Ruhrgebietsunternehmen starten einen „Resilienz-Dialog“, um die Bevölkerung in Krisen zu schützen. Chefs aus Energie-, Wasser-, Gesundheitswirtschaft erklären, wie das funktionieren soll.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o",
-   "titel": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
-   "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-14T18:06:30.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Violence has also raised concerns ahead of the January 2027 presidential election.",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 13,
-  "DW": 12,
+  "tagesschau": 11,
+  "DW": 11,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 4,
-  "Handelsblatt": 5,
+  "Handelsblatt": 6,
   "BBC World": 4,
   "NYT World": 16,
   "EIA Today in Energy": 0
