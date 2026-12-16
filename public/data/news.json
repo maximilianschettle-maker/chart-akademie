@@ -1,16 +1,49 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-16T02:24:09.610Z",
+ "lastUpdated": "2026-12-16T03:24:11.122Z",
  "eintraege": [
   {
    "id": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-   "titel": "G20 Live Updates: Trump Says He Will Discuss A.I. Guardrails at Xi Dinner",
+   "titel": "G20 Live Updates: Trump Ends Summit With Criticism of Zelensky and Dinner With Xi",
    "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
    "quelle": "NYT World",
-   "zeit": "2026-12-16T02:13:50.000Z",
+   "zeit": "2026-12-16T03:05:43.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "President Trump blamed the Ukrainian president for the ongoing war against Russia and said he would discuss “A.I. guidelines” with the Chinese leader.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-manuela-schwesig-droht-der-schulz-zug/100277660.html",
+   "titel": "Kommentar: Manuela Schwesig droht der Schulz-Zug",
+   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-manuela-schwesig-droht-der-schulz-zug/100277660.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-16T02:57:15.000Z",
    "kategorie": "politik",
    "maerkte": [],
-   "text": "President Trump discussed his plans with reporters at the end of the two-day G20 summit. The two leaders are scheduled to meet this evening.",
+   "text": "Die designierte neue SPD-Vorsitzende muss die Koalition verlassen, bevor drei Landtagswahlen sie entzaubern. Den Grundstein dafür hat sie bereits gelegt.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-europa-ueberzeugt-beim-g20gipfel-und-bleibt-trotzdem-ungehoert/100277894.html",
+   "titel": "Kommentar: Europa überzeugt beim G20‑Gipfel – und bleibt trotzdem ungehört",
+   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-europa-ueberzeugt-beim-g20gipfel-und-bleibt-trotzdem-ungehoert/100277894.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-16T02:55:29.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Ein offener Schlagabtausch zwischen europäischen und russischen Vertretern in Miami schürt Hoffnungen auf eine Wende im Ukrainekrieg. Nur in Moskau und Washington will das niemand hören.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
+   "titel": "Trump closes G20 summit by defending relationship with Putin",
+   "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-16T02:34:59.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "The two-day summit exposed differences between the US and its allies over a host of issues. The G20 will now head to the UK to host next year's gathering.",
    "sprache": "en"
   },
   {
@@ -1006,48 +1039,15 @@
    "maerkte": [],
    "text": "1999 wurden die G20 gegründet - auch von Südafrika. Doch vom aktuellen Gipfel der Mitglieder wurde das Land ausgeladen. Zu groß sind die Zerwürfnisse mit der Regierung von US-Präsident Trump. Experten sehen auch noch andere Gründe. Von S. U",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/finanzen/banken-versicherungen/jp-morgan-banker-was-ihr-habt-wollen-wir-und-was-wir-haben-wollt-ihr/100274575.html",
-   "titel": "US-Zollstreit: JP-Morgan-Banker zum Deutschland-Geschäft: „Was ihr habt, wollen wir – und was wir haben, wollt ihr“",
-   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/jp-morgan-banker-was-ihr-habt-wollen-wir-und-was-wir-haben-wollt-ihr/100274575.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-14T14:15:48.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Trotz Zolldiskussionen laufen die Geschäfte zwischen Deutschland und den USA weiter. Die beiden JP-Morgan-Topbanker Blessing und Roddy erklären, warum beide Seiten an ihrem Kurs festhalten.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-russland-kuendigt-waffenruhe-ueber-weihnachten-an/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Russland kündigt Waffenruhe über Weihnachten an",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-russland-kuendigt-waffenruhe-ueber-weihnachten-an/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-14T13:37:07.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Politische Einigung: 22. Sanktionspaket gegen Russland steht +++ Merz bittet Xi, auf Moskau einzuwirken +++ Russland greift vier Schiffe im Schwarzen Meer an +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/eu-sanktionen-gef%C3%A4hrden-m%C3%BCnchens-olympiabewerbung/a-80218284",
-   "titel": "EU-Sanktionen gefährden Münchens Olympiabewerbung",
-   "link": "https://www.dw.com/de/eu-sanktionen-gefährden-münchens-olympiabewerbung/a-80218284?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-14T13:34:00.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Die EU untersagt russischen Teams künftig den Start bei Sportwettbewerben in Europa - ein Verstoß gegen IOC-Regeln. Das IOC hat wegen eines ähnlichen Falls bereits eine Olympia-Bewerbung gestoppt.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 13,
+  "tagesschau": 12,
   "DW": 13,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 5,
-  "Handelsblatt": 5,
-  "BBC World": 4,
+  "Handelsblatt": 7,
+  "BBC World": 5,
   "NYT World": 14,
   "EIA Today in Energy": 0
  }
