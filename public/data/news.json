@@ -1,17 +1,28 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-16T00:24:11.341Z",
+ "lastUpdated": "2026-12-16T01:21:50.129Z",
  "eintraege": [
   {
    "id": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
    "titel": "G20 Live Updates: Trump Says He Will Discuss A.I. Guardrails at Xi Dinner",
    "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
    "quelle": "NYT World",
-   "zeit": "2026-12-16T00:13:55.000Z",
+   "zeit": "2026-12-16T01:20:09.000Z",
    "kategorie": "politik",
    "maerkte": [],
    "text": "President Trump discussed his plans with reporters at the end of the two-day G20 summit. The two leaders are scheduled to meet this evening.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html",
+   "titel": "Krieg gegen die Ukraine: Angriffe auf Kiew mit mehreren Toten",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-16T00:26:08.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Bei neuen russischen Raketenangriffen auf die ukrainische Hauptstadt Kiew sind mindestens sieben Menschen getötet worden. Außerdem gibt es laut Bürgermeister Klitschko Schäden an der kritischen Infrastruktur.",
+   "sprache": "de"
   },
   {
    "id": "https://www.handelsblatt.com/politik/deutschland/g20-das-sind-die-fuenf-lehren-des-g20-gipfels-in-miami/100278093.html",
@@ -1028,23 +1039,10 @@
    "maerkte": [],
    "text": "Beim G20-Gipfel spricht Chinas Staatspräsident Xi erstmals von einem Handelsungleichgewicht. Beobachter deuten dies als Schritt auf die EU zu. Und als Zeichen dafür, dass der Druck auf Peking steigt.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/erdgas-so-will-reiche-gaslieferanten-zur-einspeicherung-verpflichten/100277399.html",
-   "titel": "Erdgas: So will Reiche Gaslieferanten zur Einspeicherung verpflichten",
-   "link": "https://www.handelsblatt.com/politik/deutschland/erdgas-so-will-reiche-gaslieferanten-zur-einspeicherung-verpflichten/100277399.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-14T12:02:55.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "gas"
-   ],
-   "text": "Die Wirtschaftsministerin will sicherstellen, dass Gasspeicher verlässlicher gefüllt werden. Allerdings will sie zunächst auf Vorgaben aus Brüssel warten. Die Opposition überzeugt das nicht.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 11,
+  "tagesschau": 12,
   "DW": 13,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 5,
