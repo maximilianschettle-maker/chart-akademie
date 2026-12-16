@@ -1,7 +1,31 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-16T12:33:49.429Z",
+ "lastUpdated": "2026-12-16T13:24:12.617Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
+   "titel": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+   "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-16T13:16:43.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-us-gesandte-zu-russisch-ukrainischem-gefangenenaustausch-eingetroffen/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: US-Gesandte Kushner und Witkoff zu russisch-ukrainischem Gefangenenaustausch in Belarus eingetroffen",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-us-gesandte-zu-russisch-ukrainischem-gefangenenaustausch-eingetroffen/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-16T13:11:20.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "Russischer Angriff trifft Ölförderanlage in der Ukraine +++ Tote und Verletzte bei gegenseitigen Angriffen +++ Lawrow lobt US-Friedensbemühungen und warnt EU +++ Der Newsblog.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.dw.com/de/trump-vertieft-zerw%C3%BCrfnis-mit-selenskyj-nach-g20-gipfel/a-80239336",
    "titel": "Trump vertieft Zerwürfnis mit Selenskyj nach G20-Gipfel",
@@ -80,17 +104,6 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
-   "titel": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
-   "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-16T11:36:02.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.handelsblatt.com/meinung/kolumnen/geoeconomics-trump-setzt-die-richtigen-themen-berlin-fuehrt-die-falschen-debatten/100278095.html",
    "titel": "Geoeconomics: Trump setzt die richtigen Themen, Berlin führt die falschen Debatten",
    "link": "https://www.handelsblatt.com/meinung/kolumnen/geoeconomics-trump-setzt-die-richtigen-themen-berlin-fuehrt-die-falschen-debatten/100278095.html",
@@ -146,17 +159,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-us-gesandte-zu-russisch-ukrainischem-gefangenenaustausch-eingetroffen/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: US-Gesandte Kushner und Witkoff zu russisch-ukrainischem Gefangenenaustausch in Belarus eingetroffen",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-us-gesandte-zu-russisch-ukrainischem-gefangenenaustausch-eingetroffen/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-16T09:36:41.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Lawrow lobt US-Friedensbemühungen und warnt EU +++ Selenskyj bietet Rückzug bei Kriegsende an +++ US-Unterhändler reisen für Gefangenenaustausch nach Belarus +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
    "id": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
    "titel": "Trump Ends G20 Summit With Criticism of Zelensky and Dinner With Xi",
    "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
@@ -182,7 +184,7 @@
   },
   {
    "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-nach-schwachen-konjunkturdaten-im-minus/100278181.html",
-   "titel": "Dax aktuell: Dax startet mit leichten Verlusten",
+   "titel": "Dax aktuell: Dax fällt erneut unter 25.000 Punkte",
    "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-nach-schwachen-konjunkturdaten-im-minus/100278181.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-16T08:35:53.000Z",
@@ -1036,7 +1038,7 @@
  "quellen": {
   "tagesschau": 11,
   "DW": 12,
-  "Spiegel Wirtschaft": 3,
+  "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 4,
   "Handelsblatt": 7,
   "BBC World": 5,
