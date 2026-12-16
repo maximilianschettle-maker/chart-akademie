@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-16T12:24:12.121Z",
+ "lastUpdated": "2026-12-16T12:33:49.429Z",
  "eintraege": [
+  {
+   "id": "https://www.dw.com/de/trump-vertieft-zerw%C3%BCrfnis-mit-selenskyj-nach-g20-gipfel/a-80239336",
+   "titel": "Trump vertieft Zerwürfnis mit Selenskyj nach G20-Gipfel",
+   "link": "https://www.dw.com/de/trump-vertieft-zerwürfnis-mit-selenskyj-nach-g20-gipfel/a-80239336?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-16T12:23:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Auch wenn in der Abschlusserklärung kein Wort dazu steht: Der Ukraine-Krieg hat die Beratungen der führenden Industriestaaten bestimmt. US-Präsident Trump nutzte die Gelegenheit, den Druck auf Kyjiw weiter zu erhöhen.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/wirtschaft/finanzen/pensionen-anstieg-mehr-pensionaere-100.html",
    "titel": "Pensionen im Öffentlichen Dienst steigen um 4,7 Prozent",
@@ -1020,22 +1031,11 @@
    "maerkte": [],
    "text": "Air Chief Marshall Sir Richard Knighton said there would be \"gaps\" as old equipment was retired and replacements were not ready to be deployed.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/usa-meloni-und-carney-kontern-russland-beim-g20-gipfel/29669594.html",
-   "titel": "+++ G20-Gipfel in USA +++: Meloni und Carney kontern Russland beim G20-Gipfel",
-   "link": "https://www.handelsblatt.com/politik/international/usa-meloni-und-carney-kontern-russland-beim-g20-gipfel/29669594.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-14T19:18:08.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Burnham fordert Putin zur Beendigung des Ukraine-Kriegs auf +++ Xi verurteilt bei G20-Gipfel „Protektionismus“ +++ Trump wirbt auf G20-Gipfel für Investitionen in den USA +++ Der Newsblog.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 11,
-  "DW": 11,
+  "DW": 12,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 4,
   "Handelsblatt": 7,
