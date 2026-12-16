@@ -1,7 +1,40 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-16T18:24:10.037Z",
+ "lastUpdated": "2026-12-16T19:24:10.896Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/16/world/americas/el-salvador-troops-haiti-gangs.html",
+   "titel": "Why Are El Salvador’s Troops Fighting Gangs in Haiti?",
+   "link": "https://www.nytimes.com/2026/12/16/world/americas/el-salvador-troops-haiti-gangs.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-16T19:04:18.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "An offensive against gangs has made El Salvador’s president a hero for some, but has also driven at least 16,000 people from their homes.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/esa-beschliesst-millionenbudget-fuer-eigene-astronautenfluege-ins-all-201780606.html",
+   "titel": "Europäische Raumfahrt: Europa muss auch im All die Wahl behalten können",
+   "link": "https://www.faz.net/aktuell/wirtschaft/esa-beschliesst-millionenbudget-fuer-eigene-astronautenfluege-ins-all-201780606.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-16T18:43:47.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die USA streichen Raumfahrtprogramme, auf die Europa gebaut hat. Die ESA widmet deshalb Geld um. Warum das eine sehr gute Nachricht ist.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/ukraine-selenskyj-angebot-ruecktritt-100.html",
+   "titel": "Neuwahlen in der Ukraine? Putins Dauerthema - und Selenskyjs Konter",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-selenskyj-angebot-ruecktritt-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-16T18:37:22.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die Forderung nach Neuwahlen in der Ukraine gehört zu den Dauerbrennern bei Russlands Präsident Putin. Ebenso oft hat Ukraines Präsident Selenskyj diese angeboten - aber unter Bedingungen, die nicht nur Putin übergeht. Von Eckart Aretz.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
    "titel": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
@@ -999,48 +1032,13 @@
    "maerkte": [],
    "text": "Eigentlich wollte US-Präsident Trump gar nicht so viel über den Krieg in der Ukraine sprechen. Doch beim G20-Gipfel zeigte sich deutlich, wie isoliert Moskau ist. Kanzler Merz griff den russischen Außenminister Lawrow scharf an.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
-   "titel": "Divisions Over War in Ukraine Show as Putin Addresses G20 Summit",
-   "link": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
-   "quelle": "NYT World",
-   "zeit": "2026-12-15T05:29:03.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o",
-   "titel": "US signs trade deals with Vietnam and India at G20",
-   "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-15T04:05:57.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-wie-wird-der-name-ausgesprochen-der-us-chipkonzern-erklaert-es-a-d9559309-44e8-432e-b9de-e222597a377e",
-   "titel": "Nvidia: Wie wird der Name ausgesprochen? Der US-Chipkonzern erklärt es",
-   "link": "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-wie-wird-der-name-ausgesprochen-der-us-chipkonzern-erklaert-es-a-d9559309-44e8-432e-b9de-e222597a377e#ref=rss",
-   "quelle": "Spiegel Wirtschaft",
-   "zeit": "2026-12-15T03:24:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "halbleiter"
-   ],
-   "text": "Wegen der Affären ihres Chefs Jensen Huang war die US-Firma Nvidia zuletzt in aller Munde. Doch richtig aussprechen kann den Namen noch immer nicht jeder. Der Konzern möchte das offenbar ändern.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 12,
   "DW": 12,
   "Spiegel Wirtschaft": 1,
-  "FAZ Wirtschaft": 5,
+  "FAZ Wirtschaft": 6,
   "Handelsblatt": 4,
   "BBC World": 8,
   "NYT World": 19,
