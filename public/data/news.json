@@ -1,7 +1,62 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-16T05:24:20.830Z",
+ "lastUpdated": "2026-12-16T06:24:16.680Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/kommentar/g-20-miami-100.html",
+   "titel": "Kommentar zum G20-Gipfel: Wenig Substanz, aber trotzdem nützlich",
+   "link": "https://www.tagesschau.de/kommentar/g-20-miami-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-16T06:01:06.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Große inhaltliche Beschlüsse hat es beim G20-Gipfel in Miami nicht gegeben. Dafür einen viralen Moment für Kanzler Merz. Und auch darüber hinaus kann die deutsche Delegation mit dem Ergebnis zufrieden sein, meint Samuel Jackisch.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/g20-gipfel-in-den-usa-xi-nutzt-trumps-buehne-fuer-seine-ki-agenda/100277449.html",
+   "titel": "G20-Gipfel in den USA: Xi nutzt Trumps G20-Bühne für seine KI-Agenda",
+   "link": "https://www.handelsblatt.com/politik/international/g20-gipfel-in-den-usa-xi-nutzt-trumps-buehne-fuer-seine-ki-agenda/100277449.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-16T06:00:12.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Bei einem gemeinsamen Abendessen pflegen Xi und Trump ihre öffentlich zelebrierte Männerbekanntschaft. Doch die Differenzen werden dadurch nur mühsam verdeckt.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
+   "titel": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+   "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-16T05:53:15.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.dw.com/de/kuba-bereitet-trump-den-n%C3%A4chsten-regimewechsel-vor/a-80231455",
+   "titel": "Kuba: Bereitet Trump den nächsten Regimewechsel vor?",
+   "link": "https://www.dw.com/de/kuba-bereitet-trump-den-nächsten-regimewechsel-vor/a-80231455?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-16T05:51:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Angeblich drängen die USA Kubas Führung zum Gang ins Exil. Gleichzeitig verdichten sich Hinweise auf eine Militäroperation. Will Donald Trump in Havanna wiederholen, was ihm in Caracas gelang? Fünf Fragen und Antworten.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
+   "titel": "G20 Live Updates: Trump Ends Summit With Criticism of Zelensky and Dinner With Xi",
+   "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
+   "quelle": "NYT World",
+   "zeit": "2026-12-16T05:50:51.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "President Trump blamed the Ukrainian president for the ongoing war against Russia and said he would discuss “A.I. guidelines” with the Chinese leader.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/deutschlands-energieverbrauch-faellt-auf-rekordtief-accg-201779794.html",
    "titel": "gestiegene Ölpreise: Deutschlands Energieverbrauch fällt auf Rekordtief",
@@ -24,28 +79,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Severe energy shortfalls are hitting the country, a major gas producer, as war compounds decades of policy missteps and underinvestment.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
-   "titel": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-   "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-16T04:49:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-   "titel": "G20 Live Updates: Trump Ends Summit With Criticism of Zelensky and Dinner With Xi",
-   "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-   "quelle": "NYT World",
-   "zeit": "2026-12-16T04:47:29.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "President Trump blamed the Ukrainian president for the ongoing war against Russia and said he would discuss “A.I. guidelines” with the Chinese leader.",
    "sprache": "en"
   },
   {
@@ -189,17 +222,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "In der Ukraine konnten wehrpflichtige Arbeitnehmer bislang einen Aufschub bei der Mobilmachung beantragen. Doch nun verschärft die Regierung die Kriterien dafür. Zehntausende Männer dürften davon betroffen sein.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/kuba-bereitet-trump-den-n%C3%A4chsten-regimewechsel-vor/a-80231455",
-   "titel": "Kuba: Bereitet Trump den nächsten Regimewechsel vor?",
-   "link": "https://www.dw.com/de/kuba-bereitet-trump-den-nächsten-regimewechsel-vor/a-80231455?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-15T19:46:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Angeblich drängen die USA Kubas Führung zum Gang ins Exil. Gleichzeitig verdichten sich Hinweise auf eine Militäroperation. Will Donald Trump in Havanna wiederholen, was ihm in Caracas gelang? Fünf Fragen und Antworten.",
    "sprache": "de"
   },
   {
@@ -1016,37 +1038,13 @@
    "maerkte": [],
    "text": "Vietnamese officials have been trying to secure a trade deal that would preserve Vietnam’s edge over other manufacturing hubs in Southeast Asia.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/russland-feuerpause-feiertage-ukraine-100.html",
-   "titel": "Putin kündigt mehrere Feuerpausen im Krieg gegen die Ukraine an",
-   "link": "https://www.tagesschau.de/ausland/europa/russland-feuerpause-feiertage-ukraine-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-14T15:53:01.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Dreimal sollen die Waffen im russischen Krieg gegen die Ukraine ruhen: Nach Feuerpausen zum Jahreswechsel hat Präsident Putin nun auch eine über das westliche Weihnachten angekündigt - unter der Bedingung, dass die Ukraine mitmacht.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-indizes-legen-zum-handelsstart-zu/100277649.html",
-   "titel": "Wall Street: US-Indizes legen zum Handelsstart zu",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-indizes-legen-zum-handelsstart-zu/100277649.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-14T15:18:56.000Z",
-   "kategorie": "politik",
-   "maerkte": [
-    "aktien"
-   ],
-   "text": "Die Abwendung eines US-Shutdowns sorgt für Erleichterung an den Börsen. Doch die Ruhe in Washington dürfte nicht lange anhalten. Schon bald könnte das nächste Haushaltsproblem drohen.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 12,
-  "DW": 13,
+  "tagesschau": 13,
+  "DW": 12,
   "Spiegel Wirtschaft": 4,
-  "FAZ Wirtschaft": 6,
+  "FAZ Wirtschaft": 5,
   "Handelsblatt": 6,
   "BBC World": 5,
   "NYT World": 15,
