@@ -1,7 +1,56 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-16T16:24:13.451Z",
+ "lastUpdated": "2026-12-16T17:24:20.351Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-nach-schwachen-konjunkturdaten-im-minus/100278181.html",
+   "titel": "Dax aktuell: Dax schließt erneut unter 25.000 Punkten",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-nach-schwachen-konjunkturdaten-im-minus/100278181.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-16T16:49:12.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "oel",
+    "aktien"
+   ],
+   "text": "Ein Rückgang der Einkaufsmanagerindizes lastete auf der ohnehin schwachen Börsenstimmung. Die Ölpreise stabilisieren sich derweil auf vergleichsweise niedrigem Niveau.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
+   "titel": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
+   "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-16T16:46:13.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/damen-fordert-2-3-milliarden-euro-niederlaendische-werft-klagt-in-fregattenstreit-gegen-den-bund-201781436.html",
+   "titel": "Kriegsschiffe: Niederländische Werft klagt im Fregattenstreit gegen den Bund",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/damen-fordert-2-3-milliarden-euro-niederlaendische-werft-klagt-in-fregattenstreit-gegen-den-bund-201781436.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-16T16:39:07.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "Der Bund zog einen Auftrag für Kriegsschiffe zurück, weil die Damen-Werft nach seiner Darstellung zu spät und zu teuer liefere. Das Unternehmen geht vor Gericht und fordert 2,3 Milliarden Euro. Und das ist erst der Anfang.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/innenpolitik/hubertus-heil-spd-vorsitz-100.html",
+   "titel": "SPD-Vorsitz: Mit Heil gegen die Langeweile?",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/hubertus-heil-spd-vorsitz-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-16T16:31:34.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Er war schon Generalsekretär und Vize-Fraktionschef der SPD - jetzt soll Hubertus Heil neben Manuela Schwesig an die Parteispitze rücken. Wofür steht der Mann, der seit 1988 Mitglied der SPD ist? Von Georg Schwarte.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/ckj05l606jggo",
    "titel": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
@@ -224,20 +273,6 @@
     "eurusd"
    ],
    "text": "Eine außergewöhnlich ruhige Hurrikansaison lässt die Versicherer im Jahr 2026 glimpflich davonkommen. Europa war jedoch von verschiedenen Extremwetterereignissen betroffen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-nach-schwachen-konjunkturdaten-im-minus/100278181.html",
-   "titel": "Dax aktuell: Dax fällt erneut unter 25.000 Punkte",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-nach-schwachen-konjunkturdaten-im-minus/100278181.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-16T08:35:53.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "oel",
-    "aktien"
-   ],
-   "text": "Ein Rückgang der Einkaufsmanagerindizes lastet auf der ohnehin schwachen Börsenstimmung. Die Ölpreise stabilisieren sich derweil auf vergleichsweise niedrigem Niveau.",
    "sprache": "de"
   },
   {
@@ -998,48 +1033,15 @@
    "maerkte": [],
    "text": "David Lisnard, a conservative, has shot up in the polls for next year’s presidential election. Supporters say he is the candidate likeliest to defeat the far right.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o",
-   "titel": "Teenager pleads not guilty to murder of chef in New York subway attack",
-   "link": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-14T22:25:15.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Naizaya Gaddist will be tried as an adult in criminal court, while the other two suspects, aged 13 and 15, will face charges in family court.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/usa-usa-schliessen-milliardenschwere-handelsabkommen-mit-indien-und-vietnam/29669594.html",
-   "titel": "+++ G20-Gipfel in USA +++: USA schließen milliardenschwere Handelsabkommen mit Indien und Vietnam",
-   "link": "https://www.handelsblatt.com/politik/international/usa-usa-schliessen-milliardenschwere-handelsabkommen-mit-indien-und-vietnam/29669594.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-14T22:21:00.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Meloni und Carney kontern Russland beim G20-Gipfel +++ Burnham fordert Putin zur Beendigung des Ukraine-Kriegs auf +++ Xi verurteilt bei G20-Gipfel „Protektionismus“ +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/videos/c9143dddyrlno",
-   "titel": "Diplomacy and Trump branding collide at G20 summit",
-   "link": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-14T21:38:18.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
-   "sprache": "en"
   }
  ],
  "quellen": {
   "tagesschau": 12,
   "DW": 12,
   "Spiegel Wirtschaft": 1,
-  "FAZ Wirtschaft": 4,
+  "FAZ Wirtschaft": 5,
   "Handelsblatt": 3,
-  "BBC World": 7,
+  "BBC World": 8,
   "NYT World": 17,
   "EIA Today in Energy": 0
  }
