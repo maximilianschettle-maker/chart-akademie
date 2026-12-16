@@ -1,13 +1,48 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-16T04:24:11.512Z",
+ "lastUpdated": "2026-12-16T05:24:20.830Z",
  "eintraege": [
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/deutschlands-energieverbrauch-faellt-auf-rekordtief-accg-201779794.html",
+   "titel": "gestiegene Ölpreise: Deutschlands Energieverbrauch fällt auf Rekordtief",
+   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/deutschlands-energieverbrauch-faellt-auf-rekordtief-accg-201779794.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-16T05:17:09.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "Deutschland verbraucht so wenig Energie wie seit der Wiedervereinigung nicht mehr. Doch der Rückgang verteilt sich höchst unterschiedlich auf die Energieträger. Die Erneuerbaren steigern ihren Anteil.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
+   "titel": "Rich in Gas but Short on Power, a Battered Iran Faces a Winter Crisis",
+   "link": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-16T05:01:07.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Severe energy shortfalls are hitting the country, a major gas producer, as war compounds decades of policy missteps and underinvestment.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
+   "titel": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+   "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-16T04:49:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
    "titel": "G20 Live Updates: Trump Ends Summit With Criticism of Zelensky and Dinner With Xi",
    "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
    "quelle": "NYT World",
-   "zeit": "2026-12-16T04:03:02.000Z",
+   "zeit": "2026-12-16T04:47:29.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "President Trump blamed the Ukrainian president for the ongoing war against Russia and said he would discuss “A.I. guidelines” with the Chinese leader.",
@@ -34,17 +69,6 @@
    "maerkte": [],
    "text": "Ein offener Schlagabtausch zwischen europäischen und russischen Vertretern in Miami schürt Hoffnungen auf eine Wende im Ukrainekrieg. Nur in Moskau und Washington will das niemand hören.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
-   "titel": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-   "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-16T02:34:59.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
-   "sprache": "en"
   },
   {
    "id": "https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html",
@@ -92,7 +116,7 @@
   },
   {
    "id": "https://www.handelsblatt.com/politik/deutschland/g20-das-sind-die-fuenf-lehren-des-g20-gipfels-in-miami/100278093.html",
-   "titel": "G20: Die erwartete Trump-Show und einige unerwartet konkrete Ergebnisse: Fünf Lehren des G20-Gipfels in Miami",
+   "titel": "G20: Die Trump-Show und einige unerwartet konkrete Ergebnisse: Fünf Lehren des G20-Gipfels in Miami",
    "link": "https://www.handelsblatt.com/politik/deutschland/g20-das-sind-die-fuenf-lehren-des-g20-gipfels-in-miami/100278093.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-15T22:03:26.000Z",
@@ -122,6 +146,17 @@
    "maerkte": [],
    "text": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-bietet-persoenlichen-rueckzug-bei-kriegsende-an/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Selenskyj bietet Rückzug aus dem Amt bei Kriegsende an",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-bietet-persoenlichen-rueckzug-bei-kriegsende-an/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-15T20:54:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "US-Unterhändler reisen für Gefangenenaustausch nach Belarus +++ Macron und Selenskyj beraten über Raketenabwehrsystem +++ UN wirft Russland Kriegsverbrechen vor +++ Der Newsblog.",
+   "sprache": "de"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-bietet-rueckzug-bei-kriegsende-an/27982126.html",
@@ -226,7 +261,7 @@
   },
   {
    "id": "https://www.dw.com/de/krieg-im-sudan-eine-internationale-und-humanit%C3%A4re-trag%C3%B6die/a-80230531",
-   "titel": "Krieg im Sudan, eine internationale und humanitäre Tragödie",
+   "titel": "Krieg im Sudan: Eine internationale und humanitäre Tragödie",
    "link": "https://www.dw.com/de/krieg-im-sudan-eine-internationale-und-humanitäre-tragödie/a-80230531?maca=de-rss-de-all-1119-xml-mrss",
    "quelle": "DW",
    "zeit": "2026-12-15T16:58:00.000Z",
@@ -1005,50 +1040,16 @@
    ],
    "text": "Die Abwendung eines US-Shutdowns sorgt für Erleichterung an den Börsen. Doch die Ruhe in Washington dürfte nicht lange anhalten. Schon bald könnte das nächste Haushaltsproblem drohen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs",
-   "titel": "Vietnam’s leader courts Trump to try to head off steep tariffs.",
-   "link": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs",
-   "quelle": "NYT World",
-   "zeit": "2026-12-14T15:06:47.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
-   "titel": "Families of Detained Scholars in China Look to Trump",
-   "link": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-14T15:06:15.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "President Trump and Xi Jinping will meet on Monday at the Group of 20 summit in Miami. Despite each country’s efforts to court the other’s scientists, they are both arresting scholars on seemingly flimsy charges.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/was-ist-aus-den-eu-coronafonds-geworden-573-milliarden-euro-mit-gemischter-bilanz-201694400.html",
-   "titel": "Corona-Schulden der EU: Die Politik maximaler Ausgaben",
-   "link": "https://www.faz.net/aktuell/wirtschaft/was-ist-aus-den-eu-coronafonds-geworden-573-milliarden-euro-mit-gemischter-bilanz-201694400.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-14T14:37:33.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "eurusd"
-   ],
-   "text": "Es war eine Premiere: Für Nothilfen in der Corona-Pandemie nahm die Europäische Union erstmals gemeinsam Kredite auf, mehr als 570 Milliarden Euro. Was hat der Corona-Fonds gebracht?",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 12,
   "DW": 13,
   "Spiegel Wirtschaft": 4,
-  "FAZ Wirtschaft": 5,
+  "FAZ Wirtschaft": 6,
   "Handelsblatt": 6,
   "BBC World": 5,
-  "NYT World": 14,
+  "NYT World": 15,
   "EIA Today in Energy": 0
  }
 }
