@@ -1,13 +1,13 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-16T03:24:11.122Z",
+ "lastUpdated": "2026-12-16T04:24:11.512Z",
  "eintraege": [
   {
    "id": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
    "titel": "G20 Live Updates: Trump Ends Summit With Criticism of Zelensky and Dinner With Xi",
    "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
    "quelle": "NYT World",
-   "zeit": "2026-12-16T03:05:43.000Z",
+   "zeit": "2026-12-16T04:03:02.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "President Trump blamed the Ukrainian president for the ongoing war against Russia and said he would discuss “A.I. guidelines” with the Chinese leader.",
@@ -37,13 +37,13 @@
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
-   "titel": "Trump closes G20 summit by defending relationship with Putin",
+   "titel": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
    "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
    "quelle": "BBC World",
    "zeit": "2026-12-16T02:34:59.000Z",
-   "kategorie": "politik",
+   "kategorie": "konflikte",
    "maerkte": [],
-   "text": "The two-day summit exposed differences between the US and its allies over a host of issues. The G20 will now head to the UK to host next year's gathering.",
+   "text": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
    "sprache": "en"
   },
   {
@@ -189,6 +189,17 @@
    "kategorie": "politik",
    "maerkte": [],
    "text": "Nach der Rentenreform verschiebt die schwarz-rote Koalition zwei weitere wichtige Reformvorhaben in das kommende Jahr. Zu den neuen Regelungen bei der Einkommensteuer als auch beim Arbeitsrecht gab es keine Einigung.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/usa-trump-empfaengt-xi-jinping-zum-abendessen/29669594.html",
+   "titel": "+++ G20-Gipfel in USA +++: Trump empfängt Xi Jinping zum Abendessen",
+   "link": "https://www.handelsblatt.com/politik/international/usa-trump-empfaengt-xi-jinping-zum-abendessen/29669594.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-15T17:38:45.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Lawrow holt zu Gegenattacke gegen Merz aus +++ Lawrow bestätigt Scheitern des Diesel-Deals mit den USA +++ Erstmals G20-Erklärung ohne ein Wort zum Klimawandel +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -1028,17 +1039,6 @@
    ],
    "text": "Es war eine Premiere: Für Nothilfen in der Corona-Pandemie nahm die Europäische Union erstmals gemeinsam Kredite auf, mehr als 570 Milliarden Euro. Was hat der Corona-Fonds gebracht?",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/afrika/suedafrika-gipfel-industriestaaten-ausschluss-100.html",
-   "titel": "Südafrika von G20-Gipfel ausgeladen: Frust beim Gründungsmitglied",
-   "link": "https://www.tagesschau.de/ausland/afrika/suedafrika-gipfel-industriestaaten-ausschluss-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-14T14:23:04.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "1999 wurden die G20 gegründet - auch von Südafrika. Doch vom aktuellen Gipfel der Mitglieder wurde das Land ausgeladen. Zu groß sind die Zerwürfnisse mit der Regierung von US-Präsident Trump. Experten sehen auch noch andere Gründe. Von S. U",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1046,7 +1046,7 @@
   "DW": 13,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 5,
-  "Handelsblatt": 7,
+  "Handelsblatt": 6,
   "BBC World": 5,
   "NYT World": 14,
   "EIA Today in Energy": 0
