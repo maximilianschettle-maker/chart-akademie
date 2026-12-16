@@ -1,16 +1,60 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-16T22:24:11.100Z",
+ "lastUpdated": "2026-12-16T23:24:15.093Z",
  "eintraege": [
   {
    "id": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
    "titel": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
    "link": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-16T21:23:32.000Z",
+   "zeit": "2026-12-16T23:18:03.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The two American envoys are seeking to show results in peace talks after criticism that they have been too soft on Russia.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/16/world/asia/japan-france-same-sex-marriage.html",
+   "titel": "One Couple’s Fight for Same-Sex Marriage Recognition in Japan",
+   "link": "https://www.nytimes.com/2026/12/16/world/asia/japan-france-same-sex-marriage.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-16T23:15:04.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "A court in Japan, where same-sex marriages are not legal, ordered a city to register one from France. The case is part of a wider debate over marriage equality.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html",
+   "titel": "They’re No Longer Bowing Before Trump at Home or Abroad",
+   "link": "https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-16T22:41:31.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "There was a subtle but notable shift in the interactions among President Trump and his guests at the G20 summit, many of whom made it clear they believed the United States was on the wrong course.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html",
+   "titel": "Canada’s Spy Chief Sees Signs of Iran in Toronto Shootings",
+   "link": "https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-16T22:23:28.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Dan Rogers, director of the Canadian Security Intelligence Service, pointed to Tehran for attacks on synagogues, Jewish businesses and the U.S. Consulate, saying investigations were continuing.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o",
+   "titel": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
+   "link": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-16T21:30:21.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month.",
    "sprache": "en"
   },
   {
@@ -540,17 +584,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.nytimes.com/2026/12/16/world/asia/japan-france-same-sex-marriage.html",
-   "titel": "One Couple’s Fight for Same-Sex Marriage Recognition in Japan",
-   "link": "https://www.nytimes.com/2026/12/16/world/asia/japan-france-same-sex-marriage.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-16T05:01:07.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "A court in Japan, where same-sex marriages are not legal, ordered a city to register one from France. The case is part of a wider debate over marriage equality.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-manuela-schwesig-droht-der-schulz-zug/100277660.html",
    "titel": "Kommentar: Manuela Schwesig droht der Schulz-Zug",
    "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-manuela-schwesig-droht-der-schulz-zug/100277660.html",
@@ -997,43 +1030,6 @@
    ],
    "text": "Kneipe, Friseur, Supermarkt: Nach der Einführung des Euro als Bargeld 2002 hatten viele den Eindruck, alles sei teurer geworden. Das Statistische Bundesamt hat nachgerechnet – und sieht dafür keine Belege.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/einkommenssteuer-union-rechnet-dieses-jahr-nicht-mehr-mit-einer-einigung/100277890.html",
-   "titel": "Koalition: Union rechnet nicht mehr mit Beschluss zur Einkommensteuerreform in diesem Jahr",
-   "link": "https://www.handelsblatt.com/politik/deutschland/einkommenssteuer-union-rechnet-dieses-jahr-nicht-mehr-mit-einer-einigung/100277890.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-15T09:34:09.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Union und SPD haben sich bislang nicht auf die geplanten Entlastungen für Millionen Bürger verständigt. Selbst eine abgespeckte Version der Reform dürfte in dieser Woche nicht mehr kommen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/g20-merz-verbindet-klartext-mit-dialog-angebot-an-russland/a-80226757",
-   "titel": "G20: Merz verbindet Klartext mit Dialog-Angebot an Russland",
-   "link": "https://www.dw.com/de/g20-merz-verbindet-klartext-mit-dialog-angebot-an-russland/a-80226757?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-15T09:30:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Mit Blick auf den Ukraine-Krieg geht der Kanzler beim G20-Gipfel in Florida den russischen Präsidenten Putin hart an - streckt aber auch die Hand aus.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-oracle-100.html",
-   "titel": "Marktbericht: Verhaltene Stimmung vor dem EZB-Zinsentscheid",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-oracle-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-15T09:13:13.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "oel",
-    "eurusd",
-    "aktien"
-   ],
-   "text": "Der DAX fällt zum Handelsstart leicht zurück. Dabei könnten gute Oracle-Zahlen und der niedrige Ölpreis eigentlich für positive Impulse sorgen. Offenbar bremst aber der EZB-Zinsentscheid.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1042,8 +1038,8 @@
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 6,
   "Handelsblatt": 4,
-  "BBC World": 8,
-  "NYT World": 19,
+  "BBC World": 9,
+  "NYT World": 21,
   "EIA Today in Energy": 0
  }
 }
