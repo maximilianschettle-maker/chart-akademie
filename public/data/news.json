@@ -1,31 +1,89 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-16T17:24:20.351Z",
+ "lastUpdated": "2026-12-16T18:24:10.037Z",
  "eintraege": [
   {
+   "id": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
+   "titel": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
+   "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-16T18:08:21.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/handel-eu-und-indien-besiegeln-die-mutter-aller-abkommen/100278040.html",
+   "titel": "Handel: EU und Indien besiegeln die „Mutter aller Abkommen“",
+   "link": "https://www.handelsblatt.com/politik/handel-eu-und-indien-besiegeln-die-mutter-aller-abkommen/100278040.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-16T17:53:35.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "Europas Exporteure sollen durch das Freihandelsabkommen bis zu vier Milliarden Euro im Jahr an Zöllen sparen. Drei deutsche Schlüsselbranchen dürften besonders profitieren.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo",
+   "titel": "Florida couple charged after pet raccoon kills baby at nursery",
+   "link": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-16T17:46:06.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html",
+   "titel": "Thousands Flee by Sea as Haiti Gang Raid Unravels",
+   "link": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-16T17:45:29.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "A massive anti-gang offensive in Carrefour failed to protect its half million civilians, many of whom are risking their lives in an attempt to escape.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/16/world/americas/why-are-el-salvadors-troops-fighting-gangs-in-haiti.html",
+   "titel": "Why Are El Salvador’s Troops Fighting Gangs in Haiti?",
+   "link": "https://www.nytimes.com/2026/12/16/world/americas/why-are-el-salvadors-troops-fighting-gangs-in-haiti.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-16T17:37:46.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "An offensive against gangs has made El Salvador’s president a hero for some, but has also driven at least 16,000 people from their homes.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
+   "titel": "Israeli Fire Kills Two Peacekeepers in Southern Syria, U.N. Says",
+   "link": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-16T17:23:37.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The Israeli military said it had inadvertently fired an artillery shell at a U.N. facility. Israel’s new prime minister, Gadi Eisenkot, expressed regret and ordered an investigation.",
+   "sprache": "en"
+  },
+  {
    "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-nach-schwachen-konjunkturdaten-im-minus/100278181.html",
-   "titel": "Dax aktuell: Dax schließt erneut unter 25.000 Punkten",
+   "titel": "Dax aktuell: Dax schließt erneut unter 25.000 Punkten – Rüstungs-Aktie größter Verlierer",
    "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-nach-schwachen-konjunkturdaten-im-minus/100278181.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-16T16:49:12.000Z",
    "kategorie": "energie",
    "maerkte": [
     "oel",
+    "ruestung",
     "aktien"
    ],
    "text": "Ein Rückgang der Einkaufsmanagerindizes lastete auf der ohnehin schwachen Börsenstimmung. Die Ölpreise stabilisieren sich derweil auf vergleichsweise niedrigem Niveau.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
-   "titel": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
-   "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-16T16:46:13.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
-   "sprache": "en"
   },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/damen-fordert-2-3-milliarden-euro-niederlaendische-werft-klagt-in-fregattenstreit-gegen-den-bund-201781436.html",
@@ -104,17 +162,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo",
-   "titel": "Florida couple charged after pet raccoon kills baby at nursery",
-   "link": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-16T14:08:06.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
    "sprache": "en"
   },
   {
@@ -987,52 +1034,6 @@
    ],
    "text": "Wegen der Affären ihres Chefs Jensen Huang war die US-Firma Nvidia zuletzt in aller Munde. Doch richtig aussprechen kann den Namen noch immer nicht jeder. Der Konzern möchte das offenbar ändern.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/militaer-chinas-armee-gute-show-aber-wenig-erfahrung-im-kampfeinsatz/100275985.html",
-   "titel": "Militär: Chinas Armee – gute Show, aber wenig Erfahrung im Kampfeinsatz",
-   "link": "https://www.handelsblatt.com/politik/international/militaer-chinas-armee-gute-show-aber-wenig-erfahrung-im-kampfeinsatz/100275985.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-15T03:00:36.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "Auf der Airshow in Zhuhai zeigte Peking Kriegsschiffe, Kampfjets und humanoide Kampfroboter. Doch Korruption bremst die Rüstungsindustrie. Wie leistungsfähig ist Chinas Militär bereits?",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/handelsabkommen-usa-indien-vietnam-100.html",
-   "titel": "USA schließen milliardenschwere Handelsabkommen mit Indien und Vietnam",
-   "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/handelsabkommen-usa-indien-vietnam-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-15T01:58:05.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Am Wochenende verkündeten Kanada und Indien überraschend ein Freihandelsabkommen. Nun ziehen die USA nach. Am Rande des G20-Gipfels verkündete US-Präsident Trump neue Abkommen - und davon gleich mehrere.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo",
-   "titel": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-   "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-15T00:57:29.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html",
-   "titel": "From the French Riviera, the Mayor of Cannes Shakes Up France’s Election",
-   "link": "https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-14T22:36:39.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "David Lisnard, a conservative, has shot up in the polls for next year’s presidential election. Supporters say he is the candidate likeliest to defeat the far right.",
-   "sprache": "en"
   }
  ],
  "quellen": {
@@ -1040,9 +1041,9 @@
   "DW": 12,
   "Spiegel Wirtschaft": 1,
   "FAZ Wirtschaft": 5,
-  "Handelsblatt": 3,
+  "Handelsblatt": 4,
   "BBC World": 8,
-  "NYT World": 17,
+  "NYT World": 19,
   "EIA Today in Energy": 0
  }
 }
