@@ -1,7 +1,57 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-17T09:24:09.404Z",
+ "lastUpdated": "2026-12-17T10:03:26.557Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
+   "titel": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
+   "link": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-17T10:03:22.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "eurusd",
+    "gold"
+   ],
+   "text": "Gold is a financial lifeline for Tehran. Iran’s central bank, military financiers and companies tied to the supreme leader import the precious metal in bulk.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+   "titel": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
+   "link": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-17T09:59:35.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Ms. Duterte, a scion of a powerful political family, is likely to be ousted after the Philippine Senate convicted her of amassing unexplained wealth.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.dw.com/de/trump-legt-veto-gegen-epstein-gesetz-ein/a-80247769",
+   "titel": "Trump legt Veto gegen Epstein-Gesetz ein",
+   "link": "https://www.dw.com/de/trump-legt-veto-gegen-epstein-gesetz-ein/a-80247769?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-17T09:45:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Aufarbeitung des Skandals um den gestorbenen Sexualstraftäter lässt den US-Präsidenten nicht los. Trump war einst selbst mit Jeffrey Epstein befreundet, distanzierte sich aber später von ihm.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.spiegel.de/wirtschaft/unternehmen/iran-krieg-oelpreis-steigt-wieder-auf-fast-90-dollar-a-24f2f9ea-0463-4a33-9f62-56afaeb4a804",
+   "titel": "Iran-Krieg: Ölpreis steigt wieder auf fast 90 Dollar",
+   "link": "https://www.spiegel.de/wirtschaft/unternehmen/iran-krieg-oelpreis-steigt-wieder-auf-fast-90-dollar-a-24f2f9ea-0463-4a33-9f62-56afaeb4a804#ref=rss",
+   "quelle": "Spiegel Wirtschaft",
+   "zeit": "2026-12-17T09:31:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "oel",
+    "eurusd"
+   ],
+   "text": "Im Nahen Osten sind erneut zwei Tanker von Drohnen angegriffen worden. Der Preis für Rohöl legt umgehend um mehrere Prozentpunkte zu.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o",
    "titel": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
@@ -25,19 +75,8 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
-   "titel": "Philippine Vice President Sara Duterte Awaits Impeachment Verdict",
-   "link": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-17T07:29:10.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Sara Duterte, a front-runner for the presidential election in 2028, could be ousted if the Senate convicts her of amassing unexplained wealth.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.handelsblatt.com/politik/deutschland/bundesregierung-in-der-union-diskutieren-sie-nun-ueber-ein-reform-ultimatum/100278204.html",
-   "titel": "Bundesregierung: Reformen oder Koalitionsende? In der Union diskutieren sie nun über ein Ultimatum an die SPD",
+   "titel": "Bundesregierung: Reformen oder Koalitionsende? Unionsfraktion diskutiert über Ultimatum an SPD",
    "link": "https://www.handelsblatt.com/politik/deutschland/bundesregierung-in-der-union-diskutieren-sie-nun-ueber-ein-reform-ultimatum/100278204.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-17T07:21:12.000Z",
@@ -388,6 +427,17 @@
     "aktien"
    ],
    "text": "Ein Rückgang der Einkaufsmanagerindizes lastete auf der ohnehin schwachen Börsenstimmung. Die Ölpreise stabilisieren sich derweil auf vergleichsweise niedrigem Niveau.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/76-empfehlungen-wie-das-gesundheitssystem-bezahlbar-bleiben-soll-201780746.html",
+   "titel": "Reform des Gesundheitssystems: Hausärzte: „Viele gute Vorschläge“ – Pharmabranche: „Angriff auf Versorgung“",
+   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/76-empfehlungen-wie-das-gesundheitssystem-bezahlbar-bleiben-soll-201780746.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-16T16:47:57.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Fachleute legen der Regierung einen Reformkatalog vor. Das Gesundheitssystem soll effizienter werden – und vor allem: bezahlbar bleiben. So reagieren die Betroffenen.",
    "sprache": "de"
   },
   {
@@ -975,63 +1025,16 @@
    ],
    "text": "More than half a century of central planning left Cuba’s agriculture sector fragile. U.S. sanctions, and now an oil blockade, have collapsed food production to a wartime scale.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-128.html",
-   "titel": "Großer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-128.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-15T16:06:33.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Es soll der größte Austausch seit Kriegsbeginn werden: Insgesamt mehr als 3.000 Kriegsgefangene wollen Russland und die Ukraine bis morgen übergeben. In einer ersten Phase wurden nun jeweils 500 Menschen freigelassen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo",
-   "titel": "Israel and EU's top diplomats promise to repair strained relations",
-   "link": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-15T14:46:47.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/g20-deutschland-und-usa-wollen-ukraine-verhandlungen-in-gang-bringen/100277865.html",
-   "titel": "G20: „Trump und ich haben ausführlich gesprochen“ – Deutschland und USA starten Ukraine-Initiative",
-   "link": "https://www.handelsblatt.com/politik/international/g20-deutschland-und-usa-wollen-ukraine-verhandlungen-in-gang-bringen/100277865.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-15T14:43:45.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Donald Trump veranstaltet den G20-Gipfel als Ego-Show. Bis Kanzler Friedrich Merz auf den Plan tritt und Russland scharf attackiert. Nun soll eine neue Initiative starten.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/verteidigung-deutschland-schliesst-neuen-milliarden-ruestungsdeal-mit-israel/100277843.html",
-   "titel": "Verteidigung: 6,4 Milliarden Euro: Deutschland schließt den nächsten großen Rüstungsdeal mit Israel",
-   "link": "https://www.handelsblatt.com/politik/deutschland/verteidigung-deutschland-schliesst-neuen-milliarden-ruestungsdeal-mit-israel/100277843.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-15T14:32:23.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "eurusd",
-    "ruestung"
-   ],
-   "text": "Der israelische Rüstungskonzern Elbit soll der Bundeswehr beim Aufbau einer leistungsfähigen Raketenartillerie helfen. Davon profitieren auch deutsche Unternehmen.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 10,
   "DW": 10,
-  "Spiegel Wirtschaft": 1,
-  "FAZ Wirtschaft": 4,
+  "Spiegel Wirtschaft": 2,
+  "FAZ Wirtschaft": 5,
   "Handelsblatt": 2,
-  "BBC World": 10,
-  "NYT World": 24,
+  "BBC World": 9,
+  "NYT World": 23,
   "EIA Today in Energy": 0
  }
 }
