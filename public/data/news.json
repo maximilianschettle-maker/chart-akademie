@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-17T02:24:07.660Z",
+ "lastUpdated": "2026-12-17T03:24:15.170Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
+   "titel": "Witnessing a Russia-Ukraine Prisoner Swap",
+   "link": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-17T03:04:41.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Anton Troianovski, our global affairs correspondent, flew to Gomel, Belarus, to witness the biggest prisoner-of-war exchange in the Russia-Ukraine war. The exchange began on Tuesday and is expected to continue later this month. Each side is",
+   "sprache": "en"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
    "titel": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
@@ -22,17 +33,6 @@
    "kategorie": "politik",
    "maerkte": [],
    "text": "In reviewing the past year, Prime Minister Mark Carney of Canada said that he was working to make sure that no single nation, particularly the U.S., will hold ‘leverage’ over his country.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
-   "titel": "Witnessing a Russia-Ukraine Prisoner Swap",
-   "link": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-16T23:36:22.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Anton Troianovski, our global affairs correspondent, flew to Gomel, Belarus, to witness the biggest prisoner-of-war exchange in the Russia-Ukraine war. The exchange began on Tuesday and is expected to continue later this month. Each side is",
    "sprache": "en"
   },
   {
@@ -1037,7 +1037,7 @@
   "DW": 11,
   "Spiegel Wirtschaft": 1,
   "FAZ Wirtschaft": 6,
-  "Handelsblatt": 4,
+  "Handelsblatt": 3,
   "BBC World": 9,
   "NYT World": 23,
   "EIA Today in Energy": 0
