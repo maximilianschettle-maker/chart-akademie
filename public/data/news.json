@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-17T15:24:18.442Z",
+ "lastUpdated": "2026-12-17T16:24:11.642Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/unternehmen/industrie/ruestung-wie-ein-drohnenbauer-im-visier-moskaus-um-millionen-wirbt/100278209.html",
+   "titel": "Deep Read: Wie ein Drohnenbauer im Visier Moskaus um Millionen wirbt",
+   "link": "https://www.handelsblatt.com/unternehmen/industrie/ruestung-wie-ein-drohnenbauer-im-visier-moskaus-um-millionen-wirbt/100278209.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-17T16:21:20.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Stefan Thumann lebt nach mutmaßlichen Anschlagsplänen im Versteck. Für seine Firma Donaustahl will er nun erneut Millionen von Kleinanlegern einsammeln. Wie sicher ist dieses Investment?",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/afrika/baobabs-schmuggel-pflanzung-100.html",
    "titel": "Spektakulärer Schmuggelfall: Fünf gestohlene Baobabs wieder eingepflanzt",
@@ -1018,27 +1029,16 @@
    "maerkte": [],
    "text": "US-Unterhändler reisen für Gefangenenaustausch nach Belarus +++ Macron und Selenskyj beraten über Raketenabwehrsystem +++ UN wirft Russland Kriegsverbrechen vor +++ Der Newsblog.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/ukraine-krieg-wie-kyjiw-die-mobilmachung-ankurbeln-will/a-80230525",
-   "titel": "Ukraine-Krieg: Wie Kyjiw die Mobilmachung ankurbeln will",
-   "link": "https://www.dw.com/de/ukraine-krieg-wie-kyjiw-die-mobilmachung-ankurbeln-will/a-80230525?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-15T20:21:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "In der Ukraine konnten wehrpflichtige Arbeitnehmer bislang einen Aufschub bei der Mobilmachung beantragen. Doch nun verschärft die Regierung die Kriterien dafür. Zehntausende Männer dürften davon betroffen sein.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 7,
-  "DW": 9,
+  "tagesschau": 6,
+  "DW": 8,
   "Spiegel Wirtschaft": 4,
-  "FAZ Wirtschaft": 4,
+  "FAZ Wirtschaft": 3,
   "Handelsblatt": 2,
-  "BBC World": 7,
-  "NYT World": 23,
+  "BBC World": 6,
+  "NYT World": 21,
   "EIA Today in Energy": 1
  }
 }
