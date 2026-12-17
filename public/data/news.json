@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-17T08:24:26.330Z",
+ "lastUpdated": "2026-12-17T09:24:09.404Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o",
+   "titel": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+   "link": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-17T09:14:43.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-schwesig-100.html",
+   "titel": "Schwesig stellt sich hinter Koalition und Kanzler",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-schwesig-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-17T09:08:27.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Als Ministerpräsidentin hat Schwesig wiederholt Kritik an der Bundesregierung und Kanzler Merz geübt. Als voraussichtlich künftige SPD-Chefin bekennt sie sich nun zur Koalition - und kritisiert öffentlich ausgetragene Debatten.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
    "titel": "Philippine Vice President Sara Duterte Awaits Impeachment Verdict",
@@ -23,6 +45,17 @@
    "maerkte": [],
    "text": "Etliche in der Union trauen der SPD nicht mehr. Unter Abgeordneten kursiert ein Szenario: Der Kanzler soll den Koalitionspartner im Frühjahr vor die Wahl stellen.",
    "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do",
+   "titel": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+   "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-17T06:22:05.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+   "sprache": "en"
   },
   {
    "id": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
@@ -989,51 +1022,15 @@
    ],
    "text": "Der israelische Rüstungskonzern Elbit soll der Bundeswehr beim Aufbau einer leistungsfähigen Raketenartillerie helfen. Davon profitieren auch deutsche Unternehmen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-ki-sorgen-druecken-dax-ins-minus-oelpreis-sinkt/100277833.html",
-   "titel": "Dax aktuell: KI-Sorgen drücken Dax ins Minus – Ölpreis sinkt",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-ki-sorgen-druecken-dax-ins-minus-oelpreis-sinkt/100277833.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-15T13:26:00.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "oel",
-    "aktien"
-   ],
-   "text": "Oracle übertrifft die Erwartungen und beteuert, für den KI-Ausbau vorerst kein frisches Kapital zu brauchen. Anleger bleiben dennoch kritisch. Zudem belasten neue Konjunkturdaten den Dax.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/unternehmen/volkswagen-vw-betriebsratschefin-cavallo-attackiert-vorstand-und-fordert-personelle-konsequenzen-a-7cae3baf-4661-4b51-b910-c0647608ccef",
-   "titel": "VW-Betriebsratschefin Cavallo attackiert Vorstand und fordert personelle Konsequenzen",
-   "link": "https://www.spiegel.de/wirtschaft/unternehmen/volkswagen-vw-betriebsratschefin-cavallo-attackiert-vorstand-und-fordert-personelle-konsequenzen-a-7cae3baf-4661-4b51-b910-c0647608ccef#ref=rss",
-   "quelle": "Spiegel Wirtschaft",
-   "zeit": "2026-12-15T13:23:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Bei einer Kundgebung in Zwickau rechnet Daniela Cavallo mit der VW-Führung ab. Kurz vor der zweiten Tarifrunde wirft sie dem Vorstand vor, Zusagen infrage zu stellen und Vertrauen zu zerstören.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/handelspolitik-indien-neue-handelsabkommen-mit-dem-westen/100276264.html",
-   "titel": "Handelspolitik: Drei Handelsabkommen binnen einer Woche – Indien positioniert sich als Alternative zu China",
-   "link": "https://www.handelsblatt.com/politik/international/handelspolitik-indien-neue-handelsabkommen-mit-dem-westen/100276264.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-15T12:59:45.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Erst Kanada, dann die USA – und am Mittwoch die EU. Premier Modi öffnet Indien so weit wie keiner seiner Vorgänger, um Schlüsselpartner des Westens zu werden. Doch es gibt noch Streitpunkte.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 9,
+  "tagesschau": 10,
   "DW": 10,
   "Spiegel Wirtschaft": 1,
   "FAZ Wirtschaft": 4,
-  "Handelsblatt": 3,
-  "BBC World": 8,
+  "Handelsblatt": 2,
+  "BBC World": 10,
   "NYT World": 24,
   "EIA Today in Energy": 0
  }
