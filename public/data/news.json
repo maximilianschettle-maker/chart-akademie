@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-17T21:19:04.902Z",
+ "lastUpdated": "2026-12-17T22:24:19.452Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
+   "titel": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+   "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-17T22:21:37.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo",
+   "titel": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+   "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-17T22:13:02.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/17/climate/trump-pollution-epa.html",
    "titel": "How Polluters Have Gone Unpunished Under Trump",
@@ -1014,28 +1036,6 @@
    "maerkte": [],
    "text": "Die designierte neue SPD-Vorsitzende muss die Koalition verlassen, bevor drei Landtagswahlen sie entzaubern. Den Grundstein dafür hat sie bereits gelegt.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-europa-ueberzeugt-beim-g20gipfel-und-bleibt-trotzdem-ungehoert/100277894.html",
-   "titel": "Kommentar: Europa überzeugt beim G20‑Gipfel – und bleibt trotzdem ungehört",
-   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-europa-ueberzeugt-beim-g20gipfel-und-bleibt-trotzdem-ungehoert/100277894.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-16T02:55:29.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Ein offener Schlagabtausch zwischen europäischen und russischen Vertretern in Miami schürt Hoffnungen auf eine Wende im Ukrainekrieg. Nur in Moskau und Washington will das niemand hören.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html",
-   "titel": "5 Takeaways From the G20 Summit",
-   "link": "https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-16T02:13:49.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "President Trump held the Group of 20 gathering at his private golf club in Florida, where he insisted that America was the “undisputed leader of the world.”",
-   "sprache": "en"
   }
  ],
  "quellen": {
@@ -1044,7 +1044,7 @@
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 3,
   "Handelsblatt": 3,
-  "BBC World": 6,
+  "BBC World": 8,
   "NYT World": 23,
   "EIA Today in Energy": 1
  }
