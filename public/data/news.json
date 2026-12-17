@@ -1,7 +1,56 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-17T11:24:07.126Z",
+ "lastUpdated": "2026-12-17T12:24:13.945Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
+   "titel": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
+   "link": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-17T12:09:36.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "eurusd",
+    "gold"
+   ],
+   "text": "Gold is a financial lifeline for Tehran. Iran’s central bank, military financiers and companies tied to the supreme leader import the precious metal in bulk.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.dw.com/de/philippinen-vizepr%C3%A4sidentin-duterte-des-amtes-enthoben/a-80250927",
+   "titel": "Philippinen: Vizepräsidentin Duterte des Amtes enthoben",
+   "link": "https://www.dw.com/de/philippinen-vizepräsidentin-duterte-des-amtes-enthoben/a-80250927?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-17T11:29:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die Tochter von Ex-Präsident Rodrigo Duterte muss damit ihren großen Traum begraben: Sie wollte 2028 bei der Wahl antreten und wie ihr Vater das höchste Staatsamt erringen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o",
+   "titel": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+   "link": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-17T11:22:57.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "Djibouti says the cause of the fire on the tanker Lilac is unknown, but a British maritime agency reports that it was hit by a projectile.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o",
+   "titel": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+   "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-17T11:20:14.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.spiegel.de/wirtschaft/service/mieten-so-will-die-regierung-sie-als-mieter-besser-schuetzen-a-d01deb58-a293-4aa9-8330-dd01d0fd4a34",
    "titel": "Mieten: Bundestag beschließt neue Regeln - was sich jetzt ändert",
@@ -45,20 +94,6 @@
    "maerkte": [],
    "text": "Möbelzuschlag, Indexmiete, Kündigung: Die Koalition hat ein Paket für mehr Mieterschutz verabschiedet. Was Mieterinnen und Mieter künftig zahlen müssen – und was nicht.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
-   "titel": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
-   "link": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-17T10:03:22.000Z",
-   "kategorie": "handel",
-   "maerkte": [
-    "eurusd",
-    "gold"
-   ],
-   "text": "Gold is a financial lifeline for Tehran. Iran’s central bank, military financiers and companies tied to the supreme leader import the precious metal in bulk.",
-   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/iran-krieg-eisenkot-plant-treffen-mit-trump/100136895.html",
@@ -992,48 +1027,15 @@
    "maerkte": [],
    "text": "Lawrow bestätigt Scheitern des Diesel-Deals mit den USA +++ Erstmals G20-Erklärung ohne ein Wort zum Klimawandel +++ Trump kritisiert Merkel-Ära bei G20-Gipfel +++ Der Newsblog.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/mieten-vermieten/wie-die-bundesregierung-die-vergesellschaftungsplaene-in-berlin-bremst-201777242.html",
-   "titel": "Eckpunkte im Kabinett: Das zähe Ringen um Dobrindts Plan zum Schutz vor Vergesellschaftung",
-   "link": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/mieten-vermieten/wie-die-bundesregierung-die-vergesellschaftungsplaene-in-berlin-bremst-201777242.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-15T17:38:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die Bundesregierung will Enteignungsplänen für den Berliner Wohnungsmarkt mit einem Investitionsschutzgesetz zuvorkommen. Die Meinungen dazu gehen auseinander – auch in der Koalition.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/mieten-vermieten/investitionsschutzgesetz-bundesregierung-bremst-vergesellschaftungsplaene-in-berlin-201777242.html",
-   "titel": "Ecpunkte im Kabinett: Das zähe Ringen um Dobrindts Plan zum Schutz vor Vergesellschaftung",
-   "link": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/mieten-vermieten/investitionsschutzgesetz-bundesregierung-bremst-vergesellschaftungsplaene-in-berlin-201777242.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-15T17:38:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die Bundesregierung will Enteignungsplänen für den Berliner Wohnungsmarkt mit einem Investitionsschutzgesetz zuvorkommen. Die Meinungen dazu gehen auseinander – auch in der Koalition.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/krieg-im-sudan-eine-internationale-und-humanit%C3%A4re-trag%C3%B6die/a-80230531",
-   "titel": "Krieg im Sudan: Eine internationale und humanitäre Tragödie",
-   "link": "https://www.dw.com/de/krieg-im-sudan-eine-internationale-und-humanitäre-tragödie/a-80230531?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-15T16:58:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Der Krieg im Sudan verschärft die humanitäre Katastrophe im Land. Zugleich wächst der Einfluss ausländischer Akteure: Die Emirate, Äthiopien, Libyen und Russland verfolgen eigene Interessen.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 8,
-  "DW": 10,
+  "DW": 11,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 5,
   "Handelsblatt": 3,
-  "BBC World": 7,
+  "BBC World": 8,
   "NYT World": 23,
   "EIA Today in Energy": 0
  }
