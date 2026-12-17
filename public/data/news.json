@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-17T10:03:26.557Z",
+ "lastUpdated": "2026-12-17T10:24:18.119Z",
  "eintraege": [
   {
    "id": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
@@ -15,6 +15,19 @@
    ],
    "text": "Gold is a financial lifeline for Tehran. Iran’s central bank, military financiers and companies tied to the supreme leader import the precious metal in bulk.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/iran-krieg-eisenkot-plant-treffen-mit-trump/100136895.html",
+   "titel": "+++ Iran-Krieg +++: Eisenkot plant Treffen mit Trump",
+   "link": "https://www.handelsblatt.com/politik/international/iran-krieg-eisenkot-plant-treffen-mit-trump/100136895.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-17T09:59:50.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "Israels Parlament kippt Netanjahus umstrittenes Mediengesetz +++ Israel treibt Siedlungsbau im Westjordanland voran +++ Tanker nach Beschuss vor Dschibuti gesunken +++ Der Newsblog.",
+   "sprache": "de"
   },
   {
    "id": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
@@ -72,6 +85,17 @@
    "kategorie": "politik",
    "maerkte": [],
    "text": "Als Ministerpräsidentin hat Schwesig wiederholt Kritik an der Bundesregierung und Kanzler Merz geübt. Als voraussichtlich künftige SPD-Chefin bekennt sie sich nun zur Koalition - und kritisiert öffentlich ausgetragene Debatten.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-trump-steht-auf-russlands-seite/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Selenskyj: Trump steht auf Russlands Seite",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-trump-steht-auf-russlands-seite/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-17T09:00:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "EuGH erklärt Sanktionen gegen russische Milliardäre für rechtens +++ EU-Gipfel will Beitrittsverhandlung mit Ukraine voranbringen +++ Botswana fordert von Putin Ende der Rekrutierung +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -438,17 +462,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Fachleute legen der Regierung einen Reformkatalog vor. Das Gesundheitssystem soll effizienter werden – und vor allem: bezahlbar bleiben. So reagieren die Betroffenen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-trump-steht-auf-russlands-seite/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Selenskyj: Trump steht auf Russlands Seite",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-trump-steht-auf-russlands-seite/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-16T16:40:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "EU-Gipfel will Beitrittsverhandlung mit Ukraine voranbringen +++ Botswana fordert von Putin Ende der Rekrutierung +++ Sechs Tote bei ukrainischen Angriffen in Donezk +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -1012,27 +1025,14 @@
    "maerkte": [],
    "text": "Energie und KI: Das sind zwei der großen Themen an Tag zwei des G20-Gipfels. Kanzler Merz kommt aber auch erneut auf die Ukraine zu sprechen. Von seiner Rede am Vortag zeigt sich Gastgeber Trump angetan. Von Nina Barth.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
-   "titel": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
-   "link": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-15T16:29:07.000Z",
-   "kategorie": "handel",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "More than half a century of central planning left Cuba’s agriculture sector fragile. U.S. sanctions, and now an oil blockade, have collapsed food production to a wartime scale.",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 10,
+  "tagesschau": 8,
   "DW": 10,
   "Spiegel Wirtschaft": 2,
-  "FAZ Wirtschaft": 5,
-  "Handelsblatt": 2,
+  "FAZ Wirtschaft": 4,
+  "Handelsblatt": 3,
   "BBC World": 9,
   "NYT World": 23,
   "EIA Today in Energy": 0
