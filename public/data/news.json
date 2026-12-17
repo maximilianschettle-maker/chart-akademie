@@ -1,7 +1,40 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-17T04:24:10.501Z",
+ "lastUpdated": "2026-12-17T05:24:14.634Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html",
+   "titel": "Philippine Senate to Vote on Vice President Sara Duterte’s Impeachment Trial",
+   "link": "https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-17T05:01:57.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Sara Duterte, a front-runner to be the country’s next president, is facing a lifelong ban from office as a feud between two political dynasties intensifies.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
+   "titel": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+   "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-17T04:43:02.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html",
+   "titel": "EU-Gipfel: Beitrittsverhandlungen mit Ukraine sollen weiter vorangehen",
+   "link": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-17T04:41:32.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Staats- und Regierungschefs der Europäischen Union haben sich darauf geeinigt, den Beitrittsprozess der Ukraine weiter voranzubringen. Doch ein Beitritt vor Kriegsende gilt als politisch kaum vorstellbar.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
    "titel": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel",
@@ -22,17 +55,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Anton Troianovski, our global affairs correspondent, flew to Gomel, Belarus, to witness the biggest prisoner-of-war exchange in the Russia-Ukraine war. The exchange began on Tuesday and is expected to continue later this month. Each side is",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
-   "titel": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-   "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-17T01:00:52.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
    "sprache": "en"
   },
   {
@@ -412,17 +434,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Brazil’s Supreme Court vastly expanded its powers to fight online attacks by the far right and protect the nation’s democracy. Facing a crisis, it has reversed course.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html",
-   "titel": "Philippine Senate to Vote on Vice President Sara Duterte’s Impeachment Trial",
-   "link": "https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-16T12:13:27.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Sara Duterte, a front-runner to be the country’s next president, is facing a lifelong ban from office as a feud between two political dynasties intensifies.",
    "sprache": "en"
   },
   {
@@ -1019,27 +1030,16 @@
    "maerkte": [],
    "text": "Am zweiten Tag des Gipfeltreffens der G20 in Miami stehen zwei Arbeitssitzungen zu den Themen Energie und Innovation auf dem Plan. US-Präsident Trump wirbt dabei für Investitionen in fossile Brennstoffe.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko",
-   "titel": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-   "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-15T10:24:52.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 11,
+  "tagesschau": 10,
   "DW": 11,
   "Spiegel Wirtschaft": 1,
   "FAZ Wirtschaft": 6,
-  "Handelsblatt": 3,
-  "BBC World": 8,
-  "NYT World": 23,
+  "Handelsblatt": "fetch failed",
+  "BBC World": 7,
+  "NYT World": 22,
   "EIA Today in Energy": 0
  }
 }
