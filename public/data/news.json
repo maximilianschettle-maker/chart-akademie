@@ -1,7 +1,66 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-17T14:24:06.739Z",
+ "lastUpdated": "2026-12-17T15:24:18.442Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/afrika/baobabs-schmuggel-pflanzung-100.html",
+   "titel": "Spektakulärer Schmuggelfall: Fünf gestohlene Baobabs wieder eingepflanzt",
+   "link": "https://www.tagesschau.de/ausland/afrika/baobabs-schmuggel-pflanzung-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-17T15:08:29.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Fünf jahrhundertealte Baumgiganten sollten von Südafrika nach Georgien geschmuggelt werden. In letzter Sekunde vereitelte der Zoll den Coup. Nun sind die streng geschützten Affenbrotbäume wieder in heimischer Erde. Von S. Ueberbach.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/kritische-rohstoffe-unabhaengigkeit-von-china-kostet-geld-201784150.html",
+   "titel": "Kritische Rohstoffe: Resilienz „made in Europa“ kostet",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/kritische-rohstoffe-unabhaengigkeit-von-china-kostet-geld-201784150.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-17T14:55:29.000Z",
+   "kategorie": "energie",
+   "maerkte": [],
+   "text": "Im Handelskonflikt der Supermächte muss Deutschland seine Unabhängigkeit erhöhen. Der Kompromiss für einen Magnethersteller ist ein guter Ansatz. Ein wichtiges Signal kommt dabei aus der Industrie.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/ckj0552m0816o",
+   "titel": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+   "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-17T14:55:05.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o",
+   "titel": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+   "link": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-17T14:42:20.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.spiegel.de/wirtschaft/unternehmen/nord-stream-2-umwelthilfe-will-genehmigungen-aufheben-lassen-a-c5a1776c-f992-417b-98a1-9ac1cf046437",
+   "titel": "Nord Stream 2: Umwelthilfe will Genehmigungen aufheben lassen",
+   "link": "https://www.spiegel.de/wirtschaft/unternehmen/nord-stream-2-umwelthilfe-will-genehmigungen-aufheben-lassen-a-c5a1776c-f992-417b-98a1-9ac1cf046437#ref=rss",
+   "quelle": "Spiegel Wirtschaft",
+   "zeit": "2026-12-17T14:36:00.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "gas"
+   ],
+   "text": "Geht es nach dem Umweltschutzverband DUH, werden die Nord Stream 2-Pipelines bald zurückgebaut. Eine Begründung: Der Importstopp für russisches Gas.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.eia.gov/todayinenergy/detail.php",
    "titel": "Global seaborne diesel exports recovered in October",
@@ -63,19 +122,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o",
-   "titel": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-   "link": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-17T11:22:57.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "Djibouti says the cause of the fire on the tanker Lilac is unknown, but a British maritime agency reports that it was hit by a projectile.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o",
    "titel": "Sara Duterte ousted as Philippines vice-president and banned from politics",
    "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
@@ -96,17 +142,6 @@
    "maerkte": [],
    "text": "Die Koalition hat ein Paket für mehr Mieterschutz verabschiedet. Damit sollen etwa Regeln für Indexmietverträge und Kurzzeitmiete verschärft und Mieterinnen und Mieter vor einem Rauswurf geschützt werden. Lesen Sie hier, was sich ändert.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/ckj0552m0816o",
-   "titel": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-   "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-17T10:58:14.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-   "sprache": "en"
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o",
@@ -994,48 +1029,13 @@
    "maerkte": [],
    "text": "In der Ukraine konnten wehrpflichtige Arbeitnehmer bislang einen Aufschub bei der Mobilmachung beantragen. Doch nun verschärft die Regierung die Kriterien dafür. Zehntausende Männer dürften davon betroffen sein.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/wie-die-ukraine-trotz-kriegsm%C3%BCdigkeit-die-mobilmachung-ankurbeln-will/a-80230525",
-   "titel": "Wie die Ukraine trotz Kriegsmüdigkeit die Mobilmachung ankurbeln will",
-   "link": "https://www.dw.com/de/wie-die-ukraine-trotz-kriegsmüdigkeit-die-mobilmachung-ankurbeln-will/a-80230525?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-15T20:21:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "In der Ukraine konnten wehrpflichtige Arbeitnehmer bislang einen Aufschub bei der Mobilmachung beantragen. Doch nun verschärft die Regierung die Kriterien dafür. Zehntausende Männer dürften davon betroffen sein.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/k%C3%B6nnen-die-usa-den-schmuggel-von-nvidia-chips-nach-china-verhindern/a-80223404",
-   "titel": "Können die USA den Schmuggel von Nvidia-Chips nach China verhindern?",
-   "link": "https://www.dw.com/de/können-die-usa-den-schmuggel-von-nvidia-chips-nach-china-verhindern/a-80223404?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-15T19:33:00.000Z",
-   "kategorie": "handel",
-   "maerkte": [
-    "halbleiter"
-   ],
-   "text": "Wie gelangen Nvidias beste KI-Chips trotz US-Exportkontrollen nach China? Wo sind die Schwachstellen in der Nvidia-Lieferkette und wie können die USA den Fernzugriff auf KI-Chips unterbinden?",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/innenpolitik/steuerreform-108.html",
-   "titel": "Steuererleichterung und Arbeitsrecht: Regierung vertagt Reformen",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/steuerreform-108.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-15T18:06:51.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Nach der Rentenreform verschiebt die schwarz-rote Koalition zwei weitere wichtige Reformvorhaben in das kommende Jahr. Zu den neuen Regelungen bei der Einkommensteuer als auch beim Arbeitsrecht gab es keine Einigung.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 6,
-  "DW": 10,
-  "Spiegel Wirtschaft": 3,
-  "FAZ Wirtschaft": 3,
+  "tagesschau": 7,
+  "DW": 9,
+  "Spiegel Wirtschaft": 4,
+  "FAZ Wirtschaft": 4,
   "Handelsblatt": 2,
   "BBC World": 7,
   "NYT World": 23,
