@@ -1,7 +1,57 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-17T16:24:11.642Z",
+ "lastUpdated": "2026-12-17T17:24:23.772Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
+   "titel": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
+   "link": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-17T17:17:26.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "eurusd",
+    "gold"
+   ],
+   "text": "Gold is a financial lifeline for Tehran. Iran’s central bank, military financiers and companies tied to the supreme leader import the precious metal in bulk.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/usa-repraesentantenhaus-ueberstimmt-trumps-veto-bei-epstein-gesetz/29669594.html",
+   "titel": "+++ Newsblog USA +++: Repräsentantenhaus überstimmt Trumps Veto bei Epstein-Gesetz",
+   "link": "https://www.handelsblatt.com/politik/international/usa-repraesentantenhaus-ueberstimmt-trumps-veto-bei-epstein-gesetz/29669594.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-17T17:14:00.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "US-Kongress treibt Importverbot von China-Autos voran +++ Trump feuert stellvertretende UN-Botschafterin Tammy Bruce +++ Meta führt App-Beschränkungen für Teenager in den USA ein +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
+   "titel": "Witnessing a Russia-Ukraine Prisoner Swap",
+   "link": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-17T17:02:13.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Anton Troianovski, our global affairs correspondent, flew to Gomel, Belarus, to witness the biggest prisoner-of-war exchange in the Russia-Ukraine war. The exchange began on Tuesday and is expected to continue later this month. Each side is",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/innenpolitik/milliarden-ruestungsdeal-deutschland-israel-raketen-bundeswehr-100.html",
+   "titel": "Milliarden-Rüstungsdeal für Bundeswehr mit Israel geschlossen",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/milliarden-ruestungsdeal-deutschland-israel-raketen-bundeswehr-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-17T16:56:20.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "eurusd",
+    "ruestung"
+   ],
+   "text": "Für Israel ist es eines der größten Rüstungsexportgeschäfte bislang: Die Bundeswehr soll Raketen geliefert bekommen, später sollen diese auch in Deutschland produziert werden. Es geht um rund 4,3 Milliarden Euro Gesamtwert.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/unternehmen/industrie/ruestung-wie-ein-drohnenbauer-im-visier-moskaus-um-millionen-wirbt/100278209.html",
    "titel": "Deep Read: Wie ein Drohnenbauer im Visier Moskaus um Millionen wirbt",
@@ -105,20 +155,6 @@
    "kategorie": "politik",
    "maerkte": [],
    "text": "Ms. Duterte, a scion of a powerful political family, was removed from office after Philippine senators convicted her of amassing unexplained wealth.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
-   "titel": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
-   "link": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-17T12:09:36.000Z",
-   "kategorie": "handel",
-   "maerkte": [
-    "eurusd",
-    "gold"
-   ],
-   "text": "Gold is a financial lifeline for Tehran. Iran’s central bank, military financiers and companies tied to the supreme leader import the precious metal in bulk.",
    "sprache": "en"
   },
   {
@@ -335,17 +371,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Prime Minister Gadi Eisenkot blamed the Tuesday violence in Jerusalem on “poisonous incitement.” His predecessor, Benjamin Netanyahu, has spent weeks demonizing Arab-led parties.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
-   "titel": "Witnessing a Russia-Ukraine Prisoner Swap",
-   "link": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-17T03:04:41.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Anton Troianovski, our global affairs correspondent, flew to Gomel, Belarus, to witness the biggest prisoner-of-war exchange in the Russia-Ukraine war. The exchange began on Tuesday and is expected to continue later this month. Each side is",
    "sprache": "en"
   },
   {
@@ -1007,36 +1032,14 @@
    "maerkte": [],
    "text": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-bietet-persoenlichen-rueckzug-bei-kriegsende-an/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Selenskyj bietet Rückzug aus dem Amt bei Kriegsende an",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-bietet-persoenlichen-rueckzug-bei-kriegsende-an/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-15T20:54:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "US-Unterhändler reisen für Gefangenenaustausch nach Belarus +++ Macron und Selenskyj beraten über Raketenabwehrsystem +++ UN wirft Russland Kriegsverbrechen vor +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-bietet-rueckzug-bei-kriegsende-an/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Selenskyj bietet Rückzug bei Kriegsende an",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-bietet-rueckzug-bei-kriegsende-an/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-15T20:54:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "US-Unterhändler reisen für Gefangenenaustausch nach Belarus +++ Macron und Selenskyj beraten über Raketenabwehrsystem +++ UN wirft Russland Kriegsverbrechen vor +++ Der Newsblog.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 6,
+  "tagesschau": 7,
   "DW": 8,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 3,
-  "Handelsblatt": 2,
+  "Handelsblatt": 3,
   "BBC World": 6,
   "NYT World": 21,
   "EIA Today in Energy": 1
