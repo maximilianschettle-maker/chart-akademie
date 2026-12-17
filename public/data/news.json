@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-17T19:24:13.046Z",
+ "lastUpdated": "2026-12-17T20:24:06.301Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-wirbt-um-zusammenarbeit-mit-eisenkot/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Selenskyj wirbt um Zusammenarbeit mit Eisenkot",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-wirbt-um-zusammenarbeit-mit-eisenkot/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-17T20:22:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Putin kündigt Modernisierung der russischen Atomstreitmacht an +++ Rumänien verhindert mutmaßlich russische Sabotageakte +++ Der Newsblog.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-schwesig-102.html",
    "titel": "Was das Duo Schwesig-Heil für die Koalition bedeuten könnte",
@@ -1025,17 +1036,6 @@
    "maerkte": [],
    "text": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
-   "titel": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
-   "link": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-16T01:32:05.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
-   "sprache": "de"
   }
  ],
  "quellen": {
