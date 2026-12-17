@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-17T06:24:15.840Z",
+ "lastUpdated": "2026-12-17T07:24:06.323Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/bundesregierung-in-der-union-diskutieren-sie-nun-ueber-ein-reform-ultimatum/100278204.html",
+   "titel": "Bundesregierung: Reformen oder Koalitionsende? In der Union diskutieren sie nun über ein Ultimatum an die SPD",
+   "link": "https://www.handelsblatt.com/politik/deutschland/bundesregierung-in-der-union-diskutieren-sie-nun-ueber-ein-reform-ultimatum/100278204.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-17T07:21:12.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Etliche in der Union trauen der SPD nicht mehr. Unter Abgeordneten kursiert ein Szenario: Der Kanzler soll den Koalitionspartner im Frühjahr vor die Wahl stellen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+   "titel": "Philippine Vice President Sara Duterte Awaits Impeachment Verdict",
+   "link": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-17T07:08:24.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Sara Duterte, a front-runner for the presidential election in 2028, could be ousted if the Senate convicts her of amassing unexplained wealth.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
    "titel": "Iran War Pushed Global Coal Use to a Record High",
@@ -326,13 +348,13 @@
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-trump-steht-auf-russlands-seite/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Selenskyj – Trump steht auf Russlands Seite",
+   "titel": "+++ Ukraine-Krieg +++: Selenskyj: Trump steht auf Russlands Seite",
    "link": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-trump-steht-auf-russlands-seite/27982126.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-16T16:40:00.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "EU-Gipfel will Beitrittsverhandlung mit Ukraine voranbringen +++ Medien: Sechs Tote bei ukrainischen Angriffen in Donezk +++ Selenskyj spricht mit von der Leyen und Costa +++ Der Newsblog.",
+   "text": "EU-Gipfel will Beitrittsverhandlung mit Ukraine voranbringen +++ Botswana fordert von Putin Ende der Rekrutierung +++ Sechs Tote bei ukrainischen Angriffen in Donezk +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -1006,42 +1028,16 @@
    ],
    "text": "Der Bedarf an Flugabwehrsystemen ist groß. Deutschland und drei weitere europäische NATO-Länder haben deshalb nun den Bau neuer \"Patriot\"-Raketen beauftragt - im Umfang von 2,4 Milliarden Euro. Produziert wird in Bayern.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/energie-expertenkommission-sorgt-sich-um-preise-und-versorgungssicherheit/100277841.html",
-   "titel": "Energiewende: Expertenkommission sorgt sich um Preise und Versorgungssicherheit",
-   "link": "https://www.handelsblatt.com/politik/deutschland/energie-expertenkommission-sorgt-sich-um-preise-und-versorgungssicherheit/100277841.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-15T11:02:57.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "gas"
-   ],
-   "text": "Niedrige Gasspeicher-Füllstände und die hohe Abhängigkeit von den USA sind aus Sicht von Regierungsberatern ein Problem. Im Kampf um Netzanschlüsse soll die Politik Verantwortung übernehmen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/milliardenauftrag-zur-patriot-raketenproduktion-in-bayern/a-80228301",
-   "titel": "Milliardenauftrag zur Patriot-Raketenproduktion in Bayern",
-   "link": "https://www.dw.com/de/milliardenauftrag-zur-patriot-raketenproduktion-in-bayern/a-80228301?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-15T11:02:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "Nach fast fünf Jahren Ukraine-Krieg sind die Vorräte an Flugabwehrraketen in Europa beträchtlich zusammengeschrumpft. Die Beschaffungsagentur der NATO steuert gegen.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 11,
+  "tagesschau": 9,
   "DW": 11,
   "Spiegel Wirtschaft": 1,
   "FAZ Wirtschaft": 5,
-  "Handelsblatt": 3,
+  "Handelsblatt": 4,
   "BBC World": 7,
-  "NYT World": 23,
+  "NYT World": 24,
   "EIA Today in Energy": 0
  }
 }
