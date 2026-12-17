@@ -1,7 +1,42 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-16T23:24:15.093Z",
+ "lastUpdated": "2026-12-17T00:24:06.426Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/16/world/canada/carney-trump-china-trade.html",
+   "titel": "Carney, Back From G20 Summit, Says ‘No One Can Tell Us What to Do’",
+   "link": "https://www.nytimes.com/2026/12/16/world/canada/carney-trump-china-trade.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-17T00:08:28.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "In reviewing the past year, Prime Minister Mark Carney of Canada said that he was working to make sure that no single nation, particularly the U.S., will hold ‘leverage’ over his country.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
+   "titel": "Witnessing a Russia-Ukraine Prisoner Swap",
+   "link": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-16T23:36:22.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Anton Troianovski, our global affairs correspondent, flew to Gomel, Belarus, to witness the biggest prisoner-of-war exchange in the Russia-Ukraine war. The exchange began on Tuesday and is expected to continue later this month. Each side is",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html",
+   "titel": "EU-Gipfel ernennt Hernández de Cos zum nächsten EZB-Chef",
+   "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-16T23:29:23.000Z",
+   "kategorie": "politik",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "Die EU-Staats- und Regierungschefs haben Pablo Hernández de Cos zum nächsten Präsidenten der Europäischen Zentralbank (EZB) ernannt. Der EU-Gipfel gab endgültig grünes Licht für den 55-jährigen Spanier als Nachfolger der Französin Lagarde.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
    "titel": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
@@ -26,7 +61,7 @@
   },
   {
    "id": "https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html",
-   "titel": "They’re No Longer Bowing Before Trump at Home or Abroad",
+   "titel": "World Leaders Push Back on Trump Policies at G20 Summit",
    "link": "https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html",
    "quelle": "NYT World",
    "zeit": "2026-12-16T22:41:31.000Z",
@@ -995,51 +1030,16 @@
    "maerkte": [],
    "text": "Die EU stellt am Dienstag ein Gesetz vor, mit dem durch Recycling Rohstofferhalt gefördert werden soll. Umweltkommissarin Roswall hat vorab mit dem Handelsblatt darüber gesprochen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
-   "titel": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister",
-   "link": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-15T10:02:23.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Even Gadi Eisenkot thought the odds were against him after a disappointing election result. The former military chief overcame repeated hurdles to oust Benjamin Netanyahu.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/gefangenenaustausch-ukraine-russland-110.html",
-   "titel": "Russland und Ukraine tauschen mehr als 3.000 Gefangene aus",
-   "link": "https://www.tagesschau.de/ausland/europa/gefangenenaustausch-ukraine-russland-110.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-15T09:43:53.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Russland und die Ukraine planen einem Medienbericht zufolge ihren bislang größten Austausch von Kriegsgefangenen in Belarus. Das Vorhaben war von US-Präsident Trump in einem Gespräch mit Kremlchef Putin vereinbart worden.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/euro-war-kein-teuro-statistisches-bundesamt-widerspricht-preisschock-these-a-ccce6de1-8aa4-4f8b-8f4d-153ea8cffcc9",
-   "titel": "Euro war kein »Teuro« – Statistisches Bundesamt widerspricht Preisschock-These",
-   "link": "https://www.spiegel.de/wirtschaft/euro-war-kein-teuro-statistisches-bundesamt-widerspricht-preisschock-these-a-ccce6de1-8aa4-4f8b-8f4d-153ea8cffcc9#ref=rss",
-   "quelle": "Spiegel Wirtschaft",
-   "zeit": "2026-12-15T09:43:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "eurusd"
-   ],
-   "text": "Kneipe, Friseur, Supermarkt: Nach der Einführung des Euro als Bargeld 2002 hatten viele den Eindruck, alles sei teurer geworden. Das Statistische Bundesamt hat nachgerechnet – und sieht dafür keine Belege.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 11,
+  "tagesschau": 12,
   "DW": 11,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 6,
   "Handelsblatt": 4,
   "BBC World": 9,
-  "NYT World": 21,
+  "NYT World": 23,
   "EIA Today in Energy": 0
  }
 }
