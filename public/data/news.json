@@ -1,7 +1,42 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-17T05:24:14.634Z",
+ "lastUpdated": "2026-12-17T06:24:15.840Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
+   "titel": "Iran War Pushed Global Coal Use to a Record High",
+   "link": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-17T06:00:06.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "Oil and gas disruptions in the Strait of Hormuz reversed a projected decline in global coal demand, the International Energy Agency found.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/16/world/hamas-gaza-israel-haiti.html",
+   "titel": "The Resurgence of Hamas",
+   "link": "https://www.nytimes.com/2026/12/16/world/hamas-gaza-israel-haiti.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-17T05:41:12.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Despite suffering immense losses over more than three years of war, Hamas is intent on proving it remains the most powerful Palestinian group in Gaza.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/eu-gipfel-ukraine-136.html",
+   "titel": "Ohne Haushalt geht's ganz schnell beim EU-Gipfel in Brüssel",
+   "link": "https://www.tagesschau.de/ausland/eu-gipfel-ukraine-136.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-17T05:35:21.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Statt sich tage- und nächtelang über den EU-Haushalt zu streiten, war es ein ungewöhnlicher Kurz-Gipfel in Brüssel: Themen waren die Beitrittsverhandlungen mit der Ukraine und das neue Handelsabkommen mit Indien. Von J.-M. Magro.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html",
    "titel": "Philippine Senate to Vote on Vice President Sara Duterte’s Impeachment Trial",
@@ -145,17 +180,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The Israeli military said it had inadvertently fired an artillery shell at a U.N. facility. Israel’s new prime minister, Gadi Eisenkot, expressed regret and ordered an investigation.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/16/world/hamas-gaza-israel-haiti.html",
-   "titel": "The Resurgence of Hamas",
-   "link": "https://www.nytimes.com/2026/12/16/world/hamas-gaza-israel-haiti.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-16T20:52:50.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Despite suffering immense losses over more than three years of war, Hamas is intent on proving it remains the most powerful Palestinian group in Gaza.",
    "sprache": "en"
   },
   {
@@ -1008,38 +1032,16 @@
    ],
    "text": "Nach fast fünf Jahren Ukraine-Krieg sind die Vorräte an Flugabwehrraketen in Europa beträchtlich zusammengeschrumpft. Die Beschaffungsagentur der NATO steuert gegen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/innenpolitik/siegmund-regierungserklaerung-afd-magdeburg-100.html",
-   "titel": "Sachsen-Anhalt: Siegmund will Gendersprache verbieten und viel sparen",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/siegmund-regierungserklaerung-afd-magdeburg-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-15T10:45:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Knappe Kassen, Lehrpläne, Migration, Gendersprache: Sachsen-Anhalts Ministerpräsident Siegmund von der AfD hat das Land auf erhebliche Veränderungen eingestimmt. Schwerpunkt seiner Regierungserklärung aber war die Haushaltslage.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/g20-tag-zwei-zu-energie-handel-und-ki-100.html",
-   "titel": "G20-Gipfel in Florida endet - Energie und Innovation im Fokus",
-   "link": "https://www.tagesschau.de/ausland/amerika/g20-tag-zwei-zu-energie-handel-und-ki-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-15T10:33:12.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Am zweiten Tag des Gipfeltreffens der G20 in Miami stehen zwei Arbeitssitzungen zu den Themen Energie und Innovation auf dem Plan. US-Präsident Trump wirbt dabei für Investitionen in fossile Brennstoffe.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 10,
+  "tagesschau": 11,
   "DW": 11,
   "Spiegel Wirtschaft": 1,
-  "FAZ Wirtschaft": 6,
-  "Handelsblatt": "fetch failed",
+  "FAZ Wirtschaft": 5,
+  "Handelsblatt": 3,
   "BBC World": 7,
-  "NYT World": 22,
+  "NYT World": 23,
   "EIA Today in Energy": 0
  }
 }
