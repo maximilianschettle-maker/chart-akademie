@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-17T01:24:08.554Z",
+ "lastUpdated": "2026-12-17T02:24:07.660Z",
  "eintraege": [
   {
    "id": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
@@ -265,6 +265,17 @@
     "aktien"
    ],
    "text": "Ein Rückgang der Einkaufsmanagerindizes lastete auf der ohnehin schwachen Börsenstimmung. Die Ölpreise stabilisieren sich derweil auf vergleichsweise niedrigem Niveau.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-trump-steht-auf-russlands-seite/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Selenskyj – Trump steht auf Russlands Seite",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-trump-steht-auf-russlands-seite/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-16T16:40:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "EU-Gipfel will Beitrittsverhandlung mit Ukraine voranbringen +++ Medien: Sechs Tote bei ukrainischen Angriffen in Donezk +++ Selenskyj spricht mit von der Leyen und Costa +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -1019,23 +1030,12 @@
    "maerkte": [],
    "text": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/cea-wie-die-eu-die-abhaengigkeit-von-rohstoffen-verringern-will/100277112.html",
-   "titel": "EU: Wie Europa weniger abhängig von Rohstoffimporten werden will",
-   "link": "https://www.handelsblatt.com/politik/international/cea-wie-die-eu-die-abhaengigkeit-von-rohstoffen-verringern-will/100277112.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-15T10:22:01.000Z",
-   "kategorie": "energie",
-   "maerkte": [],
-   "text": "Die EU stellt am Dienstag ein Gesetz vor, mit dem durch Recycling Rohstofferhalt gefördert werden soll. Umweltkommissarin Roswall hat vorab mit dem Handelsblatt darüber gesprochen.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 12,
   "DW": 11,
-  "Spiegel Wirtschaft": 2,
+  "Spiegel Wirtschaft": 1,
   "FAZ Wirtschaft": 6,
   "Handelsblatt": 4,
   "BBC World": 9,
