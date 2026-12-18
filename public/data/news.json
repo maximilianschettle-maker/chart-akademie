@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-18T17:24:17.431Z",
+ "lastUpdated": "2026-12-18T18:24:13.626Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/inland/afd-pruefverfahren-100.html",
+   "titel": "Bundesrat zu AfD-Prüfverfahren: Lebhafte Debatte - klares Ergebnis",
+   "link": "https://www.tagesschau.de/inland/afd-pruefverfahren-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-18T17:54:31.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Am Ende war die Mehrheit überdeutlich: Zwölf der 16 Bundesländer stimmten im Bundesrat für eine Arbeitsgruppe, die ein AfD-Verbot prüfen soll. Vorausgegangen war eine lange und lebhafte Debatte. Von Dagmar Pepping.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/verbotsverfahren-bundesrat-will-afd-verbotsantrags-doch-dobrindt-blockiert/100278699.html",
+   "titel": "Verbotsverfahren: Erst spricht Siegmund, dann stimmen zwölf Länder für die Prüfung der AfD – aber Dobrindt blockiert",
+   "link": "https://www.handelsblatt.com/politik/deutschland/verbotsverfahren-bundesrat-will-afd-verbotsantrags-doch-dobrindt-blockiert/100278699.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-18T17:40:26.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Siegmunds Auftritt im Bundesrat war historisch: weil erstmals ein AfDler sprach. Und weil zwölf Länder für eine Arbeitsgruppe zum AfD-Verbotsverfahren stimmten – doch der droht schon das Aus.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
    "titel": "We have never seen this many cyber-attacks. This is why they're happening",
@@ -1010,28 +1032,6 @@
    "maerkte": [],
    "text": "An offensive against gangs has made El Salvador’s president a hero for some, but has also driven at least 16,000 people from their homes.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/esa-beschliesst-millionenbudget-fuer-eigene-astronautenfluege-ins-all-201780606.html",
-   "titel": "Europäische Raumfahrt: Europa muss auch im All die Wahl behalten können",
-   "link": "https://www.faz.net/aktuell/wirtschaft/esa-beschliesst-millionenbudget-fuer-eigene-astronautenfluege-ins-all-201780606.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-16T18:43:47.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die USA streichen Raumfahrtprogramme, auf die Europa gebaut hat. Die ESA widmet deshalb Geld um. Warum das eine sehr gute Nachricht ist.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/ukraine-selenskyj-angebot-ruecktritt-100.html",
-   "titel": "Neuwahlen in der Ukraine? Putins Dauerthema - und Selenskyjs Konter",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-selenskyj-angebot-ruecktritt-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-16T18:37:22.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die Forderung nach Neuwahlen in der Ukraine gehört zu den Dauerbrennern bei Russlands Präsident Putin. Ebenso oft hat Ukraines Präsident Selenskyj diese angeboten - aber unter Bedingungen, die nicht nur Putin übergeht. Von Eckart Aretz.",
-   "sprache": "de"
   }
  ],
  "quellen": {
