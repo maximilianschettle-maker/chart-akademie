@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-18T00:46:42.766Z",
+ "lastUpdated": "2026-12-18T02:24:26.932Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+   "titel": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
+   "link": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-18T02:06:53.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Ms. Duterte, a scion of a powerful political family, was removed from office after Philippine senators convicted her of amassing unexplained wealth.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go",
+   "titel": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+   "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-18T02:02:10.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo",
    "titel": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
@@ -237,17 +259,6 @@
    "maerkte": [],
    "text": "Die Koalition will das Kontingent für Arbeitskräfte vom Westbalkan halbieren, doch der Bundesrat hat noch nicht zugestimmt. Die Wirtschaft fordert mehr als einen Aufschub.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
-   "titel": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
-   "link": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-17T13:18:10.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Ms. Duterte, a scion of a powerful political family, was removed from office after Philippine senators convicted her of amassing unexplained wealth.",
-   "sprache": "en"
   },
   {
    "id": "https://www.dw.com/de/philippinen-vizepr%C3%A4sidentin-duterte-des-amtes-enthoben/a-80250927",
@@ -1023,19 +1034,6 @@
    "maerkte": [],
    "text": "Angeblich drängen die USA Kubas Führung zum Gang ins Exil. Gleichzeitig verdichten sich Hinweise auf eine Militäroperation. Will Donald Trump in Havanna wiederholen, was ihm in Caracas gelang? Fünf Fragen und Antworten.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/deutschlands-energieverbrauch-faellt-auf-rekordtief-accg-201779794.html",
-   "titel": "gestiegene Ölpreise: Deutschlands Energieverbrauch fällt auf Rekordtief",
-   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/deutschlands-energieverbrauch-faellt-auf-rekordtief-accg-201779794.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-16T05:17:09.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "Deutschland verbraucht so wenig Energie wie seit der Wiedervereinigung nicht mehr. Doch der Rückgang verteilt sich höchst unterschiedlich auf die Energieträger. Die Erneuerbaren steigern ihren Anteil.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1044,7 +1042,7 @@
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 3,
   "Handelsblatt": 3,
-  "BBC World": 8,
+  "BBC World": 9,
   "NYT World": 23,
   "EIA Today in Energy": 1
  }
