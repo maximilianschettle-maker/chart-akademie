@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-18T11:24:10.712Z",
+ "lastUpdated": "2026-12-18T12:24:16.894Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+   "titel": "We have never seen this many cyber-attacks. This is why they're happening",
+   "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-18T11:56:13.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/deutschland/energie-union-will-uniper-zur-gas-einspeicherung-verpflichten/100278508.html",
    "titel": "Versorgungssicherheit: Union will Uniper zur Gas-Einspeicherung verpflichten",
@@ -58,7 +69,7 @@
    "zeit": "2026-12-18T10:33:24.000Z",
    "kategorie": "handel",
    "maerkte": [],
-   "text": "Trotz internationaler Kritik hatte der Ex-Kanzler den Aufseherposten bei der russischen Supermarktkette angetreten. Nach Sanktionsdrohungen zieht er sich nun zurück.",
+   "text": "Trotz internationaler Kritik hatte der Ex-Kanzler den Aufseherposten bei der russischen Supermarktkette angetreten. Wegen neuer EU-Sanktionen zieht er sich nun zurück.",
    "sprache": "de"
   },
   {
@@ -99,7 +110,7 @@
    "titel": "Poland, U.K. Hacks by Secretive Russian Agency Signal Shift",
    "link": "https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-18T09:59:29.000Z",
+   "zeit": "2026-12-18T09:59:30.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The Russian unit known as Center 16 has quietly looked inside other countries’ systems for years, but cyberattacks in Poland and Britain suggest an escalation, experts say.",
@@ -272,17 +283,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
-   "titel": "We have never seen this many cyber-attacks. This is why they're happening",
-   "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-18T00:32:48.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
    "sprache": "en"
   },
   {
