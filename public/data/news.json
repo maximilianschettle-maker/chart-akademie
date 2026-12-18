@@ -1,7 +1,55 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-18T07:24:23.542Z",
+ "lastUpdated": "2026-12-18T08:24:14.284Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno",
+   "titel": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+   "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-18T08:22:27.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
+   "titel": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
+   "link": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-18T08:15:18.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "ruestung"
+   ],
+   "text": "Prime Minister Sanae Takaichi said the government would increase spending by 54 percent, part of an effort to counter Beijing’s growing military might.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.dw.com/de/news-kompakt-deutschland-und-israel-schlie%C3%9Fen-raketen-deal/a-80260481",
+   "titel": "News kompakt: Deutschland und Israel schließen Raketen-Deal",
+   "link": "https://www.dw.com/de/news-kompakt-deutschland-und-israel-schließen-raketen-deal/a-80260481?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-18T08:01:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "ruestung"
+   ],
+   "text": "Deutschland baut mit einem Milliarden-Raketendeal die Rüstungskooperation mit Israel aus. Mit überwältigender Mehrheit setzt sich der US-Kongress im Streit um Epstein-Akten über Trump hinweg. Der DW-Nachrichtenüberblick.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/investigativ/ndr-wdr/urteile-wegwerfagenten-100.html",
+   "titel": "Sabotage-Urteile: Reichen die Gesetze gegen \"Wegwerfagenten\"?",
+   "link": "https://www.tagesschau.de/investigativ/ndr-wdr/urteile-wegwerfagenten-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-18T08:00:16.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Deutschland will sich für die Abwehr im hybriden Krieg besser aufstellen. Nach dem Militär werden nun die Nachrichtendienste gestärkt. Doch es gibt Stimmen, die noch an anderer Stelle Nachholbedarf sehen: bei der Justiz. Von M. Bewarder und",
+   "sprache": "de"
+  },
   {
    "id": "https://www.dw.com/de/eu-sanktionen-k%C3%B6nnten-schr%C3%B6ders-job-bei-hyperglobus-treffen/a-80252190",
    "titel": "EU-Sanktionen könnten Schröders Job bei Hyperglobus treffen",
@@ -31,7 +79,7 @@
    "titel": "Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms",
    "link": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-18T06:16:21.000Z",
+   "zeit": "2026-12-18T06:16:22.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The exhaustive final report from a royal commission probe on the worst terrorist attack in Australia detailed the prevalence of antisemitism but said there was no intelligence failure.",
@@ -46,17 +94,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno",
-   "titel": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-   "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-18T05:18:13.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
    "sprache": "en"
   },
   {
@@ -1001,51 +1038,16 @@
    ],
    "text": "Eine außergewöhnlich ruhige Hurrikansaison lässt die Versicherer im Jahr 2026 glimpflich davonkommen. Europa war jedoch von verschiedenen Extremwetterereignissen betroffen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/russland-kaliningrad-militaer-100.html",
-   "titel": "Russland: Wie Putin in Kaliningrad eine Drohkulisse aufbaut",
-   "link": "https://www.tagesschau.de/ausland/europa/russland-kaliningrad-militaer-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-16T08:27:43.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die Exklave Kaliningrad ist für Russland von großer strategischer Bedeutung. Präsident Putin behauptet, der Westen wolle sie Russland entreißen - und kündigt an, dort das Militär zu verstärken. Vor Ort zeigen sich die Menschen verunsichert.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-tote-und-verletzte-bei-gegenseitigen-angriffen/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Tote und Verletzte bei gegenseitigen Angriffen von Russland und der Ukraine",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-tote-und-verletzte-bei-gegenseitigen-angriffen/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-16T08:17:17.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Lawrow lobt US-Friedensbemühungen und warnt EU +++ Selenskyj bietet Rückzug bei Kriegsende an +++ US-Unterhändler reisen für Gefangenenaustausch nach Belarus +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/news-kompakt-trump-empf%C3%A4ngt-xi-jinping-zum-abendessen/a-80235613",
-   "titel": "News kompakt: Trump empfängt Xi Jinping zum Abendessen",
-   "link": "https://www.dw.com/de/news-kompakt-trump-empfängt-xi-jinping-zum-abendessen/a-80235613?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-16T08:00:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [
-    "halbleiter"
-   ],
-   "text": "Beim G20-Gipfel vereinbaren Trump und Xi Jinping eine engere Zusammenarbeit im Halbleitersektor. Kuba will zu Weihnachten mehr als 700 Häftlinge begnadigen, darunter politische Gefangene. Der DW-Nachrichtenüberblick.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 4,
-  "DW": 8,
-  "Spiegel Wirtschaft": 6,
+  "tagesschau": 5,
+  "DW": 9,
+  "Spiegel Wirtschaft": 5,
   "FAZ Wirtschaft": 3,
   "Handelsblatt": 2,
   "BBC World": 7,
-  "NYT World": 22,
+  "NYT World": 23,
   "EIA Today in Energy": 1
  }
 }
