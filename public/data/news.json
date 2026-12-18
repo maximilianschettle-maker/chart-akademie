@@ -1,7 +1,31 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-18T20:24:13.131Z",
+ "lastUpdated": "2026-12-18T21:24:19.231Z",
  "eintraege": [
+  {
+   "id": "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-ki-chips-usa-setzen-47-firmen-auf-sanktionsliste-a-f017d8e7-e7fc-46c5-9277-085c2373f796",
+   "titel": "Nvidia – KI-Chips: USA setzen 47 Firmen auf Sanktionsliste",
+   "link": "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-ki-chips-usa-setzen-47-firmen-auf-sanktionsliste-a-f017d8e7-e7fc-46c5-9277-085c2373f796#ref=rss",
+   "quelle": "Spiegel Wirtschaft",
+   "zeit": "2026-12-18T21:15:00.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "halbleiter"
+   ],
+   "text": "Jensen Huangs Affären warfen nicht nur Fragen beim Chipriesen Nvidia auf. Es geht auch um Sicherheitsinteressen der Vereinigten Staaten. Der unter Druck stehende Handelsminister Lutnick erweitert nun eine schwarze Liste.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
+   "titel": "Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms",
+   "link": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-18T20:46:49.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The exhaustive final report from a royal commission probe on the worst terrorist attack in Australia detailed the prevalence of antisemitism but said there was no intelligence failure.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/nvidia-skandal-usa-verhaengen-sanktionen-gegen-dutzende-firmen/100279086.html",
    "titel": "Nvidia-Skandal: USA verhängen Sanktionen gegen Dutzende Firmen",
@@ -14,6 +38,17 @@
    ],
    "text": "Die US-Regierung verhängt Exportbeschränkungen gegen 47 weitere Unternehmen. Washington will damit offenbar die illegale Weitergabe von Hochleistungschips nach China unterbinden.",
    "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo",
+   "titel": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+   "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-18T19:55:02.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+   "sprache": "en"
   },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/kreislaufwirtschaft-die-eu-mistet-abfallgesetze-aus-201781984.html",
@@ -62,6 +97,17 @@
    ],
    "text": "Prime Minister Sanae Takaichi said the government would increase spending by 54 percent, part of an effort to counter Beijing’s growing military might.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/innenpolitik/afd-pruefverfahren-100.html",
+   "titel": "Bundesrat zu AfD-Prüfverfahren: Lebhafte Debatte - klares Ergebnis",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/afd-pruefverfahren-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-18T17:54:31.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Am Ende war die Mehrheit überdeutlich: Zwölf der 16 Bundesländer stimmten im Bundesrat für eine Arbeitsgruppe, die ein AfD-Verbot prüfen soll. Vorausgegangen war eine lange und lebhafte Debatte. Von Dagmar Pepping.",
+   "sprache": "de"
   },
   {
    "id": "https://www.tagesschau.de/inland/afd-pruefverfahren-100.html",
@@ -435,17 +481,6 @@
    ],
    "text": "Die Gaspreise sind hoch, die deutschen Speicher nur spärlich gefüllt. Wirtschaftsministerin Reiche verweist auf Energiesparmaßnahmen der Verbraucher und warnt Unternehmen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
-   "titel": "Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms",
-   "link": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-18T06:16:22.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The exhaustive final report from a royal commission probe on the worst terrorist attack in Australia detailed the prevalence of antisemitism but said there was no intelligence failure.",
-   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/meinung/deutschland-das-sind-die-menschen-des-jahres-2026/100277754.html",
@@ -999,49 +1034,16 @@
    "maerkte": [],
    "text": "There was a subtle but notable shift in the interactions among President Trump and his guests at the G20 summit, many of whom made it clear they believed the United States was on the wrong course.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html",
-   "titel": "Canada’s Spy Chief Sees Signs of Iran in Toronto Shootings",
-   "link": "https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-16T22:23:28.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Dan Rogers, director of the Canadian Security Intelligence Service, pointed to Tehran for attacks on synagogues, Jewish businesses and the U.S. Consulate, saying investigations were continuing.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o",
-   "titel": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
-   "link": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-16T21:30:21.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
-   "titel": "Israeli Fire Kills Four Peacekeepers in Southern Syria, U.N. Says",
-   "link": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-16T21:15:51.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The Israeli military said it had inadvertently fired an artillery shell at a U.N. facility. Israel’s new prime minister, Gadi Eisenkot, expressed regret and ordered an investigation.",
-   "sprache": "en"
   }
  ],
  "quellen": {
   "tagesschau": 8,
   "DW": 11,
-  "Spiegel Wirtschaft": 3,
+  "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 3,
   "Handelsblatt": 8,
-  "BBC World": 5,
-  "NYT World": 25,
+  "BBC World": 4,
+  "NYT World": 24,
   "EIA Today in Energy": 1
  }
 }
