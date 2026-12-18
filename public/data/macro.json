@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-17T16:10:19.777Z",
+  "lastUpdated": "2026-12-18T06:00:38.084Z",
   "quellen": {
     "fedZins": "live",
     "fedTermine": "live",
@@ -1244,7 +1244,7 @@
     ],
     "meldungen": [
       {
-        "titel": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
+        "titel": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
         "datum": "2026-12-17T14:00:00.000Z",
         "link": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html"
       },
