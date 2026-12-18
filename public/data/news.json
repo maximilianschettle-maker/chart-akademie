@@ -1,7 +1,53 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-18T15:24:10.563Z",
+ "lastUpdated": "2026-12-18T16:24:16.714Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/inland/aussenministertreffen-berlin-100.html",
+   "titel": "Außenministertreffen: \"Wir brauchen eine diplomatische Lösung\"",
+   "link": "https://www.tagesschau.de/inland/aussenministertreffen-berlin-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-18T16:10:53.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Angriffe auf Handelsschiffe in der Golf-Region halten an, Vermittlungsbemühungen der USA treten auf der Stelle. Europäer und Regionalmächte beraten nun in Berlin - und rufen zu Deeskalation und Dialog auf.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/heil-schwesig-koalition-100.html",
+   "titel": "SPD-Kandidatenduo bekennt sich zur Koalition mit der Union",
+   "link": "https://www.tagesschau.de/inland/heil-schwesig-koalition-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-18T15:58:41.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Nach Schwesig hat sich auch ihr Wunschpartner an der SPD-Spitze, Hubertus Heil, klar zur Koalition mit der Union bekannt. Spekulationen über einen Koalitionsbruch nannte Schwesig \"absurd\".",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/spd-werden-nicht-als-parteispitze-in-regierungsarbeit-reinregieren/100278878.html",
+   "titel": "SPD: Schwesig: „Wir werden nicht als Parteispitze in Regierungsarbeit reinregieren“",
+   "link": "https://www.handelsblatt.com/politik/deutschland/spd-werden-nicht-als-parteispitze-in-regierungsarbeit-reinregieren/100278878.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-18T15:55:23.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Manuela Schwesig und Hubertus Heil bekennen sich zur schwarz-roten Koalition. Mit dem Führungswechsel verändern sich die Machtverhältnisse in der SPD. Erste Bewährungsproben stehen bald an.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/bund-700-millionen-euro-koalition-plant-entlastung-fuer-pharmaindustrie/100278907.html",
+   "titel": "Bund: Bis zu 700 Millionen Euro: Koalition plant Entlastung für Pharmaindustrie",
+   "link": "https://www.handelsblatt.com/politik/deutschland/bund-700-millionen-euro-koalition-plant-entlastung-fuer-pharmaindustrie/100278907.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-18T15:28:11.000Z",
+   "kategorie": "politik",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "Pharmaunternehmen müssen den Kassen ab 2027 höhere Rabatte gewähren. Nach harscher Kritik plant die Koalition Entlastungen. Wie sie aussehen, zeigt ein Entwurf aus zwei Ministerien.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/inland/gerhard-schroeder-hyperglobus-100.html",
    "titel": "Ex-Kanzler Schröder lässt Position bei russischer Supermarktkette Hyperglobus ruhen",
@@ -197,7 +243,7 @@
   },
   {
    "id": "https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html",
-   "titel": "Poland, U.K. Hacks by Secretive Russian Agency Signal Shift",
+   "titel": "Hacking in Poland and U.K. by Secretive Russian Agency Signal Shift",
    "link": "https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html",
    "quelle": "NYT World",
    "zeit": "2026-12-18T09:59:30.000Z",
@@ -986,60 +1032,10 @@
    "maerkte": [],
    "text": "Die Forderung nach Neuwahlen in der Ukraine gehört zu den Dauerbrennern bei Russlands Präsident Putin. Ebenso oft hat Ukraines Präsident Selenskyj diese angeboten - aber unter Bedingungen, die nicht nur Putin übergeht. Von Eckart Aretz.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/handel-eu-und-indien-besiegeln-die-mutter-aller-abkommen/100278040.html",
-   "titel": "Handel: EU und Indien besiegeln die „Mutter aller Abkommen“",
-   "link": "https://www.handelsblatt.com/politik/handel-eu-und-indien-besiegeln-die-mutter-aller-abkommen/100278040.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-16T17:53:35.000Z",
-   "kategorie": "handel",
-   "maerkte": [
-    "eurusd"
-   ],
-   "text": "Europas Exporteure sollen durch das Freihandelsabkommen bis zu vier Milliarden Euro im Jahr an Zöllen sparen. Drei deutsche Schlüsselbranchen dürften besonders profitieren.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo",
-   "titel": "Florida couple charged after pet raccoon kills baby at nursery",
-   "link": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-16T17:46:06.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/16/world/americas/why-are-el-salvadors-troops-fighting-gangs-in-haiti.html",
-   "titel": "Why Are El Salvador’s Troops Fighting Gangs in Haiti?",
-   "link": "https://www.nytimes.com/2026/12/16/world/americas/why-are-el-salvadors-troops-fighting-gangs-in-haiti.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-16T17:37:46.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "An offensive against gangs has made El Salvador’s president a hero for some, but has also driven at least 16,000 people from their homes.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-nach-schwachen-konjunkturdaten-im-minus/100278181.html",
-   "titel": "Dax aktuell: Dax schließt erneut unter 25.000 Punkten – Rüstungs-Aktie größter Verlierer",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-nach-schwachen-konjunkturdaten-im-minus/100278181.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-16T16:49:12.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "oel",
-    "ruestung",
-    "aktien"
-   ],
-   "text": "Ein Rückgang der Einkaufsmanagerindizes lastete auf der ohnehin schwachen Börsenstimmung. Die Ölpreise stabilisieren sich derweil auf vergleichsweise niedrigem Niveau.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 6,
+  "tagesschau": 8,
   "DW": 14,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 2,
