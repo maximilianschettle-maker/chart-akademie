@@ -1,7 +1,42 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-18T05:24:38.123Z",
+ "lastUpdated": "2026-12-18T06:24:33.728Z",
  "eintraege": [
+  {
+   "id": "https://www.spiegel.de/wirtschaft/gaspreise-katherina-reiche-vertraut-auf-energiesparen-und-mahnt-unternehmen-a-9dcf1d01-f510-4652-8608-f02e530b8fc0",
+   "titel": "Gaspreise: Katherina Reiche vertraut auf Energiesparen und mahnt Unternehmen",
+   "link": "https://www.spiegel.de/wirtschaft/gaspreise-katherina-reiche-vertraut-auf-energiesparen-und-mahnt-unternehmen-a-9dcf1d01-f510-4652-8608-f02e530b8fc0#ref=rss",
+   "quelle": "Spiegel Wirtschaft",
+   "zeit": "2026-12-18T06:21:00.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "gas"
+   ],
+   "text": "Die Gaspreise sind hoch, die deutschen Speicher nur spärlich gefüllt. Wirtschaftsministerin Reiche verweist auf Energiesparmaßnahmen der Verbraucher und warnt Unternehmen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
+   "titel": "Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms",
+   "link": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-18T06:16:21.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The exhaustive final report from a royal commission probe on the worst terrorist attack in Australia detailed the prevalence of antisemitism but said there was no intelligence failure.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
+   "titel": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+   "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-18T05:44:39.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+   "sprache": "en"
+  },
   {
    "id": "https://www.handelsblatt.com/meinung/deutschland-das-sind-die-menschen-des-jahres-2026/100277754.html",
    "titel": "Deutschland: Aufsteiger, Kämpfer, Hoffnungsträger – Das sind die Menschen des Jahres 2026",
@@ -55,17 +90,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Recent attacks have added to a longstanding conflict involving land, grazing rights, farming and cattle rustling.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
-   "titel": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-   "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-17T23:57:19.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
    "sprache": "en"
   },
   {
@@ -1012,36 +1036,14 @@
    "maerkte": [],
    "text": "Beim G20-Gipfel ging es vor allem um KI und Energie - Klimaschutz und der Krieg gegen die Ukraine werden in der Abschlusserklärung nicht erwähnt. Europa ließ aufhorchen, doch das Verhältnis zu Russland dürfte schlechter geworden sein. Von S",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo",
-   "titel": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
-   "link": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-16T06:09:13.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/kommentar/g-20-miami-100.html",
-   "titel": "Kommentar zum G20-Gipfel: Wenig Substanz, aber trotzdem nützlich",
-   "link": "https://www.tagesschau.de/kommentar/g-20-miami-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-16T06:01:06.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Große inhaltliche Beschlüsse hat es beim G20-Gipfel in Miami nicht gegeben. Dafür einen viralen Moment für Kanzler Merz. Und auch darüber hinaus kann die deutsche Delegation mit dem Ergebnis zufrieden sein, meint Samuel Jackisch.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 5,
+  "tagesschau": 4,
   "DW": 7,
-  "Spiegel Wirtschaft": 5,
+  "Spiegel Wirtschaft": 6,
   "FAZ Wirtschaft": 3,
-  "Handelsblatt": 3,
+  "Handelsblatt": 2,
   "BBC World": 9,
   "NYT World": 22,
   "EIA Today in Energy": 1
