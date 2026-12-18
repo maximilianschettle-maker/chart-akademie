@@ -1,7 +1,20 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-18T18:59:59.866Z",
+ "lastUpdated": "2026-12-18T19:24:13.812Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/international/iran-krieg-usa-verhaengen-weitere-sanktionen-gegen-iran-handel/100136895.html",
+   "titel": "+++ Iran-Krieg +++: USA verhängen weitere Sanktionen gegen Iran-Handel",
+   "link": "https://www.handelsblatt.com/politik/international/iran-krieg-usa-verhaengen-weitere-sanktionen-gegen-iran-handel/100136895.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-18T19:00:00.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "ruestung"
+   ],
+   "text": "Wadephul berät mit Schlüsselstaaten über sichere Handelsschifffahrt +++ Eisenkot sieht kein Ende des Militäreinsatzes in Gaza +++ Israel: Rüstungsdeal mit Deutschland +++ Der Newsblog.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/inland/innenpolitik/aigner-kandidatur-bundespraesidentin-100.html",
    "titel": "Aigner offiziell für Amt der Bundespräsidentin vorgeschlagen",
@@ -1019,19 +1032,6 @@
    ],
    "text": "Im Fall eines kalten Winters könnte Gas so teuer werden, dass ärmere Kunden den Verbrauch deutlich drosseln müssen. Das hat das Wirtschaftsministerium jetzt eingeräumt.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/iran-krieg-tanker-vor-dschibuti-gesunken-vier-weitere-schiffe-in-brand/100136895.html",
-   "titel": "+++ Iran-Krieg +++: Tanker nach Beschuss vor Dschibuti gesunken – Vier weitere Schiffe in Straße von Hormus in Brand",
-   "link": "https://www.handelsblatt.com/politik/international/iran-krieg-tanker-vor-dschibuti-gesunken-vier-weitere-schiffe-in-brand/100136895.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-16T19:22:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "Zwei Blauhelmsoldaten bei israelischem Beschuss in Syrien getötet +++ Israelisches Militär: UN-Einrichtung in Syrien versehentlich getroffen +++ Der Newsblog.",
-   "sprache": "en"
   }
  ],
  "quellen": {
@@ -1039,9 +1039,9 @@
   "DW": 13,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 2,
-  "Handelsblatt": 6,
+  "Handelsblatt": 7,
   "BBC World": 6,
-  "NYT World": 26,
+  "NYT World": 25,
   "EIA Today in Energy": 1
  }
 }
