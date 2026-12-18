@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-18T06:24:33.728Z",
+ "lastUpdated": "2026-12-18T07:24:23.542Z",
  "eintraege": [
+  {
+   "id": "https://www.dw.com/de/eu-sanktionen-k%C3%B6nnten-schr%C3%B6ders-job-bei-hyperglobus-treffen/a-80252190",
+   "titel": "EU-Sanktionen könnten Schröders Job bei Hyperglobus treffen",
+   "link": "https://www.dw.com/de/eu-sanktionen-könnten-schröders-job-bei-hyperglobus-treffen/a-80252190?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-18T07:21:00.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Ex-Kanzler Gerhard Schröder sitzt im Aufsichtsrat einer russischen Handelskette. Genau solche Posten untersagt das neue EU-Sanktionspaket gegen Russland. Die aktuelle deutsche Regierung muss das jetzt umsetzen.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.spiegel.de/wirtschaft/gaspreise-katherina-reiche-vertraut-auf-energiesparen-und-mahnt-unternehmen-a-9dcf1d01-f510-4652-8608-f02e530b8fc0",
    "titel": "Gaspreise: Katherina Reiche vertraut auf Energiesparen und mahnt Unternehmen",
@@ -35,6 +46,17 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno",
+   "titel": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+   "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-18T05:18:13.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
    "sprache": "en"
   },
   {
@@ -79,6 +101,17 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o",
+   "titel": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+   "link": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-18T01:30:09.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
    "sprache": "en"
   },
   {
@@ -1003,48 +1036,15 @@
    ],
    "text": "Beim G20-Gipfel vereinbaren Trump und Xi Jinping eine engere Zusammenarbeit im Halbleitersektor. Kuba will zu Weihnachten mehr als 700 Häftlinge begnadigen, darunter politische Gefangene. Der DW-Nachrichtenüberblick.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do",
-   "titel": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
-   "link": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-16T07:38:40.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html",
-   "titel": "Raketenbeschuss durch Russland: Angriffe auf Kiew mit mehreren Toten",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-16T07:28:26.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Bei neuen russischen Raketenangriffen auf die ukrainische Hauptstadt Kiew sind mindestens sieben Menschen getötet worden. Außerdem gibt es laut Bürgermeister Klitschko Schäden an der kritischen Infrastruktur.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-bilanz-102.html",
-   "titel": "Die Lehren aus dem G20-Gipfel",
-   "link": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-bilanz-102.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-16T06:42:07.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Beim G20-Gipfel ging es vor allem um KI und Energie - Klimaschutz und der Krieg gegen die Ukraine werden in der Abschlusserklärung nicht erwähnt. Europa ließ aufhorchen, doch das Verhältnis zu Russland dürfte schlechter geworden sein. Von S",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 4,
-  "DW": 7,
+  "DW": 8,
   "Spiegel Wirtschaft": 6,
   "FAZ Wirtschaft": 3,
   "Handelsblatt": 2,
-  "BBC World": 9,
+  "BBC World": 7,
   "NYT World": 22,
   "EIA Today in Energy": 1
  }
