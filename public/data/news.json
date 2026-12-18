@@ -1,7 +1,31 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-18T19:24:13.812Z",
+ "lastUpdated": "2026-12-18T20:24:13.131Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/international/nvidia-skandal-usa-verhaengen-sanktionen-gegen-dutzende-firmen/100279086.html",
+   "titel": "Nvidia-Skandal: USA verhängen Sanktionen gegen Dutzende Firmen",
+   "link": "https://www.handelsblatt.com/politik/international/nvidia-skandal-usa-verhaengen-sanktionen-gegen-dutzende-firmen/100279086.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-18T19:56:18.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "halbleiter"
+   ],
+   "text": "Die US-Regierung verhängt Exportbeschränkungen gegen 47 weitere Unternehmen. Washington will damit offenbar die illegale Weitergabe von Hochleistungschips nach China unterbinden.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/kreislaufwirtschaft-die-eu-mistet-abfallgesetze-aus-201781984.html",
+   "titel": "Kreislauf statt Deponie: EU mistet Abfallgesetze aus",
+   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/kreislaufwirtschaft-die-eu-mistet-abfallgesetze-aus-201781984.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-18T19:10:24.000Z",
+   "kategorie": "energie",
+   "maerkte": [],
+   "text": "Was bislang als Abfall deklariert werden muss, soll künftig schneller wieder als Rohstoff gelten. Ein neues Gesetzespaket der Europäischen Union entsorgt Handelshemmnisse und soll die Abhängigkeit von Rohstofflieferungen mindern.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/iran-krieg-usa-verhaengen-weitere-sanktionen-gegen-iran-handel/100136895.html",
    "titel": "+++ Iran-Krieg +++: USA verhängen weitere Sanktionen gegen Iran-Handel",
@@ -48,6 +72,17 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Am Ende war die Mehrheit überdeutlich: Zwölf der 16 Bundesländer stimmten im Bundesrat für eine Arbeitsgruppe, die ein AfD-Verbot prüfen soll. Vorausgegangen war eine lange und lebhafte Debatte. Von Dagmar Pepping.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/afd-bundesrat-will-verbotsantrag-pruefen-doch-dobrindt-blockiert/100278699.html",
+   "titel": "Verbotsverfahren: Bundesrat will AfD-Verbotsantrag prüfen – doch Dobrindt blockiert",
+   "link": "https://www.handelsblatt.com/politik/deutschland/afd-bundesrat-will-verbotsantrag-pruefen-doch-dobrindt-blockiert/100278699.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-18T17:40:26.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Siegmunds Auftritt im Bundesrat war historisch: weil erstmals ein AfDler sprach. Und weil zwölf Länder für eine Arbeitsgruppe zum AfD-Verbotsverfahren stimmten – doch der droht schon das Aus.",
    "sprache": "de"
   },
   {
@@ -997,50 +1032,15 @@
    "maerkte": [],
    "text": "The Israeli military said it had inadvertently fired an artillery shell at a U.N. facility. Israel’s new prime minister, Gadi Eisenkot, expressed regret and ordered an investigation.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html",
-   "titel": "Thousands Flee by Sea as Haiti Gang Raid Unravels",
-   "link": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-16T20:51:08.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "A massive anti-gang offensive in Carrefour failed to protect its half million civilians, many of whom are risking their lives in an attempt to escape.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.dw.com/de/indien-und-usa-streben-handelsgleichgewicht-an/a-80244025",
-   "titel": "Indien und USA streben Handelsgleichgewicht an",
-   "link": "https://www.dw.com/de/indien-und-usa-streben-handelsgleichgewicht-an/a-80244025?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-16T19:55:00.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Indien und die USA haben ein vorläufiges Handelsabkommen verkündet, dessen Details bislang nicht bekannt sind. Die indische Wirtschaft sieht darin Hoffnung, bleibt jedoch auch skeptisch.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/soziales/hohe-gaspreise-muessen-aermere-haushalte-die-heizung-zurueckdrehen-a-ca37888d-3ad8-4fc2-b226-f5074d273122",
-   "titel": "Hohe Gaspreise: Müssen ärmere Haushalte die Heizung zurückdrehen?",
-   "link": "https://www.spiegel.de/wirtschaft/soziales/hohe-gaspreise-muessen-aermere-haushalte-die-heizung-zurueckdrehen-a-ca37888d-3ad8-4fc2-b226-f5074d273122#ref=rss",
-   "quelle": "Spiegel Wirtschaft",
-   "zeit": "2026-12-16T19:30:00.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "gas"
-   ],
-   "text": "Im Fall eines kalten Winters könnte Gas so teuer werden, dass ärmere Kunden den Verbrauch deutlich drosseln müssen. Das hat das Wirtschaftsministerium jetzt eingeräumt.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 8,
-  "DW": 13,
+  "DW": 11,
   "Spiegel Wirtschaft": 3,
-  "FAZ Wirtschaft": 2,
-  "Handelsblatt": 7,
-  "BBC World": 6,
+  "FAZ Wirtschaft": 3,
+  "Handelsblatt": 8,
+  "BBC World": 5,
   "NYT World": 25,
   "EIA Today in Energy": 1
  }
