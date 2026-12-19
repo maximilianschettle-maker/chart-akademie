@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-19T17:24:19.877Z",
+ "lastUpdated": "2026-12-19T18:24:20.370Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
+   "titel": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
+   "link": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-19T18:17:53.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The sudden appearance of provocative graffiti on Polish war monuments is an effort by Russia to drive a wedge between Poland and Ukraine, Polish authorities say.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
    "titel": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
@@ -1026,27 +1037,16 @@
    ],
    "text": "Im Nahen Osten sind erneut zwei Tanker von Drohnen angegriffen worden. Der Preis für Rohöl legt umgehend um mehrere Prozentpunkte zu.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-schwesig-100.html",
-   "titel": "Schwesig stellt sich hinter Koalition und Kanzler",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-schwesig-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-17T09:08:27.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Als Ministerpräsidentin hat Schwesig wiederholt Kritik an der Bundesregierung und Kanzler Merz geübt. Als voraussichtlich künftige SPD-Chefin bekennt sie sich nun zur Koalition - und kritisiert öffentlich ausgetragene Debatten.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 7,
+  "tagesschau": 6,
   "DW": 7,
   "Spiegel Wirtschaft": 3,
-  "FAZ Wirtschaft": 4,
+  "FAZ Wirtschaft": 3,
   "Handelsblatt": 6,
   "BBC World": 4,
-  "NYT World": 20,
+  "NYT World": 21,
   "EIA Today in Energy": 1
  }
 }
