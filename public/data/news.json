@@ -1,7 +1,31 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-19T14:24:12.949Z",
+ "lastUpdated": "2026-12-19T15:24:15.215Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-ex-armeechef-saluschnyj-tritt-als-botschafter-in-london-zurueck/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Ukrainischer Ex-Armeechef Saluschnyj tritt als Botschafter in London zurück",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-ex-armeechef-saluschnyj-tritt-als-botschafter-in-london-zurueck/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-19T15:13:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Rumänien schießt Drohne im eigenen Luftraum ab +++ Ukraine greift Ölraffinerie in Südrussland an +++ Ukraine macht Russen für Anschlag in Kiew verantwortlich +++ Der Newsblog.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
+   "titel": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+   "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-19T15:05:05.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "ruestung"
+   ],
+   "text": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
    "titel": "Hezbollah Demonstrations Shut Down Beirut Streets",
@@ -23,19 +47,6 @@
    "maerkte": [],
    "text": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. The next test is on Saturday, with more protests planned.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-ex-armeechef-saluschnyj-tritt-als-botschafter-in-london-zurueck/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Ukrainischer Ex-Armeechef Saluschnyj tritt als Botschafter in London zurück",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-ex-armeechef-saluschnyj-tritt-als-botschafter-in-london-zurueck/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-19T13:48:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "eurusd"
-   ],
-   "text": "Ukraine macht Russen für Anschlag in Kiew verantwortlich +++ Russland meldet sieben Tote bei Brand von Krankenhaus +++ Japan stellt Ukraine 3,5 Milliarden Dollar bereit +++ Der Newsblog.",
-   "sprache": "de"
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po",
@@ -1026,26 +1037,15 @@
    "maerkte": [],
    "text": "EuGH erklärt Sanktionen gegen russische Milliardäre für rechtens +++ EU-Gipfel will Beitrittsverhandlung mit Ukraine voranbringen +++ Botswana fordert von Putin Ende der Rekrutierung +++ Der Newsblog.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/bundesregierung-in-der-union-diskutieren-sie-nun-ueber-ein-reform-ultimatum/100278204.html",
-   "titel": "Bundesregierung: Reformen oder Koalitionsende? Unionsfraktion diskutiert über Ultimatum an SPD",
-   "link": "https://www.handelsblatt.com/politik/deutschland/bundesregierung-in-der-union-diskutieren-sie-nun-ueber-ein-reform-ultimatum/100278204.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-17T07:21:12.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Etliche in der Union trauen der SPD nicht mehr. Unter Abgeordneten kursiert ein Szenario: Der Kanzler soll den Koalitionspartner im Frühjahr vor die Wahl stellen.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 8,
-  "DW": 8,
+  "DW": 7,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 4,
   "Handelsblatt": 6,
-  "BBC World": 3,
+  "BBC World": 4,
   "NYT World": 20,
   "EIA Today in Energy": 1
  }
