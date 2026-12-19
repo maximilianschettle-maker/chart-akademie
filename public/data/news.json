@@ -1,7 +1,31 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-19T12:24:18.174Z",
+ "lastUpdated": "2026-12-19T13:24:11.962Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/international/usa-oklahoma-verklagt-us-regierung-wegen-epstein-akten/29669594.html",
+   "titel": "+++ Newsblog USA +++: Republikaner-Staat Oklahoma verklagt US-Regierung wegen Epstein-Akten",
+   "link": "https://www.handelsblatt.com/politik/international/usa-oklahoma-verklagt-us-regierung-wegen-epstein-akten/29669594.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-19T12:35:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "ruestung"
+   ],
+   "text": "Demokraten planen Untersuchung zu Trumps Iran-Krieg +++ US-Regierung bringt Waffenlieferungen für Israel auf den Weg +++ Trump droht Südkorea mit Truppenabzug +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
+   "titel": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
+   "link": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-19T12:25:03.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Immer wieder werden Schiffe im Schwarzen Meer mit Drohnen attackiert. Beim jüngsten Vorfall vor der Küste Rumäniens sollen gleich drei Schiffe ins Visier geraten sein. Rumänien macht Russland dafür verantwortlich.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-ex-armeechef-saluschnyj-tritt-als-botschafter-in-london-zurueck/27982126.html",
    "titel": "+++ Ukraine-Krieg +++: Ukrainischer Ex-Armeechef Saluschnyj tritt als Botschafter in London zurück",
@@ -60,30 +84,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Der Angehörige einer US-Spezialeinheit war selbst an dem Einsatz beteiligt, der zur Gefangennahme des venezolanischen Präsidenten führte. Er hatte zuvor vertrauliche Informationen erhalten.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/usa-oklahoma-verklagt-us-regierung-wegen-epstein-akten/29669594.html",
-   "titel": "+++ Newsblog USA +++: Republikaner-Staat Oklahoma verklagt US-Regierung wegen Epstein-Akten",
-   "link": "https://www.handelsblatt.com/politik/international/usa-oklahoma-verklagt-us-regierung-wegen-epstein-akten/29669594.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-19T08:34:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "US-Regierung bringt Waffenlieferungen für Israel auf den Weg +++ Trump droht Südkorea mit Truppenabzug +++ Trump plant Treffen mit Kim Jong Un im nächsten Jahr +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
-   "titel": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
-   "link": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-19T08:27:03.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Immer wieder werden Schiffe im Schwarzen Meer mit Drohnen attackiert. Beim jüngsten Vorfall vor der Küste Rumäniens sollen gleich drei Schiffe ins Visier geraten sein. Rumänien macht Russland dafür verantwortlich.",
    "sprache": "de"
   },
   {
