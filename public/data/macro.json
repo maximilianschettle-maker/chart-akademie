@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-18T06:00:38.084Z",
+  "lastUpdated": "2026-12-19T06:00:56.509Z",
   "quellen": {
     "fedZins": "live",
     "fedTermine": "live",
     "fedMeldungen": "live",
-    "ezbZins": "live",
+    "ezbZins": "alt",
     "ezbTermine": "live",
     "ezbMeldungen": "live"
   },
@@ -1243,6 +1243,11 @@
       }
     ],
     "meldungen": [
+      {
+        "titel": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+        "datum": "2026-12-18T14:00:00.000Z",
+        "link": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html"
+      },
       {
         "titel": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
         "datum": "2026-12-17T14:00:00.000Z",
