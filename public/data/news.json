@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-19T18:24:20.370Z",
+ "lastUpdated": "2026-12-19T19:24:25.178Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+   "titel": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+   "link": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-19T19:21:33.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. On Saturday, thousands turned out to protest, amid a heavy police presence.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo",
+   "titel": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+   "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-19T19:07:20.000Z",
+   "kategorie": "energie",
+   "maerkte": [],
+   "text": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
    "titel": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
@@ -57,17 +79,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Hezbollah members have blocked streets and staged protests across Lebanon since early December. Christina Goldbaum, our Beirut bureau chief, breaks down what sparked the unrest.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
-   "titel": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
-   "link": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-19T14:13:35.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. The next test is on Saturday, with more protests planned.",
    "sprache": "en"
   },
   {
@@ -1023,30 +1034,16 @@
    "maerkte": [],
    "text": "Die Aufarbeitung des Skandals um den gestorbenen Sexualstraftäter lässt den US-Präsidenten nicht los. Trump war einst selbst mit Jeffrey Epstein befreundet, distanzierte sich aber später von ihm.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/unternehmen/iran-krieg-oelpreis-steigt-wieder-auf-fast-90-dollar-a-24f2f9ea-0463-4a33-9f62-56afaeb4a804",
-   "titel": "Iran-Krieg: Ölpreis steigt wieder auf fast 90 Dollar",
-   "link": "https://www.spiegel.de/wirtschaft/unternehmen/iran-krieg-oelpreis-steigt-wieder-auf-fast-90-dollar-a-24f2f9ea-0463-4a33-9f62-56afaeb4a804#ref=rss",
-   "quelle": "Spiegel Wirtschaft",
-   "zeit": "2026-12-17T09:31:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "oel",
-    "eurusd"
-   ],
-   "text": "Im Nahen Osten sind erneut zwei Tanker von Drohnen angegriffen worden. Der Preis für Rohöl legt umgehend um mehrere Prozentpunkte zu.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 6,
   "DW": 7,
   "Spiegel Wirtschaft": 3,
-  "FAZ Wirtschaft": 3,
+  "FAZ Wirtschaft": 2,
   "Handelsblatt": 6,
   "BBC World": 4,
-  "NYT World": 21,
+  "NYT World": 20,
   "EIA Today in Energy": 1
  }
 }
