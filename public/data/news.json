@@ -1,7 +1,43 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-19T10:24:35.236Z",
+ "lastUpdated": "2026-12-19T11:24:21.121Z",
  "eintraege": [
+  {
+   "id": "https://www.dw.com/de/pr%C3%A4sident-trump-droht-s%C3%BCdkorea-mit-us-truppenabzug/a-80265835",
+   "titel": "Präsident Trump droht Südkorea mit US-Truppenabzug",
+   "link": "https://www.dw.com/de/präsident-trump-droht-südkorea-mit-us-truppenabzug/a-80265835?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-19T11:11:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "In seinem Handelsstreit mit zahlreichen Ländern nimmt der US-Präsident jetzt Südkorea ins Visier. Vor Journalisten richtet Trump an den wichtigen Verbündeten markige Worte.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/spd-gegen-afd-warum-manuela-schwesigs-kurs-die-partei-nicht-staerkt-accg-201786003.html",
+   "titel": "Neues Führungsduo: So kriegt die SPD die AfD nicht klein",
+   "link": "https://www.faz.net/aktuell/wirtschaft/spd-gegen-afd-warum-manuela-schwesigs-kurs-die-partei-nicht-staerkt-accg-201786003.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-19T10:23:24.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Es heißt oft, Manuela Schwesig habe mit linker Sozialpolitik die AfD besiegt. Wenn man genau hinschaut, ist an dieser Geschichte wenig dran.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/unternehmen/industrie/uebernahme-us-drohnenbauer-red-cat-sichert-sich-mehrheit-an-steyr-motors/100279137.html",
+   "titel": "Rüstungsboom: US-Drohnenbauer Red Cat sichert sich Mehrheit an Steyr Motors aus Österreich",
+   "link": "https://www.handelsblatt.com/unternehmen/industrie/uebernahme-us-drohnenbauer-red-cat-sichert-sich-mehrheit-an-steyr-motors/100279137.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-19T10:16:31.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "eurusd",
+    "ruestung"
+   ],
+   "text": "Der US-Drohnenkonzern Red Cat hat sich die Mehrheit an Steyr Motors gesichert. Die rund 200 Millionen Euro schwere Übernahme ist aber noch nicht abgeschlossen.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.dw.com/de/us-soldat-wegen-insiderwette-vor-maduro-sturz-verurteilt/a-80265674",
    "titel": "US-Soldat wegen Insiderwette vor Maduro-Sturz verurteilt",
@@ -999,51 +1035,16 @@
    "maerkte": [],
    "text": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
-   "titel": "Iran War Pushed Global Coal Use to a Record High",
-   "link": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-17T06:00:06.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "Oil and gas disruptions in the Strait of Hormuz reversed a projected decline in global coal demand, the International Energy Agency found.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/16/world/hamas-gaza-israel-haiti.html",
-   "titel": "The Resurgence of Hamas",
-   "link": "https://www.nytimes.com/2026/12/16/world/hamas-gaza-israel-haiti.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-17T05:41:12.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Despite suffering immense losses over more than three years of war, Hamas is intent on proving it remains the most powerful Palestinian group in Gaza.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/eu-gipfel-ukraine-136.html",
-   "titel": "Ohne Haushalt geht's ganz schnell beim EU-Gipfel in Brüssel",
-   "link": "https://www.tagesschau.de/ausland/eu-gipfel-ukraine-136.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-17T05:35:21.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Statt sich tage- und nächtelang über den EU-Haushalt zu streiten, war es ein ungewöhnlicher Kurz-Gipfel in Brüssel: Themen waren die Beitrittsverhandlungen mit der Ukraine und das neue Handelsabkommen mit Indien. Von J.-M. Magro.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 8,
-  "DW": 10,
+  "DW": 9,
   "Spiegel Wirtschaft": 4,
-  "FAZ Wirtschaft": 3,
-  "Handelsblatt": 6,
+  "FAZ Wirtschaft": 4,
+  "Handelsblatt": 7,
   "BBC World": 2,
-  "NYT World": 23,
+  "NYT World": 21,
   "EIA Today in Energy": 1
  }
 }
