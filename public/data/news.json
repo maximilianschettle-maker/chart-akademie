@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-19T07:24:12.243Z",
+ "lastUpdated": "2026-12-19T08:04:47.662Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/international/usa-oklahoma-verklagt-us-regierung-wegen-epstein-akten/29669594.html",
+   "titel": "+++ Newsblog USA +++: Republikaner-Staat Oklahoma verklagt US-Regierung wegen Epstein-Akten",
+   "link": "https://www.handelsblatt.com/politik/international/usa-oklahoma-verklagt-us-regierung-wegen-epstein-akten/29669594.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-19T07:51:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Trump droht Südkorea mit Truppenabzug +++ Trump plant Treffen mit Kim Jong Un im nächsten Jahr +++ Rubio tendiert offenbar gegen Präsidentschaftskandidatur 2028 +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+   "titel": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
+   "link": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-19T07:46:10.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Ms. Duterte, a scion of a powerful political family, was removed from office after Philippine senators convicted her of amassing unexplained wealth.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/demokratie-mit-haltung-gegen-die-kulturkrieger-und-neoimperialisten/100275599.html",
    "titel": "Demokratie: Wer führt, wenn die Ordnung zerbricht? – Mit Haltung gegen Kulturkrieger und Neoimperialisten",
@@ -560,17 +582,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
-   "titel": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
-   "link": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-18T02:06:54.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Ms. Duterte, a scion of a powerful political family, was removed from office after Philippine senators convicted her of amassing unexplained wealth.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go",
    "titel": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
    "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
@@ -1021,25 +1032,14 @@
    "maerkte": [],
    "text": "Die Staats- und Regierungschefs der Europäischen Union haben sich darauf geeinigt, den Beitrittsprozess der Ukraine weiter voranzubringen. Doch ein Beitritt vor Kriegsende gilt als politisch kaum vorstellbar.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
-   "titel": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel",
-   "link": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-17T03:24:27.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Prime Minister Gadi Eisenkot blamed the Tuesday violence in Jerusalem on “poisonous incitement.” His predecessor, Benjamin Netanyahu, has spent weeks demonizing Arab-led parties.",
-   "sprache": "en"
   }
  ],
  "quellen": {
   "tagesschau": 7,
-  "DW": 10,
+  "DW": 9,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 3,
-  "Handelsblatt": 6,
+  "Handelsblatt": 7,
   "BBC World": 2,
   "NYT World": 24,
   "EIA Today in Energy": 1
