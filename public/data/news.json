@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-19T03:24:17.169Z",
+ "lastUpdated": "2026-12-19T04:24:18.337Z",
  "eintraege": [
+  {
+   "id": "https://www.spiegel.de/wirtschaft/hausaerzte-kritisieren-regeln-zur-teilkrankschreibung-als-realitaetsfern-a-38a6cea2-afb2-427d-8d9c-d6f4346709a3",
+   "titel": "Hausärzte kritisieren Regeln zur Teilkrankschreibung als »realitätsfern«",
+   "link": "https://www.spiegel.de/wirtschaft/hausaerzte-kritisieren-regeln-zur-teilkrankschreibung-als-realitaetsfern-a-38a6cea2-afb2-427d-8d9c-d6f4346709a3#ref=rss",
+   "quelle": "Spiegel Wirtschaft",
+   "zeit": "2026-12-19T04:16:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Kaum hat die Schwarz-rote Koalition die Regeln für die Teilkrankschreibung festgelegt, gibt es heftige Kritik von den Hausärzten. Ein Funktionär spricht von »Formular-Wahnsinn«.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o",
    "titel": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
@@ -1022,17 +1033,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The two American envoys are seeking to show results in peace talks after criticism that they have been too soft on Russia.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/16/world/asia/japan-france-same-sex-marriage.html",
-   "titel": "One Couple’s Fight for Same-Sex Marriage Recognition in Japan",
-   "link": "https://www.nytimes.com/2026/12/16/world/asia/japan-france-same-sex-marriage.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-16T23:15:04.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "A court in Japan, where same-sex marriages are not legal, ordered a city to register one from France. The case is part of a wider debate over marriage equality.",
    "sprache": "en"
   }
  ],
