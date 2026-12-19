@@ -1,7 +1,20 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-19T11:24:21.121Z",
+ "lastUpdated": "2026-12-19T12:24:18.174Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-ex-armeechef-saluschnyj-tritt-als-botschafter-in-london-zurueck/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Ukrainischer Ex-Armeechef Saluschnyj tritt als Botschafter in London zurück",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-ex-armeechef-saluschnyj-tritt-als-botschafter-in-london-zurueck/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-19T11:44:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "Japan stellt Ukraine 3,5 Milliarden Dollar an Haushaltshilfen bereit +++ Tote nach gegenseitigen Angriffen in der Nacht +++ Ukrainische Drohnen beschädigen Häuser in Rostow +++ Der Newsblog.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.dw.com/de/pr%C3%A4sident-trump-droht-s%C3%BCdkorea-mit-us-truppenabzug/a-80265835",
    "titel": "Präsident Trump droht Südkorea mit US-Truppenabzug",
@@ -71,17 +84,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Immer wieder werden Schiffe im Schwarzen Meer mit Drohnen attackiert. Beim jüngsten Vorfall vor der Küste Rumäniens sollen gleich drei Schiffe ins Visier geraten sein. Rumänien macht Russland dafür verantwortlich.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-ex-armeechef-saluschnyj-tritt-als-botschafter-in-london-zurueck/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Ukrainischer Ex-Armeechef Saluschnyj tritt als Botschafter in London zurück",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-ex-armeechef-saluschnyj-tritt-als-botschafter-in-london-zurueck/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-19T08:26:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Tote nach gegenseitigen Angriffen in der Nacht +++ Ukrainische Drohnen beschädigen Wohnhäuser in Rostow am Don +++ Russland wirft Ukraine Eskalation im Schwarzen Meer vor +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -1039,12 +1041,12 @@
  ],
  "quellen": {
   "tagesschau": 8,
-  "DW": 9,
+  "DW": 8,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 4,
   "Handelsblatt": 7,
   "BBC World": 2,
-  "NYT World": 21,
+  "NYT World": 20,
   "EIA Today in Energy": 1
  }
 }
