@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-19T14:18:49.509Z",
+ "lastUpdated": "2026-12-19T14:24:12.949Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
+   "titel": "Hezbollah Demonstrations Shut Down Beirut Streets",
+   "link": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-19T14:20:43.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Hezbollah members have blocked streets and staged protests across Lebanon since early December. Christina Goldbaum, our Beirut bureau chief, breaks down what sparked the unrest.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
    "titel": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
@@ -516,17 +527,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Although the militant group is at its weakest position in a generation, its forces and supporters have still brought the capital, Beirut, to a halt as the government takes a harder line.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
-   "titel": "Hezbollah Demonstrations Shut Down Beirut Streets",
-   "link": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-18T10:02:05.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Hezbollah members have blocked streets and staged protests across Lebanon since early December. Christina Goldbaum, our Beirut bureau chief, breaks down what sparked the unrest.",
    "sprache": "en"
   },
   {
