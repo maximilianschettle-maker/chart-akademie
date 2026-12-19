@@ -1,16 +1,40 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-19T08:04:47.662Z",
+ "lastUpdated": "2026-12-19T09:24:09.454Z",
  "eintraege": [
   {
    "id": "https://www.handelsblatt.com/politik/international/usa-oklahoma-verklagt-us-regierung-wegen-epstein-akten/29669594.html",
    "titel": "+++ Newsblog USA +++: Republikaner-Staat Oklahoma verklagt US-Regierung wegen Epstein-Akten",
    "link": "https://www.handelsblatt.com/politik/international/usa-oklahoma-verklagt-us-regierung-wegen-epstein-akten/29669594.html",
    "quelle": "Handelsblatt",
-   "zeit": "2026-12-19T07:51:00.000Z",
+   "zeit": "2026-12-19T08:34:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "ruestung"
+   ],
+   "text": "US-Regierung bringt Waffenlieferungen für Israel auf den Weg +++ Trump droht Südkorea mit Truppenabzug +++ Trump plant Treffen mit Kim Jong Un im nächsten Jahr +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
+   "titel": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
+   "link": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-19T08:27:03.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Trump droht Südkorea mit Truppenabzug +++ Trump plant Treffen mit Kim Jong Un im nächsten Jahr +++ Rubio tendiert offenbar gegen Präsidentschaftskandidatur 2028 +++ Der Newsblog.",
+   "text": "Immer wieder werden Schiffe im Schwarzen Meer mit Drohnen attackiert. Beim jüngsten Vorfall vor der Küste Rumäniens sollen gleich drei Schiffe ins Visier geraten sein. Rumänien macht Russland dafür verantwortlich.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-ex-armeechef-saluschnyj-tritt-als-botschafter-in-london-zurueck/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Ukrainischer Ex-Armeechef Saluschnyj tritt als Botschafter in London zurück",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-ex-armeechef-saluschnyj-tritt-als-botschafter-in-london-zurueck/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-19T08:26:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Tote nach gegenseitigen Angriffen in der Nacht +++ Ukrainische Drohnen beschädigen Wohnhäuser in Rostow am Don +++ Russland wirft Ukraine Eskalation im Schwarzen Meer vor +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -26,7 +50,7 @@
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/demokratie-mit-haltung-gegen-die-kulturkrieger-und-neoimperialisten/100275599.html",
-   "titel": "Demokratie: Wer führt, wenn die Ordnung zerbricht? – Mit Haltung gegen Kulturkrieger und Neoimperialisten",
+   "titel": "Demokratie: Menschliches, Allzumenschliches – Mit Haltung gegen die Kulturkrieger",
    "link": "https://www.handelsblatt.com/politik/international/demokratie-mit-haltung-gegen-die-kulturkrieger-und-neoimperialisten/100275599.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-19T07:04:00.000Z",
@@ -1010,36 +1034,14 @@
    "maerkte": [],
    "text": "Sara Duterte, a front-runner to be the country’s next president, is facing a lifelong ban from office as a feud between two political dynasties intensifies.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
-   "titel": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-   "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-17T04:43:02.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html",
-   "titel": "EU-Gipfel: Beitrittsverhandlungen mit Ukraine sollen weiter vorangehen",
-   "link": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-17T04:41:32.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die Staats- und Regierungschefs der Europäischen Union haben sich darauf geeinigt, den Beitrittsprozess der Ukraine weiter voranzubringen. Doch ein Beitritt vor Kriegsende gilt als politisch kaum vorstellbar.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 7,
+  "tagesschau": 8,
   "DW": 9,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 3,
-  "Handelsblatt": 7,
+  "Handelsblatt": 6,
   "BBC World": 2,
   "NYT World": 24,
   "EIA Today in Energy": 1
