@@ -1,7 +1,42 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-19T13:24:11.962Z",
+ "lastUpdated": "2026-12-19T14:18:49.509Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+   "titel": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+   "link": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-19T14:13:35.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. The next test is on Saturday, with more protests planned.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-ex-armeechef-saluschnyj-tritt-als-botschafter-in-london-zurueck/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Ukrainischer Ex-Armeechef Saluschnyj tritt als Botschafter in London zurück",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-ex-armeechef-saluschnyj-tritt-als-botschafter-in-london-zurueck/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-19T13:48:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "Ukraine macht Russen für Anschlag in Kiew verantwortlich +++ Russland meldet sieben Tote bei Brand von Krankenhaus +++ Japan stellt Ukraine 3,5 Milliarden Dollar bereit +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po",
+   "titel": "Sydney to host William's environmental Earthshot Prize in 2027",
+   "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-19T13:01:23.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+   "sprache": "en"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/usa-oklahoma-verklagt-us-regierung-wegen-epstein-akten/29669594.html",
    "titel": "+++ Newsblog USA +++: Republikaner-Staat Oklahoma verklagt US-Regierung wegen Epstein-Akten",
@@ -24,19 +59,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Immer wieder werden Schiffe im Schwarzen Meer mit Drohnen attackiert. Beim jüngsten Vorfall vor der Küste Rumäniens sollen gleich drei Schiffe ins Visier geraten sein. Rumänien macht Russland dafür verantwortlich.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-ex-armeechef-saluschnyj-tritt-als-botschafter-in-london-zurueck/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Ukrainischer Ex-Armeechef Saluschnyj tritt als Botschafter in London zurück",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-ex-armeechef-saluschnyj-tritt-als-botschafter-in-london-zurueck/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-19T11:44:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "eurusd"
-   ],
-   "text": "Japan stellt Ukraine 3,5 Milliarden Dollar an Haushaltshilfen bereit +++ Tote nach gegenseitigen Angriffen in der Nacht +++ Ukrainische Drohnen beschädigen Häuser in Rostow +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -107,17 +129,6 @@
    "maerkte": [],
    "text": "Kriege, dezimierte Demokratien, geschwächte Wirtschaft – wir erleben eine Polykrise. Doch es gibt Hoffnung, weil es integre, kraftvolle und kreative Menschen gibt, die bereit sind, zu kämpfen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
-   "titel": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
-   "link": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-19T05:01:06.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. The next test is on Saturday, with more protests planned.",
-   "sprache": "en"
   },
   {
    "id": "https://www.spiegel.de/wirtschaft/hausaerzte-kritisieren-regeln-zur-teilkrankschreibung-als-realitaetsfern-a-38a6cea2-afb2-427d-8d9c-d6f4346709a3",
@@ -1026,26 +1037,15 @@
    "maerkte": [],
    "text": "Etliche in der Union trauen der SPD nicht mehr. Unter Abgeordneten kursiert ein Szenario: Der Kanzler soll den Koalitionspartner im Frühjahr vor die Wahl stellen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do",
-   "titel": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-   "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-17T06:22:05.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
-   "sprache": "en"
   }
  ],
  "quellen": {
   "tagesschau": 8,
   "DW": 8,
-  "Spiegel Wirtschaft": 4,
+  "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 4,
-  "Handelsblatt": 7,
-  "BBC World": 2,
+  "Handelsblatt": 6,
+  "BBC World": 3,
   "NYT World": 20,
   "EIA Today in Energy": 1
  }
