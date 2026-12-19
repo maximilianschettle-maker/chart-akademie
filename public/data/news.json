@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-19T04:24:18.337Z",
+ "lastUpdated": "2026-12-19T05:24:16.114Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+   "titel": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+   "link": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-19T05:01:06.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. The next test is on Saturday, with more protests planned.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.spiegel.de/wirtschaft/hausaerzte-kritisieren-regeln-zur-teilkrankschreibung-als-realitaetsfern-a-38a6cea2-afb2-427d-8d9c-d6f4346709a3",
    "titel": "Hausärzte kritisieren Regeln zur Teilkrankschreibung als »realitätsfern«",
@@ -1023,17 +1034,6 @@
    ],
    "text": "Die EU-Staats- und Regierungschefs haben Pablo Hernández de Cos zum nächsten Präsidenten der Europäischen Zentralbank (EZB) ernannt. Der EU-Gipfel gab endgültig grünes Licht für den 55-jährigen Spanier als Nachfolger der Französin Lagarde.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
-   "titel": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
-   "link": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-16T23:18:04.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The two American envoys are seeking to show results in peace talks after criticism that they have been too soft on Russia.",
-   "sprache": "en"
   }
  ],
  "quellen": {
