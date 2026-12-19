@@ -1,7 +1,31 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-19T15:24:15.215Z",
+ "lastUpdated": "2026-12-19T16:24:15.961Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
+   "titel": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+   "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-19T16:20:25.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "ruestung"
+   ],
+   "text": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-ukrainer-greifen-russischen-drohnen-stuetzpunkt-an/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Ukrainer greifen Drohnen-Stützpunkt in Russland an",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-ukrainer-greifen-russischen-drohnen-stuetzpunkt-an/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-19T15:47:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Rumänien schießt Drohne im eigenen Luftraum ab +++ Ukraine greift Ölraffinerie in Südrussland an +++ Ukraine macht Russen für Anschlag in Kiew verantwortlich +++ Der Newsblog.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-ex-armeechef-saluschnyj-tritt-als-botschafter-in-london-zurueck/27982126.html",
    "titel": "+++ Ukraine-Krieg +++: Ukrainischer Ex-Armeechef Saluschnyj tritt als Botschafter in London zurück",
@@ -11,19 +35,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Rumänien schießt Drohne im eigenen Luftraum ab +++ Ukraine greift Ölraffinerie in Südrussland an +++ Ukraine macht Russen für Anschlag in Kiew verantwortlich +++ Der Newsblog.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
-   "titel": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-   "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-19T15:05:05.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.",
    "sprache": "en"
   },
   {
@@ -1026,21 +1037,10 @@
    "maerkte": [],
    "text": "Als Ministerpräsidentin hat Schwesig wiederholt Kritik an der Bundesregierung und Kanzler Merz geübt. Als voraussichtlich künftige SPD-Chefin bekennt sie sich nun zur Koalition - und kritisiert öffentlich ausgetragene Debatten.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-trump-steht-auf-russlands-seite/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Selenskyj: Trump steht auf Russlands Seite",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-trump-steht-auf-russlands-seite/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-17T09:00:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "EuGH erklärt Sanktionen gegen russische Milliardäre für rechtens +++ EU-Gipfel will Beitrittsverhandlung mit Ukraine voranbringen +++ Botswana fordert von Putin Ende der Rekrutierung +++ Der Newsblog.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 8,
+  "tagesschau": 7,
   "DW": 7,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 4,
