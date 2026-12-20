@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-20T15:24:30.941Z",
+ "lastUpdated": "2026-12-20T16:24:16.685Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
+   "titel": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+   "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-20T15:59:49.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-krieg-bruecke-vollstaendig-gesperrt-russland-geraet-auf-der-krim-unter-druck/100277185.html",
    "titel": "Ukraine-Krieg: Brücke vollständig gesperrt – Russland gerät auf der Krim unter Druck",
@@ -12,17 +23,6 @@
    "maerkte": [],
    "text": "Die Ukraine greift erneut die Krimbrücke an und legt den Verkehr komplett lahm. Der Kreml hat zunehmend Probleme, die Halbinsel zu versorgen. Es bleibt nur der „Highway des Todes“.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
-   "titel": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-   "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-20T14:38:23.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
@@ -994,17 +994,6 @@
     "ruestung"
    ],
    "text": "Für Israel ist es eines der größten Rüstungsexportgeschäfte bislang: Die Bundeswehr soll Raketen geliefert bekommen, später sollen diese auch in Deutschland produziert werden. Es geht um rund 4,3 Milliarden Euro Gesamtwert.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/unternehmen/industrie/ruestung-wie-ein-drohnenbauer-im-visier-moskaus-um-millionen-wirbt/100278209.html",
-   "titel": "Deep Read: „Mein Tod ist zumindest einkalkuliert“: Wie ein Drohnenbauer im Visier Moskaus um Millionen wirbt",
-   "link": "https://www.handelsblatt.com/unternehmen/industrie/ruestung-wie-ein-drohnenbauer-im-visier-moskaus-um-millionen-wirbt/100278209.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-17T16:21:20.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Stefan Thumann lebt nach mutmaßlichen Anschlagsplänen im Versteck. Für seine Firma Donaustahl will er nun erneut Millionen von Kleinanlegern einsammeln. Wie sicher ist dieses Investment?",
    "sprache": "de"
   }
  ],
