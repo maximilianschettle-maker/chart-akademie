@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-20T06:24:16.363Z",
+ "lastUpdated": "2026-12-20T07:24:13.244Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/international/serbien-us-geheimdienste-sehen-offenbar-russland-hinter-explosionen/100279220.html",
+   "titel": "Verdacht: Bericht: US-Geheimdienste machen Russland für Explosionen in Serbien verantwortlich",
+   "link": "https://www.handelsblatt.com/politik/international/serbien-us-geheimdienste-sehen-offenbar-russland-hinter-explosionen/100279220.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-20T06:45:59.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Laut „New York Times“ gehen US-Ermittler davon aus, dass russische Agenten hinter den Explosionen in der Sprengstofffabrik nahe Belgrad stecken. Damit wäre eine neue Eskalationsstufe erreicht.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o",
    "titel": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
@@ -1023,17 +1034,6 @@
    "maerkte": [],
    "text": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/strengere-regeln-fuer-indexmiete-und-kurzzeitmiete-accg-201784529.html",
-   "titel": "Bundestag Beschließt: Strengere Regeln für Indexmietverträge und Kurzzeitmiete",
-   "link": "https://www.faz.net/aktuell/wirtschaft/strengere-regeln-fuer-indexmiete-und-kurzzeitmiete-accg-201784529.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-17T10:45:06.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Möbelzuschlag, Indexmiete, Kündigung: Die Koalition hat ein Paket für mehr Mieterschutz verabschiedet. Was Mieterinnen und Mieter künftig zahlen müssen – und was nicht.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1041,7 +1041,7 @@
   "DW": 6,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 2,
-  "Handelsblatt": 5,
+  "Handelsblatt": 6,
   "BBC World": 4,
   "NYT World": 13,
   "EIA Today in Energy": 1
