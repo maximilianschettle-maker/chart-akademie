@@ -1,7 +1,51 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-20T17:24:16.087Z",
+ "lastUpdated": "2026-12-20T18:24:16.673Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
+   "titel": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+   "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-20T17:57:08.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
+   "titel": "Neuer ukrainischer Angriff auf Krim-Brücke",
+   "link": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-20T17:56:12.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Das Prestige-Projekt von Kremlchef Putin ist erneut Ziel ukrainischer Angriffe geworden. 200 Drohnen und Raketen sollen nach russischen Angaben auf die Krim-Brücke abgeschossen worden sein.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/einbruch-bericht-gutachter-wirft-sparkasse-gelsenkirchen-sicherheitsluecken-vor/100279285.html",
+   "titel": "Einbruch: Bericht: Gutachter wirft Sparkasse Gelsenkirchen Sicherheitslücken vor",
+   "link": "https://www.handelsblatt.com/politik/deutschland/einbruch-bericht-gutachter-wirft-sparkasse-gelsenkirchen-sicherheitsluecken-vor/100279285.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-20T17:53:27.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Zum Schließfach-Einbruch in der Sparkasse Gelsenkirchen im Dezember 2025 liegt ein Gutachten vor: Die Überwachung war demnach seit 1998 unverändert.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+   "titel": "Hezbollah Supporters Protest Lebanese Government in Beirut",
+   "link": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-20T17:45:26.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iranian-backed militia’s supporters.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-krieg-bruecke-vollstaendig-gesperrt-russland-geraet-auf-der-krim-unter-druck/100277185.html",
    "titel": "Ukraine-Krieg: Brücke vollständig gesperrt – Russland gerät auf der Krim unter Druck",
@@ -25,26 +69,15 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
-   "titel": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-   "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+   "id": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro",
+   "titel": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+   "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
    "quelle": "BBC World",
-   "zeit": "2026-12-20T15:59:49.000Z",
+   "zeit": "2026-12-20T16:23:27.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+   "text": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
-   "titel": "Neuer ukrainischer Angriff auf Krim-Brücke",
-   "link": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-20T14:06:43.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Das Prestige-Projekt von Kremlchef Putin ist erneut Ziel ukrainischer Angriffe geworden. 200 Drohnen und Raketen sollen nach russischen Angaben auf die Krim-Brücke abgeschossen worden sein.",
-   "sprache": "de"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/serbien-us-geheimdienste-sehen-offenbar-russland-hinter-explosionen/100279220.html",
@@ -56,17 +89,6 @@
    "maerkte": [],
    "text": "Laut „New York Times“ gehen US-Ermittler davon aus, dass russische Agenten hinter den Explosionen in der Sprengstofffabrik bei Belgrad stecken. Damit wäre eine neue Eskalationsstufe erreicht.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-   "titel": "Hezbollah Supporters Protest Lebanese Government in Beirut",
-   "link": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-20T11:34:16.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iran-backed militia’s supporters.",
-   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/ausland/amerika/us-angriff-drogenboot-100.html",
@@ -930,19 +952,6 @@
    "maerkte": [],
    "text": "Manuela Schwesig und Hubertus Heil stehen in den Startlöchern, um die neue SPD-Spitze zu bilden. Was könnte ihre Wahl für die Koalition in Berlin bedeuten? Und wie steht es um das Verhältnis von Schwesig zum Kanzler? Von Georg Schwarte.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html",
-   "titel": "Trump Keeps Siding With Russia. Zelensky Is Fed Up.",
-   "link": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-17T17:33:46.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "eurusd"
-   ],
-   "text": "President Trump said Ukraine did not want to end the war. “Nonsense,” the Ukrainian president, Volodymyr Zelensky, replied.",
-   "sprache": "en"
   }
  ],
  "quellen": {
@@ -950,9 +959,9 @@
   "DW": 6,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 2,
-  "Handelsblatt": 4,
-  "BBC World": 3,
-  "NYT World": 12,
+  "Handelsblatt": 5,
+  "BBC World": 4,
+  "NYT World": 11,
   "EIA Today in Energy": 0
  }
 }
