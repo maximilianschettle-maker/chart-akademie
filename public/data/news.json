@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-20T00:24:13.023Z",
+ "lastUpdated": "2026-12-20T01:24:14.428Z",
  "eintraege": [
   {
    "id": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
@@ -91,6 +91,19 @@
    "maerkte": [],
    "text": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/usa-us-vizepraesident-vance-umwirbt-junge-konservative-fuer-wahl-2028/29669594.html",
+   "titel": "+++ Newsblog USA +++: US-Vizepräsident Vance umwirbt junge Konservative für Wahl 2028",
+   "link": "https://www.handelsblatt.com/politik/international/usa-us-vizepraesident-vance-umwirbt-junge-konservative-fuer-wahl-2028/29669594.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-19T12:35:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "ruestung"
+   ],
+   "text": "Oklahoma verklagt US-Regierung wegen Epstein-Akten +++ Demokraten planen Untersuchung zu Trumps Iran-Krieg +++ US-Regierung bringt Waffenlieferungen für Israel auf den Weg +++ Der Newsblog.",
+   "sprache": "de"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/usa-oklahoma-verklagt-us-regierung-wegen-epstein-akten/29669594.html",
@@ -1022,17 +1035,6 @@
     "oel"
    ],
    "text": "Israels Parlament kippt Netanjahus umstrittenes Mediengesetz +++ Israel treibt Siedlungsbau im Westjordanland voran +++ Tanker nach Beschuss vor Dschibuti gesunken +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/trump-legt-veto-gegen-epstein-gesetz-ein/a-80247769",
-   "titel": "Trump legt Veto gegen Epstein-Gesetz ein",
-   "link": "https://www.dw.com/de/trump-legt-veto-gegen-epstein-gesetz-ein/a-80247769?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-17T09:45:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die Aufarbeitung des Skandals um den gestorbenen Sexualstraftäter lässt den US-Präsidenten nicht los. Trump war einst selbst mit Jeffrey Epstein befreundet, distanzierte sich aber später von ihm.",
    "sprache": "de"
   }
  ],
