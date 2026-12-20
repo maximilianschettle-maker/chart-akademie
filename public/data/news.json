@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-20T13:24:12.537Z",
+ "lastUpdated": "2026-12-20T14:24:17.238Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
+   "titel": "Neuer ukrainischer Angriff auf Krim-Brücke",
+   "link": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-20T14:06:43.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Das Prestige-Projekt von Kremlchef Putin ist erneut Ziel ukrainischer Angriffe geworden. 200 Drohnen und Raketen sollen nach russischen Angaben auf die Krim-Brücke abgeschossen worden sein.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/serbien-us-geheimdienste-sehen-offenbar-russland-hinter-explosionen/100279220.html",
    "titel": "Verdacht: Bericht: US-Geheimdienste machen Russland für Explosionen in Serbien verantwortlich",
@@ -23,17 +34,6 @@
    "maerkte": [],
    "text": "The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iran-backed militia’s supporters.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
-   "titel": "Neuer ukrainischer Angriff auf Krim-Brücke",
-   "link": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-20T09:43:35.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Das Prestige-Projekt von Kremlchef Putin ist offenbar erneut Ziel ukrainischer Angriffe geworden. 200 Drohnen und Raketen sollen nach russischen Angaben auf die Krim-Brücke abgeschossen worden sein.",
-   "sprache": "de"
   },
   {
    "id": "https://www.tagesschau.de/ausland/amerika/us-angriff-drogenboot-100.html",
@@ -1036,10 +1036,10 @@
   "tagesschau": 9,
   "DW": 6,
   "Spiegel Wirtschaft": 2,
-  "FAZ Wirtschaft": 2,
-  "Handelsblatt": 5,
+  "FAZ Wirtschaft": 3,
+  "Handelsblatt": 4,
   "BBC World": 4,
   "NYT World": 14,
-  "EIA Today in Energy": 1
+  "EIA Today in Energy": 0
  }
 }
