@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-20T10:24:16.681Z",
+ "lastUpdated": "2026-12-20T12:24:22.818Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/international/serbien-us-geheimdienste-sehen-offenbar-russland-hinter-explosionen/100279220.html",
+   "titel": "Verdacht: Bericht: US-Geheimdienste machen Russland für Explosionen in Serbien verantwortlich",
+   "link": "https://www.handelsblatt.com/politik/international/serbien-us-geheimdienste-sehen-offenbar-russland-hinter-explosionen/100279220.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-20T12:03:07.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Laut „New York Times“ gehen US-Ermittler davon aus, dass russische Agenten hinter den Explosionen in der Sprengstofffabrik bei Belgrad stecken. Damit wäre eine neue Eskalationsstufe erreicht.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+   "titel": "Hezbollah Supporters Protest Lebanese Government in Beirut",
+   "link": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-20T11:34:16.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iran-backed militia’s supporters.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
    "titel": "Neuer ukrainischer Angriff auf Krim-Brücke",
@@ -10,7 +32,7 @@
    "zeit": "2026-12-20T09:43:35.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Das Prestige-Projekt von Kremlchef Putin, ist offenbar erneut Ziel ukrainischer Angriffe geworden. 200 Drohnen und Raketen sollen nach russischen Angaben auf die Krim-Brücke abgeschossen worden sein.",
+   "text": "Das Prestige-Projekt von Kremlchef Putin ist offenbar erneut Ziel ukrainischer Angriffe geworden. 200 Drohnen und Raketen sollen nach russischen Angaben auf die Krim-Brücke abgeschossen worden sein.",
    "sprache": "de"
   },
   {
@@ -42,10 +64,8 @@
    "quelle": "Handelsblatt",
    "zeit": "2026-12-20T07:50:20.000Z",
    "kategorie": "konflikte",
-   "maerkte": [
-    "halbleiter"
-   ],
-   "text": "Oklahoma verklagt US-Regierung wegen Epstein-Akten +++ Demokraten planen Untersuchung zu Iran-Krieg +++ Trump will Kabinettsstreit um Nvidia-Chips geschlichtet haben +++ Der Newsblog.",
+   "maerkte": [],
+   "text": "Oklahoma verklagt US-Regierung wegen Epstein-Akten +++ Demokraten planen Untersuchung zu Iran-Krieg +++ US-Senat blockiert Verteidigungsgesetz +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -57,17 +77,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Als Jimmy Toala Garcia und seine Crew vor der Küste Ecuadors fischten, wurden sie angegriffen und von Uniformierten ins Ausland verschleppt - mutmaßlich durch eine US-Einheit. Es ist kein Einzelfall. Von Anne Herrberg.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/serbien-us-geheimdienste-sehen-offenbar-russland-hinter-explosionen/100279220.html",
-   "titel": "Verdacht: Bericht: US-Geheimdienste machen Russland für Explosionen in Serbien verantwortlich",
-   "link": "https://www.handelsblatt.com/politik/international/serbien-us-geheimdienste-sehen-offenbar-russland-hinter-explosionen/100279220.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-20T06:45:59.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Laut „New York Times“ gehen US-Ermittler davon aus, dass russische Agenten hinter den Explosionen in der Sprengstofffabrik bei Belgrad stecken. Damit wäre eine neue Eskalationsstufe erreicht.",
    "sprache": "de"
   },
   {
@@ -1021,19 +1030,6 @@
    ],
    "text": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/unternehmen/nord-stream-2-umwelthilfe-will-genehmigungen-aufheben-lassen-a-c5a1776c-f992-417b-98a1-9ac1cf046437",
-   "titel": "Nord Stream 2: Umwelthilfe will Genehmigungen aufheben lassen",
-   "link": "https://www.spiegel.de/wirtschaft/unternehmen/nord-stream-2-umwelthilfe-will-genehmigungen-aufheben-lassen-a-c5a1776c-f992-417b-98a1-9ac1cf046437#ref=rss",
-   "quelle": "Spiegel Wirtschaft",
-   "zeit": "2026-12-17T14:36:00.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "gas"
-   ],
-   "text": "Geht es nach dem Umweltschutzverband DUH, werden die Nord Stream 2-Pipelines bald zurückgebaut. Eine Begründung: Der Importstopp für russisches Gas.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1043,7 +1039,7 @@
   "FAZ Wirtschaft": 2,
   "Handelsblatt": 6,
   "BBC World": 4,
-  "NYT World": 13,
+  "NYT World": 14,
   "EIA Today in Energy": 1
  }
 }
