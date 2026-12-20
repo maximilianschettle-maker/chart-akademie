@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-20T14:24:17.238Z",
+ "lastUpdated": "2026-12-20T15:24:30.941Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-krieg-bruecke-vollstaendig-gesperrt-russland-geraet-auf-der-krim-unter-druck/100277185.html",
+   "titel": "Ukraine-Krieg: Brücke vollständig gesperrt – Russland gerät auf der Krim unter Druck",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-bruecke-vollstaendig-gesperrt-russland-geraet-auf-der-krim-unter-druck/100277185.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-20T15:13:49.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Ukraine greift erneut die Krimbrücke an und legt den Verkehr komplett lahm. Der Kreml hat zunehmend Probleme, die Halbinsel zu versorgen. Es bleibt nur der „Highway des Todes“.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
+   "titel": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+   "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-20T14:38:23.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
    "titel": "Neuer ukrainischer Angriff auf Krim-Brücke",
@@ -984,61 +1006,15 @@
    "maerkte": [],
    "text": "Stefan Thumann lebt nach mutmaßlichen Anschlagsplänen im Versteck. Für seine Firma Donaustahl will er nun erneut Millionen von Kleinanlegern einsammeln. Wie sicher ist dieses Investment?",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/afrika/baobabs-schmuggel-pflanzung-100.html",
-   "titel": "Spektakulärer Schmuggelfall: Fünf gestohlene Baobabs wieder eingepflanzt",
-   "link": "https://www.tagesschau.de/ausland/afrika/baobabs-schmuggel-pflanzung-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-17T15:08:29.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Fünf jahrhundertealte Baumgiganten sollten von Südafrika nach Georgien geschmuggelt werden. In letzter Sekunde vereitelte der Zoll den Coup. Nun sind die streng geschützten Affenbrotbäume wieder in heimischer Erde. Von S. Ueberbach.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/kritische-rohstoffe-unabhaengigkeit-von-china-kostet-geld-201784150.html",
-   "titel": "Kritische Rohstoffe: Resilienz „made in Europa“ kostet",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/kritische-rohstoffe-unabhaengigkeit-von-china-kostet-geld-201784150.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-17T14:55:29.000Z",
-   "kategorie": "energie",
-   "maerkte": [],
-   "text": "Im Handelskonflikt der Supermächte muss Deutschland seine Unabhängigkeit erhöhen. Der Kompromiss für einen Magnethersteller ist ein guter Ansatz. Ein wichtiges Signal kommt dabei aus der Industrie.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/ckj0552m0816o",
-   "titel": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-   "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-17T14:55:05.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o",
-   "titel": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-   "link": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-17T14:42:20.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
-   "sprache": "en"
   }
  ],
  "quellen": {
   "tagesschau": 9,
   "DW": 6,
   "Spiegel Wirtschaft": 2,
-  "FAZ Wirtschaft": 3,
+  "FAZ Wirtschaft": 2,
   "Handelsblatt": 4,
-  "BBC World": 4,
+  "BBC World": 3,
   "NYT World": 14,
   "EIA Today in Energy": 0
  }
