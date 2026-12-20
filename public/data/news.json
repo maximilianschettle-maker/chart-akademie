@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-20T09:24:18.539Z",
+ "lastUpdated": "2026-12-20T10:24:16.681Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
+   "titel": "Neuer ukrainischer Angriff auf Krim-Brücke",
+   "link": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-20T09:43:35.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Das Prestige-Projekt von Kremlchef Putin, ist offenbar erneut Ziel ukrainischer Angriffe geworden. 200 Drohnen und Raketen sollen nach russischen Angaben auf die Krim-Brücke abgeschossen worden sein.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/us-angriff-drogenboot-100.html",
+   "titel": "US-Militär tötet erneut mutmaßliche Drogenschmuggler",
+   "link": "https://www.tagesschau.de/ausland/amerika/us-angriff-drogenboot-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-20T09:35:21.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die US-Armee hat erneut ein mutmaßliches Boot von Drogenschmugglern vor der Küste Südamerikas angegriffen und vier Menschen getötet. Kritiker bezweifeln die Rechtmäßigkeit der Aktionen in internationalen Gewässern.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/ozeanien/hackerangriff-australiern-100.html",
    "titel": "Neue Welle von Cyberangriffen in Australien",
@@ -1012,34 +1034,10 @@
    ],
    "text": "Geht es nach dem Umweltschutzverband DUH, werden die Nord Stream 2-Pipelines bald zurückgebaut. Eine Begründung: Der Importstopp für russisches Gas.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.eia.gov/todayinenergy/detail.php",
-   "titel": "Global seaborne diesel exports recovered in October",
-   "link": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
-   "quelle": "EIA Today in Energy",
-   "zeit": "2026-12-17T14:00:00.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "Global seaborne diesel flows increased in October and November following disruptions in the Middle East and Russia that kept diesel flows 11% lower from March to September of this year compared with the same period in 2025. Global diesel ex",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/migration-union-will-weniger-westbalkan-arbeiter-und-scheitert-vorerst/100278515.html",
-   "titel": "Migration: Union will weniger Westbalkan-Arbeiter – und scheitert vorerst",
-   "link": "https://www.handelsblatt.com/politik/deutschland/migration-union-will-weniger-westbalkan-arbeiter-und-scheitert-vorerst/100278515.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-17T13:49:03.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die Koalition will das Kontingent für Arbeitskräfte vom Westbalkan halbieren, doch der Bundesrat hat noch nicht zugestimmt. Die Wirtschaft fordert mehr als einen Aufschub.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 8,
+  "tagesschau": 10,
   "DW": 6,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 2,
