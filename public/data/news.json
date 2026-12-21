@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-21T21:24:17.901Z",
+ "lastUpdated": "2026-12-21T22:24:17.788Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/technik/raumfahrt-fangversuch-bei-starship-testflug-gelungen/100279579.html",
+   "titel": "Raumfahrt: Fangversuch bei Starship-Testflug gelungen",
+   "link": "https://www.handelsblatt.com/technik/raumfahrt-fangversuch-bei-starship-testflug-gelungen/100279579.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-21T22:21:26.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Nasa will die Starship-Rakete nutzen, um Astronauten auf den Mond zu befördern, SpaceX hofft sogar auf den Mars. Ein erneuter Testflug zeigt nun erste Erfolge.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/21/world/cuba-us-fuel-openai.html",
    "titel": "America’s New Grip on Cuba",
@@ -34,6 +45,17 @@
    "maerkte": [],
    "text": "Krieg, Sanktionen und politische Unruhe belasten das Hochschulwesen im Iran. Internationaler akademischer Austausch ist nicht möglich, und der Wissenschaftsbetrug nimmt zu.",
    "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo",
+   "titel": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+   "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-21T19:58:49.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+   "sprache": "en"
   },
   {
    "id": "https://www.spiegel.de/wirtschaft/e-autos-eu-und-grossbritannien-wenden-zoelle-erneut-ab-a-36ec7aab-6ccf-457f-a424-091192e67312",
@@ -997,8 +1019,8 @@
   "DW": 7,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 3,
-  "Handelsblatt": 6,
-  "BBC World": 8,
+  "Handelsblatt": 7,
+  "BBC World": 9,
   "NYT World": 10,
   "EIA Today in Energy": 1
  }
