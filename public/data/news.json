@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-21T18:24:38.225Z",
+ "lastUpdated": "2026-12-21T19:11:03.274Z",
  "eintraege": [
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/hubertus-heil-bremst-bei-arbeitsmarktreform-cdu-blockiert-reichensteuer-201795954.html",
@@ -48,6 +48,17 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Die Spekulationen um einen US-Militärschlag auf Kuba nehmen zu. Die Regierung in Havanna kündigt Gegenwehr an. Kuba könnte ein ähnliches Schicksal wie Venezuela bevorstehen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/eu-und-grossbritannien-wenden-zoelle-auf-e-autos-vorerst-ab-201797494.html",
+   "titel": "Autohersteller: EU und Großbritannien wenden Zölle auf E-Autos vorerst ab",
+   "link": "https://www.faz.net/aktuell/wirtschaft/eu-und-grossbritannien-wenden-zoelle-auf-e-autos-vorerst-ab-201797494.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-21T16:10:00.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Großbritannien ist für europäische Elektroautos der größte Exportmarkt. Doch ab Januar drohen zehn Prozent Zoll. Kurz vor knapp wird eine Erleichterung für Hersteller beschlossen.",
    "sprache": "de"
   },
   {
@@ -961,54 +972,6 @@
    "maerkte": [],
    "text": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/kreislaufwirtschaft-die-eu-mistet-abfallgesetze-aus-201781984.html",
-   "titel": "Kreislauf statt Deponie: EU mistet Abfallgesetze aus",
-   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/kreislaufwirtschaft-die-eu-mistet-abfallgesetze-aus-201781984.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-18T19:10:24.000Z",
-   "kategorie": "energie",
-   "maerkte": [],
-   "text": "Was bislang als Abfall deklariert werden muss, soll künftig schneller wieder als Rohstoff gelten. Ein neues Gesetzespaket der Europäischen Union entsorgt Handelshemmnisse und soll die Abhängigkeit von Rohstofflieferungen mindern.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/iran-krieg-usa-verhaengen-weitere-sanktionen-gegen-iran-handel/100136895.html",
-   "titel": "+++ Iran-Krieg +++: USA verhängen weitere Sanktionen gegen Iran-Handel",
-   "link": "https://www.handelsblatt.com/politik/international/iran-krieg-usa-verhaengen-weitere-sanktionen-gegen-iran-handel/100136895.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-18T19:00:00.000Z",
-   "kategorie": "handel",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "Wadephul berät mit Schlüsselstaaten über sichere Handelsschifffahrt +++ Eisenkot sieht kein Ende des Militäreinsatzes in Gaza +++ Israel: Rüstungsdeal mit Deutschland +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/innenpolitik/aigner-kandidatur-bundespraesidentin-100.html",
-   "titel": "Aigner offiziell für Amt der Bundespräsidentin vorgeschlagen",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/aigner-kandidatur-bundespraesidentin-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-18T18:53:05.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Ilse Aigner soll Frank-Walter Steinmeier nachfolgen: Die Spitzen von Union, SPD und Grünen haben Bayerns Landtagspräsidentin offiziell für das Bundespräsidentenamt vorgeschlagen. Ihre Wahl am 30. Januar gilt als sicher.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
-   "titel": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
-   "link": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-18T18:51:46.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "Prime Minister Sanae Takaichi said the government would increase spending by 54 percent, part of an effort to counter Beijing’s growing military might.",
-   "sprache": "en"
   }
  ],
  "quellen": {
@@ -1018,7 +981,7 @@
   "FAZ Wirtschaft": 3,
   "Handelsblatt": 6,
   "BBC World": 7,
-  "NYT World": 11,
+  "NYT World": 10,
   "EIA Today in Energy": 1
  }
 }
