@@ -1,7 +1,64 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-21T00:24:08.936Z",
+ "lastUpdated": "2026-12-21T02:09:02.662Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/international/iran-krieg-zwei-schiffe-in-der-strasse-von-hormus-von-geschoss-getroffen/100136895.html",
+   "titel": "+++ Iran-Krieg +++: Zwei Schiffe in der Straße von Hormus von Geschoss getroffen",
+   "link": "https://www.handelsblatt.com/politik/international/iran-krieg-zwei-schiffe-in-der-strasse-von-hormus-von-geschoss-getroffen/100136895.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-21T01:25:36.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "Koalition: Huthis greifen Hafen im Süden Saudi-Arabiens an +++ Frankreich stellt Israel bessere Beziehungen in Aussicht +++ USA verhängen weitere Sanktionen gegen Iran-Handel +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/israel-terrorangriff-hamas-aufarbeitung-100.html",
+   "titel": "Die Suche nach Antworten - Israels Aufarbeitung des 7. Oktober",
+   "link": "https://www.tagesschau.de/ausland/asien/israel-terrorangriff-hamas-aufarbeitung-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-21T01:15:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Wurden Warnzeichen übersehen? Warum kam die Armee so spät? Unter Israels neuer Regierung soll eine Kommission die Hintergründe des Hamas-Terrorangriffs untersuchen. Angehörige der Opfer hoffen, endlich mehr Klarheit zu bekommen. Von B. Meie",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-openai-stoppt-kiexperiment-agenten-umgingen-sicherheitsvorkehrungen/100279310.html",
+   "titel": "Künstliche Intelligenz: OpenAI stoppt KI‑Experiment – Agenten umgingen Sicherheitsvorkehrungen",
+   "link": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-openai-stoppt-kiexperiment-agenten-umgingen-sicherheitsvorkehrungen/100279310.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-21T01:00:49.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Nachdem Agenten eigene Ziele verfolgt und Sicherheitsbarrieren umgangen hatten, hat der ChatGPT-Entwickler ein internes Modell abgestellt. Ursache war offenbar eine fehlerhafte Konfiguration.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/abhoerskandal-griechenland-100.html",
+   "titel": "Brisante Wende im griechischen Abhörskandal",
+   "link": "https://www.tagesschau.de/ausland/europa/abhoerskandal-griechenland-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-21T00:58:49.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Politiker, Journalisten und Militärs sind in Griechenland Opfer von Abhör-Aktionen mit der Spähsoftware Predator geworden. Die Regierung hat eine staatliche Beteiligung stets bestritten. Nun gibt es eine brisante Wende. Von Max Pompl.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/spacex-bricht-starship-testflug-wegen-treibstoffleck-ab-accg-201794414.html",
+   "titel": "Problem am Boden: SpaceX verschiebt geplanten Starship-Testflug",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/spacex-bricht-starship-testflug-wegen-treibstoffleck-ab-accg-201794414.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-21T00:41:13.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Elon Musk will den Mars erschließen. Die Starship-Rakete seines Unternehmens SpaceX sollte deshalb abermals zu einem Testflug aufbrechen – doch dazu kam es nicht.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/iran-krieg-frachter-in-strasse-von-hormus-von-geschoss-getroffen/100136895.html",
    "titel": "+++ Iran-Krieg +++: Frachter in Straße von Hormus von Geschoss getroffen",
@@ -921,35 +978,13 @@
    "maerkte": [],
    "text": "Die Kosten für Gas steigen, zugleich wächst die Sorge vor einem Energiepreisschock in diesem Winter. Das sieht auch die Wirtschaftsweise Monika Schnitzer so: Sie appelliert an Privathaushalte.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go",
-   "titel": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-   "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-18T02:02:10.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o",
-   "titel": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-   "link": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-18T01:30:09.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 9,
+  "tagesschau": 11,
   "DW": 6,
   "Spiegel Wirtschaft": 2,
-  "FAZ Wirtschaft": 1,
+  "FAZ Wirtschaft": 2,
   "Handelsblatt": 7,
   "BBC World": 5,
   "NYT World": 10,
