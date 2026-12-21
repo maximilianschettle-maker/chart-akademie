@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-21T19:24:18.438Z",
+ "lastUpdated": "2026-12-21T20:24:17.063Z",
  "eintraege": [
+  {
+   "id": "https://www.spiegel.de/wirtschaft/e-autos-eu-und-grossbritannien-wenden-zoelle-erneut-ab-a-36ec7aab-6ccf-457f-a424-091192e67312",
+   "titel": "E-Autos: EU und Großbritannien wenden Zölle erneut ab",
+   "link": "https://www.spiegel.de/wirtschaft/e-autos-eu-und-grossbritannien-wenden-zoelle-erneut-ab-a-36ec7aab-6ccf-457f-a424-091192e67312#ref=rss",
+   "quelle": "Spiegel Wirtschaft",
+   "zeit": "2026-12-21T19:57:00.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Mit neuen Ursprungsregeln wollten die EU und Großbritannien dafür sorgen, dass mehr heimische Batterien in E-Autos verbaut werden. Doch weil die Produktion schleppend läuft, werden die Vorgaben gelockert.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-konkurrent-reicht-ruecktritt-als-botschafter-ein/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Selenskyj-Konkurrent reicht Rücktritt als Botschafter ein",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-konkurrent-reicht-ruecktritt-als-botschafter-ein/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-21T19:53:30.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Selenskyj warnt vor neuem Großangriff +++ Ukraine: Russische Angriffe führen zu massiven Stromausfällen +++ Zugreisende zur Krim müssen nach Angriff auf Fähren ausweichen +++ Der Newsblog.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/asien/gaza-weihnachten-102.html",
    "titel": "Weihnachten in Gaza zwischen Krieg, Trauer und Zerstörung",
@@ -12,6 +34,17 @@
    "maerkte": [],
    "text": "Trotz Verlust, Zerstörung und Vertreibung feiern Christen in Gaza Weihnachten. Der Besuch des höchsten Vertreters der katholischen Kirche im Heiligen Land macht vielen Hoffnung - auch wenn der Krieg allgegenwärtig ist. Von Julio Segador.",
    "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o",
+   "titel": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+   "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-21T18:35:49.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+   "sprache": "en"
   },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/hubertus-heil-bremst-bei-arbeitsmarktreform-cdu-blockiert-reichensteuer-201795954.html",
@@ -171,17 +204,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Nach dem ukrainischen Angriff auf die Brücke zur russisch besetzten Halbinsel Krim fahren dort vereinzelt wieder Züge. Zum Ausmaß der Schäden schweigt Russland. Doch klar ist: Die Versorgung der Krim wird schwieriger. Von S. Laack.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-konkurrent-reicht-ruecktritt-als-botschafter-ein/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Selenskyj-Konkurrent reicht Rücktritt als Botschafter ein",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-konkurrent-reicht-ruecktritt-als-botschafter-ein/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-21T11:07:54.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Ukraine: Russische Angriffe führen zu massiven Stromausfällen +++ Zugreisende zur Krim müssen nach Angriff auf Fähren ausweichen +++ Ukrainer greifen Drohnen-Stützpunkt an +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -959,39 +981,15 @@
    "maerkte": [],
    "text": "The exhaustive final report from a royal commission probe on the worst terrorist attack in Australia detailed the prevalence of antisemitism but said there was no intelligence failure.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/nvidia-skandal-usa-verhaengen-sanktionen-gegen-dutzende-firmen/100279086.html",
-   "titel": "Nvidia-Skandal: USA verhängen Sanktionen gegen Dutzende Firmen",
-   "link": "https://www.handelsblatt.com/politik/international/nvidia-skandal-usa-verhaengen-sanktionen-gegen-dutzende-firmen/100279086.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-18T19:56:18.000Z",
-   "kategorie": "handel",
-   "maerkte": [
-    "halbleiter"
-   ],
-   "text": "Die US-Regierung verhängt Exportbeschränkungen gegen 47 weitere Unternehmen. Washington will damit offenbar die illegale Weitergabe von Hochleistungschips nach China unterbinden.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo",
-   "titel": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-   "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-18T19:55:02.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-   "sprache": "en"
   }
  ],
  "quellen": {
   "tagesschau": 14,
   "DW": 5,
-  "Spiegel Wirtschaft": 1,
+  "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 3,
   "Handelsblatt": 6,
-  "BBC World": 7,
+  "BBC World": 8,
   "NYT World": 10,
   "EIA Today in Energy": 1
  }
