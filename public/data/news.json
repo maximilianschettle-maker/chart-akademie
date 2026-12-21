@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-21T03:24:16.874Z",
+ "lastUpdated": "2026-12-21T04:24:14.010Z",
  "eintraege": [
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/kuenstliche-intelligenz/openai-stoppt-ki-experiment-agenten-schrieben-musik-und-planten-hochzeit-accg-201794512.html",
+   "titel": "Künstliche Intelligenz: Modell entwickelt seltsames Eigenleben – OpenAI stoppt KI-Experiment",
+   "link": "https://www.faz.net/aktuell/wirtschaft/kuenstliche-intelligenz/openai-stoppt-ki-experiment-agenten-schrieben-musik-und-planten-hochzeit-accg-201794512.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-21T03:35:57.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "KI, die sich eigentlich mit einem Computerchip beschäftigen sollte, schrieb bei OpenAI plötzlich Musik und Gedichte. Und das war noch nicht einmal das Seltsamste an dem Vorfall beim ChatGPT-Macher.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/inland/innenpolitik/steuerreform-bundesregierung-100.html",
    "titel": "Schwarz-rote Koalition: Warum die Steuerreform nicht vor Weihnachten kommt",
@@ -93,6 +104,31 @@
    "maerkte": [],
    "text": "Elon Musk will den Mars erschließen. Die Starship-Rakete seines Unternehmens SpaceX sollte deshalb abermals zu einem Testflug aufbrechen – doch dazu kam es nicht.",
    "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro",
+   "titel": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
+   "link": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-21T00:28:22.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "oel",
+    "gas"
+   ],
+   "text": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would that Canada is a reliable partner.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo",
+   "titel": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+   "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-21T00:12:22.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/iran-krieg-frachter-in-strasse-von-hormus-von-geschoss-getroffen/100136895.html",
@@ -983,12 +1019,12 @@
   }
  ],
  "quellen": {
-  "tagesschau": 11,
+  "tagesschau": 10,
   "DW": 6,
   "Spiegel Wirtschaft": 2,
-  "FAZ Wirtschaft": 2,
-  "Handelsblatt": 7,
-  "BBC World": 5,
+  "FAZ Wirtschaft": 3,
+  "Handelsblatt": 6,
+  "BBC World": 4,
   "NYT World": 10,
   "EIA Today in Energy": 0
  }
