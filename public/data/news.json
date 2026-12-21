@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-21T22:24:17.788Z",
+ "lastUpdated": "2026-12-21T23:24:17.234Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o",
+   "titel": "Why Canada is asking citizens to keep cash on hand",
+   "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-21T23:02:47.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "New cyber-attack preparedness guidelines in Canada has sparked a conversation on how to best be ready for possible AI-enabled attacks.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo",
+   "titel": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+   "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-21T22:44:35.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.handelsblatt.com/technik/raumfahrt-fangversuch-bei-starship-testflug-gelungen/100279579.html",
    "titel": "Raumfahrt: Fangversuch bei Starship-Testflug gelungen",
@@ -45,17 +67,6 @@
    "maerkte": [],
    "text": "Krieg, Sanktionen und politische Unruhe belasten das Hochschulwesen im Iran. Internationaler akademischer Austausch ist nicht möglich, und der Wissenschaftsbetrug nimmt zu.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo",
-   "titel": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-   "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-21T19:58:49.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
-   "sprache": "en"
   },
   {
    "id": "https://www.spiegel.de/wirtschaft/e-autos-eu-und-grossbritannien-wenden-zoelle-erneut-ab-a-36ec7aab-6ccf-457f-a424-091192e67312",
@@ -1020,7 +1031,7 @@
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 3,
   "Handelsblatt": 7,
-  "BBC World": 9,
+  "BBC World": 10,
   "NYT World": 10,
   "EIA Today in Energy": 1
  }
