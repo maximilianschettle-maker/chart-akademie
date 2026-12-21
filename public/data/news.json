@@ -1,28 +1,28 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-21T11:24:16.302Z",
+ "lastUpdated": "2026-12-21T12:24:33.228Z",
  "eintraege": [
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-konkurrent-reicht-ruecktritt-als-botschafter-ein/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Selenskyj-Konkurrent reicht Rücktritt als Botschafter ein",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-konkurrent-reicht-ruecktritt-als-botschafter-ein/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-21T11:07:54.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Zugreisende zur Krim müssen nach Angriff auf Fähren ausweichen +++ Ukrainer greifen Drohnen-Stützpunkt an +++ Ukraine erhält weiteres IRIS-T-System aus Deutschland +++ Der Newsblog.",
-   "sprache": "de"
-  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o",
    "titel": "European investigators to help Serbia establish cause of deadly explosion",
    "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
    "quelle": "BBC World",
-   "zeit": "2026-12-21T10:36:32.000Z",
+   "zeit": "2026-12-21T11:55:17.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-konkurrent-reicht-ruecktritt-als-botschafter-ein/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Zugverkehr stark eingeschränkt: Moskau räumt schwere Beschädigung der Krim-Brücke ein",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-konkurrent-reicht-ruecktritt-als-botschafter-ein/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-21T11:07:54.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Selenskyj-Konkurrent reicht Rücktritt als Botschafter ein +++ Ukrainer greifen Drohnen-Stützpunkt an +++ Ukraine erhält weiteres IRIS-T-System aus Deutschland +++ Der Newsblog.",
+   "sprache": "de"
   },
   {
    "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-viel-ankuendigungspolitik-in-zwei-wochen-afd-regierung/100277884.html",
@@ -40,7 +40,7 @@
    "titel": "What We Know About Iran’s Military Budget",
    "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-21T10:11:09.000Z",
+   "zeit": "2026-12-21T10:11:10.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own in the U.S.-Israeli war, our reporting found.",
