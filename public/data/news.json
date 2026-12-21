@@ -1,7 +1,20 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-20T22:24:31.166Z",
+ "lastUpdated": "2026-12-21T00:24:08.936Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/international/iran-krieg-frachter-in-strasse-von-hormus-von-geschoss-getroffen/100136895.html",
+   "titel": "+++ Iran-Krieg +++: Frachter in Straße von Hormus von Geschoss getroffen",
+   "link": "https://www.handelsblatt.com/politik/international/iran-krieg-frachter-in-strasse-von-hormus-von-geschoss-getroffen/100136895.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-20T23:19:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "Koalition: Huthis greifen Hafen im Süden Saudi-Arabiens an +++ Frankreich stellt Israel bessere Beziehungen in Aussicht +++ USA verhängen weitere Sanktionen gegen Iran-Handel +++ Der Newsblog.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-starship-testflug-abgesagt-problem-am-boden/100279301.html",
    "titel": "Raumfahrt: Starship-Testflug abgesagt – Problem am Boden",
@@ -930,17 +943,6 @@
    "maerkte": [],
    "text": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo",
-   "titel": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
-   "link": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-18T00:17:57.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Recent attacks have added to a longstanding conflict involving land, grazing rights, farming and cattle rustling.",
-   "sprache": "en"
   }
  ],
  "quellen": {
@@ -948,7 +950,7 @@
   "DW": 6,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 1,
-  "Handelsblatt": 6,
+  "Handelsblatt": 7,
   "BBC World": 5,
   "NYT World": 10,
   "EIA Today in Energy": 0
