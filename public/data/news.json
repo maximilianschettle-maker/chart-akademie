@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-21T19:11:03.274Z",
+ "lastUpdated": "2026-12-21T19:24:18.438Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/gaza-weihnachten-102.html",
+   "titel": "Weihnachten in Gaza zwischen Krieg, Trauer und Zerstörung",
+   "link": "https://www.tagesschau.de/ausland/asien/gaza-weihnachten-102.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-21T19:20:02.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Trotz Verlust, Zerstörung und Vertreibung feiern Christen in Gaza Weihnachten. Der Besuch des höchsten Vertreters der katholischen Kirche im Heiligen Land macht vielen Hoffnung - auch wenn der Krieg allgegenwärtig ist. Von Julio Segador.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/hubertus-heil-bremst-bei-arbeitsmarktreform-cdu-blockiert-reichensteuer-201795954.html",
    "titel": "Koalitionsklima: CDU: Ohne Arbeitsmarktreform keine schärfere Reichensteuer",
@@ -975,7 +986,7 @@
   }
  ],
  "quellen": {
-  "tagesschau": 13,
+  "tagesschau": 14,
   "DW": 5,
   "Spiegel Wirtschaft": 1,
   "FAZ Wirtschaft": 3,
