@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-21T07:24:08.821Z",
+ "lastUpdated": "2026-12-21T08:24:14.760Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/trump-friedhof-liste-100.html",
+   "titel": "Innerparteiliche Gräben: Trump attackiert 17 Republikaner heftig",
+   "link": "https://www.tagesschau.de/ausland/amerika/trump-friedhof-liste-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-21T08:20:53.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Ein ganzer \"Friedhof\": US-Präsident Trump postet Bilder mit Grabsteinen. Damit kritisiert er auch Republikaner, die 2021 für seine Amtsenthebung stimmten. Der Zeitpunkt gibt aber Rätsel auf.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/unternehmen/industrie/pharma-roche-beendet-investitions-embargo-in-standort-deutschland/100279335.html",
    "titel": "Pharmakonzern: Roche beendet Investitions-Embargo in Standort Deutschland",
@@ -11,6 +22,17 @@
    "kategorie": "handel",
    "maerkte": [],
    "text": "Aus Verärgerung über einen Beschluss der Bundesregierung wollte der Pharmakonzern nicht mehr in Deutschland investieren. Nun hat das Management es sich anders überlegt.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/gesellschaft/getoeteter-tunesier-schwarzwald-prozess-100.html",
+   "titel": "Prozess um Verbrechen im Schwarzwald: War es ein rassistischer Mord?",
+   "link": "https://www.tagesschau.de/inland/gesellschaft/getoeteter-tunesier-schwarzwald-prozess-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-21T06:26:13.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Mahdi ben Nacer wurde 2023 in einer Geflüchtetenunterkunft erschossen. Hatte der Schütze ein rassistisches Motiv? Nein, urteilte das Landgericht - und verurteilte ihn wegen Totschlags. Jetzt wird der Prozess neu aufgerollt. Von Max Bauer.",
    "sprache": "de"
   },
   {
@@ -105,7 +127,7 @@
   },
   {
    "id": "https://www.handelsblatt.com/unternehmen/energie/energie-oel-und-gas-fast-ein-drittel-guenstiger-drei-faktoren-stecken-dahinter/100278393.html",
-   "titel": "Energie: „Wir sehen eine Erleichterung“: Öl und Gas fast ein Drittel günstiger – drei Faktoren stecken dahinter",
+   "titel": "Energie: „Für Europa wird es jetzt einfacher“: Öl und Gas fast ein Drittel günstiger – drei Faktoren stecken dahinter",
    "link": "https://www.handelsblatt.com/unternehmen/energie/energie-oel-und-gas-fast-ein-drittel-guenstiger-drei-faktoren-stecken-dahinter/100278393.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-21T02:59:28.000Z",
@@ -1005,28 +1027,6 @@
    "maerkte": [],
    "text": "Die Ukraine hat erneut die Krimbrücke angegriffen und den Bahnverkehr unterbrochen. Der Kreml hat zunehmend Probleme, die Halbinsel zu versorgen. Es bleibt nur der „Highway des Todes“.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html",
-   "titel": "Hacking in Poland and U.K. by Secretive Russian Agency Signal Shift",
-   "link": "https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-18T09:59:30.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The Russian unit known as Center 16 has quietly looked inside other countries’ systems for years, but cyberattacks in Poland and Britain suggest an escalation, experts say.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/18/world/europe/russia-hybrid-shadow-war-europe-what-to-know.html",
-   "titel": "Why Europe Struggles to Stop Russia’s Shadow War",
-   "link": "https://www.nytimes.com/2026/12/18/world/europe/russia-hybrid-shadow-war-europe-what-to-know.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-18T09:41:58.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Western officials predict “hybrid” attacks will escalate in 2027, especially as artificial intelligence grows in sophistication. Here’s what you need to know.",
-   "sprache": "en"
   }
  ],
  "quellen": {
