@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-21T04:24:14.010Z",
+ "lastUpdated": "2026-12-21T05:24:14.199Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-microsoft-chef-fordert-mehr-ki-forschung-zum-schutz-vor-hackern/100279331.html",
+   "titel": "Künstliche Intelligenz: Microsoft-Chef fordert mehr KI-Forschung zum Schutz vor Hackern",
+   "link": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-microsoft-chef-fordert-mehr-ki-forschung-zum-schutz-vor-hackern/100279331.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-21T04:36:32.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Bei Angriffen auf US-Behörden wurde eine Schwachstelle in Microsoft-Software ausgenutzt. Konzernchef Satya Nadella findet, IT-Sicherheitsteams sollten früher Zugang zu den leistungsfähigsten KI-Modellen bekommen.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/kuenstliche-intelligenz/openai-stoppt-ki-experiment-agenten-schrieben-musik-und-planten-hochzeit-accg-201794512.html",
    "titel": "Künstliche Intelligenz: Modell entwickelt seltsames Eigenleben – OpenAI stoppt KI-Experiment",
@@ -1023,9 +1034,9 @@
   "DW": 6,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 3,
-  "Handelsblatt": 6,
+  "Handelsblatt": 7,
   "BBC World": 4,
-  "NYT World": 10,
+  "NYT World": 9,
   "EIA Today in Energy": 0
  }
 }
