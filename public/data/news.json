@@ -1,7 +1,40 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-21T20:24:17.063Z",
+ "lastUpdated": "2026-12-21T21:24:17.901Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/21/world/cuba-us-fuel-openai.html",
+   "titel": "America’s New Grip on Cuba",
+   "link": "https://www.nytimes.com/2026/12/21/world/cuba-us-fuel-openai.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-21T21:01:43.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "The Trump administration has turned the trade embargo on its head. The U.S. is now Cuba’s chief supplier of food and fuel.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.dw.com/de/russlands-sabotagekrieg-in-europa-eine-neue-eskalationsstufe/a-80272780",
+   "titel": "Russlands Sabotagekrieg in Europa - eine neue Eskalationsstufe?",
+   "link": "https://www.dw.com/de/russlands-sabotagekrieg-in-europa-eine-neue-eskalationsstufe/a-80272780?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-21T20:38:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Russlands Geheimdienste setzen in Europa offenbar zunehmend auf Sabotage. Dabei kommen immer häufiger Brandsätze und Sprengstoff zum Einsatz. Wer führt die Anschläge aus und was will Moskau erreichen?",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/iran-krieg-und-sanktionen-legen-uni-forschung-lahm/a-80272828",
+   "titel": "Iran: Krieg und Sanktionen legen Uni-Forschung lahm",
+   "link": "https://www.dw.com/de/iran-krieg-und-sanktionen-legen-uni-forschung-lahm/a-80272828?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-21T20:20:00.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Krieg, Sanktionen und politische Unruhe belasten das Hochschulwesen im Iran. Internationaler akademischer Austausch ist nicht möglich, und der Wissenschaftsbetrug nimmt zu.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.spiegel.de/wirtschaft/e-autos-eu-und-grossbritannien-wenden-zoelle-erneut-ab-a-36ec7aab-6ccf-457f-a424-091192e67312",
    "titel": "E-Autos: EU und Großbritannien wenden Zölle erneut ab",
@@ -957,35 +990,11 @@
    "maerkte": [],
    "text": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-ki-chips-usa-setzen-47-firmen-auf-sanktionsliste-a-f017d8e7-e7fc-46c5-9277-085c2373f796",
-   "titel": "Nvidia – KI-Chips: USA setzen 47 Firmen auf Sanktionsliste",
-   "link": "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-ki-chips-usa-setzen-47-firmen-auf-sanktionsliste-a-f017d8e7-e7fc-46c5-9277-085c2373f796#ref=rss",
-   "quelle": "Spiegel Wirtschaft",
-   "zeit": "2026-12-18T21:15:00.000Z",
-   "kategorie": "handel",
-   "maerkte": [
-    "halbleiter"
-   ],
-   "text": "Jensen Huangs Affären warfen nicht nur Fragen beim Chipriesen Nvidia auf. Es geht auch um Sicherheitsinteressen der Vereinigten Staaten. Der unter Druck stehende Handelsminister Lutnick erweitert nun eine schwarze Liste.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
-   "titel": "Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms",
-   "link": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-18T20:46:49.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The exhaustive final report from a royal commission probe on the worst terrorist attack in Australia detailed the prevalence of antisemitism but said there was no intelligence failure.",
-   "sprache": "en"
   }
  ],
  "quellen": {
   "tagesschau": 14,
-  "DW": 5,
+  "DW": 7,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 3,
   "Handelsblatt": 6,
