@@ -1,7 +1,44 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-21T17:24:32.431Z",
+ "lastUpdated": "2026-12-21T18:24:38.225Z",
  "eintraege": [
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/hubertus-heil-bremst-bei-arbeitsmarktreform-cdu-blockiert-reichensteuer-201795954.html",
+   "titel": "Koalitionsklima: CDU: Ohne Arbeitsmarktreform keine schärfere Reichensteuer",
+   "link": "https://www.faz.net/aktuell/wirtschaft/hubertus-heil-bremst-bei-arbeitsmarktreform-cdu-blockiert-reichensteuer-201795954.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-21T18:05:15.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Der designierte SPD-Vorsitzende Hubertus Heil bremst die Erwartungen, was die Arbeitsmarktreform betrifft. Die CDU bekräftigt im Gegenzug ihre Steuerblockade.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+   "titel": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
+   "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-21T17:47:53.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/finanzen/maerkte/anlage-chinas-aktienmarkt-enttaeuscht-trotz-staatlicher-hilfe/100273675.html",
+   "titel": "Anlage: Chinas Aktienmarkt enttäuscht trotz staatlicher Hilfe – wird es 2027 besser?",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/anlage-chinas-aktienmarkt-enttaeuscht-trotz-staatlicher-hilfe/100273675.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-21T17:29:59.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "aktien"
+   ],
+   "text": "Nach einem schwierigen Jahr sehen Analysten für Chinas Aktien 2027 Chancen, obwohl die schwache Binnennachfrage und der Handelskonflikt mit den USA dämpfend wirken. Was Experten empfehlen.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/usa-droht-kuba-an-weihnachten-eine-us-invasion/100279460.html",
    "titel": "Eskalationsgefahr: Droht Kuba an Weihnachten eine US-Invasion?",
@@ -12,19 +49,6 @@
    "maerkte": [],
    "text": "Die Spekulationen um einen US-Militärschlag auf Kuba nehmen zu. Die Regierung in Havanna kündigt Gegenwehr an. Kuba könnte ein ähnliches Schicksal wie Venezuela bevorstehen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
-   "titel": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
-   "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-21T16:02:04.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.",
-   "sprache": "en"
   },
   {
    "id": "https://www.dw.com/de/serbien-steckt-russlands-milit%C3%A4rgeheimdienst-hinter-der-explosion/a-80270849",
@@ -129,7 +153,7 @@
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-konkurrent-reicht-ruecktritt-als-botschafter-ein/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Zugverkehr stark eingeschränkt: Moskau räumt schwere Beschädigung der Krim-Brücke ein",
+   "titel": "+++ Ukraine-Krieg +++: Selenskyj-Konkurrent reicht Rücktritt als Botschafter ein",
    "link": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-konkurrent-reicht-ruecktritt-als-botschafter-ein/27982126.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-21T11:07:54.000Z",
@@ -469,7 +493,7 @@
     "oel",
     "gas"
    ],
-   "text": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would that Canada is a reliable partner.",
+   "text": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would demonstrate that Canada is a reliable economic partner.",
    "sprache": "en"
   },
   {
@@ -985,58 +1009,14 @@
    ],
    "text": "Prime Minister Sanae Takaichi said the government would increase spending by 54 percent, part of an effort to counter Beijing’s growing military might.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/innenpolitik/afd-pruefverfahren-100.html",
-   "titel": "Bundesrat zu AfD-Prüfverfahren: Lebhafte Debatte - klares Ergebnis",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/afd-pruefverfahren-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-18T17:54:31.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Am Ende war die Mehrheit überdeutlich: Zwölf der 16 Bundesländer stimmten im Bundesrat für eine Arbeitsgruppe, die ein AfD-Verbot prüfen soll. Vorausgegangen war eine lange und lebhafte Debatte. Von Dagmar Pepping.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/afd-pruefverfahren-100.html",
-   "titel": "Bundesrat zu AfD-Prüfverfahren: Lebhafte Debatte - klares Ergebnis",
-   "link": "https://www.tagesschau.de/inland/afd-pruefverfahren-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-18T17:54:31.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Am Ende war die Mehrheit überdeutlich: Zwölf der 16 Bundesländer stimmten im Bundesrat für eine Arbeitsgruppe, die ein AfD-Verbot prüfen soll. Vorausgegangen war eine lange und lebhafte Debatte. Von Dagmar Pepping.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/afd-bundesrat-will-verbotsantrag-pruefen-doch-dobrindt-blockiert/100278699.html",
-   "titel": "Verbotsverfahren: Bundesrat will AfD-Verbotsantrag prüfen – doch Dobrindt blockiert",
-   "link": "https://www.handelsblatt.com/politik/deutschland/afd-bundesrat-will-verbotsantrag-pruefen-doch-dobrindt-blockiert/100278699.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-18T17:40:26.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Siegmunds Auftritt im Bundesrat war historisch: weil erstmals ein AfDler sprach. Und weil zwölf Länder für eine Arbeitsgruppe zum AfD-Verbotsverfahren stimmten – doch der droht schon das Aus.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/verbotsverfahren-bundesrat-will-afd-verbotsantrag-doch-dobrindt-blockiert/100278699.html",
-   "titel": "Verbotsverfahren: Erst spricht Siegmund, dann stimmen zwölf Länder für die Prüfung der AfD – aber Dobrindt blockiert",
-   "link": "https://www.handelsblatt.com/politik/deutschland/verbotsverfahren-bundesrat-will-afd-verbotsantrag-doch-dobrindt-blockiert/100278699.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-18T17:40:26.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Siegmunds Auftritt im Bundesrat war historisch: weil erstmals ein AfDler sprach. Und weil zwölf Länder für eine Arbeitsgruppe zum AfD-Verbotsverfahren stimmten – doch der droht schon das Aus.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 13,
   "DW": 5,
-  "Spiegel Wirtschaft": 2,
-  "FAZ Wirtschaft": 5,
-  "Handelsblatt": 5,
+  "Spiegel Wirtschaft": 1,
+  "FAZ Wirtschaft": 3,
+  "Handelsblatt": 6,
   "BBC World": 7,
   "NYT World": 11,
   "EIA Today in Energy": 1
