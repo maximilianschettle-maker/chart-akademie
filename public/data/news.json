@@ -1,17 +1,39 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-21T12:24:33.228Z",
+ "lastUpdated": "2026-12-21T13:24:14.766Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html",
+   "titel": "Israel’s Defense Minister Gives Trump’s Board of Peace 90 Days to Disarm Hamas",
+   "link": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-21T13:18:23.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Avigdor Liberman, the country’s hawkish new defense minister, said that if the militant group were not disarmed in that time, Israel would make it happen using “all the means at its disposal.”",
+   "sprache": "en"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o",
    "titel": "European investigators to help Serbia establish cause of deadly explosion",
    "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
    "quelle": "BBC World",
-   "zeit": "2026-12-21T11:55:17.000Z",
+   "zeit": "2026-12-21T13:08:30.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/krim-bruecke-angriff-zugverkehr-100.html",
+   "titel": "Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder",
+   "link": "https://www.tagesschau.de/ausland/europa/krim-bruecke-angriff-zugverkehr-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-21T12:26:40.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Nach dem ukrainischen Angriff auf die Brücke zur russisch besetzten Halbinsel Krim fahren dort vereinzelt wieder Züge. Zum Ausmaß der Schäden schweigt Russland. Doch klar ist: Die Versorgung der Krim wird schwieriger. Von S. Laack.",
+   "sprache": "de"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-konkurrent-reicht-ruecktritt-als-botschafter-ein/27982126.html",
@@ -1007,38 +1029,16 @@
    "maerkte": [],
    "text": "Erst vor zwei Monaten hatte er die Position im Aufsichtsrat der russischen Supermarktkette Hyperglobus angetreten - jetzt zieht Altkanzler Schröder sich wieder zurück. Grund sind neue EU-Sanktionen gegen Russland.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/neue-parteispitze-designierte-spd-chefs-bekennen-sich-zur-koalition/100278878.html",
-   "titel": "Neue Parteispitze: Designierte SPD-Chefs bekennen sich zur Koalition",
-   "link": "https://www.handelsblatt.com/politik/deutschland/neue-parteispitze-designierte-spd-chefs-bekennen-sich-zur-koalition/100278878.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-18T14:29:56.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die SPD sortiert sich neu. Das künftige Führungsteam setzt auf einen geschlossenen Antritt – und sendet auch ein Signal an den Regierungspartner.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/40-staatsgrenzen-als-deutschland-noch-nicht-deutschland-war/a-80182052",
-   "titel": "40 Staatsgrenzen: Als Deutschland noch nicht Deutschland war",
-   "link": "https://www.dw.com/de/40-staatsgrenzen-als-deutschland-noch-nicht-deutschland-war/a-80182052?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-18T14:12:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Jahrhundertelang war Deutschland ein Flickenteppich zahlreicher Kleinstaaten. Das änderte sich erst mit der Reichsgründung 1871. Das Erbe dieser Geschichte ist noch heute in der Bundesrepublik spürbar.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 11,
+  "tagesschau": 12,
   "DW": 5,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 3,
-  "Handelsblatt": 8,
+  "Handelsblatt": 6,
   "BBC World": 7,
-  "NYT World": 10,
+  "NYT World": 11,
   "EIA Today in Energy": 0
  }
 }
