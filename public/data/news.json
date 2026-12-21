@@ -1,7 +1,77 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-21T09:24:17.494Z",
+ "lastUpdated": "2026-12-21T10:24:15.030Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
+   "titel": "What We Know About Iran’s Military Budget",
+   "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-21T10:11:09.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own in the U.S.-Israeli war, our reporting found.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+   "titel": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
+   "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-21T10:10:48.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/21/world/asia/hallett-abend-nyt-china-reporting.html",
+   "titel": "The Irreplaceable Eyewitness",
+   "link": "https://www.nytimes.com/2026/12/21/world/asia/hallett-abend-nyt-china-reporting.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-21T10:03:09.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "As the Times correspondent in pre-revolutionary China, Hallett Abend filed more than 1,000 stories. He was also beaten, bombed and thrust into coups and revolutions. Not a bad life.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
+   "titel": "The Billionaire at the Center of Russia’s Weapons Deals With Iran",
+   "link": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-21T10:01:18.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The billionaire Dzhamaldin Pashaev has used his ships to help Moscow acquire weapons and technology from abroad, providing crucial supplies for the war against Ukraine.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.spiegel.de/wirtschaft/lindt-und-spruengli-hat-sich-der-schokoladenhersteller-bei-preisen-verzockt-a-f891dfb4-50a0-4543-acbf-dd7f4ae3686c",
+   "titel": "Lindt und Sprüngli: Hat sich der Schokoladenhersteller bei Preisen verzockt?",
+   "link": "https://www.spiegel.de/wirtschaft/lindt-und-spruengli-hat-sich-der-schokoladenhersteller-bei-preisen-verzockt-a-f891dfb4-50a0-4543-acbf-dd7f4ae3686c#ref=rss",
+   "quelle": "Spiegel Wirtschaft",
+   "zeit": "2026-12-21T09:45:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "1,99 statt 3,69 Euro für den Weihnachtsmann: Der Schweizer Schokoladenkonzern Lindt & Sprüngli lockt in der Weihnachtszeit mit Schnäppchenpreisen. Offenbar bleibt ihm keine andere Wahl.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/rund-200-000-hisbollah-anh%C3%A4nger-protestieren-im-libanon/a-80268984",
+   "titel": "Rund 200.000 Hisbollah-Anhänger protestieren im Libanon",
+   "link": "https://www.dw.com/de/rund-200-000-hisbollah-anhänger-protestieren-im-libanon/a-80268984?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-21T09:25:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die proiranische Hisbollah soll laut einer Vereinbarung zwischen libanesischer und israelischer Regierung entwaffnet werden. Dagegen demonstrierten in Beirut zehntausende Anhänger der Miliz. Ein Mensch wurde getötet.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/cyberangriffe-die-menschen-sollten-fuer-den-notfall-genuegend-bargeld-haben/100274131.html",
    "titel": "Interview: EZB-Aufseherin warnt vor IT-Angriffen: „Menschen sollten für den Notfall genügend Bargeld haben“",
@@ -13,6 +83,17 @@
     "eurusd"
    ],
    "text": "EZB-Bankenaufseherin Tuominen fordert im Handelsblatt wegen wachsender Cyberrisiken eine zentrale Abwehrbehörde und höhere Investitionen von Banken. Auch Kunden müssten sich vorbereiten.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/trump-kritik-republikaner-100.html",
+   "titel": "Innerparteiliche Gräben: Trump attackiert 17 Republikaner heftig",
+   "link": "https://www.tagesschau.de/ausland/amerika/trump-kritik-republikaner-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-21T08:20:53.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Ein ganzer \"Friedhof\": US-Präsident Trump postet Bilder mit Grabsteinen. Damit kritisiert er auch Republikaner, die 2021 für seine Amtsenthebung stimmten. Der Zeitpunkt gibt aber Rätsel auf.",
    "sprache": "de"
   },
   {
@@ -950,95 +1031,16 @@
    ],
    "text": "Mit einer neuen Sicherheitsstrategie will Japan die Abschreckung Chinas verstärken und das Land auf eine Kriegswirtschaft vorbereiten. Gleichzeitig setzt Tokio auf Entspannungspolitik.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/zwischen-trump-und-xi-wie-nachhaltig-ist-asiens-aufstieg/a-80261410",
-   "titel": "Zwischen Trump und Xi: Wie nachhaltig ist Asiens Aufstieg?",
-   "link": "https://www.dw.com/de/zwischen-trump-und-xi-wie-nachhaltig-ist-asiens-aufstieg/a-80261410?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-18T13:51:00.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Der Handelskonflikt zwischen den USA und China eröffnet Südostasien und Indien neue wirtschaftliche Chancen. Zugleich gestaltet sich die Weltwirtschaft im Spannungsfeld der rivalisierenden Großmächte neu.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/kokain-f%C3%BCr-alle-warum-der-konsum-weltweit-immer-weiter-w%C3%A4chst/a-80223894",
-   "titel": "Kokain für alle? Warum der Konsum weltweit immer weiter wächst",
-   "link": "https://www.dw.com/de/kokain-für-alle-warum-der-konsum-weltweit-immer-weiter-wächst/a-80223894?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-18T13:40:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Noch nie wurde weltweit so viel Kokain produziert, konsumiert und konfisziert. Europas Großstädte kämpfen mit wachsendem Drogenkonsum und offenem Drogenhandel - und die Politik ringt um Antworten.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/investigativ/ndr-wdr/urteile-wegwerfagenten-100.html",
-   "titel": "Sabotage-Urteile: Reichen die Gesetze gegen \"Wegwerfagenten\"?",
-   "link": "https://www.tagesschau.de/investigativ/ndr-wdr/urteile-wegwerfagenten-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-18T13:08:42.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Deutschland will sich für die Abwehr im hybriden Krieg besser aufstellen. Nach dem Militär werden nun die Nachrichtendienste gestärkt. Doch es gibt Stimmen, die noch an anderer Stelle Nachholbedarf sehen: bei der Justiz. Von M. Bewarder und",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/verbotsverfahren-bundesrat-beschliesst-pruefung-eines-afd-verbotsantrags/100278699.html",
-   "titel": "Verbotsverfahren: „Ironisch“: Erstmals spricht die AfD im Bundesrat – dann stimmen zwölf Länder für die Prüfung der Partei",
-   "link": "https://www.handelsblatt.com/politik/deutschland/verbotsverfahren-bundesrat-beschliesst-pruefung-eines-afd-verbotsantrags/100278699.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-18T12:34:38.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Ulrich Siegmunds Auftritt im Bundesrat war historisch: weil erstmals ein AfD-Politiker dort sprach. Und weil zwölf Länder für eine neue Arbeitsgruppe zum AfD-Verbotsverfahren stimmten.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/unternehmen/industrie/rohstoffe-diesen-mann-braucht-amerika-im-machtkampf-mit-china/100277467.html",
-   "titel": "Rohstoffe: Er brachte die Chrom-Produktion zurück: Diesen Mann brauchen die USA im Machtkampf mit China",
-   "link": "https://www.handelsblatt.com/unternehmen/industrie/rohstoffe-diesen-mann-braucht-amerika-im-machtkampf-mit-china/100277467.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-18T12:01:00.000Z",
-   "kategorie": "energie",
-   "maerkte": [],
-   "text": "Heinz Schimmelbusch war einer der prägenden Köpfe der Deutschland AG. Heute spielt sein Konzern AMG eine Schlüsselrolle im Rohstoffkampf zwischen den USA und China.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/energie-union-will-uniper-zur-gas-einspeicherung-verpflichten/100278508.html",
-   "titel": "Versorgungssicherheit: Union will Uniper zur Gas-Einspeicherung verpflichten",
-   "link": "https://www.handelsblatt.com/politik/deutschland/energie-union-will-uniper-zur-gas-einspeicherung-verpflichten/100278508.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-18T11:11:59.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "gas"
-   ],
-   "text": "Wegen der niedrigen Füllstände in den Gasspeichern nimmt die Nervosität in der Koalition zu. Die Union will Uniper zur Hilfe verpflichten. Doch nicht nur das Finanzministerium lehnt ab.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/venezuelas-ex-pr%C3%A4sident-maduro-will-ende-des-us-verfahrens/a-80261214",
-   "titel": "Venezuelas Ex-Präsident Maduro will Ende des US-Verfahrens",
-   "link": "https://www.dw.com/de/venezuelas-ex-präsident-maduro-will-ende-des-us-verfahrens/a-80261214?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-18T11:00:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die Anwälte des von den USA entmachteten und inhaftierten Staatschefs erklärten, Nicolás Maduro genieße Immunität. Gleiches gelte für seine Ehefrau Cilia Flores, die ebenfalls außer Landes gebracht worden war.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 12,
-  "DW": 4,
-  "Spiegel Wirtschaft": 2,
+  "tagesschau": 11,
+  "DW": 5,
+  "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 4,
   "Handelsblatt": 7,
   "BBC World": 7,
-  "NYT World": 9,
+  "NYT World": 11,
   "EIA Today in Energy": 0
  }
 }
