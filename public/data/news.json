@@ -1,13 +1,26 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-21T15:24:11.629Z",
+ "lastUpdated": "2026-12-21T16:24:14.428Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+   "titel": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
+   "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-21T16:02:04.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.dw.com/de/serbien-steckt-russlands-milit%C3%A4rgeheimdienst-hinter-der-explosion/a-80270849",
    "titel": "Serbien: Steckt Russlands Militärgeheimdienst hinter der Explosion?",
    "link": "https://www.dw.com/de/serbien-steckt-russlands-militärgeheimdienst-hinter-der-explosion/a-80270849?maca=de-rss-de-all-1119-xml-mrss",
    "quelle": "DW",
-   "zeit": "2026-12-21T14:53:00.000Z",
+   "zeit": "2026-12-21T15:39:00.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Laut \"New York Times\" verdächtigen US-Geheimdienste den russischen GRU, hinter den Explosionen von Baric zu stecken. Worauf sich der Verdacht stützt, ist unklar. Für Serbiens künftige Regierung steht viel auf dem Spiel.",
@@ -34,6 +47,19 @@
    "maerkte": [],
    "text": "In Serbien hat die Polizei den früheren Ministerpräsidenten Vucevic und weitere Verdächtige wegen Korruptionsvorwürfen in Gewahrsam genommen. Es geht um die Zeit, in der Vucevic Bürgermeister von Novi Sad war.",
    "sprache": "de"
+  },
+  {
+   "id": "https://www.eia.gov/todayinenergy/detail.php",
+   "titel": "EU natural gas storage levels are the lowest since 2012",
+   "link": "https://www.eia.gov/todayinenergy/detail.php?id=68645",
+   "quelle": "EIA Today in Energy",
+   "zeit": "2026-12-21T14:00:00.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "gas"
+   ],
+   "text": "EU natural gas inventories are the lowest they've been at this time of year since 2012. Slow injection rates during the refill season are contributing to the low inventories, with EU-wide storage beginning the winter season about 75% full a",
+   "sprache": "en"
   },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/telekom-plant-ki-gigafactory-auf-dem-alten-kasernengelaende-accg-201795314.html",
@@ -121,19 +147,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own in the U.S.-Israeli war, our reporting found.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
-   "titel": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
-   "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-21T10:10:48.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.",
    "sprache": "en"
   },
   {
@@ -1016,17 +1029,6 @@
    "maerkte": [],
    "text": "Siegmunds Auftritt im Bundesrat war historisch: weil erstmals ein AfDler sprach. Und weil zwölf Länder für eine Arbeitsgruppe zum AfD-Verbotsverfahren stimmten – doch der droht schon das Aus.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
-   "titel": "We have never seen this many cyber-attacks. This is why they're happening",
-   "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-18T16:25:48.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-   "sprache": "en"
   }
  ],
  "quellen": {
@@ -1034,9 +1036,9 @@
   "DW": 5,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 5,
-  "Handelsblatt": 5,
+  "Handelsblatt": 4,
   "BBC World": 7,
   "NYT World": 11,
-  "EIA Today in Energy": 0
+  "EIA Today in Energy": 1
  }
 }
