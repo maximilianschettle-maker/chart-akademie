@@ -1,7 +1,53 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-22T13:24:10.582Z",
+ "lastUpdated": "2026-12-22T14:24:17.208Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
+   "titel": "The Billionaire at the Center of Russia’s Weapons Deals With Iran",
+   "link": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-22T14:13:49.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Dzhamaldin Pashaev has used his ships to help Moscow acquire weapons and technology from abroad, providing crucial supplies for the war against Ukraine.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/afd-spd-stellt-sich-bei-arbeitsgruppe-zu-afd-verbot-hinter-laender/100279771.html",
+   "titel": "AfD: Neues Konfliktpotenzial für die Koalition: SPD stellt sich bei AfD-Verbot hinter Länder",
+   "link": "https://www.handelsblatt.com/politik/deutschland/afd-spd-stellt-sich-bei-arbeitsgruppe-zu-afd-verbot-hinter-laender/100279771.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-22T14:02:48.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die Länder wollen mit dem Bund über ein AfD-Verbot beraten. Doch der Kanzler lehnt das ab. Die SPD stellt sich nun hinter den Beschluss des Bundesrats – und gegen den Kanzler.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-ernennt-neuen-ukrainischen-botschafter-in-den-usa/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Selenskyj ernennt neuen ukrainischen Botschafter in den USA",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-ernennt-neuen-ukrainischen-botschafter-in-den-usa/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-22T13:35:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "EU zahlt der Ukraine fast zehn Milliarden Euro aus +++ Sechs Tote bei russischen Angriffen in Donezk +++ Russland: Verdächtigung wegen Explosionen in serbischer Sprengstofffabrik haltlos +++ Der Newsblog.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.dw.com/de/irans-universit%C3%A4ten-verlieren-im-uni-ranking-an-boden/a-80272828",
+   "titel": "Irans Universitäten verlieren im Uni-Ranking an Boden",
+   "link": "https://www.dw.com/de/irans-universitäten-verlieren-im-uni-ranking-an-boden/a-80272828?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-22T13:31:00.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Krieg, Sanktionen und politische Unruhe belasten das Hochschulwesen im Iran. Internationaler akademischer Austausch ist nicht möglich. Und der Wissenschaftsbetrug nimmt zu.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-us-exportkontrollen-asml-zeiss-100.html",
    "titel": "Marktbericht: US-Exportkontrollen sollen auch Europäer treffen",
@@ -653,17 +699,6 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
-   "titel": "The Billionaire at the Center of Russia’s Weapons Deals With Iran",
-   "link": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-21T10:01:18.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The billionaire Dzhamaldin Pashaev has used his ships to help Moscow acquire weapons and technology from abroad, providing crucial supplies for the war against Ukraine.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.spiegel.de/wirtschaft/lindt-und-spruengli-hat-sich-der-schokoladenhersteller-bei-preisen-verzockt-a-f891dfb4-50a0-4543-acbf-dd7f4ae3686c",
    "titel": "Lindt und Sprüngli: Hat sich der Schokoladenhersteller bei Preisen verzockt?",
    "link": "https://www.spiegel.de/wirtschaft/lindt-und-spruengli-hat-sich-der-schokoladenhersteller-bei-preisen-verzockt-a-f891dfb4-50a0-4543-acbf-dd7f4ae3686c#ref=rss",
@@ -998,39 +1033,6 @@
    "maerkte": [],
    "text": "Seit Anfang Dezember ruft die Hisbollah-Miliz immer wieder zu Protesten gegen die libanesische Regierung auf - so auch heute. Dabei wurde mindestens ein Mensch getötet. Worum es der pro-iranischen Hisbollah geht.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
-   "titel": "Neuer ukrainischer Angriff auf Krim-Brücke",
-   "link": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-20T17:56:12.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Das Prestige-Projekt von Kremlchef Putin ist erneut Ziel ukrainischer Angriffe geworden. 200 Drohnen und Raketen sollen nach russischen Angaben auf die Krim-Brücke abgeschossen worden sein.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/einbruch-gutachter-wirft-sparkasse-gelsenkirchen-sicherheitsluecken-vor/100279285.html",
-   "titel": "Einbruch: Gutachter wirft Sparkasse Gelsenkirchen Sicherheitslücken vor",
-   "link": "https://www.handelsblatt.com/politik/deutschland/einbruch-gutachter-wirft-sparkasse-gelsenkirchen-sicherheitsluecken-vor/100279285.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-20T17:53:27.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Zum Schließfach-Einbruch in der Sparkasse Gelsenkirchen im Dezember 2025 liegt Medienberichten zufolge ein Gutachten vor: Die Überwachung war demnach seit 1998 unverändert.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/einbruch-bericht-gutachter-wirft-sparkasse-gelsenkirchen-sicherheitsluecken-vor/100279285.html",
-   "titel": "Einbruch: Bericht: Gutachter wirft Sparkasse Gelsenkirchen Sicherheitslücken vor",
-   "link": "https://www.handelsblatt.com/politik/deutschland/einbruch-bericht-gutachter-wirft-sparkasse-gelsenkirchen-sicherheitsluecken-vor/100279285.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-20T17:53:27.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Zum Schließfach-Einbruch in der Sparkasse Gelsenkirchen im Dezember 2025 liegt ein Gutachten vor: Die Überwachung war demnach seit 1998 unverändert.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1038,9 +1040,9 @@
   "DW": 7,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 6,
-  "Handelsblatt": 5,
+  "Handelsblatt": 4,
   "BBC World": 7,
-  "NYT World": 13,
+  "NYT World": 12,
   "EIA Today in Energy": 1
  }
 }
