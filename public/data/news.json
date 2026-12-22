@@ -1,7 +1,42 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-22T11:24:19.144Z",
+ "lastUpdated": "2026-12-22T12:24:10.374Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/sicherheit-brandanschlag-auf-ruestungsfirma-in-deutschland-vereitelt/100279700.html",
+   "titel": "Sicherheit: Brandanschlag auf Rüstungsfirma in Süddeutschland vereitelt",
+   "link": "https://www.handelsblatt.com/politik/deutschland/sicherheit-brandanschlag-auf-ruestungsfirma-in-deutschland-vereitelt/100279700.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-22T12:05:35.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "ruestung"
+   ],
+   "text": "Der mutmaßlich geplante Anschlag folgt auf eine Serie anderer Angriffe auf Rüstungsunternehmen. Zwei lettische Staatsbürger wurden wegen Terrorverdachts festgenommen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/video/world/asia/100000011295555/india-farmer-suicide-drought-el-nino.html",
+   "titel": "War and Drought Escalate India’s Farmer Suicide Crisis",
+   "link": "https://www.nytimes.com/video/world/asia/100000011295555/india-farmer-suicide-drought-el-nino.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-22T12:04:39.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "A record-breaking El Niño and the war in Iran have devastated farmers in India’s agricultural hub of Maharashtra, driving many into deep debt and a mental health crisis.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.dw.com/de/australien-keine-staatlichen-akteure-hinter-cyberangriffen/a-80274996",
+   "titel": "Australien: Keine staatlichen Akteure hinter Cyberangriffen",
+   "link": "https://www.dw.com/de/australien-keine-staatlichen-akteure-hinter-cyberangriffen/a-80274996?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-22T11:50:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "In Australien waren zuletzt zahlreiche Behörden, Unternehmen und Organisationen von Cyberangriffen betroffen. Nun steht offenbar fest, dass die Attacken von Kriminellen ausgeführt wurden.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
    "titel": "Russian Attacks Bring Cold and Layoffs to Ukraine’s ‘Heart of Steel’",
@@ -44,19 +79,6 @@
    "kategorie": "energie",
    "maerkte": [],
    "text": "Der Strompreis hat sich seit Jahresbeginn mehr als verdoppelt. Wie wird er dauerhaft wettbewerbsfähig, ohne dass der Staat immer größere Summen zuschießen muss?",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/sicherheit-brandanschlag-auf-ruestungsfirma-in-deutschland-vereitelt/100279700.html",
-   "titel": "Sicherheit: Brandanschlag auf Rüstungsfirma in Süddeutschland vereitelt",
-   "link": "https://www.handelsblatt.com/politik/deutschland/sicherheit-brandanschlag-auf-ruestungsfirma-in-deutschland-vereitelt/100279700.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-22T09:50:43.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "Der mutmaßlich geplante Anschlag folgt auf eine Serie anderer Angriffe auf die Rüstungsindustrie. Die Behörden schließen nicht aus, dass Russland dahinterstecken könnte.",
    "sprache": "de"
   },
   {
@@ -127,7 +149,7 @@
    "zeit": "2026-12-22T08:40:00.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Russland: Verdächtigung wegen Explosionen in Serbien haltlos +++ Ukraine greift Russland mit neuer ballistischer Rakete an +++ Selenskyj-Konkurrent reicht Rücktritt als Botschafter ein +++ Der Newsblog.",
+   "text": "Sechs Tote bei russischen Angriffen auf Donezk +++ Selenskyj ernennt neuen ukrainischen Botschafter in den USA +++ Russland: Verdächtigung wegen Explosionen in Serbien haltlos +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -208,17 +230,6 @@
    "maerkte": [],
    "text": "Riskante Überholmanöver und ignorierte Baustellen: Robotaxis fallen mit gravierenden Missgeschicken auf. Selbst das Vorzeigeunternehmen Waymo hat derzeit schwer zu kämpfen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/video/world/asia/100000011295555/india-farmer-suicide-drought-el-nino.html",
-   "titel": "War and Drought Escalate India’s Farmer Suicide Crisis",
-   "link": "https://www.nytimes.com/video/world/asia/100000011295555/india-farmer-suicide-drought-el-nino.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-22T05:00:03.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "A record-breaking El Niño and the war in Iran have devastated farmers in India’s agricultural hub of Maharashtra, driving many into deep debt and a mental health crisis.",
-   "sprache": "en"
   },
   {
    "id": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
@@ -1012,25 +1023,14 @@
    "maerkte": [],
    "text": "In Australien häufen sich die Cyberattacken. Nach Angriffen auf die Supermarktkette Woolworth und den Discounter Aldi traf es jetzt das Innenministerium. Das sei noch nicht das Ende, warnen Experten.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/usa-us-vizepraesident-vance-auf-konservativer-konferenz-ausgebuht/29669594.html",
-   "titel": "+++ Newsblog USA +++: US-Vizepräsident Vance auf konservativer Konferenz ausgebuht",
-   "link": "https://www.handelsblatt.com/politik/international/usa-us-vizepraesident-vance-auf-konservativer-konferenz-ausgebuht/29669594.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-20T07:50:20.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Oklahoma verklagt US-Regierung wegen Epstein-Akten +++ Demokraten planen Untersuchung zu Iran-Krieg +++ US-Senat blockiert Verteidigungsgesetz +++ Der Newsblog.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 13,
-  "DW": 5,
+  "tagesschau": 12,
+  "DW": 6,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 4,
-  "Handelsblatt": 4,
+  "Handelsblatt": 3,
   "BBC World": 8,
   "NYT World": 13,
   "EIA Today in Energy": 1
