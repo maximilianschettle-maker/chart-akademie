@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-22T19:24:18.370Z",
+ "lastUpdated": "2026-12-22T20:24:19.167Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
+   "titel": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
+   "link": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-22T19:28:04.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The Dec. 12 explosions near Belgrade killed at least 20 people and injured over 1,700. Western intelligence officials said they appeared to be part of Moscow’s sabotage campaign in Europe.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-erwartet-nach-telefonat-mit-trump-luftabwehr-munition/27982126.html",
    "titel": "+++ Ukraine-Krieg +++: Selenskyj erwartet nach Telefonat mit Trump Luftabwehr-Munition",
@@ -12,17 +23,6 @@
    "maerkte": [],
    "text": "Litauen schränkt Kauf von Immobilien durch Russen und Belarussen ein +++ Usbekistan stoppt Benzinexporte – Lieferungen aus Russland stocken +++ Der Newsblog.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
-   "titel": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
-   "link": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-22T18:18:15.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The Dec. 12 explosions near Belgrade killed at least 20 people and injured over 1,700. Western intelligence officials said they appeared to be part of Moscow’s sabotage campaign in Europe.",
-   "sprache": "en"
   },
   {
    "id": "https://www.nytimes.com/2026/12/22/world/europe/franco-freda-neo-fascist-behind-1969-milan-bank-bombing-dies-at-85.html",
