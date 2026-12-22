@@ -1,7 +1,31 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-22T03:24:14.932Z",
+ "lastUpdated": "2026-12-22T04:24:18.454Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+   "titel": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
+   "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-22T03:33:19.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
+   "titel": "Drone Strike in Iraq Kills Several Iranians",
+   "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-22T03:32:58.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Iraq’s prime minister condemned the attack on a civilian vehicle as a violation of the country’s sovereignty, but did not say who might be responsible.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/spacex-faengt-bei-starship-testflug-raketen-booster-erfolgreich-auf-accg-201797705.html",
    "titel": "Weltall: SpaceX fängt bei Starship-Testflug Raketen-Booster erfolgreich auf",
@@ -170,19 +194,6 @@
    "maerkte": [],
    "text": "Der designierte SPD-Vorsitzende Hubertus Heil bremst die Erwartungen, was die Arbeitsmarktreform betrifft. Die CDU bekräftigt im Gegenzug ihre Steuerblockade.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
-   "titel": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
-   "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-21T17:47:53.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.",
-   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/finanzen/maerkte/anlage-chinas-aktienmarkt-enttaeuscht-trotz-staatlicher-hilfe/100273675.html",
@@ -1013,20 +1024,6 @@
    "maerkte": [],
    "text": "Es heißt oft, Manuela Schwesig habe mit linker Sozialpolitik die AfD besiegt. Wenn man genau hinschaut, ist an dieser Geschichte wenig dran.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/unternehmen/industrie/uebernahme-us-drohnenbauer-red-cat-sichert-sich-mehrheit-an-steyr-motors/100279137.html",
-   "titel": "Rüstungsboom: US-Drohnenbauer Red Cat sichert sich Mehrheit an Steyr Motors aus Österreich",
-   "link": "https://www.handelsblatt.com/unternehmen/industrie/uebernahme-us-drohnenbauer-red-cat-sichert-sich-mehrheit-an-steyr-motors/100279137.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-19T10:16:31.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "eurusd",
-    "ruestung"
-   ],
-   "text": "Der US-Drohnenkonzern Red Cat hat sich die Mehrheit an Steyr Motors gesichert. Die rund 200 Millionen Euro schwere Übernahme ist aber noch nicht abgeschlossen.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1036,7 +1033,7 @@
   "FAZ Wirtschaft": 4,
   "Handelsblatt": 7,
   "BBC World": 10,
-  "NYT World": 10,
+  "NYT World": 11,
   "EIA Today in Energy": 1
  }
 }
