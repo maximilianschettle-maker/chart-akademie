@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-22T21:24:26.925Z",
+ "lastUpdated": "2026-12-22T22:08:49.944Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
+   "titel": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+   "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-22T21:32:03.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/spacex-faengt-erstmals-beide-stufen-der-starship-rakete-wieder-auf-201800539.html",
+   "titel": "Nach Testflug: SpaceX fängt erstmals beide Stufen der Starship-Rakete ein",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/spacex-faengt-erstmals-beide-stufen-der-starship-rakete-wieder-auf-201800539.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-22T21:16:09.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "SpaceX hat bei einem Testflug erstmals beide Stufen der Starship-Rakete wieder eingefangen. Elon Musk spricht von einem „Durchbruch“.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
    "titel": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
@@ -127,17 +149,6 @@
    "maerkte": [],
    "text": "Wirtschaftsministerin Reiche setzt auf mehr Marktwirtschaft und weniger staatliche Förderung in der Energiepolitik. Ihr Kurs sorgte in diesem Jahr mehrmals für Spannungen - auch innerhalb der schwarz-roten Koalition. Von Jakob Mayr.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
-   "titel": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-   "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-22T15:18:27.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-   "sprache": "en"
   },
   {
    "id": "https://www.dw.com/de/1-fc-magdeburg-aufstiegstr%C3%A4ume-und-protest-gegen-die-afd/a-80277862",
@@ -1015,24 +1026,13 @@
    "maerkte": [],
    "text": "Viele Beobachter haben ein Déjà-vu: Wie bei der Rente hält die schwarz-rote Koalition auch bei der Einkommensteuerreform ihren Zeitplan nicht ein. Sie schafft es nicht, ein Paket zu schnüren, das für Union und SPD etwas enthält. Von J. Mayr",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
-   "titel": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-   "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-21T03:20:39.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-   "sprache": "en"
   }
  ],
  "quellen": {
   "tagesschau": 10,
   "DW": 7,
   "Spiegel Wirtschaft": 2,
-  "FAZ Wirtschaft": 4,
+  "FAZ Wirtschaft": 5,
   "Handelsblatt": 6,
   "BBC World": 9,
   "NYT World": 13,
