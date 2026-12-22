@@ -1,7 +1,45 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-22T06:24:10.504Z",
+ "lastUpdated": "2026-12-22T07:24:31.396Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html",
+   "titel": "Marktbericht: Chip-Beschränkungen drücken Stimmung",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-22T06:59:31.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "eurusd",
+    "halbleiter"
+   ],
+   "text": "Neue US-Exportkontrollen für KI-Chips bewegen China, Japan und die Tech-Welt - und drücken auf die Anlegerstimmung. Im Fokus stehen aber auch US-Konjunkturdaten und der erwartete Fed-Zinspfad.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html",
+   "titel": "EU und China protestieren: US-Kongress verschärft Chip-Exportkontrollen",
+   "link": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-22T06:42:13.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "halbleiter"
+   ],
+   "text": "Insbesondere China soll der Zugang zu den fortschrittlichsten Computerchips amerikanischer Unternehmen erschwert werden. Der US-Kongress stimmte über entsprechende Gesetze im Zuge des Nvidia-Skandals ab.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/usa-droht-kuba-an-weihnachten-eine-us-invasion/100279460.html",
+   "titel": "Eskalationsgefahr: Droht Kuba an Weihnachten eine US-Invasion?",
+   "link": "https://www.handelsblatt.com/politik/international/usa-droht-kuba-an-weihnachten-eine-us-invasion/100279460.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-22T06:39:04.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Spekulationen um einen US-Militärschlag auf Kuba nehmen zu. Die Regierung in Havanna kündigt Gegenwehr an. Kuba könnte ein ähnliches Schicksal wie Venezuela bevorstehen.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-usa-greifen-iranische-ziele-im-irak-an-irakischer-regierungschef-verurteilt-angriff/100136895.html",
    "titel": "+++ Nahost-Konflikt +++: USA greifen iranische Ziele im Irak an – Irakischer Regierungschef verurteilt Angriff",
@@ -79,19 +117,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Dem US-Raumfahrtunternehmen SpaceX gelingt ein wichtiger Schritt auf dem Weg zum vollständig wiederverwendbaren Raketensystem.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html",
-   "titel": "EU und China protestieren: US-Kongress verschärft Chip-Exportkontrollen",
-   "link": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-22T01:36:04.000Z",
-   "kategorie": "handel",
-   "maerkte": [
-    "halbleiter"
-   ],
-   "text": "Insbesondere China soll der Zugang zu den fortschrittlichsten Computerchips amerikanischer Unternehmen erschwert werden. Der US-Kongress stimmte über entsprechende Gesetze im Zuge des Nvidia-Skandals ab.",
    "sprache": "de"
   },
   {
@@ -250,17 +275,6 @@
     "aktien"
    ],
    "text": "Nach einem schwierigen Jahr sehen Analysten für Chinas Aktien 2027 Chancen, obwohl die schwache Binnennachfrage und der Handelskonflikt mit den USA dämpfend wirken. Was Experten empfehlen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/usa-droht-kuba-an-weihnachten-eine-us-invasion/100279460.html",
-   "titel": "Eskalationsgefahr: Droht Kuba an Weihnachten eine US-Invasion?",
-   "link": "https://www.handelsblatt.com/politik/international/usa-droht-kuba-an-weihnachten-eine-us-invasion/100279460.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-21T17:11:57.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die Spekulationen um einen US-Militärschlag auf Kuba nehmen zu. Die Regierung in Havanna kündigt Gegenwehr an. Kuba könnte ein ähnliches Schicksal wie Venezuela bevorstehen.",
    "sprache": "de"
   },
   {
@@ -1011,27 +1025,14 @@
    ],
    "text": "Oklahoma verklagt US-Regierung wegen Epstein-Akten +++ Demokraten planen Untersuchung zu Trumps Iran-Krieg +++ US-Regierung bringt Waffenlieferungen für Israel auf den Weg +++ Der Newsblog.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/usa-oklahoma-verklagt-us-regierung-wegen-epstein-akten/29669594.html",
-   "titel": "+++ Newsblog USA +++: Republikaner-Staat Oklahoma verklagt US-Regierung wegen Epstein-Akten",
-   "link": "https://www.handelsblatt.com/politik/international/usa-oklahoma-verklagt-us-regierung-wegen-epstein-akten/29669594.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-19T12:35:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "Demokraten planen Untersuchung zu Trumps Iran-Krieg +++ US-Regierung bringt Waffenlieferungen für Israel auf den Weg +++ Trump droht Südkorea mit Truppenabzug +++ Der Newsblog.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 13,
+  "tagesschau": 12,
   "DW": 7,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 4,
-  "Handelsblatt": 5,
+  "Handelsblatt": 4,
   "BBC World": 10,
   "NYT World": 12,
   "EIA Today in Energy": 1
