@@ -1,7 +1,53 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-22T09:08:02.431Z",
+ "lastUpdated": "2026-12-22T10:24:14.676Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/iran-energiekrise-100.html",
+   "titel": "Energiekrise: Iran schließt Schulen und Behörden für einen Tag",
+   "link": "https://www.tagesschau.de/ausland/asien/iran-energiekrise-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-22T10:20:33.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Um Brennstoff zu sparen, bleiben in Iran heute alle Schulen und Behörden geschlossen. Das Land fördert selbst viel Gas, leidet aber seit Langem unter Engpässen. Der Krieg hat die Lage noch verschärft.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/so-koennte-strom-guenstiger-werden-accg-201727586.html",
+   "titel": "Energiewende: So könnte Strom günstiger werden",
+   "link": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/so-koennte-strom-guenstiger-werden-accg-201727586.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-22T09:54:25.000Z",
+   "kategorie": "energie",
+   "maerkte": [],
+   "text": "Der Strompreis hat sich seit Jahresbeginn mehr als verdoppelt. Wie wird er dauerhaft wettbewerbsfähig, ohne dass der Staat immer größere Summen zuschießen muss?",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/sicherheit-brandanschlag-auf-ruestungsfirma-in-deutschland-vereitelt/100279700.html",
+   "titel": "Sicherheit: Brandanschlag auf Rüstungsfirma in Süddeutschland vereitelt",
+   "link": "https://www.handelsblatt.com/politik/deutschland/sicherheit-brandanschlag-auf-ruestungsfirma-in-deutschland-vereitelt/100279700.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-22T09:50:43.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "ruestung"
+   ],
+   "text": "Der mutmaßlich geplante Anschlag folgt auf eine Serie anderer Angriffe auf die Rüstungsindustrie. Die Behörden schließen nicht aus, dass Russland dahinterstecken könnte.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/wir-haben-in-europa-alles-was-wir-brauchen-mbda-chef-jean-brice-dumont-accg-201794933.html",
+   "titel": "MBDA-Chef Dumont: „Wir haben in Europa alles, was wir brauchen“",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/wir-haben-in-europa-alles-was-wir-brauchen-mbda-chef-jean-brice-dumont-accg-201794933.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-22T09:15:27.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Europas größter Raketenhersteller MBDA soll den Luftraum vor Hyperschallbedrohungen schützen. Der neue Chef fordert in seinem ersten Gespräch mehr europäische Autonomie – und setzt auf Gespräche mit Berlin.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html",
    "titel": "Marktbericht: DAX steigt vor Weihnachtsfeiertagen weiter",
@@ -59,7 +105,7 @@
    "zeit": "2026-12-22T08:40:00.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Selenskyj-Konkurrent reicht Rücktritt als Botschafter ein +++ Russland: Angriff auf Brücke in Ukraine +++ Merz: Explosion in Serbien hat wohl mit Ukraine-Krieg zu tun +++ Der Newsblog.",
+   "text": "Ukraine greift Russland mit neuer ballistischer Rakete an +++ Selenskyj-Konkurrent reicht Rücktritt als Botschafter ein +++ Russland: Angriff auf Brücke in Ukraine +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -116,7 +162,7 @@
    "zeit": "2026-12-22T06:20:40.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Macron strebt multinationale UN-Mission im Libanon an +++ Iran meldet Angriff auf US-Militärbasis in Kuwait +++ Eisenkot trifft Friedensrat – Ziel bleibt Hamas-Entmachtung +++ Der Newsblog.",
+   "text": "Iran droht mit Vergeltung für Drohnenangriff +++ Macron strebt multinationale UN-Mission im Libanon an +++ Iran meldet Angriff auf US-Militärbasis in Kuwait +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -977,57 +1023,11 @@
    "maerkte": [],
    "text": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
-   "titel": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
-   "link": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-19T19:21:34.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. On Saturday, thousands turned out to protest, amid a heavy police presence.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo",
-   "titel": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-   "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-19T19:07:20.000Z",
-   "kategorie": "energie",
-   "maerkte": [],
-   "text": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
-   "titel": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
-   "link": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-19T18:17:53.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The sudden appearance of provocative graffiti on Polish war monuments is an effort by Russia to drive a wedge between Poland and Ukraine, Polish authorities say.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
-   "titel": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-   "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-19T17:22:40.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-   "sprache": "en"
   }
  ],
  "quellen": {
   "tagesschau": 14,
-  "DW": 7,
+  "DW": 6,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 4,
   "Handelsblatt": 4,
