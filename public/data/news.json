@@ -1,7 +1,20 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-22T01:35:21.661Z",
+ "lastUpdated": "2026-12-22T02:24:31.052Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html",
+   "titel": "EU und China protestieren: US-Kongress verschärft Chip-Exportkontrollen",
+   "link": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-22T01:36:04.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "halbleiter"
+   ],
+   "text": "Insbesondere China soll der Zugang zu den fortschrittlichsten Computerchips amerikanischer Unternehmen erschwert werden. Der US-Kongress stimmte über entsprechende Gesetze im Zuge des Nvidia-Skandals ab.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/chipindustrie-neuer-ki-chip-bann-des-us-kongresses-trifft-auch-europaeische-konzerne/100279582.html",
    "titel": "Chipindustrie: US-Kongress beschließt schärfere Chip-Exportkontrollen nach China",
@@ -1014,17 +1027,6 @@
    "maerkte": [],
    "text": "Ms. Duterte, a scion of a powerful political family, was removed from office after Philippine senators convicted her of amassing unexplained wealth.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/demokratie-mit-haltung-gegen-die-kulturkrieger-und-neoimperialisten/100275599.html",
-   "titel": "Demokratie: Menschliches, Allzumenschliches – Mit Haltung gegen die Kulturkrieger",
-   "link": "https://www.handelsblatt.com/politik/international/demokratie-mit-haltung-gegen-die-kulturkrieger-und-neoimperialisten/100275599.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-19T07:04:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Kriege, dezimierte Demokratien, geschwächte Wirtschaft – wir erleben eine Polykrise. Doch es gibt Hoffnung, weil es integre, kraftvolle und kreative Menschen gibt, die bereit sind, zu kämpfen.",
-   "sprache": "de"
   }
  ],
  "quellen": {
