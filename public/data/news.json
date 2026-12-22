@@ -1,7 +1,78 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-22T08:24:12.683Z",
+ "lastUpdated": "2026-12-22T09:08:02.431Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html",
+   "titel": "Marktbericht: DAX steigt vor Weihnachtsfeiertagen weiter",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-22T09:02:41.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "halbleiter",
+    "aktien"
+   ],
+   "text": "Kurz vor den Feiertagen springt der DAX nach oben, zeitweise sogar über die Marke von 26.000 Punkten. Doch die Sorgen in der KI-Welt wegen der neuen US-Exportkontrollen für Chips werden größer.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/usa-todesfaelle-kriege-wetten-100.html",
+   "titel": "US-Kongress verbietet Wetten auf Todesfälle und Kriege",
+   "link": "https://www.tagesschau.de/ausland/amerika/usa-todesfaelle-kriege-wetten-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-22T08:59:05.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Der US-Kongress verbietet gewisse Wetten bei sogenannten Prediction Markets. Das soll Wetten auf Terrorismus, Attentate, Krieg, militärische Operationen der USA oder ähnliche Aktivitäten ausschließen. Nun muss US-Präsident Trump noch zustim",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
+   "titel": "What We Know About Iran’s Military Budget",
+   "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-22T08:46:47.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own in the U.S.-Israeli war, our reporting found.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+   "titel": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
+   "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-22T08:46:11.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-russland-bietet-serbien-nach-explosion-katastrophenhilfe-an/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Russland bietet Serbien nach Explosion in Munitionsfabrik Katastrophenhilfe an",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-russland-bietet-serbien-nach-explosion-katastrophenhilfe-an/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-22T08:40:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Selenskyj-Konkurrent reicht Rücktritt als Botschafter ein +++ Russland: Angriff auf Brücke in Ukraine +++ Merz: Explosion in Serbien hat wohl mit Ukraine-Krieg zu tun +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-vorstaende-ruecktritt-100.html",
+   "titel": "Commerzbank-Übernahme: Vorstände bieten UniCredit Rücktritt an",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-vorstaende-ruecktritt-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-22T08:30:37.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Im Übernahmekampf mit UniCredit haben vier Vorstände der Commerzbank die Unterzeichnung von Aufhebungsverträgen angeboten. Damit wurde eine weitere Eskalation auf der Hauptversammlung verhindert.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html",
    "titel": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
@@ -10,21 +81,7 @@
    "zeit": "2026-12-22T08:09:53.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Die Angriffe im Nahen Osten gehen weiter: Der Iran hat einen erneuten Angriff auf einen US-Stützpunkt in Kuwait gemeldet. Nach dem Tod von drei Iranern im Irak droht Teheran zudem mit Rache.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html",
-   "titel": "Marktbericht: Chip-Beschränkungen drücken Stimmung",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-22T06:59:31.000Z",
-   "kategorie": "handel",
-   "maerkte": [
-    "eurusd",
-    "halbleiter"
-   ],
-   "text": "Neue US-Exportkontrollen für KI-Chips bewegen China, Japan und die Tech-Welt - und drücken auf die Anlegerstimmung. Im Fokus stehen aber auch US-Konjunkturdaten und der erwartete Fed-Zinspfad.",
+   "text": "Die Angriffe im Nahen Osten gehen weiter: Iran hat einen erneuten Angriff auf einen US-Stützpunkt in Kuwait gemeldet. Nach dem Tod von drei Iranern im Irak droht Teheran zudem mit Rache.",
    "sprache": "de"
   },
   {
@@ -93,19 +150,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "A record-breaking El Niño and the war in Iran have devastated farmers in India’s agricultural hub of Maharashtra, driving many into deep debt and a mental health crisis.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
-   "titel": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
-   "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-22T03:33:19.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.",
    "sprache": "en"
   },
   {
@@ -421,17 +465,6 @@
    "maerkte": [],
    "text": "Die AfD stellt ihren ersten Ministerpräsidenten. Bereits kurz nach dem Start zeigt sich, wie das Kabinett unter Ulrich Siegmund regieren wird – und wo es an Grenzen stößt.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
-   "titel": "What We Know About Iran’s Military Budget",
-   "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-21T10:11:10.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own in the U.S.-Israeli war, our reporting found.",
-   "sprache": "en"
   },
   {
    "id": "https://www.nytimes.com/2026/12/21/world/asia/hallett-abend-nyt-china-reporting.html",
@@ -990,48 +1023,15 @@
    ],
    "text": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-ukrainer-greifen-russischen-drohnen-stuetzpunkt-an/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Ukrainer greifen Drohnen-Stützpunkt in Russland an",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-ukrainer-greifen-russischen-drohnen-stuetzpunkt-an/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-19T15:47:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Rumänien schießt Drohne im eigenen Luftraum ab +++ Ukraine greift Ölraffinerie in Südrussland an +++ Ukraine macht Russen für Anschlag in Kiew verantwortlich +++ Der Newsblog.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-ex-armeechef-saluschnyj-tritt-als-botschafter-in-london-zurueck/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Ukrainischer Ex-Armeechef Saluschnyj tritt als Botschafter in London zurück",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-ex-armeechef-saluschnyj-tritt-als-botschafter-in-london-zurueck/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-19T15:13:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Rumänien schießt Drohne im eigenen Luftraum ab +++ Ukraine greift Ölraffinerie in Südrussland an +++ Ukraine macht Russen für Anschlag in Kiew verantwortlich +++ Der Newsblog.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
-   "titel": "Hezbollah Demonstrations Shut Down Beirut Streets",
-   "link": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-19T14:20:43.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Hezbollah members have blocked streets and staged protests across Lebanon since early December. Christina Goldbaum, our Beirut bureau chief, breaks down what sparked the unrest.",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 13,
+  "tagesschau": 14,
   "DW": 7,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 4,
   "Handelsblatt": 4,
-  "BBC World": 10,
+  "BBC World": 8,
   "NYT World": 12,
   "EIA Today in Energy": 1
  }
