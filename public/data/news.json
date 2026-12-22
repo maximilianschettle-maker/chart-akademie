@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-22T16:24:16.206Z",
+ "lastUpdated": "2026-12-22T16:56:58.825Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/meinung/gastbeitraege/gastkommentar-was-regierungen-gegen-die-frustration-der-jungen-tun-sollten/100275207.html",
+   "titel": "Gastkommentar: Was Regierungen gegen die Frustration der Jungen tun sollten",
+   "link": "https://www.handelsblatt.com/meinung/gastbeitraege/gastkommentar-was-regierungen-gegen-die-frustration-der-jungen-tun-sollten/100275207.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-22T16:50:29.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Populisten bieten alte Rezepte wie Zölle als neue Lösungen an, obwohl die schon früher gescheitert sind. Kenneth Rogoff, ehemals Chefökonom des IWF, erklärt, welche Politik stattdessen hilft.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-erwartet-nach-telefonat-mit-trump-luftabwehr-munition/27982126.html",
    "titel": "+++ Ukraine-Krieg +++: Selenskyj erwartet nach Telefonat mit Trump Luftabwehr-Munition",
@@ -1022,21 +1033,10 @@
    ],
    "text": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would demonstrate that Canada is a reliable economic partner.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo",
-   "titel": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-   "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-21T00:12:22.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 12,
+  "tagesschau": 11,
   "DW": 7,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 6,
