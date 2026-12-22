@@ -1,7 +1,92 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-22T12:24:10.374Z",
+ "lastUpdated": "2026-12-22T13:24:10.582Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-us-exportkontrollen-asml-zeiss-100.html",
+   "titel": "Marktbericht: US-Exportkontrollen sollen auch Europäer treffen",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-us-exportkontrollen-asml-zeiss-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-22T13:19:58.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "halbleiter"
+   ],
+   "text": "Mit seinen strikteren Exportkontrollen für Computerchips trifft der US-Kongress auch Unternehmen in Europa. Besonders der Anlagenbauer ASML könnte Geschäft einbüßen - und mit ihm seine deutschen Zulieferer. Von Detlev Landmesser.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/1-fc-magdeburg-aufstiegstr%C3%A4ume-und-protest-gegen-die-afd/a-80277862",
+   "titel": "1. FC Magdeburg: Aufstiegsträume und Protest gegen die AfD",
+   "link": "https://www.dw.com/de/1-fc-magdeburg-aufstiegsträume-und-protest-gegen-die-afd/a-80277862?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-22T13:10:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Beim Zweitligaspiel gegen Bochum zeigen Magdeburger Fans Protestbanner gegen die Haushaltssperre der AfD-Landesregierung. Ihr Fanprojekt ist seit fast 20 Jahren aktiv - und bangt jetzt um seine Förderung.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
+   "titel": "For First Time Since 1940s, Steelworks in Ukrainian City Go Cold",
+   "link": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-22T13:04:17.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a plant that has become a target for Russia’s economic warfare.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o",
+   "titel": "Iran blames US for deadly drone strike in Iraq",
+   "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-22T12:47:13.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/usa-zwingen-europa-zu-exportkontrollen-gegen-china-bruessel-muss-handeln-201799231.html",
+   "titel": "US-Exportkontrollen: Das ist ein Angriff auf Europa",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/usa-zwingen-europa-zu-exportkontrollen-gegen-china-bruessel-muss-handeln-201799231.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-22T12:32:07.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "halbleiter"
+   ],
+   "text": "Die Vereinigten Staaten wollen ihre scharfen Exportkontrollen gegenüber China auch ihren Verbündeten aufzwingen. Brüssel muss ins Handeln kommen – und zwar schnell.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/trumpf-warum-deutschlands-ki-chips-von-einem-schwaben-abhaengen-accg-201712044.html",
+   "titel": "Trumpf: An diesem deutschen Unternehmen hängt die KI-Welt",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/trumpf-warum-deutschlands-ki-chips-von-einem-schwaben-abhaengen-accg-201712044.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-22T12:31:38.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "halbleiter"
+   ],
+   "text": "Ohne den schwäbischen Maschinenbauer Trumpf gäbe es die stärksten Chips für die Künstliche Intelligenz nicht. Das bringt das Unternehmen in eine geopolitisch brisante Lage – wie auch die neuen US-Exportkontrollen zeigen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/finanzpolitik-die-entwicklung-der-vergangenen-wochen-ist-eine-bankrotterklaerung/100277619.html",
+   "titel": "Baden-Württembergs Finanzminister: „In dieser Schamlosigkeit wie im aktuellen Bundeshaushalt habe ich das noch nie erlebt“",
+   "link": "https://www.handelsblatt.com/politik/deutschland/finanzpolitik-die-entwicklung-der-vergangenen-wochen-ist-eine-bankrotterklaerung/100277619.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-22T12:22:18.000Z",
+   "kategorie": "politik",
+   "maerkte": [
+    "anleihen"
+   ],
+   "text": "Baden-Württembergs Finanzminister Bayal über Haushaltstricks der Bundesregierung, die Schieflage der deutschen Staatsfinanzen und die Gefahr einer neuen Schuldenkrise in Europa.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/deutschland/sicherheit-brandanschlag-auf-ruestungsfirma-in-deutschland-vereitelt/100279700.html",
    "titel": "Sicherheit: Brandanschlag auf Rüstungsfirma in Süddeutschland vereitelt",
@@ -38,15 +123,15 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
-   "titel": "Russian Attacks Bring Cold and Layoffs to Ukraine’s ‘Heart of Steel’",
-   "link": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-22T10:37:37.000Z",
-   "kategorie": "konflikte",
+   "id": "https://www.handelsblatt.com/politik/deutschland/afd-merz-erteilt-bund-laender-arbeitsgruppe-zur-afd-eine-absage/100279612.html",
+   "titel": "AfD: Erneute Uneinigkeit in der Koalition: Merz erteilt Bund-Länder-Arbeitsgruppe zur AfD eine Absage",
+   "link": "https://www.handelsblatt.com/politik/deutschland/afd-merz-erteilt-bund-laender-arbeitsgruppe-zur-afd-eine-absage/100279612.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-22T11:41:40.000Z",
+   "kategorie": "politik",
    "maerkte": [],
-   "text": "The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a steelworks that has become a target for economic warfare.",
-   "sprache": "en"
+   "text": "Im Streit um die Prüfung eines AfD-Verbotsantrags legt sich der Kanzler mit der großen Mehrheit der Ministerpräsidenten der Länder an. Die SPD zeigt sich irritiert über Merz’ Absage.",
+   "sprache": "de"
   },
   {
    "id": "https://www.tagesschau.de/ausland/asien/iran-energiekrise-100.html",
@@ -219,6 +304,17 @@
    "maerkte": [],
    "text": "The Trump administration has turned the trade embargo on its head. The U.S. is now Cuba’s chief supplier of food and fuel.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/warum-der-zweifel-an-robotaxis-waechst-accg-201792233.html",
+   "titel": "Unsicherer als erhofft: „Robotaxis tun ziemlich oft Dinge, wegen derer ein Fahrer seinen Führerschein verlieren würde“",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/warum-der-zweifel-an-robotaxis-waechst-accg-201792233.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-22T05:22:34.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Riskante Überholmanöver und ignorierte Baustellen: Robotaxis fallen mit gravierenden Missgeschicken auf. Selbst das Vorzeigeunternehmen Waymo hat derzeit schwer zu kämpfen.",
+   "sprache": "de"
   },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/waymo-und-das-autonome-fahren-zweifel-an-den-robotaxis-waechst-accg-201792233.html",
@@ -935,103 +1031,15 @@
    "maerkte": [],
    "text": "Zum Schließfach-Einbruch in der Sparkasse Gelsenkirchen im Dezember 2025 liegt ein Gutachten vor: Die Überwachung war demnach seit 1998 unverändert.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-   "titel": "Hezbollah Supporters Protest Lebanese Government in Beirut",
-   "link": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-20T17:45:26.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iranian-backed militia’s supporters.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-krieg-bruecke-vollstaendig-gesperrt-russland-geraet-auf-der-krim-unter-druck/100277185.html",
-   "titel": "Ukraine-Krieg: Brücke vollständig gesperrt – Russland gerät auf der Krim unter Druck",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-bruecke-vollstaendig-gesperrt-russland-geraet-auf-der-krim-unter-druck/100277185.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-20T17:11:21.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die Ukraine greift erneut die Krimbrücke an und legt den Verkehr komplett lahm. Der Kreml hat zunehmend Probleme, die Halbinsel zu versorgen. Es bleibt nur der „Highway des Todes“.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-102.html",
-   "titel": "Explosionen in Baric: Serbische Ermittler schweigen zur Rolle Russlands",
-   "link": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-102.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-20T17:01:32.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "War die Explosion der Sprengstofffabrik in Baric ein Anschlag des russischen Geheimdienstes? Ein Bericht der New York Times legt das unter Berufung auf US-Geheimdienste nahe. In Serbien sind die Reaktionen verhalten. Von O. Soos.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro",
-   "titel": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-   "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-20T16:23:27.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o",
-   "titel": "Vance calls out hecklers as he's booed at conservative conference",
-   "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-20T15:29:13.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/serbien-us-geheimdienste-sehen-offenbar-russland-hinter-explosionen/100279220.html",
-   "titel": "Verdacht: US-Geheimdienste machen Russland für Explosionen in Serbien verantwortlich",
-   "link": "https://www.handelsblatt.com/politik/international/serbien-us-geheimdienste-sehen-offenbar-russland-hinter-explosionen/100279220.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-20T12:03:07.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Laut „New York Times“ gehen US-Ermittler davon aus, dass russische Agenten hinter den Explosionen in der Sprengstofffabrik bei Belgrad stecken. Damit wäre eine neue Eskalationsstufe erreicht.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/us-angriff-drogenboot-100.html",
-   "titel": "US-Militär tötet erneut mutmaßliche Drogenschmuggler",
-   "link": "https://www.tagesschau.de/ausland/amerika/us-angriff-drogenboot-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-20T09:35:21.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die US-Armee hat erneut ein mutmaßliches Boot von Drogenschmugglern vor der Küste Südamerikas angegriffen und vier Menschen getötet. Kritiker bezweifeln die Rechtmäßigkeit der Aktionen in internationalen Gewässern.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/ozeanien/hackerangriff-australiern-100.html",
-   "titel": "Neue Welle von Cyberangriffen in Australien",
-   "link": "https://www.tagesschau.de/ausland/ozeanien/hackerangriff-australiern-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-20T08:17:01.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "In Australien häufen sich die Cyberattacken. Nach Angriffen auf die Supermarktkette Woolworth und den Discounter Aldi traf es jetzt das Innenministerium. Das sei noch nicht das Ende, warnen Experten.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 12,
-  "DW": 6,
+  "DW": 7,
   "Spiegel Wirtschaft": 2,
-  "FAZ Wirtschaft": 4,
-  "Handelsblatt": 3,
-  "BBC World": 8,
+  "FAZ Wirtschaft": 6,
+  "Handelsblatt": 5,
+  "BBC World": 7,
   "NYT World": 13,
   "EIA Today in Energy": 1
  }
