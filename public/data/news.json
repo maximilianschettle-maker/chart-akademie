@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-22T14:24:17.208Z",
+ "lastUpdated": "2026-12-22T15:24:19.598Z",
  "eintraege": [
+  {
+   "id": "https://www.dw.com/de/1-fc-magdeburg-aufstiegstr%C3%A4ume-und-protest-gegen-die-afd/a-80277862",
+   "titel": "1. FC Magdeburg: Aufstiegsträume und Protest gegen die AfD",
+   "link": "https://www.dw.com/de/1-fc-magdeburg-aufstiegsträume-und-protest-gegen-die-afd/a-80277862?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-22T14:45:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Beim Zweitligaspiel gegen Bochum zeigen Magdeburger Fans Protestbanner gegen die Haushaltssperre der AfD-Landesregierung. Ihr Fanprojekt ist seit fast 20 Jahren aktiv - und bangt jetzt um seine Förderung.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
    "titel": "The Billionaire at the Center of Russia’s Weapons Deals With Iran",
@@ -59,17 +70,6 @@
     "halbleiter"
    ],
    "text": "Mit seinen strikteren Exportkontrollen für Computerchips trifft der US-Kongress auch Unternehmen in Europa. Besonders der Anlagenbauer ASML könnte Geschäft einbüßen - und mit ihm seine deutschen Zulieferer. Von Detlev Landmesser.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/1-fc-magdeburg-aufstiegstr%C3%A4ume-und-protest-gegen-die-afd/a-80277862",
-   "titel": "1. FC Magdeburg: Aufstiegsträume und Protest gegen die AfD",
-   "link": "https://www.dw.com/de/1-fc-magdeburg-aufstiegsträume-und-protest-gegen-die-afd/a-80277862?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-22T13:10:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Beim Zweitligaspiel gegen Bochum zeigen Magdeburger Fans Protestbanner gegen die Haushaltssperre der AfD-Landesregierung. Ihr Fanprojekt ist seit fast 20 Jahren aktiv - und bangt jetzt um seine Förderung.",
    "sprache": "de"
   },
   {
@@ -1036,12 +1036,12 @@
   }
  ],
  "quellen": {
-  "tagesschau": 12,
+  "tagesschau": 11,
   "DW": 7,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 6,
   "Handelsblatt": 4,
-  "BBC World": 7,
+  "BBC World": 6,
   "NYT World": 12,
   "EIA Today in Energy": 1
  }
