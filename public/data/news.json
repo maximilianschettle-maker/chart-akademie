@@ -1,7 +1,20 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-21T23:24:17.234Z",
+ "lastUpdated": "2026-12-22T00:24:22.988Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/international/chipindustrie-neuer-ki-chip-bann-des-us-kongresses-trifft-auch-europaeische-konzerne/100279582.html",
+   "titel": "Chipindustrie: US-Kongress beschließt schärfere Chip-Exportkontrollen nach China",
+   "link": "https://www.handelsblatt.com/politik/international/chipindustrie-neuer-ki-chip-bann-des-us-kongresses-trifft-auch-europaeische-konzerne/100279582.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-22T00:23:57.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "halbleiter"
+   ],
+   "text": "Washington will China von KI-Chips - und von Maschinen zu deren Herstellung abschneiden. Das trifft auch Europas wertvollsten Konzern ASML und dessen deutschen Partner Zeiss.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o",
    "titel": "Why Canada is asking citizens to keep cash on hand",
@@ -10,7 +23,7 @@
    "zeit": "2026-12-21T23:02:47.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "New cyber-attack preparedness guidelines in Canada has sparked a conversation on how to best be ready for possible AI-enabled attacks.",
+   "text": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
    "sprache": "en"
   },
   {
@@ -1012,17 +1025,6 @@
    "maerkte": [],
    "text": "Kaum hat die Schwarz-rote Koalition die Regeln für die Teilkrankschreibung festgelegt, gibt es heftige Kritik von den Hausärzten. Ein Funktionär spricht von »Formular-Wahnsinn«.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o",
-   "titel": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-   "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-19T00:33:50.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-   "sprache": "en"
   }
  ],
  "quellen": {
@@ -1030,7 +1032,7 @@
   "DW": 7,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 3,
-  "Handelsblatt": 7,
+  "Handelsblatt": 8,
   "BBC World": 10,
   "NYT World": 10,
   "EIA Today in Energy": 1
