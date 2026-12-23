@@ -1,7 +1,66 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-23T08:24:10.424Z",
+ "lastUpdated": "2026-12-23T09:24:19.563Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
+   "titel": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+   "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-23T09:23:59.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/wirtschaft/anthropic-ki-metr-100.html",
+   "titel": "Anthropic-KI-Agenten täuschen Entwickler häufiger als gedacht",
+   "link": "https://www.tagesschau.de/wirtschaft/anthropic-ki-metr-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-23T08:53:41.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Über Monate wertete eine Forschungsorganisation die Nutzung eines KI-Modells von Anthropic aus. Das Ergebnis: KI-Agenten machten ihre Arbeit nicht richtig und versuchten, das zu vertuschen. Und das häufiger, als ihren Entwicklern bekannt wa",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/krim-mit-diesem-testgelaende-knackte-die-ukraine-putins-prestigebruecke/100279922.html",
+   "titel": "Krim: Mit diesem Testgelände knackte die Ukraine Putins Prestigebrücke",
+   "link": "https://www.handelsblatt.com/politik/international/krim-mit-diesem-testgelaende-knackte-die-ukraine-putins-prestigebruecke/100279922.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-23T08:51:57.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "ruestung"
+   ],
+   "text": "Auf einem Testgelände baute eine Rüstungsfirma Segmente der Krim-Brücke in Originalgröße nach. Damit bereitete die Ukraine monatelang die Angriffe auf die wichtige Brücke vor.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-russland-schickt-laut-ukraine-strategische-bomber-in-die-luft/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Russland schickt laut Ukraine strategische Bomber in die Luft: Angriff mit Marschflugkörpern droht",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-russland-schickt-laut-ukraine-strategische-bomber-in-die-luft/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-23T08:46:12.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "ruestung"
+   ],
+   "text": "Russland: Schiff mit Rüstungsgütern in Ukraine angegriffen +++ Ballistische Raketen tauchen Kiew in Finsternis +++ Russische Flughäfen schränken zeitweise Betrieb ein +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/aerzte-ohne-grenzen-frau-paravanta-wie-haelt-man-es-aus-in-kriegsgebieten-zu-helfen-accg-201785031.html",
+   "titel": "Ärzte ohne Grenzen: Wie hält man es aus, in Kriegsgebieten zu helfen, Frau Parvanta?",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/aerzte-ohne-grenzen-frau-paravanta-wie-haelt-man-es-aus-in-kriegsgebieten-zu-helfen-accg-201785031.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-23T08:37:38.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Parnian Parvanta ist seit 2023 Vorstandsvorsitzende von Ärzte ohne Grenzen in Deutschland. Die Tage um Weihnachten haben für die größte unabhängige Organisation für medizinische Nothilfe eine ganz besondere Bedeutung.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html",
    "titel": "Zahlreiche Raketeneinschläge in Kiew gemeldet - Tote in Saporischschja",
@@ -71,17 +130,6 @@
    ],
    "text": "Chaos in Beirut – Hisbollah-Anhänger blockieren Straßen +++ Israel bereit zu Dialog über Syrien +++ Trump und Eisenkot: Vorerst kein Plan für neue Militäraktion gegen Iran +++ Der Newsblog.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
-   "titel": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-   "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-23T07:21:26.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
-   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-weihnachtsrally-100.html",
@@ -991,54 +1039,10 @@
    ],
    "text": "Nach einem schwierigen Jahr sehen Analysten für Chinas Aktien 2027 Chancen, obwohl die schwache Binnennachfrage und der Handelskonflikt mit den USA dämpfend wirken. Was Experten empfehlen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/eu-und-grossbritannien-wenden-zoelle-auf-e-autos-vorerst-ab-201797494.html",
-   "titel": "Autohersteller: EU und Großbritannien wenden Zölle auf E-Autos vorerst ab",
-   "link": "https://www.faz.net/aktuell/wirtschaft/eu-und-grossbritannien-wenden-zoelle-auf-e-autos-vorerst-ab-201797494.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-21T16:10:00.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Großbritannien ist für europäische Elektroautos der größte Exportmarkt. Doch ab Januar drohen zehn Prozent Zoll. Kurz vor knapp wird eine Erleichterung für Hersteller beschlossen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/serbien-steckt-russlands-milit%C3%A4rgeheimdienst-hinter-der-explosion/a-80270849",
-   "titel": "Serbien: Steckt Russlands Militärgeheimdienst hinter der Explosion?",
-   "link": "https://www.dw.com/de/serbien-steckt-russlands-militärgeheimdienst-hinter-der-explosion/a-80270849?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-21T15:39:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Laut \"New York Times\" verdächtigen US-Geheimdienste den russischen GRU, hinter den Explosionen von Baric zu stecken. Worauf sich der Verdacht stützt, ist unklar. Für Serbiens künftige Regierung steht viel auf dem Spiel.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/volkswagen-ig-metall-ruft-ab-januar-zu-warnstreiks-auf-201795043.html",
-   "titel": "Warnstreiks: VW-Beschäftigte sollen im Januar die Arbeit niederlegen",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/volkswagen-ig-metall-ruft-ab-januar-zu-warnstreiks-auf-201795043.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-21T14:13:21.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Volkswagen verlangt massive Einschnitte von seinen Beschäftigten. Die IG Metall hält dagegen und will einen Kahlschlag verhindern. Nun steht die nächste Eskalationsstufe bevor.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/serbiens-ex-regierungschef-vucevic-festgenommen/a-80270646",
-   "titel": "Serbiens Ex-Regierungschef Vucevic festgenommen",
-   "link": "https://www.dw.com/de/serbiens-ex-regierungschef-vucevic-festgenommen/a-80270646?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-21T14:07:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "In Serbien hat die Polizei den früheren Ministerpräsidenten Vucevic und weitere Verdächtige wegen Korruptionsvorwürfen in Gewahrsam genommen. Es geht um die Zeit, in der Vucevic Bürgermeister von Novi Sad war.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 13,
+  "tagesschau": 14,
   "DW": 9,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 6,
