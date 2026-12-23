@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-23T00:24:09.663Z",
+ "lastUpdated": "2026-12-23T01:24:16.049Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html",
+   "titel": "Zahlreiche Raketeneinschläge in Kiew gemeldet - Tote in Saporischschja",
+   "link": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-23T00:44:05.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Russland hat am Dienstagabend die ukrainische Hauptstadt Kiew mit ballistischen Raketen angegriffen. In Saporischschja starben sechs Menschen während eines fast dreistündigen Beschusses.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
    "titel": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
@@ -1015,21 +1026,10 @@
    "maerkte": [],
    "text": "Bei Angriffen auf US-Behörden wurde eine Schwachstelle in Microsoft-Software ausgenutzt. Konzernchef Satya Nadella findet, IT-Sicherheitsteams sollten früher Zugang zu den leistungsfähigsten KI-Modellen bekommen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/kuenstliche-intelligenz/openai-stoppt-ki-experiment-agenten-schrieben-musik-und-planten-hochzeit-accg-201794512.html",
-   "titel": "Künstliche Intelligenz: Modell entwickelt seltsames Eigenleben – OpenAI stoppt KI-Experiment",
-   "link": "https://www.faz.net/aktuell/wirtschaft/kuenstliche-intelligenz/openai-stoppt-ki-experiment-agenten-schrieben-musik-und-planten-hochzeit-accg-201794512.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-21T03:35:57.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "KI, die sich eigentlich mit einem Computerchip beschäftigen sollte, schrieb bei OpenAI plötzlich Musik und Gedichte. Und das war noch nicht einmal das Seltsamste an dem Vorfall beim ChatGPT-Macher.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 10,
+  "tagesschau": 11,
   "DW": 7,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 5,
