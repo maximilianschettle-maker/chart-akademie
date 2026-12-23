@@ -1,7 +1,40 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-23T15:24:17.035Z",
+ "lastUpdated": "2026-12-23T16:24:11.939Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/unternehmen/dienstleister/lebensleistung-die-besondere-beziehung-von-klaus-michael-kuehne-zu-hamburg/100275611.html",
+   "titel": "Menschen des Jahres: Der freie Radikale – Was Klaus-Michael Kühne für Hamburg so besonders gemacht hat",
+   "link": "https://www.handelsblatt.com/unternehmen/dienstleister/lebensleistung-die-besondere-beziehung-von-klaus-michael-kuehne-zu-hamburg/100275611.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-23T15:50:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Der verstorbene Hamburger Unternehmer hinterlässt nicht nur ein großes unternehmerisches Erbe, sondern war auch ein Musterbeispiel des aktiven Bürgers. Für uns die Lebensleistung des Jahres.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/ukraine-krieg-heftige-angriffe-kurz-vor-weihnachts-waffenruhe/a-80288142",
+   "titel": "Ukraine-Krieg: Heftige Angriffe kurz vor Weihnachts-Waffenruhe",
+   "link": "https://www.dw.com/de/ukraine-krieg-heftige-angriffe-kurz-vor-weihnachts-waffenruhe/a-80288142?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-23T15:37:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Russland und die Ukraine haben über Weihnachten und den Jahreswechsel drei Feuerpausen vereinbart. Kurz bevor die Waffen schweigen sollen, gibt es heftige gegenseitige Angriffe.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
+   "titel": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-23T15:26:37.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+   "sprache": "en"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-finnlands-luftwaffe-schiesst-drohne-ueber-zentrum-des-landes-ab/27982126.html",
    "titel": "+++ Ukraine-Krieg +++: Finnlands Luftwaffe schießt mutmaßliche Drohne über Zentrum des Landes ab",
@@ -105,7 +138,7 @@
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
-   "titel": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
+   "titel": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
    "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
    "quelle": "BBC World",
    "zeit": "2026-12-23T13:37:26.000Z",
@@ -124,6 +157,17 @@
    "maerkte": [],
    "text": "Westliche Geheimdienste sehen Hinweise auf einen gezielten Drohnenangriff auf die Munitionsfabrik bei Belgrad. Der Verdacht fällt auf den russischen Militärgeheimdienst GRU.",
    "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero",
+   "titel": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+   "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-23T13:25:05.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-berichtet-von-schweren-angriffen-vor-waffenruhe/27982126.html",
@@ -149,17 +193,6 @@
    ],
    "text": "Nachdem die Ölpreise auf dem Weltmarkt fünf Tage in Folge gestiegen waren, entspannen sie sich nun leicht. Davon profitieren vor Weihnachten auch Autofahrer. Der Aktienmarkt reagiert ebenfalls positiv.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
-   "titel": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-   "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-23T10:59:03.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/handel-china-erwaegt-offenbar-exportverbot-fuer-seltene-erden/100279966.html",
@@ -1005,48 +1038,15 @@
    "maerkte": [],
    "text": "Die Spekulationen um einen US-Militärschlag auf Kuba nehmen zu. Die Regierung in Havanna kündigt Gegenwehr an. Kuba könnte ein ähnliches Schicksal wie Venezuela bevorstehen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-usa-greifen-iranische-ziele-im-irak-an-irakischer-regierungschef-verurteilt-angriff/100136895.html",
-   "titel": "+++ Nahost-Konflikt +++: USA greifen iranische Ziele im Irak an – Irakischer Regierungschef verurteilt Angriff",
-   "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-usa-greifen-iranische-ziele-im-irak-an-irakischer-regierungschef-verurteilt-angriff/100136895.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-22T06:20:40.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Iran droht mit Vergeltung für Drohnenangriff +++ Macron strebt multinationale UN-Mission im Libanon an +++ Iran meldet Angriff auf US-Militärbasis in Kuwait +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/21/world/americas/cuba-us-fuel-openai.html",
-   "titel": "America’s New Grip on Cuba",
-   "link": "https://www.nytimes.com/2026/12/21/world/americas/cuba-us-fuel-openai.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-22T05:52:42.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "The Trump administration has turned the trade embargo on its head. The U.S. is now Cuba’s chief supplier of food and fuel.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/warum-der-zweifel-an-robotaxis-waechst-accg-201792233.html",
-   "titel": "Unsicherer als erhofft: „Robotaxis tun ziemlich oft Dinge, wegen derer ein Fahrer seinen Führerschein verlieren würde“",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/warum-der-zweifel-an-robotaxis-waechst-accg-201792233.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-22T05:22:34.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Riskante Überholmanöver und ignorierte Baustellen: Robotaxis fallen mit gravierenden Missgeschicken auf. Selbst das Vorzeigeunternehmen Waymo hat derzeit schwer zu kämpfen.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 9,
-  "DW": 6,
+  "tagesschau": 8,
+  "DW": 7,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 6,
   "Handelsblatt": 6,
-  "BBC World": 7,
+  "BBC World": 8,
   "NYT World": 17,
   "EIA Today in Energy": 1
  }
