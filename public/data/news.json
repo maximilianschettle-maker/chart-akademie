@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-23T23:12:49.011Z",
+ "lastUpdated": "2026-12-23T23:24:10.705Z",
  "eintraege": [
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-erste-von-drei-waffenruhen-im-ukraine-krieg-in-kraft/27982126.html",
@@ -12,6 +12,17 @@
    "maerkte": [],
    "text": "Selenskyj schlägt Trump längere Waffenruhe vor +++ Ukraine meldet Angriff auf Rot-Kreuz-Büros in Kiew +++ Finnische Luftwaffe schießt mutmaßliche Drohne ab +++ Der Newsblog.",
    "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-krieg-geheimdienste-vermuten-offenbar-russische-sabotage-bei-explosionen-in-serbien/100280071.html",
+   "titel": "Ukraine-Krieg: Geheimdienste vermuten offenbar russische Sabotage bei Explosionen in Serbien",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-geheimdienste-vermuten-offenbar-russische-sabotage-bei-explosionen-in-serbien/100280071.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-23T23:12:48.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "20 Menschen kamen bei schweren Explosionen in einer serbischen Sprengstofffabrik ums Leben, mehr als 1700 wurden verletzt. Westliche Geheimdienste haben einen Verdacht.",
+   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-geheimdienste-vermuten-offenbar-russische-sabotage-bei-explosionen-in-serbien/27982126.html",
@@ -1023,19 +1034,6 @@
     "halbleiter"
    ],
    "text": "Ohne den schwäbischen Maschinenbauer Trumpf gäbe es die stärksten Chips für die Künstliche Intelligenz nicht. Das bringt das Unternehmen in eine geopolitisch brisante Lage – wie auch die neuen US-Exportkontrollen zeigen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/finanzpolitik-die-entwicklung-der-vergangenen-wochen-ist-eine-bankrotterklaerung/100277619.html",
-   "titel": "Baden-Württembergs Finanzminister: „In dieser Schamlosigkeit wie im aktuellen Bundeshaushalt habe ich das noch nie erlebt“",
-   "link": "https://www.handelsblatt.com/politik/deutschland/finanzpolitik-die-entwicklung-der-vergangenen-wochen-ist-eine-bankrotterklaerung/100277619.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-22T12:22:18.000Z",
-   "kategorie": "politik",
-   "maerkte": [
-    "anleihen"
-   ],
-   "text": "Baden-Württembergs Finanzminister Bayal über Haushaltstricks der Bundesregierung, die Schieflage der deutschen Staatsfinanzen und die Gefahr einer neuen Schuldenkrise in Europa.",
    "sprache": "de"
   }
  ],
