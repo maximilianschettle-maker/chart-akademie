@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-22T22:08:49.944Z",
+ "lastUpdated": "2026-12-23T00:24:09.663Z",
  "eintraege": [
   {
    "id": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
@@ -80,6 +80,17 @@
    "maerkte": [],
    "text": "Litauen schränkt Kauf von Immobilien durch Russen und Belarussen ein +++ Usbekistan stoppt Benzinexporte – Lieferungen aus Russland stocken +++ Der Newsblog.",
    "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/22/world/europe/franco-freda-dead.html",
+   "titel": "Franco Freda, Neo-Fascist Behind 1969 Milan Bank Bombing, Dies at 85",
+   "link": "https://www.nytimes.com/2026/12/22/world/europe/franco-freda-dead.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-22T18:08:41.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "In a 30-year journey through the courts, he was convicted and acquitted several times in the attack, which killed 17 people and injured 88.",
+   "sprache": "en"
   },
   {
    "id": "https://www.nytimes.com/2026/12/22/world/europe/franco-freda-neo-fascist-behind-1969-milan-bank-bombing-dies-at-85.html",
@@ -1014,17 +1025,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "KI, die sich eigentlich mit einem Computerchip beschäftigen sollte, schrieb bei OpenAI plötzlich Musik und Gedichte. Und das war noch nicht einmal das Seltsamste an dem Vorfall beim ChatGPT-Macher.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/innenpolitik/steuerreform-bundesregierung-100.html",
-   "titel": "Schwarz-rote Koalition: Warum die Steuerreform nicht vor Weihnachten kommt",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/steuerreform-bundesregierung-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-21T03:21:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Viele Beobachter haben ein Déjà-vu: Wie bei der Rente hält die schwarz-rote Koalition auch bei der Einkommensteuerreform ihren Zeitplan nicht ein. Sie schafft es nicht, ein Paket zu schnüren, das für Union und SPD etwas enthält. Von J. Mayr",
    "sprache": "de"
   }
  ],
