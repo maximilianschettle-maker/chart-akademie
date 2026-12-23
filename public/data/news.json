@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-23T01:24:16.049Z",
+ "lastUpdated": "2026-12-23T02:24:16.449Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/bundesregierung-afd-plant-fuer-neuwahlen-chrupalla-will-gauland-als-berater/100279750.html",
+   "titel": "Bundesregierung: AfD plant für Neuwahlen – Chrupalla will Gauland als Berater",
+   "link": "https://www.handelsblatt.com/politik/deutschland/bundesregierung-afd-plant-fuer-neuwahlen-chrupalla-will-gauland-als-berater/100279750.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-23T03:00:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Schon 2027 wolle man bereit sein, die Bundesregierung abzulösen, heißt es in einem Parteibeschluss. Auch der Parteimitgründer könnte eine Rolle spielen, obwohl er intern umstritten ist.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html",
+   "titel": "Israels neuer Regierungschef Eisenkot von Trump in Florida empfangen",
+   "link": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-23T01:22:53.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "US-Präsident Trump hat Israels neuen Premier Eisenkot auf seinem Anwesen in Florida empfangen. Nach dem Gespräch sagte er, dass es keine unmittelbaren Pläne für einen weiteren Angriff gegen Iran gebe.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html",
    "titel": "Zahlreiche Raketeneinschläge in Kiew gemeldet - Tote in Saporischschja",
@@ -12,6 +34,17 @@
    "maerkte": [],
    "text": "Russland hat am Dienstagabend die ukrainische Hauptstadt Kiew mit ballistischen Raketen angegriffen. In Saporischschja starben sechs Menschen während eines fast dreistündigen Beschusses.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/israel-trump-trifft-eisenkot-in-mar-a-lago-vorerst-keine-plaene-fuer-iran-angriffe/100279847.html",
+   "titel": "Israel: Trump trifft Eisenkot in Mar-a-Lago – vorerst keine Pläne für Iran-Angriffe",
+   "link": "https://www.handelsblatt.com/politik/international/israel-trump-trifft-eisenkot-in-mar-a-lago-vorerst-keine-plaene-fuer-iran-angriffe/100279847.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-22T23:59:02.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die USA sind der wichtigste Verbündete Israels. Beim ersten persönlichen Gespräch zwischen Trump und Eisenkot dürfte nun der Iran ein wichtiges Thema sein.",
+   "sprache": "de"
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
@@ -75,7 +108,7 @@
    "titel": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
    "link": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-22T19:28:04.000Z",
+   "zeit": "2026-12-22T19:28:05.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The Dec. 12 explosions near Belgrade killed at least 20 people and injured over 1,700. Western intelligence officials said they appeared to be part of Moscow’s sabotage campaign in Europe.",
@@ -203,6 +236,17 @@
    "kategorie": "politik",
    "maerkte": [],
    "text": "Die Länder wollen mit dem Bund über ein AfD-Verbot beraten. Doch der Kanzler lehnt das ab. Die SPD stellt sich nun hinter den Beschluss des Bundesrats – und gegen den Kanzler.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-us-militaer-weiteres-schiff-bei-iran-blockade-ausser-gefecht-gesetzt/100136895.html",
+   "titel": "+++ Nahost-Konflikt +++: US-Militär – Weiteres Schiff bei Iran-Blockade außer Gefecht gesetzt",
+   "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-us-militaer-weiteres-schiff-bei-iran-blockade-ausser-gefecht-gesetzt/100136895.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-22T13:43:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Treffen zwischen Trump und Eisenkot hat begonnen +++ Armee tötet 16-jährigen Palästinenser nach Sprengsatzwurf +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -980,60 +1024,14 @@
    "maerkte": [],
    "text": "Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/cyberattacken-hacker-greifen-unternehmen-gern-zwischen-den-jahren-an-accg-201778625.html",
-   "titel": "Mehr Cyberattacken: Hacker greifen Unternehmen gern zwischen den Jahren an",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/cyberattacken-hacker-greifen-unternehmen-gern-zwischen-den-jahren-an-accg-201778625.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-21T06:00:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Mittelständler sind bereit, Geld für Krisenschutz und Cybersicherheit auszugeben. Das müssen sie auch, denn die Schäden sind verheerend. Während der Feiertage steigt die Gefahr von Angriffen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o",
-   "titel": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
-   "link": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-21T05:29:11.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Army spokesman Brigadier General Gaspard Baratuza accused the rebels of making threats against Burundi.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-ueberraschende-entspannung-bei-oel-und-gas/100278883.html",
-   "titel": "Morning Briefing: Überraschende Entspannung bei Öl und Gas – und Aktien bekommen wieder Konkurrenz",
-   "link": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-ueberraschende-entspannung-bei-oel-und-gas/100278883.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-21T05:17:16.000Z",
-   "kategorie": "politik",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "Deutschland kann bei der Energieversorgung etwas aufatmen. US-Geheimdienste sehen Russland als Drahtzieher der Explosionen in Serbien. Und die Koalition streitet über die AfD.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-microsoft-chef-fordert-mehr-ki-forschung-zum-schutz-vor-hackern/100279331.html",
-   "titel": "Künstliche Intelligenz: Microsoft-Chef fordert mehr KI-Forschung zum Schutz vor Hackern",
-   "link": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-microsoft-chef-fordert-mehr-ki-forschung-zum-schutz-vor-hackern/100279331.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-21T04:36:32.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Bei Angriffen auf US-Behörden wurde eine Schwachstelle in Microsoft-Software ausgenutzt. Konzernchef Satya Nadella findet, IT-Sicherheitsteams sollten früher Zugang zu den leistungsfähigsten KI-Modellen bekommen.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 11,
+  "tagesschau": 12,
   "DW": 7,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 5,
-  "Handelsblatt": 6,
+  "Handelsblatt": 9,
   "BBC World": 9,
   "NYT World": 13,
   "EIA Today in Energy": 1
