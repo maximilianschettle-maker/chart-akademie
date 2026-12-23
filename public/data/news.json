@@ -1,7 +1,77 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-23T05:24:18.708Z",
+ "lastUpdated": "2026-12-23T06:24:09.366Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
+   "titel": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-23T06:15:28.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-wadephul-haelt-moskaus-verhandlungsbereitschaft-fuer-vorgetaeuscht/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Wadephul hält Moskaus Verhandlungsbereitschaft für vorgetäuscht",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-wadephul-haelt-moskaus-verhandlungsbereitschaft-fuer-vorgetaeuscht/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-23T05:52:26.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Rutte sieht vor Waffenruhe Russland am Zug +++ IWF billigt weitere Milliardenhilfen für die Ukraine +++ Litauen schränkt Kauf von Immobilien durch Russen und Belarussen ein +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/israel-trump-trifft-eisenkot-vorerst-keine-plaene-fuer-iran-angriffe/100279847.html",
+   "titel": "Israel: Trump trifft Eisenkot: US-Präsident sieht derzeit keine Notwendigkeit für neue Angriffe auf Iran",
+   "link": "https://www.handelsblatt.com/politik/international/israel-trump-trifft-eisenkot-vorerst-keine-plaene-fuer-iran-angriffe/100279847.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-23T05:49:41.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die USA sind der wichtigste Verbündete Israels. Beim ersten persönlichen Gespräch zwischen Trump und Eisenkot ging es vor allem um Iran. Entspannung könnte es im Verhältnis zu Syrien geben.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/paketelieferung-drohnen-texas-100.html",
+   "titel": "USA: Wenn die Drohne das Weihnachtsgeschenk bringt",
+   "link": "https://www.tagesschau.de/ausland/amerika/paketelieferung-drohnen-texas-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-23T05:43:58.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "In den USA bauen große Händler ihre Lieferdienste per Drohne aus. In etwa 20 Metropolregionen kann man schon über den Luftweg bestellen. Rund um Dallas ärgern sich aber einige Anwohner über die Lärmbelästigung. Von Sandra Ratzow.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-iran-verbaute-offenbar-nvidia-chips-in-drohnen/100136895.html",
+   "titel": "+++ Nahost-Konflikt +++: Iran verbaute offenbar Nvidia-Chips in Drohnen",
+   "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-iran-verbaute-offenbar-nvidia-chips-in-drohnen/100136895.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-23T05:40:21.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "halbleiter"
+   ],
+   "text": "Eisenkot: Israel bereit zu Dialog über Syrien +++ Trump und Eisenkot: Vorerst kein Plan für neue Militäraktion gegen Iran +++ Armee tötet 16-jährigen Palästinenser +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-und-topix-asiatische-boersen-geben-nach-us-sanktionsplaene-setzen-tech-werte-unter-druck/100279883.html",
+   "titel": "Nikkei und Topix: Asiatische Börsen geben nach – US-Sanktionspläne setzen Tech-Werte unter Druck",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-und-topix-asiatische-boersen-geben-nach-us-sanktionsplaene-setzen-tech-werte-unter-druck/100279883.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-23T04:35:49.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "aktien"
+   ],
+   "text": "Es drohen schärfere Maßnahmen für US-Chipexporte nach Peking. In China sorgt zudem eine Rettungsaktion im Technologiesektor für Aufsehen.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.spiegel.de/wirtschaft/service/geldanlage-aktien-anleihen-bitcoin-was-aus-10-000-euro-wurde-a-9cf405ec-74b3-45e6-b527-87fa5a2ac262",
    "titel": "Geldanlage: Aktien, Anleihen, Bitcoin – was aus 10.000 Euro wurde",
@@ -16,6 +86,17 @@
    ],
    "text": "2026 war ein schlechtes Börsenjahr? Für deutsche Anleger nicht unbedingt, wenn sie auf die richtigen ETFs gesetzt haben.",
    "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
+   "titel": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+   "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-23T03:54:52.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
+   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/politik/deutschland/bundesregierung-afd-plant-fuer-neuwahlen-chrupalla-will-gauland-als-berater/100279750.html",
@@ -81,6 +162,17 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Russland hat am Dienstagabend die ukrainische Hauptstadt Kiew mit ballistischen Raketen angegriffen. In Saporischschja starben sechs Menschen während eines fast dreistündigen Beschusses.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o",
+   "titel": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
+   "link": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-23T00:24:28.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.",
    "sprache": "en"
   },
   {
@@ -936,107 +1028,15 @@
    "maerkte": [],
    "text": "Nach dem ukrainischen Angriff auf die Brücke zur russisch besetzten Halbinsel Krim fahren dort vereinzelt wieder Züge. Zum Ausmaß der Schäden schweigt Russland. Doch klar ist: Die Versorgung der Krim wird schwieriger. Von S. Laack.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-viel-ankuendigungspolitik-in-zwei-wochen-afd-regierung/100277884.html",
-   "titel": "Sachsen-Anhalt: Haushaltssperre und „eine absurde Situation“: So liefen die ersten zwei Wochen der AfD-Landesregierung",
-   "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-viel-ankuendigungspolitik-in-zwei-wochen-afd-regierung/100277884.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-21T10:18:25.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die AfD stellt ihren ersten Ministerpräsidenten. Bereits kurz nach dem Start zeigt sich, wie das Kabinett unter Ulrich Siegmund regieren wird – und wo es an Grenzen stößt.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/21/world/asia/hallett-abend-nyt-china-reporting.html",
-   "titel": "The Irreplaceable Eyewitness",
-   "link": "https://www.nytimes.com/2026/12/21/world/asia/hallett-abend-nyt-china-reporting.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-21T10:03:09.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "As the Times correspondent in pre-revolutionary China, Hallett Abend filed more than 1,000 stories. He was also beaten, bombed and thrust into coups and revolutions. Not a bad life.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/lindt-und-spruengli-hat-sich-der-schokoladenhersteller-bei-preisen-verzockt-a-f891dfb4-50a0-4543-acbf-dd7f4ae3686c",
-   "titel": "Lindt und Sprüngli: Hat sich der Schokoladenhersteller bei Preisen verzockt?",
-   "link": "https://www.spiegel.de/wirtschaft/lindt-und-spruengli-hat-sich-der-schokoladenhersteller-bei-preisen-verzockt-a-f891dfb4-50a0-4543-acbf-dd7f4ae3686c#ref=rss",
-   "quelle": "Spiegel Wirtschaft",
-   "zeit": "2026-12-21T09:45:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [
-    "eurusd"
-   ],
-   "text": "1,99 statt 3,69 Euro für den Weihnachtsmann: Der Schweizer Schokoladenkonzern Lindt & Sprüngli lockt in der Weihnachtszeit mit Schnäppchenpreisen. Offenbar bleibt ihm keine andere Wahl.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/rund-200-000-hisbollah-anh%C3%A4nger-protestieren-im-libanon/a-80268984",
-   "titel": "Rund 200.000 Hisbollah-Anhänger protestieren im Libanon",
-   "link": "https://www.dw.com/de/rund-200-000-hisbollah-anhänger-protestieren-im-libanon/a-80268984?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-21T09:25:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die proiranische Hisbollah soll laut einer Vereinbarung zwischen libanesischer und israelischer Regierung entwaffnet werden. Dagegen demonstrierten in Beirut zehntausende Anhänger der Miliz. Ein Mensch wurde getötet.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/cyberangriffe-die-menschen-sollten-fuer-den-notfall-genuegend-bargeld-haben/100274131.html",
-   "titel": "Interview: EZB-Aufseherin warnt vor IT-Angriffen: „Menschen sollten für den Notfall genügend Bargeld haben“",
-   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/cyberangriffe-die-menschen-sollten-fuer-den-notfall-genuegend-bargeld-haben/100274131.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-21T09:00:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "eurusd"
-   ],
-   "text": "EZB-Bankenaufseherin Tuominen fordert im Handelsblatt wegen wachsender Cyberrisiken eine zentrale Abwehrbehörde und höhere Investitionen von Banken. Auch Kunden müssten sich vorbereiten.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/trump-kritik-republikaner-100.html",
-   "titel": "Innerparteiliche Gräben: Trump attackiert 17 Republikaner heftig",
-   "link": "https://www.tagesschau.de/ausland/amerika/trump-kritik-republikaner-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-21T08:20:53.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Ein ganzer \"Friedhof\": US-Präsident Trump postet Bilder mit Grabsteinen. Damit kritisiert er auch Republikaner, die 2021 für seine Amtsenthebung stimmten. Der Zeitpunkt gibt aber Rätsel auf.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/trump-friedhof-liste-100.html",
-   "titel": "Innerparteiliche Gräben: Trump attackiert 17 Republikaner heftig",
-   "link": "https://www.tagesschau.de/ausland/amerika/trump-friedhof-liste-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-21T08:20:53.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Ein ganzer \"Friedhof\": US-Präsident Trump postet Bilder mit Grabsteinen. Damit kritisiert er auch Republikaner, die 2021 für seine Amtsenthebung stimmten. Der Zeitpunkt gibt aber Rätsel auf.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/unternehmen/industrie/pharma-roche-beendet-investitions-embargo-in-deutschland/100279335.html",
-   "titel": "Pharmakonzern: Roche beendet Investitions-Embargo in Deutschland",
-   "link": "https://www.handelsblatt.com/unternehmen/industrie/pharma-roche-beendet-investitions-embargo-in-deutschland/100279335.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-21T07:07:03.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Aus Verärgerung über einen Beschluss der Bundesregierung wollte der Pharmakonzern nicht mehr in Deutschland investieren. Nun hat das Management es sich anders überlegt.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 11,
+  "tagesschau": 12,
   "DW": 7,
   "Spiegel Wirtschaft": 3,
-  "FAZ Wirtschaft": 5,
-  "Handelsblatt": 9,
-  "BBC World": 9,
+  "FAZ Wirtschaft": 6,
+  "Handelsblatt": 10,
+  "BBC World": 11,
   "NYT World": 13,
   "EIA Today in Energy": 1
  }
