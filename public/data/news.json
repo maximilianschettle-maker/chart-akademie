@@ -1,7 +1,22 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-23T04:24:27.070Z",
+ "lastUpdated": "2026-12-23T05:24:18.708Z",
  "eintraege": [
+  {
+   "id": "https://www.spiegel.de/wirtschaft/service/geldanlage-aktien-anleihen-bitcoin-was-aus-10-000-euro-wurde-a-9cf405ec-74b3-45e6-b527-87fa5a2ac262",
+   "titel": "Geldanlage: Aktien, Anleihen, Bitcoin – was aus 10.000 Euro wurde",
+   "link": "https://www.spiegel.de/wirtschaft/service/geldanlage-aktien-anleihen-bitcoin-was-aus-10-000-euro-wurde-a-9cf405ec-74b3-45e6-b527-87fa5a2ac262#ref=rss",
+   "quelle": "Spiegel Wirtschaft",
+   "zeit": "2026-12-23T04:30:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "eurusd",
+    "anleihen",
+    "aktien"
+   ],
+   "text": "2026 war ein schlechtes Börsenjahr? Für deutsche Anleger nicht unbedingt, wenn sie auf die richtigen ETFs gesetzt haben.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/deutschland/bundesregierung-afd-plant-fuer-neuwahlen-chrupalla-will-gauland-als-berater/100279750.html",
    "titel": "Bundesregierung: AfD plant für Neuwahlen – Chrupalla will Gauland als Berater",
@@ -10,7 +25,18 @@
    "zeit": "2026-12-23T03:00:00.000Z",
    "kategorie": "politik",
    "maerkte": [],
-   "text": "Schon 2027 wolle man bereit sein, die Bundesregierung abzulösen, heißt es in einem Parteibeschluss. Auch der Parteimitgründer könnte eine Rolle spielen, obwohl er intern umstritten ist.",
+   "text": "Schon 2027 wolle man bereit sein, die Bundesregierung abzulösen, heißt es in einem Parteibeschluss. Auch der Parteimitgründer könnte eine Rolle spielen, obwohl er umstritten ist.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/schauspieler-und-politiker-clint-eastwood-ist-tot/100279855.html",
+   "titel": "Schauspieler und Politiker: Clint Eastwood ist tot",
+   "link": "https://www.handelsblatt.com/politik/international/schauspieler-und-politiker-clint-eastwood-ist-tot/100279855.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-23T02:58:38.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Der 96-Jährige war nicht nur ein bekannter Schauspieler. Im kalifornischen Küstenort Carmel war er auch Bürgermeister. Politisch ließ er sich aber schwer einordnen.",
    "sprache": "de"
   },
   {
@@ -1002,34 +1028,12 @@
    "maerkte": [],
    "text": "Aus Verärgerung über einen Beschluss der Bundesregierung wollte der Pharmakonzern nicht mehr in Deutschland investieren. Nun hat das Management es sich anders überlegt.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/unternehmen/industrie/pharma-roche-beendet-investitions-embargo-in-standort-deutschland/100279335.html",
-   "titel": "Pharmakonzern: Roche beendet Investitions-Embargo in Standort Deutschland",
-   "link": "https://www.handelsblatt.com/unternehmen/industrie/pharma-roche-beendet-investitions-embargo-in-standort-deutschland/100279335.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-21T07:07:03.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Aus Verärgerung über einen Beschluss der Bundesregierung wollte der Pharmakonzern nicht mehr in Deutschland investieren. Nun hat das Management es sich anders überlegt.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/gesellschaft/getoeteter-tunesier-schwarzwald-prozess-100.html",
-   "titel": "Prozess um Verbrechen im Schwarzwald: War es ein rassistischer Mord?",
-   "link": "https://www.tagesschau.de/inland/gesellschaft/getoeteter-tunesier-schwarzwald-prozess-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-21T06:26:13.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Mahdi ben Nacer wurde 2023 in einer Geflüchtetenunterkunft erschossen. Hatte der Schütze ein rassistisches Motiv? Nein, urteilte das Landgericht - und verurteilte ihn wegen Totschlags. Jetzt wird der Prozess neu aufgerollt. Von Max Bauer.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 11,
   "DW": 7,
-  "Spiegel Wirtschaft": 2,
+  "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 5,
   "Handelsblatt": 9,
   "BBC World": 9,
