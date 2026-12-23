@@ -1,16 +1,27 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-23T12:24:16.175Z",
+ "lastUpdated": "2026-12-23T13:24:15.760Z",
  "eintraege": [
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-berichtet-von-schweren-angriffen-vor-waffenruhe/27982126.html",
    "titel": "+++ Ukraine-Krieg +++: „Massive Attacke in mehreren Wellen dauert an“: Selenskyj berichtet von schweren Angriffen vor Waffenruhe",
    "link": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-berichtet-von-schweren-angriffen-vor-waffenruhe/27982126.html",
    "quelle": "Handelsblatt",
-   "zeit": "2026-12-23T12:24:00.000Z",
+   "zeit": "2026-12-23T13:23:00.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Ex-Journalist in Russland zu 13 Jahren Haft verurteilt +++ Ballistische Raketen tauchen Kiew in Finsternis +++ Ukraine erwartet baldige Lieferung von Abfangraketen aus den USA +++ Der Newsblog.",
+   "text": "Ukraine meldet fünf Tote in Kiew bei Raketenangriff +++ Finnische Luftwaffe fängt mutmaßliche Drohne ab +++ Ex-Journalist in Russland zu 13 Jahren Haft verurteilt +++ Der Newsblog.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+   "titel": "Russia Attacks Ukraine Ahead of Christmas Truce",
+   "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-23T13:18:18.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
    "sprache": "en"
   },
   {
@@ -18,10 +29,35 @@
    "titel": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
    "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
    "quelle": "BBC World",
-   "zeit": "2026-12-23T12:13:13.000Z",
+   "zeit": "2026-12-23T13:01:38.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/wirtschaft/finanzen/oelpreise-entspannung-tanken-guenstiger-100.html",
+   "titel": "Marktbericht: Niedrigere Ölpreise - mit Folgen an der Tankstelle",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/oelpreise-entspannung-tanken-guenstiger-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-23T13:00:29.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "oel",
+    "aktien"
+   ],
+   "text": "Nachdem die Ölpreise auf dem Weltmarkt fünf Tage in Folge gestiegen waren, entspannen sie sich nun leicht. Davon profitieren vor Weihnachten auch Autofahrer. Der Aktienmarkt reagiert ebenfalls positiv.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+   "titel": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
+   "link": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-23T12:49:58.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict.",
    "sprache": "en"
   },
   {
@@ -33,17 +69,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The capture of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
-   "titel": "Russia Attacks Ukraine Ahead of Christmas Truce",
-   "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-23T10:59:23.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
    "sprache": "en"
   },
   {
@@ -80,17 +105,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
-   "titel": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
-   "link": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-23T10:27:36.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.nytimes.com/2026/12/23/world/middleeast/syria-population-ethnic-religious-groups.html",
    "titel": "Syria’s Rich Diversity: A Source of Strength or Strife?",
    "link": "https://www.nytimes.com/2026/12/23/world/middleeast/syria-population-ethnic-religious-groups.html",
@@ -111,6 +125,17 @@
    "maerkte": [],
    "text": "The country has long been a mosaic of religious and ethnic groups. The civil war in Syria aggravated tensions among them. Now it’s trying to piece society back together.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/gesellschafter-stimmen-verkauf-von-luxushotel-adlon-zu-accg-201801866.html",
+   "titel": "Im zweiten Anlauf: Gesellschafter stimmen für Verkauf des Luxushotels Adlon",
+   "link": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/gesellschafter-stimmen-verkauf-von-luxushotel-adlon-zu-accg-201801866.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-23T10:15:50.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Eine Mehrheit der Gesellschafter des Adlon hat dem Verkauf zugestimmt – ein früherer Anlauf war noch gescheitert. Im neuen Jahr soll die Suche nach einem Käufer beginnen.",
+   "sprache": "de"
   },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/hotel-adlon-soll-verkauft-werden-gesellschafter-stimmen-zu-accg-201801866.html",
@@ -1013,33 +1038,11 @@
    "maerkte": [],
    "text": "Auf Vorhersage-Plattformen kann man Geld gewinnen, wenn man etwa auf den Ausgang von Ereignissen setzt. Der US-Kongress verbietet das nun in einigen Fällen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o",
-   "titel": "Why Canada is asking citizens to keep cash on hand",
-   "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-21T23:02:47.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo",
-   "titel": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-   "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-21T22:44:35.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
-   "sprache": "en"
   }
  ],
  "quellen": {
   "tagesschau": 11,
-  "DW": 8,
+  "DW": 7,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 6,
   "Handelsblatt": 7,
