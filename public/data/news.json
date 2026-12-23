@@ -1,7 +1,47 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-23T06:24:09.366Z",
+ "lastUpdated": "2026-12-23T07:24:12.516Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
+   "titel": "Russian air strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+   "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-23T07:21:26.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-weihnachtsrally-100.html",
+   "titel": "Gute Chance auf weitere Kursgewinne",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-weihnachtsrally-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-23T06:41:45.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "halbleiter",
+    "aktien"
+   ],
+   "text": "Am letzten Handelstag der Woche bleibt dem DAX die Chance auf eine Fortsetzung der Weihnachtsrally. Die Sorge um striktere Exportkontrollen der USA bleibt im Hintergrund.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/technik/it-internet/nachfolge-nvidia-chef-huang-legt-plan-fuer-ploetzlichen-ausfall-vor/100279834.html",
+   "titel": "Chiphersteller: Nach Kritik an Führungskultur: Nvidia-Chef Huang legt Plan für plötzlichen Ausfall vor",
+   "link": "https://www.handelsblatt.com/technik/it-internet/nachfolge-nvidia-chef-huang-legt-plan-fuer-ploetzlichen-ausfall-vor/100279834.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-23T06:23:09.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "halbleiter",
+    "anleihen",
+    "aktien"
+   ],
+   "text": "Die Ratingagentur S&P stuft den Konzern wegen Mängeln in der Unternehmensführung herab. Mit Reformen will Nvidia das ändern und auch Exportkontrollen besser einhalten.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
    "titel": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
@@ -86,17 +126,6 @@
    ],
    "text": "2026 war ein schlechtes Börsenjahr? Für deutsche Anleger nicht unbedingt, wenn sie auf die richtigen ETFs gesetzt haben.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
-   "titel": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
-   "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-23T03:54:52.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
-   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/politik/deutschland/bundesregierung-afd-plant-fuer-neuwahlen-chrupalla-will-gauland-als-berater/100279750.html",
@@ -1006,32 +1035,10 @@
    "maerkte": [],
    "text": "Avigdor Liberman, the country’s hawkish new defense minister, said that if the militant group were not disarmed in that time, Israel would make it happen using “all the means at its disposal.”",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o",
-   "titel": "European investigators to help Serbia establish cause of deadly explosion",
-   "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-21T13:08:30.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/krim-bruecke-angriff-zugverkehr-100.html",
-   "titel": "Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder",
-   "link": "https://www.tagesschau.de/ausland/europa/krim-bruecke-angriff-zugverkehr-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-21T12:26:40.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Nach dem ukrainischen Angriff auf die Brücke zur russisch besetzten Halbinsel Krim fahren dort vereinzelt wieder Züge. Zum Ausmaß der Schäden schweigt Russland. Doch klar ist: Die Versorgung der Krim wird schwieriger. Von S. Laack.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 12,
+  "tagesschau": 13,
   "DW": 7,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 6,
