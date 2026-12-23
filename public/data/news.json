@@ -1,7 +1,97 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-23T14:24:11.924Z",
+ "lastUpdated": "2026-12-23T15:24:17.035Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-finnlands-luftwaffe-schiesst-drohne-ueber-zentrum-des-landes-ab/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Finnlands Luftwaffe schießt mutmaßliche Drohne über Zentrum des Landes ab",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-finnlands-luftwaffe-schiesst-drohne-ueber-zentrum-des-landes-ab/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-23T15:13:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Ukraine meldet fünf Tote in Kiew bei Raketenangriff +++ Finnische Luftwaffe fängt mutmaßliche Drohne ab +++ Ex-Journalist in Russland zu 13 Jahren Haft verurteilt +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html",
+   "titel": "Zahlreiche Raketeneinschläge in Kiew gemeldet - Tote in Saporischschja",
+   "link": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-23T15:06:59.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Kurz vor der geplanten Weihnachtswaffenruhe hat Russland die Ukraine massiv angegriffen. In Saporischschja starben mindestens neun Menschen, in Kiew fünf. In beiden Städten fiel teils der Strom aus.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/unternehmen/industrie/quantum-ceo-co-chef-von-drohnen-startup-quantum-verkuendet-rueckzug/100280023.html",
+   "titel": "Rüstungsindustrie: Co-Chef von Drohnen-Startup Quantum verkündet Rückzug",
+   "link": "https://www.handelsblatt.com/unternehmen/industrie/quantum-ceo-co-chef-von-drohnen-startup-quantum-verkuendet-rueckzug/100280023.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-23T14:53:42.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "ruestung"
+   ],
+   "text": "Florian Seibel, Mitgründer von Quantum Systems, gibt seinen Posten als Co-Chef ab. Sven Kruck führt das Münchner Drohnen-Startup ab Januar allein.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+   "titel": "Russia Attacks Ukraine Ahead of Christmas Truce",
+   "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-23T14:39:49.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.spiegel.de/wirtschaft/hacker-angriffe-auf-banken-wie-viel-bargeld-sollte-man-zu-hause-haben-a-e247f2de-034f-4666-8caf-b8232fe08e8f",
+   "titel": "Hacker-Angriffe auf Banken: Wie viel Bargeld sollte man zu Hause haben?",
+   "link": "https://www.spiegel.de/wirtschaft/hacker-angriffe-auf-banken-wie-viel-bargeld-sollte-man-zu-hause-haben-a-e247f2de-034f-4666-8caf-b8232fe08e8f#ref=rss",
+   "quelle": "Spiegel Wirtschaft",
+   "zeit": "2026-12-23T14:37:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Eine Zentralbank-Aufseherin rät zu Bargeld für Notfälle: Weil Angriffe auf IT-Systeme von Banken zunehmen, solle man sich wappnen. Was das konkret bedeutet.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+   "titel": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
+   "link": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-23T14:32:58.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
+   "titel": "Russian Intelligence Troops Creep Toward a Ukrainian City in the Kremlin’s Sights",
+   "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-23T14:32:15.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The presence of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o",
+   "titel": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+   "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-23T14:08:12.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/europa/finnland-schiesst-drohne-ab-100.html",
    "titel": "Finnische Luftwaffe fängt mutmaßliche Drohne ab - Herkunft unklar",
@@ -12,17 +102,6 @@
    "maerkte": [],
    "text": "Immer wieder kommt es in den baltischen Staaten, aber auch in Finnland zu Luftraumverletzungen durch Drohnen. Nun hat die finnische Luftwaffe ein unbekanntes Flugobjekt verfolgt und abgewehrt. Woher es kam, ist noch unklar.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
-   "titel": "Russia Attacks Ukraine Ahead of Christmas Truce",
-   "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-23T13:40:05.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
-   "sprache": "en"
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
@@ -70,28 +149,6 @@
    ],
    "text": "Nachdem die Ölpreise auf dem Weltmarkt fünf Tage in Folge gestiegen waren, entspannen sie sich nun leicht. Davon profitieren vor Weihnachten auch Autofahrer. Der Aktienmarkt reagiert ebenfalls positiv.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
-   "titel": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
-   "link": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-23T12:49:58.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
-   "titel": "Russian Intelligence Troops Creep Toward a City in the Kremlin’s Sights",
-   "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-23T11:21:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The capture of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia.",
-   "sprache": "en"
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
@@ -226,17 +283,6 @@
    "maerkte": [],
    "text": "Parnian Parvanta ist seit 2023 Vorstandsvorsitzende von Ärzte ohne Grenzen in Deutschland. Die Tage um Weihnachten haben für die größte unabhängige Organisation für medizinische Nothilfe eine ganz besondere Bedeutung.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html",
-   "titel": "Zahlreiche Raketeneinschläge in Kiew gemeldet - Tote in Saporischschja",
-   "link": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-23T08:20:23.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Kurz vor der geplanten Weihnachtswaffenruhe hat Russland die Ukraine massiv angegriffen. In Saporischschja starben mindestens neun Menschen, in Kiew zwei. In beiden Städten fiel teils der Strom aus.",
-   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-und-topix-asiatische-boersen-uneinheitlich-raetseln-um-us-exportbeschraenkungen/100279883.html",
@@ -992,59 +1038,15 @@
    "maerkte": [],
    "text": "Riskante Überholmanöver und ignorierte Baustellen: Robotaxis fallen mit gravierenden Missgeschicken auf. Selbst das Vorzeigeunternehmen Waymo hat derzeit schwer zu kämpfen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/waymo-und-das-autonome-fahren-zweifel-an-den-robotaxis-waechst-accg-201792233.html",
-   "titel": "Unsicherer als erhofft: „Robotaxis tun ziemlich oft Dinge, wegen derer ein Fahrer seinen Führerschein verlieren würde“",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/waymo-und-das-autonome-fahren-zweifel-an-den-robotaxis-waechst-accg-201792233.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-22T05:22:34.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Riskante Überholmanöver und ignorierte Baustellen: Robotaxis fallen mit gravierenden Missgeschicken auf. Selbst das Vorzeigeunternehmen Waymo hat derzeit schwer zu kämpfen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
-   "titel": "Drone Strike in Iraq Kills Several Iranians",
-   "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-22T03:32:58.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Iraq’s prime minister condemned the attack on a civilian vehicle as a violation of the country’s sovereignty, but did not say who might be responsible.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo",
-   "titel": "US passes bill to ban prediction market bets on death and war",
-   "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-22T02:55:57.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/spacex-faengt-bei-starship-testflug-raketen-booster-erfolgreich-auf-accg-201797705.html",
-   "titel": "Weltall: SpaceX fängt bei Starship-Testflug Raketen-Booster erfolgreich auf",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/spacex-faengt-bei-starship-testflug-raketen-booster-erfolgreich-auf-accg-201797705.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-22T02:25:22.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Dem US-Raumfahrtunternehmen SpaceX gelingt ein wichtiger Schritt auf dem Weg zum vollständig wiederverwendbaren Raketensystem.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 9,
-  "DW": 7,
-  "Spiegel Wirtschaft": 2,
+  "DW": 6,
+  "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 6,
   "Handelsblatt": 6,
-  "BBC World": 6,
+  "BBC World": 7,
   "NYT World": 17,
   "EIA Today in Energy": 1
  }
