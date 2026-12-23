@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-23T22:24:19.742Z",
+ "lastUpdated": "2026-12-23T23:12:49.011Z",
  "eintraege": [
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-erste-von-drei-waffenruhen-im-ukraine-krieg-in-kraft/27982126.html",
@@ -11,6 +11,41 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Selenskyj schlägt Trump längere Waffenruhe vor +++ Ukraine meldet Angriff auf Rot-Kreuz-Büros in Kiew +++ Finnische Luftwaffe schießt mutmaßliche Drohne ab +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-geheimdienste-vermuten-offenbar-russische-sabotage-bei-explosionen-in-serbien/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Geheimdienste vermuten offenbar russische Sabotage bei Explosionen in Serbien",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-geheimdienste-vermuten-offenbar-russische-sabotage-bei-explosionen-in-serbien/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-23T22:53:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Erste von drei Waffenruhen im Ukraine-Krieg in Kraft +++ Selenskyj schlägt Trump längere Waffenruhe vor +++ Ukraine meldet Angriff auf Rot-Kreuz-Büros in Kiew +++ Der Newsblog.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html",
+   "titel": "Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe",
+   "link": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-23T22:45:50.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die erste von drei zweitägigen Waffenruhen zwischen Russland und der Ukraine ist in Kraft. Beide Seiten warnten sich gegenseitig davor, die Vereinbarung zu brechen. Zuvor hatte es massive russische Angriffe auf ukrainische Städte gegeben.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/zollstreit-handelsstreit-pause-zwischen-usa-und-china-sechs-monate-verlaengert/100280069.html",
+   "titel": "Zollstreit: Handelsstreit-Pause zwischen USA und China sechs Monate verlängert",
+   "link": "https://www.handelsblatt.com/politik/international/zollstreit-handelsstreit-pause-zwischen-usa-und-china-sechs-monate-verlaengert/100280069.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-23T22:45:06.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "halbleiter"
+   ],
+   "text": "Die USA und China verlängern ihre Handelspause bis Juli 2027. Zusätzliche Zölle und verschärfte Exportkontrollen bleiben vorerst ausgesetzt und die Länder gewinnen Zeit für weitere Verhandlungen.",
    "sprache": "de"
   },
   {
@@ -1002,45 +1037,10 @@
    ],
    "text": "Baden-Württembergs Finanzminister Bayal über Haushaltstricks der Bundesregierung, die Schieflage der deutschen Staatsfinanzen und die Gefahr einer neuen Schuldenkrise in Europa.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/sicherheit-brandanschlag-auf-ruestungsfirma-in-deutschland-vereitelt/100279700.html",
-   "titel": "Sicherheit: Brandanschlag auf Rüstungsfirma in Süddeutschland vereitelt",
-   "link": "https://www.handelsblatt.com/politik/deutschland/sicherheit-brandanschlag-auf-ruestungsfirma-in-deutschland-vereitelt/100279700.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-22T12:05:35.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "Der mutmaßlich geplante Anschlag folgt auf eine Serie anderer Angriffe auf Rüstungsunternehmen. Zwei lettische Staatsbürger wurden wegen Terrorverdachts festgenommen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/australien-keine-staatlichen-akteure-hinter-cyberangriffen/a-80274996",
-   "titel": "Australien: Keine staatlichen Akteure hinter Cyberangriffen",
-   "link": "https://www.dw.com/de/australien-keine-staatlichen-akteure-hinter-cyberangriffen/a-80274996?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-22T11:50:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "In Australien waren zuletzt zahlreiche Behörden, Unternehmen und Organisationen von Cyberangriffen betroffen. Nun steht offenbar fest, dass die Attacken von Kriminellen ausgeführt wurden.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/afd-merz-erteilt-bund-laender-arbeitsgruppe-zur-afd-eine-absage/100279612.html",
-   "titel": "AfD: Erneute Uneinigkeit in der Koalition: Merz erteilt Bund-Länder-Arbeitsgruppe zur AfD eine Absage",
-   "link": "https://www.handelsblatt.com/politik/deutschland/afd-merz-erteilt-bund-laender-arbeitsgruppe-zur-afd-eine-absage/100279612.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-22T11:41:40.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Im Streit um die Prüfung eines AfD-Verbotsantrags legt sich der Kanzler mit der großen Mehrheit der Ministerpräsidenten der Länder an. Die SPD zeigt sich irritiert über Merz’ Absage.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 8,
+  "tagesschau": 9,
   "DW": 9,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 6,
