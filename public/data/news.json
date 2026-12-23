@@ -1,13 +1,35 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-23T18:24:15.637Z",
+ "lastUpdated": "2026-12-23T19:24:14.595Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/finanzen/banken-versicherungen/cyberbedrohung-mehrere-finanzfirmen-schraenken-vor-weihnachten-ihre-online-dienste-ein/100280031.html",
+   "titel": "Cyberbedrohung: Finanzfirmen schränken vor Weihnachten ihre Digitaldienste ein",
+   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/cyberbedrohung-mehrere-finanzfirmen-schraenken-vor-weihnachten-ihre-online-dienste-ein/100280031.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-23T19:13:34.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Bei Hanseatic Bank, Paycenter, Signal Iduna und Kontist sind digitale Angebote gestört oder abgeschaltet. Die Behörden hatten vor KI-gesteuerten Angriffen über die Feiertage gewarnt.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+   "titel": "Russia Attacks Ukraine Ahead of Christmas Truce",
+   "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-23T18:59:06.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
    "titel": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
    "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
    "quelle": "BBC World",
-   "zeit": "2026-12-23T18:21:04.000Z",
+   "zeit": "2026-12-23T18:43:15.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
@@ -18,11 +40,22 @@
    "titel": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
    "link": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-23T17:33:34.000Z",
+   "zeit": "2026-12-23T18:41:32.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/us-sanktionen-abn-amro-in-der-klemme-201802110.html",
+   "titel": "US-Sanktionen: Die Macht eines einzelnen Geldhauses reicht nicht aus",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/us-sanktionen-abn-amro-in-der-klemme-201802110.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-23T18:39:55.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Amerika demonstriert seine Macht mit Sanktionen gegen den Internationalen Strafgerichtshof in Den Haag. Die Bank ABN Amro plant, aus Sorge vor Sanktionen Konten abzuwickeln. Nur die Politik kann hier gegenhalten.",
+   "sprache": "de"
   },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/cyberangriff-auf-finanzdienstleister-paycenter-201803355.html",
@@ -80,17 +113,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
-   "titel": "Russia Attacks Ukraine Ahead of Christmas Truce",
-   "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-23T16:43:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
    "sprache": "en"
   },
   {
@@ -1015,28 +1037,6 @@
    "maerkte": [],
    "text": "Europas größter Raketenhersteller MBDA soll den Luftraum vor Hyperschallbedrohungen schützen. Der neue Chef fordert in seinem ersten Gespräch mehr europäische Autonomie – und setzt auf Gespräche mit Berlin.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/usa-todesfaelle-kriege-wetten-100.html",
-   "titel": "US-Kongress verbietet Wetten auf Todesfälle und Kriege",
-   "link": "https://www.tagesschau.de/ausland/amerika/usa-todesfaelle-kriege-wetten-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-22T08:59:05.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Der US-Kongress verbietet gewisse Wetten bei sogenannten Prediction Markets. Das soll Wetten auf Terrorismus, Attentate, Krieg, militärische Operationen der USA oder ähnliche Aktivitäten ausschließen. Nun muss US-Präsident Trump noch zustim",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
-   "titel": "What We Know About Iran’s Military Budget",
-   "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-22T08:46:47.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own in the U.S.-Israeli war, our reporting found.",
-   "sprache": "en"
   }
  ],
  "quellen": {
@@ -1044,7 +1044,7 @@
   "DW": 7,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 6,
-  "Handelsblatt": 8,
+  "Handelsblatt": 9,
   "BBC World": 7,
   "NYT World": 17,
   "EIA Today in Energy": 1
