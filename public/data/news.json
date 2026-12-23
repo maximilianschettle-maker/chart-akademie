@@ -1,7 +1,95 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-23T10:24:21.032Z",
+ "lastUpdated": "2026-12-23T11:24:27.151Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
+   "titel": "Russian Intelligence Troops Creep Toward a City in the Kremlin’s Sights",
+   "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-23T11:21:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The capture of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-berichtet-von-schweren-angriffen-vor-waffenruhe/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: „Massive Attacke in mehreren Wellen dauert an“: Selenskyj berichtet von schweren Angriffen vor Waffenruhe",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-berichtet-von-schweren-angriffen-vor-waffenruhe/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-23T11:05:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Ex-Journalist in Russland zu 13 Jahren Haft verurteilt +++ Ballistische Raketen tauchen Kiew in Finsternis +++ Ukraine erwartet baldige Lieferung von Abfangraketen aus den USA +++ Der Newsblog.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+   "titel": "Russia Attacks Ukraine Ahead of Christmas Truce",
+   "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-23T10:59:23.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
+   "titel": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-23T10:59:03.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/handel-china-erwaegt-offenbar-exportverbot-fuer-seltene-erden/100279966.html",
+   "titel": "Handel: China erwägt im Chipstreit mit USA offenbar Exportverbot für Seltene Erden",
+   "link": "https://www.handelsblatt.com/politik/international/handel-china-erwaegt-offenbar-exportverbot-fuer-seltene-erden/100279966.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-23T10:51:21.000Z",
+   "kategorie": "energie",
+   "maerkte": [],
+   "text": "Mit dem Inkrafttreten eines geplanten US-Gesetzes sollen die neuen Maßnahmen umgesetzt werden. China erwägt auch, die Kontrollen auf ausländische Chipfertigungsanlagen auszudehnen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/trump-empf%C3%A4ngt-eisenkot-r%C3%BCckendeckung-und-hohe-erwartungen/a-80283803",
+   "titel": "Trump empfängt Eisenkot: Rückendeckung und hohe Erwartungen",
+   "link": "https://www.dw.com/de/trump-empfängt-eisenkot-rückendeckung-und-hohe-erwartungen/a-80283803?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-23T10:44:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Es war das erste, mit Spannung erwartete Treffen von US-Präsident Donald Trump mit Israels neuem Regierungschef Gadi Eisenkot. Ein Thema: der Konflikt mit dem Iran.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+   "titel": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
+   "link": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-23T10:27:36.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/23/world/middleeast/syria-population-ethnic-religious-groups.html",
+   "titel": "Syria’s Rich Diversity: A Source of Strength or Strife?",
+   "link": "https://www.nytimes.com/2026/12/23/world/middleeast/syria-population-ethnic-religious-groups.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-23T10:19:19.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The country has long been a mosaic of religious and ethnic groups. The civil war in Syria aggravated tensions among them. Now it’s trying to piece society back together.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/23/world/middleeast/syrias-rich-diversity-a-source-of-strength-or-strife.html",
    "titel": "Syria’s Rich Diversity: A Source of Strength or Strife?",
@@ -36,28 +124,15 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
-   "titel": "Russian Intelligence Troops Creep Toward a City in the Kremlin’s Sights",
-   "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-23T10:12:22.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The capture of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-berichtet-von-schweren-angriffen-vor-waffenruhe/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: „Massive Attacke in mehreren Wellen dauert an“: Selenskyj berichtet von schweren Angriffen vor Waffenruhe",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-berichtet-von-schweren-angriffen-vor-waffenruhe/27982126.html",
+   "id": "https://www.handelsblatt.com/politik/deutschland/udo-di-fabio-das-prinzip-der-freiheit-kann-sich-nur-selbst-gefaehrden/100278992.html",
+   "titel": "Interview: Staatsrechtler Udo Di Fabio: „Wir erleben eine Erschütterung wie seit einem Jahrhundert nicht mehr“",
+   "link": "https://www.handelsblatt.com/politik/deutschland/udo-di-fabio-das-prinzip-der-freiheit-kann-sich-nur-selbst-gefaehrden/100278992.html",
    "quelle": "Handelsblatt",
-   "zeit": "2026-12-23T10:02:06.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "Ballistische Raketen tauchen Kiew in Finsternis +++ Ukraine erwartet baldige Lieferung von Abfangraketen aus USA +++ Russland: Schiff mit Rüstungsgütern in Ukraine angegriffen +++ Der Newsblog.",
-   "sprache": "en"
+   "zeit": "2026-12-23T09:08:28.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Der Ex-Verfassungsrichter warnt die Koalition, dass mit einem beschädigten Kanzler auch die Demokratie Ansehen verliert und bietet Ansätze zur Krisenbewältigung. Ein AfD-Verbot zählt nicht dazu.",
+   "sprache": "de"
   },
   {
    "id": "https://www.tagesschau.de/wirtschaft/anthropic-ki-metr-100.html",
@@ -72,15 +147,13 @@
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/krim-mit-diesem-testgelaende-knackte-die-ukraine-putins-prestigebruecke/100279922.html",
-   "titel": "Krim: Mit diesem Testgelände knackte die Ukraine Putins Prestigebrücke",
+   "titel": "Testgelände mit Nachbauten: Ukraine überließ beim Angriff auf die Krim-Brücke nichts dem Zufall: So knackte sie Putins Prestigebauwerk",
    "link": "https://www.handelsblatt.com/politik/international/krim-mit-diesem-testgelaende-knackte-die-ukraine-putins-prestigebruecke/100279922.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-23T08:51:57.000Z",
    "kategorie": "konflikte",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "Auf einem Testgelände baute eine Rüstungsfirma Segmente der Krim-Brücke in Originalgröße nach. Damit bereitete die Ukraine monatelang die Angriffe auf die wichtige Brücke vor.",
+   "maerkte": [],
+   "text": "Die entscheidenden Treffer waren das Ergebnis einer langen Vorbereitung: Um genau zu wissen, welche Punkte wie empfindlich sind, bauten Ingenieure Teile nach und simulierten Einschläge – mit Erfolg.",
    "sprache": "de"
   },
   {
@@ -205,17 +278,6 @@
    ],
    "text": "Die Ratingagentur S&P stuft den Konzern wegen Mängeln in der Unternehmensführung herab. Mit Reformen will Nvidia das ändern und auch Exportkontrollen besser einhalten.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
-   "titel": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-   "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-23T06:15:28.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-wadephul-haelt-moskaus-verhandlungsbereitschaft-fuer-vorgetaeuscht/27982126.html",
@@ -973,72 +1035,6 @@
    "maerkte": [],
    "text": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/technik/raumfahrt-fangversuch-bei-starship-testflug-gelungen/100279579.html",
-   "titel": "Raumfahrt: Fangversuch bei Starship-Testflug gelungen",
-   "link": "https://www.handelsblatt.com/technik/raumfahrt-fangversuch-bei-starship-testflug-gelungen/100279579.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-21T22:21:26.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die Nasa will die Starship-Rakete nutzen, um Astronauten auf den Mond zu befördern, SpaceX hofft sogar auf den Mars. Ein erneuter Testflug zeigt nun erste Erfolge.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/21/world/cuba-us-fuel-openai.html",
-   "titel": "America’s New Grip on Cuba",
-   "link": "https://www.nytimes.com/2026/12/21/world/cuba-us-fuel-openai.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-21T21:01:43.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "The Trump administration has turned the trade embargo on its head. The U.S. is now Cuba’s chief supplier of food and fuel.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.dw.com/de/russlands-sabotagekrieg-in-europa-eine-neue-eskalationsstufe/a-80272780",
-   "titel": "Russlands Sabotagekrieg in Europa - eine neue Eskalationsstufe?",
-   "link": "https://www.dw.com/de/russlands-sabotagekrieg-in-europa-eine-neue-eskalationsstufe/a-80272780?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-21T20:38:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Russlands Geheimdienste setzen in Europa offenbar zunehmend auf Sabotage. Dabei kommen immer häufiger Brandsätze und Sprengstoff zum Einsatz. Wer führt die Anschläge aus und was will Moskau erreichen?",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/iran-krieg-und-sanktionen-legen-uni-forschung-lahm/a-80272828",
-   "titel": "Iran: Krieg und Sanktionen legen Uni-Forschung lahm",
-   "link": "https://www.dw.com/de/iran-krieg-und-sanktionen-legen-uni-forschung-lahm/a-80272828?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-21T20:20:00.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Krieg, Sanktionen und politische Unruhe belasten das Hochschulwesen im Iran. Internationaler akademischer Austausch ist nicht möglich, und der Wissenschaftsbetrug nimmt zu.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/e-autos-eu-und-grossbritannien-wenden-zoelle-erneut-ab-a-36ec7aab-6ccf-457f-a424-091192e67312",
-   "titel": "E-Autos: EU und Großbritannien wenden Zölle erneut ab",
-   "link": "https://www.spiegel.de/wirtschaft/e-autos-eu-und-grossbritannien-wenden-zoelle-erneut-ab-a-36ec7aab-6ccf-457f-a424-091192e67312#ref=rss",
-   "quelle": "Spiegel Wirtschaft",
-   "zeit": "2026-12-21T19:57:00.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Mit neuen Ursprungsregeln wollten die EU und Großbritannien dafür sorgen, dass mehr heimische Batterien in E-Autos verbaut werden. Doch weil die Produktion schleppend läuft, werden die Vorgaben gelockert.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-konkurrent-reicht-ruecktritt-als-botschafter-ein/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Selenskyj-Konkurrent reicht Rücktritt als Botschafter ein",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-konkurrent-reicht-ruecktritt-als-botschafter-ein/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-21T19:53:30.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Selenskyj warnt vor neuem Großangriff +++ Ukraine: Russische Angriffe führen zu massiven Stromausfällen +++ Zugreisende zur Krim müssen nach Angriff auf Fähren ausweichen +++ Der Newsblog.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1046,9 +1042,9 @@
   "DW": 8,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 6,
-  "Handelsblatt": 9,
-  "BBC World": 10,
-  "NYT World": 15,
+  "Handelsblatt": 8,
+  "BBC World": 8,
+  "NYT World": 17,
   "EIA Today in Energy": 1
  }
 }
