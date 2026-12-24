@@ -1,7 +1,40 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-24T13:24:20.437Z",
+ "lastUpdated": "2026-12-24T14:24:16.254Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/westjordanland-bethlehem-weihnachten-100.html",
+   "titel": "Weihnachten in Bethlehem: Die Pfadfinder trommeln wieder",
+   "link": "https://www.tagesschau.de/ausland/asien/westjordanland-bethlehem-weihnachten-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-24T14:01:08.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Nach mehreren Jahren Krieg in der Region wird in Bethlehem wieder Weihnachten gefeiert. Einige Palästinenser fassen neue Zuversicht. Doch die christlichen Gemeinden in der Gegend schrumpfen. Von Bettina Meier.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
+   "titel": "Ukraine and European allies call for 48-hour truce to extend into January",
+   "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-24T13:27:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo",
+   "titel": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
+   "link": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-24T13:22:27.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "It follows calls by Ukrainian President Volodymyr Zelensky, backed by several European countries, for a longer ceasefire lasting until Orthodox Christmas in January.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-iran-zerstoert-us-seedrohne-in-strasse-von-hormus/100136895.html",
    "titel": "+++ Nahost-Konflikt +++: Iran zerstört US-Seedrohne in Straße von Hormus",
@@ -69,17 +102,6 @@
    "maerkte": [],
    "text": "Seit Wochen mobilisiert die Hisbollah-Miliz im Libanon ihre Anhänger für Proteste und Blockadeaktionen und sorgt vor allem in Beirut für Chaos. Hintergrund ist ein Machtkampf mit der Regierung. Jetzt soll es zwei Tage ruhig bleiben.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
-   "titel": "Ukraine and European allies call for 48-hour truce to extend into January",
-   "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-24T12:14:10.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
-   "sprache": "en"
   },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden-faz-200452404.html",
@@ -1022,38 +1044,16 @@
    "maerkte": [],
    "text": "Der 96-Jährige war nicht nur ein bekannter Schauspieler. Im kalifornischen Küstenort Carmel war er auch Bürgermeister. Politisch ließ er sich aber schwer einordnen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/schauspieler-politiker-clint-eastwood-ist-tot/100279855.html",
-   "titel": "Schauspieler & Politiker: Clint Eastwood ist tot",
-   "link": "https://www.handelsblatt.com/politik/international/schauspieler-politiker-clint-eastwood-ist-tot/100279855.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-23T02:58:38.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Der 96-Jährige war nicht nur ein bekannter Schauspieler. Im kalifornischen Küstenort Carmel war er auch Bürgermeister. Politisch ließ er sich aber schwer einordnen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html",
-   "titel": "Israels neuer Regierungschef Eisenkot von Trump in Florida empfangen",
-   "link": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-23T01:22:53.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "US-Präsident Trump hat Israels neuen Premier Eisenkot auf seinem Anwesen in Florida empfangen. Nach dem Gespräch sagte er, dass es keine unmittelbaren Pläne für einen weiteren Angriff gegen Iran gebe.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 7,
+  "tagesschau": 8,
   "DW": 11,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 8,
-  "Handelsblatt": 8,
-  "BBC World": 7,
-  "NYT World": 19,
-  "EIA Today in Energy": 1
+  "Handelsblatt": 7,
+  "BBC World": 8,
+  "NYT World": 18,
+  "EIA Today in Energy": 0
  }
 }
