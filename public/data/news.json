@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-24T18:24:35.063Z",
+ "lastUpdated": "2026-12-24T18:55:10.004Z",
  "eintraege": [
   {
    "id": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
@@ -11,6 +11,17 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o",
+   "titel": "Where's Santa? Follow his sleigh with US military's annual tracker",
+   "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-24T18:08:52.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
    "sprache": "en"
   },
   {
@@ -1018,17 +1029,6 @@
    ],
    "text": "Es drohen schärfere Maßnahmen für US-Chipexporte nach Peking. In China sorgt zudem eine Rettungsaktion im Technologiesektor für Aufsehen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/news-kompakt-hollywood-trauert-um-clint-eastwood/a-80283121",
-   "titel": "News kompakt: Hollywood trauert um Clint Eastwood",
-   "link": "https://www.dw.com/de/news-kompakt-hollywood-trauert-um-clint-eastwood/a-80283121?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-23T08:00:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Der Schauspieler und Regisseur hat das US-Kino über Jahrzehnte geprägt. Bei ihrem ersten persönlichen Treffen lassen Trump und Eisenkot das weitere militärische Vorgehen gegen den Iran offen. Der DW-Nachrichtenüberblick.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1037,7 +1037,7 @@
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 8,
   "Handelsblatt": 6,
-  "BBC World": 6,
+  "BBC World": 7,
   "NYT World": 18,
   "EIA Today in Energy": 0
  }
