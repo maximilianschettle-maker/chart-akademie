@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-24T03:24:12.488Z",
+ "lastUpdated": "2026-12-24T04:24:16.316Z",
  "eintraege": [
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/suv-boom-in-deutschland-erstmals-ueber-eine-million-neuzulassungen-accg-201803775.html",
+   "titel": "Neuzulassungen: Mehr als eine Million neue SUVs auf deutschen Straßen",
+   "link": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/suv-boom-in-deutschland-erstmals-ueber-eine-million-neuzulassungen-accg-201803775.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-24T03:32:27.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Breit, schwer – und oft elektrisch angetrieben: Mehr als jeder dritte neu zugelassene Wagen war 2026 ein SUV. Der Trend dürfte anhalten.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/23/world/americas/guatemalan-politicians-visas-us.html",
    "titel": "Trump Administration Pulls the Visas of Several Guatemalan Politicians",
@@ -1020,21 +1031,10 @@
    ],
    "text": "EU zahlt der Ukraine fast zehn Milliarden Euro aus +++ Sechs Tote bei russischen Angriffen in Donezk +++ Russland: Verdächtigung wegen Explosionen in serbischer Sprengstofffabrik haltlos +++ Der Newsblog.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.dw.com/de/irans-universit%C3%A4ten-verlieren-im-uni-ranking-an-boden/a-80272828",
-   "titel": "Irans Universitäten verlieren im Uni-Ranking an Boden",
-   "link": "https://www.dw.com/de/irans-universitäten-verlieren-im-uni-ranking-an-boden/a-80272828?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-22T13:31:00.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Krieg, Sanktionen und politische Unruhe belasten das Hochschulwesen im Iran. Internationaler akademischer Austausch ist nicht möglich. Und der Wissenschaftsbetrug nimmt zu.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 10,
+  "tagesschau": 9,
   "DW": 9,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 6,
