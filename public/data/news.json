@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-24T18:55:10.004Z",
+ "lastUpdated": "2026-12-24T20:24:17.382Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o",
+   "titel": "Why talk of US military action against Cuba is growing",
+   "link": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-24T19:30:36.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
    "titel": "Christmas Truce in Ukraine Mostly Holds, So Far",
@@ -89,17 +100,6 @@
    "maerkte": [],
    "text": "Seit 2023 bleiben die Touristen am Geburtsort Jesu aus. Hotels stehen leer, Reiseveranstalter kämpfen ums Überleben. Doch die Unternehmer geben die Hoffnung nicht auf.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o",
-   "titel": "Why talk of US military action against Cuba is growing",
-   "link": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-24T15:55:15.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
-   "sprache": "en"
   },
   {
    "id": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html",
