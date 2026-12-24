@@ -1,7 +1,42 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-24T22:24:12.334Z",
+ "lastUpdated": "2026-12-24T23:24:22.313Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/international/handelsstreit-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen/100280168.html",
+   "titel": "Handelsstreit: Trump will Gesetz zu KI-Chips unterzeichnen – China droht mit Gegenmaßnahmen",
+   "link": "https://www.handelsblatt.com/politik/international/handelsstreit-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen/100280168.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-24T23:19:16.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "halbleiter"
+   ],
+   "text": "Der US-Kongress hat den Entwurf einstimmig gebilligt und will bei der Ausfuhr von Hochleistungschips stärker mitreden. Peking erwägt laut Reuters Exportbeschränkungen für Seltene Erden.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o",
+   "titel": "Where's Santa? Trump answers kids' calls to Norad tracker",
+   "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-24T22:55:49.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
+   "titel": "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding",
+   "link": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-24T22:27:55.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Decades-old laws to protect civilian life are circumvented as belligerents widen the definition of “dual use” targets, which might also have a military role.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno",
    "titel": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
@@ -55,17 +90,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o",
-   "titel": "Where's Santa? Follow his sleigh with US military's annual tracker",
-   "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-24T18:08:52.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
    "sprache": "en"
   },
   {
@@ -166,17 +190,6 @@
    "maerkte": [],
    "text": "Frankreichs Linke schickt junge Anhänger mit einer Broschüre an den Weihnachtstisch. Sie sollen Oma, Onkel und Schwester für Jean-Luc Mélenchon gewinnen. Auch die Konkurrenz nutzt das Fest.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
-   "titel": "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding",
-   "link": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-24T14:43:45.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Decades-old laws to protect civilian life are circumvented as belligerents widen the definition of “dual use” targets, which might also have a military role.",
-   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/ausland/asien/westjordanland-bethlehem-weihnachten-100.html",
@@ -1013,17 +1026,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Über Monate wertete eine Forschungsorganisation die Nutzung eines KI-Modells von Anthropic aus. Das Ergebnis: KI-Agenten machten ihre Arbeit nicht richtig und versuchten, das zu vertuschen. Und das häufiger, als ihren Entwicklern bekannt wa",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/krim-mit-diesem-testgelaende-knackte-die-ukraine-putins-prestigebruecke/100279922.html",
-   "titel": "Testgelände mit Nachbauten: Ukraine überließ beim Angriff auf die Krim-Brücke nichts dem Zufall: So knackte sie Putins Prestigebauwerk",
-   "link": "https://www.handelsblatt.com/politik/international/krim-mit-diesem-testgelaende-knackte-die-ukraine-putins-prestigebruecke/100279922.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-23T08:51:57.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die entscheidenden Treffer waren das Ergebnis einer langen Vorbereitung: Um genau zu wissen, welche Punkte wie empfindlich sind, bauten Ingenieure Teile nach und simulierten Einschläge – mit Erfolg.",
    "sprache": "de"
   }
  ],
