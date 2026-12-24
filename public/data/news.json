@@ -1,7 +1,31 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-24T09:24:12.637Z",
+ "lastUpdated": "2026-12-24T10:24:08.979Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/24/world/americas/chile-mining-chuquicamata.html",
+   "titel": "The Chilean Mining Town Swallowed Up by Its Own Success",
+   "link": "https://www.nytimes.com/2026/12/24/world/americas/chile-mining-chuquicamata.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-24T10:00:12.000Z",
+   "kategorie": "energie",
+   "maerkte": [],
+   "text": "Chuquicamata was once a thriving town in the Atacama Desert. Now, half of it lies buried beneath a mountain of rocks extracted from a giant copper mine next door.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-iran-zerstoert-us-seedrohne-in-strasse-von-hormus/100136895.html",
+   "titel": "+++ Nahost-Konflikt +++: Iran zerstört US-Seedrohne in Straße von Hormus",
+   "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-iran-zerstoert-us-seedrohne-in-strasse-von-hormus/100136895.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-24T09:49:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "Israel nimmt Krypto-Geldbörsen ins Visier +++ Hisbollah kündigt Protest-Stopp über Weihnachten an +++ Saudi-Arabien wehrt Huthi-Rakete ab – Rebellen melden Angriffe +++ Der Newsblog.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-und-topix-asien-boersen-nach-verlaengertem-handelsabkommen-im-aufwind/100280118.html",
    "titel": "Nikkei und Topix: Asien-Börsen nach verlängertem Handelsabkommen zwischen USA und China im Aufwind",
@@ -86,19 +110,6 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-iran-zerstoert-us-seedrohne-in-strasse-von-hormus/100136895.html",
-   "titel": "+++ Nahost-Konflikt +++: Iran zerstört US-Seedrohne in Straße von Hormus",
-   "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-iran-zerstoert-us-seedrohne-in-strasse-von-hormus/100136895.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-24T08:17:06.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "Hisbollah kündigt Protest-Stopp über Weihnachten an +++ Saudi-Arabien wehrt Huthi-Rakete ab – Rebellen melden Angriffe +++ Irak meldet Drohnenangriffe auf zwei Öltanker +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
    "id": "https://www.dw.com/de/usa-und-china-verl%C3%A4ngern-pause-im-zollstreit-um-sechs-monate/a-80290657",
    "titel": "USA und China verlängern Pause im Zollstreit um sechs Monate",
    "link": "https://www.dw.com/de/usa-und-china-verlängern-pause-im-zollstreit-um-sechs-monate/a-80290657?maca=de-rss-de-all-1119-xml-mrss",
@@ -154,6 +165,17 @@
    "maerkte": [],
    "text": "On Wednesday, the State Department announced the visa revocations of 20 politicians, including four hopefuls for the 2027 presidential elections.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.dw.com/de/iran-und-usa-wie-geht-der-konflikt-2027-weiter/a-80253525",
+   "titel": "Iran und USA: Wie geht der Konflikt 2027 weiter?",
+   "link": "https://www.dw.com/de/iran-und-usa-wie-geht-der-konflikt-2027-weiter/a-80253525?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-24T01:00:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die USA und Israel wollen den Iran-Krieg zwar erstmal ruhen lassen. Allerdings ist im akuten Konflikt keine Lösung in Sicht. Teheran bereitet sich auf eine längere Konfrontation vor.",
+   "sprache": "de"
   },
   {
    "id": "https://www.tagesschau.de/ausland/usa-china-handelsstreit-122.html",
@@ -541,6 +563,21 @@
    "sprache": "de"
   },
   {
+   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-botschafter-usa-planen-lng-lieferungen-fuer-45-milliarden-dollar-nach-europa-faz-200452404.html",
+   "titel": "Business-Ticker: Botschafter: USA planen LNG-Lieferungen für 45 Milliarden Dollar nach Europa",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-botschafter-usa-planen-lng-lieferungen-fuer-45-milliarden-dollar-nach-europa-faz-200452404.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-23T13:59:47.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "gas",
+    "eurusd",
+    "ruestung"
+   ],
+   "text": "Rüstungsunternehmen Quantum Systems bekommt neuen Chef +++ Helaba trennt sich überraschend von Risikochefin +++ ADAC: Spritpreise weitgehend stabil +++ alle Neuigkeiten im Unternehmen-Liveblog",
+   "sprache": "de"
+  },
+  {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-berichtet-von-schweren-angriffen-vor-waffenruhe/27982126.html",
    "titel": "+++ Ukraine-Krieg +++: „Massive Attacke in mehreren Wellen dauert an“: Selenskyj berichtet von schweren Angriffen vor Waffenruhe",
    "link": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-berichtet-von-schweren-angriffen-vor-waffenruhe/27982126.html",
@@ -710,17 +747,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Der Schauspieler und Regisseur hat das US-Kino über Jahrzehnte geprägt. Bei ihrem ersten persönlichen Treffen lassen Trump und Eisenkot das weitere militärische Vorgehen gegen den Iran offen. Der DW-Nachrichtenüberblick.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/iran-und-usa-wie-geht-der-konflikt-2027-weiter/a-80253525",
-   "titel": "Iran und USA: Wie geht der Konflikt 2027 weiter?",
-   "link": "https://www.dw.com/de/iran-und-usa-wie-geht-der-konflikt-2027-weiter/a-80253525?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-23T07:57:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die USA und Israel wollen den Iran-Krieg zwar erstmal ruhen lassen. Allerdings ist im akuten Konflikt keine Lösung in Sicht. Teheran bereitet sich auf eine längere Konfrontation vor.",
    "sprache": "de"
   },
   {
@@ -1014,39 +1040,14 @@
    "maerkte": [],
    "text": "In a 30-year journey through the courts, he was convicted and acquitted several times in the attack, which killed 17 people and injured 88.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/22/world/europe/franco-freda-neo-fascist-behind-1969-milan-bank-bombing-dies-at-85.html",
-   "titel": "Franco Freda, Neo-Fascist Behind 1969 Milan Bank Bombing, Dies at 85",
-   "link": "https://www.nytimes.com/2026/12/22/world/europe/franco-freda-neo-fascist-behind-1969-milan-bank-bombing-dies-at-85.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-22T18:08:41.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "In a 30-year journey through the courts, he was convicted and acquitted several times in the attack, which killed 17 people and injured 88.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html",
-   "titel": "Marktbericht: Weihnachtsrally am Aktienmarkt",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-22T17:43:20.000Z",
-   "kategorie": "handel",
-   "maerkte": [
-    "halbleiter",
-    "aktien"
-   ],
-   "text": "Zwei Tage vor Heiligabend ging die Weihnachtsrally weiter. Der DAX legte zum vierten Mal in Folge zu. Getrübt wurde die Stimmung durch die neuen US-Exportkontrollen für Halbleiterprodukte.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 9,
+  "tagesschau": 6,
   "DW": 9,
   "Spiegel Wirtschaft": 3,
-  "FAZ Wirtschaft": 6,
-  "Handelsblatt": 10,
+  "FAZ Wirtschaft": 7,
+  "Handelsblatt": 9,
   "BBC World": 7,
   "NYT World": 18,
   "EIA Today in Energy": 1
