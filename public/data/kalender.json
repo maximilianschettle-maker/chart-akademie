@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-24T18:24:35.063Z",
+ "lastUpdated": "2026-12-24T19:24:44.515Z",
  "termine": [
   {
    "id": "ez:cpi:2027-01-06:43",
@@ -232,7 +232,7 @@
   "fred-UNRATE": "live",
   "fred-PAYEMS": "live",
   "fred-A191RL1Q225SBEA": "live",
-  "eurostat-prc_hicp_manr": "alt",
+  "eurostat-prc_hicp_manr": "live",
   "eurostat-une_rt_m": "live",
   "eurostat-namq_10_gdp": "live"
  }
