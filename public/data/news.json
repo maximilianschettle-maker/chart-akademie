@@ -1,7 +1,51 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-24T17:24:31.425Z",
+ "lastUpdated": "2026-12-24T18:24:35.063Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
+   "titel": "Christmas Truce in Ukraine Mostly Holds, So Far",
+   "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-24T18:10:23.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/ukraine-oleschky-evakuierung-100.html",
+   "titel": "Aus Oleschky evakuiert: \"Der Hund ist mir von meiner Frau geblieben\"",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-oleschky-evakuierung-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-24T18:00:35.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die ukrainische Stadt Oleschky war monatelang unter Beschuss und von der Außenwelt abgeschnitten. Iwan Filipows Frau wurde dort beim Einkaufen von einer Drohne getötet. Er ist mittlerweile evakuiert. Geblieben ist ihm nur ihr Hund. Von F. K",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
+   "titel": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
+   "link": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-24T17:44:40.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "There was no immediate claim of responsibility for the attack in the northwest of the country, which came as the Pakistani authorities face a surge in militant violence.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o",
+   "titel": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+   "link": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-24T17:33:06.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
    "titel": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
@@ -51,7 +95,7 @@
    "titel": "The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On",
    "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-24T15:47:45.000Z",
+   "zeit": "2026-12-24T15:47:46.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "A ballet based on the life of Mykola Leontovych, the composer of Ukraine’s most famous song, will premiere weeks after a Russian attack damaged Kyiv’s opera house and killed a member of the orchestra.",
@@ -78,17 +122,6 @@
    "maerkte": [],
    "text": "Frankreichs Linke schickt junge Anhänger mit einer Broschüre an den Weihnachtstisch. Sie sollen Oma, Onkel und Schwester für Jean-Luc Mélenchon gewinnen. Auch die Konkurrenz nutzt das Fest.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
-   "titel": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
-   "link": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-24T15:05:28.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "There was no immediate claim of responsibility for the attack in the northwest of the country, which came as the Pakistani authorities face a surge in militant violence.",
-   "sprache": "en"
   },
   {
    "id": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
@@ -225,7 +258,7 @@
     "eurusd",
     "ruestung"
    ],
-   "text": "Botschafter: USA planen LNG-Lieferungen für 45 Milliarden Dollar nach Europa +++ Rüstungsunternehmen Quantum Systems bekommt neuen Chef +++ Helaba trennt sich überraschend von Risikochefin +++ alle Neuigkeiten im Unternehmen-Liveblog",
+   "text": "Botschafter: USA planen LNG-Lieferungen für 45 Milliarden Dollar nach Europa +++ Rüstungsunternehmen Quantum Systems bekommt neuen Chef +++ alle Neuigkeiten im Unternehmen-Liveblog",
    "sprache": "de"
   },
   {
@@ -996,54 +1029,16 @@
    "maerkte": [],
    "text": "Der Schauspieler und Regisseur hat das US-Kino über Jahrzehnte geprägt. Bei ihrem ersten persönlichen Treffen lassen Trump und Eisenkot das weitere militärische Vorgehen gegen den Iran offen. Der DW-Nachrichtenüberblick.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/usa-treffen-trump-eisenkot-100.html",
-   "titel": "Auf Eisenkot warten nach Besuch bei Trump weitere Herausforderungen",
-   "link": "https://www.tagesschau.de/ausland/amerika/usa-treffen-trump-eisenkot-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-23T07:39:06.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Der US-Präsident hat Israels neuen Premier freundlich empfangen, will die Militärhilfe aber einstellen. Eisenkot nennt Trump den besten Freund seines Landes. Aber auch die Demokraten will er nicht verprellen. Von Anne Schneider.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-iran-verbaute-offenbar-nvidia-chips-in-drohnen/100136895.html",
-   "titel": "+++ Nahost-Konflikt +++: Iran verbaute offenbar Nvidia-Chips in Drohnen",
-   "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-iran-verbaute-offenbar-nvidia-chips-in-drohnen/100136895.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-23T07:26:17.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "halbleiter"
-   ],
-   "text": "Chaos in Beirut – Hisbollah-Anhänger blockieren Straßen +++ Israel bereit zu Dialog über Syrien +++ Trump und Eisenkot: Vorerst kein Plan für neue Militäraktion gegen Iran +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-weihnachtsrally-100.html",
-   "titel": "Gute Chance auf weitere Kursgewinne",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-weihnachtsrally-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-23T06:41:45.000Z",
-   "kategorie": "handel",
-   "maerkte": [
-    "halbleiter",
-    "aktien"
-   ],
-   "text": "Am letzten Handelstag der Woche bleibt dem DAX die Chance auf eine Fortsetzung der Weihnachtsrally. Die Sorge um striktere Exportkontrollen der USA bleibt im Hintergrund.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 10,
+  "tagesschau": 11,
   "DW": 11,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 8,
   "Handelsblatt": 6,
   "BBC World": 6,
-  "NYT World": 19,
+  "NYT World": 18,
   "EIA Today in Energy": 0
  }
 }
