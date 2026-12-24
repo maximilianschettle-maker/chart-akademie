@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-24T04:24:16.316Z",
+ "lastUpdated": "2026-12-24T06:24:27.234Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html",
+   "titel": "Außenhandel: USA und China verlängern Pause im Zollstreit",
+   "link": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-24T05:26:01.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Die USA und China verlängern die Pause im Zoll- und Handelsstreit. Nachdem US-Präsident Trump dies ankündigt hatte, bestätigte China später, dass der sogenannte Handelsfrieden bis zum 10. Juli kommenden Jahres dauern soll.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c9m228j70d4go",
+   "titel": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+   "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-24T05:21:40.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/suv-boom-in-deutschland-erstmals-ueber-eine-million-neuzulassungen-accg-201803775.html",
    "titel": "Neuzulassungen: Mehr als eine Million neue SUVs auf deutschen Straßen",
@@ -23,17 +45,6 @@
    "maerkte": [],
    "text": "On Wednesday, the State Department announced the visa revocations of 20 politicians, including four hopefuls for the 2027 presidential elections.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html",
-   "titel": "USA kündigen weitere Pause im Handelsstreit mit China an",
-   "link": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-24T00:57:06.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Die USA verlängern die Pause im Zoll- und Handelsstreit mit China. US-Präsident Trump kündigte an, dass der sogenannte Handelsfrieden nun bis zum 10. Juli kommenden Jahres dauern soll. Das sei mit China vereinbart worden.",
-   "sprache": "de"
   },
   {
    "id": "https://www.tagesschau.de/ausland/usa-china-handelsstreit-122.html",
@@ -1018,19 +1029,6 @@
    "maerkte": [],
    "text": "Treffen zwischen Trump und Eisenkot hat begonnen +++ Armee tötet 16-jährigen Palästinenser nach Sprengsatzwurf +++ Der Newsblog.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-ernennt-neuen-ukrainischen-botschafter-in-den-usa/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Selenskyj ernennt neuen ukrainischen Botschafter in den USA",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-ernennt-neuen-ukrainischen-botschafter-in-den-usa/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-22T13:35:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "eurusd"
-   ],
-   "text": "EU zahlt der Ukraine fast zehn Milliarden Euro aus +++ Sechs Tote bei russischen Angriffen in Donezk +++ Russland: Verdächtigung wegen Explosionen in serbischer Sprengstofffabrik haltlos +++ Der Newsblog.",
-   "sprache": "en"
   }
  ],
  "quellen": {
