@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-24T11:24:15.451Z",
+ "lastUpdated": "2026-12-24T11:40:44.995Z",
  "eintraege": [
+  {
+   "id": "https://www.dw.com/de/mindestens-25-bergleute-in-bolivien-aus-goldmine-gerettet/a-80291908",
+   "titel": "Mindestens 25 Bergleute in Bolivien aus Goldmine gerettet",
+   "link": "https://www.dw.com/de/mindestens-25-bergleute-in-bolivien-aus-goldmine-gerettet/a-80291908?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-24T11:34:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Wie der Verteidigungsminister des südamerikanischen Landes, Ernesto Justiniano, mitteilte, war die Mine nach heftigen Regenfällen überflutet worden. Bei der Rettungsaktion kamen auch Taucher zum Einsatz.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/russlands-wirtschaft-stagniert-putin-spart-nicht-am-krieg-accg-201795107.html",
    "titel": "Russische Stagnation: Putin spart, aber nicht am Krieg",
@@ -1031,26 +1042,15 @@
    ],
    "text": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/technik/spacex-erstmals-beide-raketenstufen-bei-starship-test-aufgefangen/100279833.html",
-   "titel": "SpaceX: Erstmals beide Raketenstufen bei Starship-Test aufgefangen",
-   "link": "https://www.handelsblatt.com/technik/spacex-erstmals-beide-raketenstufen-bei-starship-test-aufgefangen/100279833.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-22T20:48:09.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Das Auffangen der Raketenteile ist ein zentraler Bestandteil von SpaceXs Bestrebungen, Raketen wiederzuverwenden. Elon Musks Raumfahrtunternehmen will mit der Rakete den Mars erreichen.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 7,
-  "DW": 9,
+  "DW": 10,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 8,
-  "Handelsblatt": 9,
-  "BBC World": 7,
+  "Handelsblatt": 8,
+  "BBC World": 6,
   "NYT World": 19,
   "EIA Today in Energy": 1
  }
