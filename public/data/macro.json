@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-23T13:33:49.148Z",
+  "lastUpdated": "2026-12-24T06:00:43.627Z",
   "quellen": {
     "fedZins": "live",
     "fedTermine": "live",
     "fedMeldungen": "live",
-    "ezbZins": "live",
+    "ezbZins": "alt",
     "ezbTermine": "live",
     "ezbMeldungen": "live"
   },
