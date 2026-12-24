@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-24T21:24:17.327Z",
+ "lastUpdated": "2026-12-24T22:24:12.334Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno",
+   "titel": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+   "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-24T20:56:02.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro",
+   "titel": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+   "link": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-24T19:53:56.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o",
    "titel": "Why talk of US military action against Cuba is growing",
@@ -11,6 +33,17 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
+   "titel": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+   "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-24T19:16:27.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
    "sprache": "en"
   },
   {
@@ -991,43 +1024,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Die entscheidenden Treffer waren das Ergebnis einer langen Vorbereitung: Um genau zu wissen, welche Punkte wie empfindlich sind, bauten Ingenieure Teile nach und simulierten Einschläge – mit Erfolg.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-russland-schickt-laut-ukraine-strategische-bomber-in-die-luft/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Russland schickt laut Ukraine strategische Bomber in die Luft: Angriff mit Marschflugkörpern droht",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-russland-schickt-laut-ukraine-strategische-bomber-in-die-luft/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-23T08:46:12.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "Russland: Schiff mit Rüstungsgütern in Ukraine angegriffen +++ Ballistische Raketen tauchen Kiew in Finsternis +++ Russische Flughäfen schränken zeitweise Betrieb ein +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/aerzte-ohne-grenzen-frau-paravanta-wie-haelt-man-es-aus-in-kriegsgebieten-zu-helfen-accg-201785031.html",
-   "titel": "Ärzte ohne Grenzen: Wie hält man es aus, in Kriegsgebieten zu helfen, Frau Parvanta?",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/aerzte-ohne-grenzen-frau-paravanta-wie-haelt-man-es-aus-in-kriegsgebieten-zu-helfen-accg-201785031.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-23T08:37:38.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Parnian Parvanta ist seit 2023 Vorstandsvorsitzende von Ärzte ohne Grenzen in Deutschland. Die Tage um Weihnachten haben für die größte unabhängige Organisation für medizinische Nothilfe eine ganz besondere Bedeutung.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-und-topix-asiatische-boersen-uneinheitlich-raetseln-um-us-exportbeschraenkungen/100279883.html",
-   "titel": "Nikkei und Topix: Asiatische Börsen uneinheitlich – US-Sanktionspläne setzen Tech-Werte unter Druck",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-und-topix-asiatische-boersen-uneinheitlich-raetseln-um-us-exportbeschraenkungen/100279883.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-23T08:15:24.000Z",
-   "kategorie": "handel",
-   "maerkte": [
-    "aktien"
-   ],
-   "text": "Es drohen schärfere Maßnahmen für US-Chipexporte nach Peking. In China sorgt zudem eine Rettungsaktion im Technologiesektor für Aufsehen.",
    "sprache": "de"
   }
  ],
