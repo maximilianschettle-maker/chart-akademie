@@ -1,7 +1,77 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-24T11:40:44.995Z",
+ "lastUpdated": "2026-12-24T12:24:28.288Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/hisbollah-proteste-weihnachten-100.html",
+   "titel": "Hisbollah kündigt Protestpause über Weihnachten an",
+   "link": "https://www.tagesschau.de/ausland/asien/hisbollah-proteste-weihnachten-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-24T12:20:31.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Seit Wochen mobilisiert die Hisbollah-Miliz im Libanon ihre Anhänger für Proteste und Blockadeaktionen und sorgt vor allem in Beirut für Chaos. Hintergrund ist ein Machtkampf mit der Regierung. Jetzt soll es zwei Tage ruhig bleiben.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
+   "titel": "Ukraine and European allies call for 48-hour truce to extend into January",
+   "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-24T12:14:10.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden-faz-200452404.html",
+   "titel": "Business-Ticker: Gericht verbietet Meta Verkauf von KI-Brillen in den Niederlanden",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden-faz-200452404.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-24T12:07:02.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "gas",
+    "eurusd",
+    "ruestung"
+   ],
+   "text": "Botschafter: USA planen LNG-Lieferungen für 45 Milliarden Dollar nach Europa +++ Rüstungsunternehmen Quantum Systems bekommt neuen Chef +++ Helaba trennt sich überraschend von Risikochefin +++ alle Neuigkeiten im Unternehmen-Liveblog",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
+   "titel": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+   "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-24T12:04:53.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-merz-fuer-ausweitung-der-weihnachtswaffenruhe-in-der-ukraine/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Merz für Ausweitung der Weihnachtswaffenruhe in der Ukraine",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-merz-fuer-ausweitung-der-weihnachtswaffenruhe-in-der-ukraine/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-24T12:00:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Selenskyj schlägt Verlängerung der Waffenruhe vor +++ Russland und Ukraine tauschen erneut Leichen getöteter Soldaten aus +++ Russland meldet einzelne Verstöße gegen Waffenruhe +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/forderungen-nach-ausweitung-der-waffenruhe-im-ukraine-krieg/a-80291928",
+   "titel": "Forderungen nach Ausweitung der Waffenruhe im Ukraine-Krieg",
+   "link": "https://www.dw.com/de/forderungen-nach-ausweitung-der-waffenruhe-im-ukraine-krieg/a-80291928?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-24T11:51:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Eigentlich sind nur drei kurze Feuerpausen über Weihnachten und den Jahrswechsel vereinbart. Doch der ukrainische Präsident Selenskyj und europäische Spitzenpolitiker wollen mehr, unter ihnen Kanzler Merz.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.dw.com/de/mindestens-25-bergleute-in-bolivien-aus-goldmine-gerettet/a-80291908",
    "titel": "Mindestens 25 Bergleute in Bolivien aus Goldmine gerettet",
@@ -34,17 +104,6 @@
    "maerkte": [],
    "text": "Die Waffenruhe in der Ukraine scheint bislang zu halten. Doch die zweitägige Feuerpause ist mehreren EU-Staatschefs zu kurz, darunter Kanzler Merz. Sie fordern, die Kämpfe für mindestens zwei Wochen auszusetzen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
-   "titel": "Ukraine and European allies call for 48-hour truce to extend into January",
-   "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-24T10:53:36.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
-   "sprache": "en"
   },
   {
    "id": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html",
@@ -255,17 +314,6 @@
    "maerkte": [],
    "text": "Die USA verlängern die Pause im Zoll- und Handelsstreit mit China. US-Präsident Trump kündigte an, dass der sogenannte Handelsfrieden nun bis zum 10. Juli kommenden Jahres dauern soll. Das sei mit China vereinbart worden.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
-   "titel": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-   "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-23T23:54:02.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/serbien-drohnen-als-ausloeser-fuer-explosionen-in-serbien-vermutet/100279995.html",
@@ -996,58 +1044,12 @@
    "maerkte": [],
    "text": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/israel-trump-trifft-eisenkot-in-mar-a-lago-vorerst-keine-plaene-fuer-iran-angriffe/100279847.html",
-   "titel": "Israel: Trump trifft Eisenkot in Mar-a-Lago – vorerst keine Pläne für Iran-Angriffe",
-   "link": "https://www.handelsblatt.com/politik/international/israel-trump-trifft-eisenkot-in-mar-a-lago-vorerst-keine-plaene-fuer-iran-angriffe/100279847.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-22T23:59:02.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die USA sind der wichtigste Verbündete Israels. Beim ersten persönlichen Gespräch zwischen Trump und Eisenkot dürfte nun der Iran ein wichtiges Thema sein.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
-   "titel": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-   "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-22T21:32:03.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/spacex-faengt-erstmals-beide-stufen-der-starship-rakete-wieder-auf-201800539.html",
-   "titel": "Nach Testflug: SpaceX fängt erstmals beide Stufen der Starship-Rakete ein",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/spacex-faengt-erstmals-beide-stufen-der-starship-rakete-wieder-auf-201800539.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-22T21:16:09.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "SpaceX hat bei einem Testflug erstmals beide Stufen der Starship-Rakete wieder eingefangen. Elon Musk spricht von einem „Durchbruch“.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
-   "titel": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
-   "link": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-22T21:00:05.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "halbleiter"
-   ],
-   "text": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 7,
-  "DW": 10,
-  "Spiegel Wirtschaft": 3,
+  "tagesschau": 8,
+  "DW": 11,
+  "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 8,
   "Handelsblatt": 8,
   "BBC World": 6,
