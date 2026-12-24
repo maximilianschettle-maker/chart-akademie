@@ -1,16 +1,27 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-23T23:24:10.705Z",
+ "lastUpdated": "2026-12-24T00:24:11.365Z",
  "eintraege": [
   {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-erste-von-drei-waffenruhen-im-ukraine-krieg-in-kraft/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Erste von drei Waffenruhen im Ukraine-Krieg in Kraft",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-erste-von-drei-waffenruhen-im-ukraine-krieg-in-kraft/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-24T21:16:00.000Z",
+   "id": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
+   "titel": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+   "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-23T23:54:02.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Selenskyj schlägt Trump längere Waffenruhe vor +++ Ukraine meldet Angriff auf Rot-Kreuz-Büros in Kiew +++ Finnische Luftwaffe schießt mutmaßliche Drohne ab +++ Der Newsblog.",
+   "text": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/serbien-drohnen-als-ausloeser-fuer-explosionen-in-serbien-vermutet/100279995.html",
+   "titel": "Serbien: Drohnen als Auslöser für Explosionen in serbischer Munitionsfabrik vermutet",
+   "link": "https://www.handelsblatt.com/politik/international/serbien-drohnen-als-ausloeser-fuer-explosionen-in-serbien-vermutet/100279995.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-23T23:32:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Westliche Geheimdienste sehen Hinweise auf russische Sabotage durch einen gezielten Drohnenangriff auf eine Munitionsfabrik bei Belgrad. Der Verdacht fällt auf den russischen Militärgeheimdienst GRU.",
    "sprache": "de"
   },
   {
@@ -22,6 +33,17 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "20 Menschen kamen bei schweren Explosionen in einer serbischen Sprengstofffabrik ums Leben, mehr als 1700 wurden verletzt. Westliche Geheimdienste haben einen Verdacht.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-erste-von-drei-waffenruhen-im-ukraine-krieg-in-kraft/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Erste von drei Waffenruhen im Ukraine-Krieg in Kraft",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-erste-von-drei-waffenruhen-im-ukraine-krieg-in-kraft/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-23T22:53:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "+++ Selenskyj schlägt Trump längere Waffenruhe vor +++ Geheimdienste vermuten offenbar russische Sabotage bei Explosionen in Serbien +++ Ukraine meldet Angriff auf Rot-Kreuz-Büros in Kiew +++ Der Newsblog.",
    "sprache": "en"
   },
   {
@@ -337,17 +359,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Immer wieder kommt es in den baltischen Staaten, aber auch in Finnland zu Luftraumverletzungen durch Drohnen. Nun hat die finnische Luftwaffe ein unbekanntes Flugobjekt verfolgt und abgewehrt. Woher es kam, ist noch unklar.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/serbien-drohnen-als-ausloeser-fuer-explosionen-in-serbien-vermutet/100279995.html",
-   "titel": "Serbien: Drohnen als Auslöser für Explosionen in serbischer Munitionsfabrik vermutet",
-   "link": "https://www.handelsblatt.com/politik/international/serbien-drohnen-als-ausloeser-fuer-explosionen-in-serbien-vermutet/100279995.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-23T13:33:34.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Westliche Geheimdienste sehen Hinweise auf einen gezielten Drohnenangriff auf die Munitionsfabrik bei Belgrad. Der Verdacht fällt auf den russischen Militärgeheimdienst GRU.",
    "sprache": "de"
   },
   {
@@ -1022,19 +1033,6 @@
    ],
    "text": "Die Vereinigten Staaten wollen ihre scharfen Exportkontrollen gegenüber China auch ihren Verbündeten aufzwingen. Brüssel muss ins Handeln kommen – und zwar schnell.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/trumpf-warum-deutschlands-ki-chips-von-einem-schwaben-abhaengen-accg-201712044.html",
-   "titel": "Trumpf: An diesem deutschen Unternehmen hängt die KI-Welt",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/trumpf-warum-deutschlands-ki-chips-von-einem-schwaben-abhaengen-accg-201712044.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-22T12:31:38.000Z",
-   "kategorie": "handel",
-   "maerkte": [
-    "halbleiter"
-   ],
-   "text": "Ohne den schwäbischen Maschinenbauer Trumpf gäbe es die stärksten Chips für die Künstliche Intelligenz nicht. Das bringt das Unternehmen in eine geopolitisch brisante Lage – wie auch die neuen US-Exportkontrollen zeigen.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1042,8 +1040,8 @@
   "DW": 9,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 6,
-  "Handelsblatt": 10,
-  "BBC World": 7,
+  "Handelsblatt": 8,
+  "BBC World": 8,
   "NYT World": 17,
   "EIA Today in Energy": 1
  }
