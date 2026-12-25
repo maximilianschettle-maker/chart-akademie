@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-25T18:24:17.301Z",
+ "lastUpdated": "2026-12-25T19:24:12.765Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html",
+   "titel": "EU: Sorgenvoller Blick auf viele Wahlen",
+   "link": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-25T19:21:23.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "In drei großen EU-Ländern wird 2027 gewählt - in Frankreich, Italien und Polen. In Brüssel stellt man sich darauf ein, dass EU-kritische Stimmen in den Wahlen gestärkt werden oder sich behaupten können. Von S. Fritz.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.spiegel.de/wirtschaft/rutger-bregman-wir-sollten-moralisch-gierig-sein-und-dabei-wie-banker-und-berater-vorgehen-a-b8bc2095-d7d1-43a0-9def-e4be8148950c",
+   "titel": "Rutger Bregman: »Wir sollten moralisch gierig sein. Und dabei wie Banker und Berater vorgehen«",
+   "link": "https://www.spiegel.de/wirtschaft/rutger-bregman-wir-sollten-moralisch-gierig-sein-und-dabei-wie-banker-und-berater-vorgehen-a-b8bc2095-d7d1-43a0-9def-e4be8148950c#ref=rss",
+   "quelle": "Spiegel Wirtschaft",
+   "zeit": "2026-12-25T19:05:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Ein Viertel der Angestellten in westlichen Ländern hält den eigenen Job für sinnlos. Bestsellerautor Rutger Bregman wirbt Toptalente bei Banken und Kanzleien ab – und lässt sie für Tierwohl und Tabakverbote kämpfen.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html",
    "titel": "Finnischer Grenzschutz: Abgeschossener Marschflugkörper stammt aus Russland",
@@ -1006,37 +1028,12 @@
    "maerkte": [],
    "text": "Amerika demonstriert seine Macht mit Sanktionen gegen den Internationalen Strafgerichtshof in Den Haag. Die Bank ABN Amro plant, aus Sorge vor Sanktionen Konten abzuwickeln. Nur die Politik kann hier gegenhalten.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/cyberangriff-auf-finanzdienstleister-paycenter-201803355.html",
-   "titel": "Branchenweite Attacke: Cyberangriff auf Finanzdienstleister Paycenter",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/cyberangriff-auf-finanzdienstleister-paycenter-201803355.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-23T17:18:44.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Das Unternehmen räumt eine „Betriebsunterbrechung“ ein und arbeite „mit Hochdruck“ an einer Lösung. Doch dahinter verbirgt sich mehr.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/unternehmen/start-ups/ruestung-mitgruender-von-quantum-systems-raeumt-position-als-co-chef/100280023.html",
-   "titel": "Rüstungsindustrie: Mitgründer von Quantum Systems räumt überraschend seine Position als Co-Chef",
-   "link": "https://www.handelsblatt.com/unternehmen/start-ups/ruestung-mitgruender-von-quantum-systems-raeumt-position-als-co-chef/100280023.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-23T17:14:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "ruestung",
-    "aktien"
-   ],
-   "text": "Drohnenpionier Florian Seibel gibt seinen Chefposten ab, wird aber den Vorsitz des Boards übernehmen. Sven Kruck führt den Münchner Börsenkandidaten ab Januar allein.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 16,
   "DW": 9,
-  "Spiegel Wirtschaft": 3,
+  "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 7,
   "Handelsblatt": 6,
   "BBC World": 10,
