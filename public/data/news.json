@@ -1,17 +1,28 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-25T21:24:15.659Z",
+ "lastUpdated": "2026-12-25T22:24:10.028Z",
  "eintraege": [
   {
    "id": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
    "titel": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
    "quelle": "BBC World",
-   "zeit": "2026-12-25T21:14:34.000Z",
+   "zeit": "2026-12-25T22:23:34.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html",
+   "titel": "Weihnachts-Waffenruhe im Ukraine-Krieg offiziell zu Ende",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-25T21:40:36.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Im Krieg gegen die Ukraine ist die befristete Weihnachts-Waffenruhe am Abend ausgelaufen. Die Feuerpause brachte dem Hinterland der Ukraine weitgehende Ruhe. Viele erlebten ein Weihnachtsfest ohne Angst vor Luftangriffen.",
+   "sprache": "de"
   },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/wie-die-huthi-rebellen-saudi-arabiens-zukunft-angreifen-accg-201782827.html",
@@ -1019,21 +1030,10 @@
    "maerkte": [],
    "text": "Ägypten bildet die ersten palästinensischen Rekruten für eine neue Polizei in Gaza aus. Doch wer darf dazugehören? Und kann die Truppe unabhängig arbeiten, solange die Entwaffnung der Hamas ungeklärt ist?",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/finanzen/banken-versicherungen/cyberbedrohung-mehrere-finanzfirmen-schraenken-vor-weihnachten-ihre-online-dienste-ein/100280031.html",
-   "titel": "Cyberbedrohung: Finanzfirmen schränken vor Weihnachten ihre Digitaldienste ein",
-   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/cyberbedrohung-mehrere-finanzfirmen-schraenken-vor-weihnachten-ihre-online-dienste-ein/100280031.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-23T19:13:34.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Bei Hanseatic Bank, Paycenter, Signal Iduna und Kontist sind Digitalangebote abgeschaltet – präventiv oder nach einem Vorfall. Behörden hatten vor KI-Angriffen über die Feiertage gewarnt.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 16,
+  "tagesschau": 17,
   "DW": 8,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 7,
