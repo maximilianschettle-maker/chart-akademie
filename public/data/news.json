@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-25T15:24:14.504Z",
+ "lastUpdated": "2026-12-25T16:24:29.222Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+   "titel": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+   "link": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-25T16:17:26.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
+   "titel": "Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’",
+   "link": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-25T15:50:06.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "During and after the Vatican’s Christmas Day Mass, Leo XIV highlighted the plight of children in war zones and warned about artificial intelligence.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/kupfer-2027-erst-rekorde-dann-crash-was-folgt-2027-fuer-den-kupferpreis/100273679.html",
    "titel": "Kupfer 2027: Erst Rekorde, dann Crash – was folgt 2027 für den Kupferpreis?",
@@ -25,6 +47,17 @@
    "maerkte": [],
    "text": "Bei Umfragen liegt der frühere Oberbefehlshaber Waleri Saluschnyj, bisher Botschafter in London, vorn. Nun kündigt er überraschend seine Rückkehr in die Ukraine an.",
    "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
+   "titel": "Why are tensions high between the US and Cuba right now?",
+   "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-25T14:55:53.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/ausland/europa/finnland-russische-rakete-100.html",
@@ -117,17 +150,6 @@
    "maerkte": [],
    "text": "Noch gilt die Waffenruhe zwischen Russland und der Ukraine für einige Stunden. Doch beide Kriegsparteien berichteten seit Beginn von Hunderten Verstößen gegen die Feuerpause. Aus der Ukraine werden auch Tote und Verletzte gemeldet.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
-   "titel": "Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’",
-   "link": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-25T11:54:42.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "During and after the Vatican’s Christmas Day Mass, Leo XIV highlighted the plight of children in war zones and warned about artificial intelligence.",
-   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/ausland/europa/papst-weihnachten-messe-100.html",
@@ -1009,38 +1031,16 @@
    "maerkte": [],
    "text": "A record-breaking El Niño and the war in Iran have devastated farmers in India’s agricultural hub of Maharashtra, driving many into deep debt and a mental health crisis.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero",
-   "titel": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-   "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-23T16:56:28.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cw200m0pekdro",
-   "titel": "Finland says unmanned object shot down after crossing eastern border with Russia",
-   "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-23T16:54:36.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 16,
+  "tagesschau": 15,
   "DW": 9,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 7,
   "Handelsblatt": 6,
-  "BBC World": 9,
-  "NYT World": 15,
+  "BBC World": 10,
+  "NYT World": 16,
   "EIA Today in Energy": 0
  }
 }
