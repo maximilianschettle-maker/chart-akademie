@@ -1,13 +1,24 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-25T16:24:29.222Z",
+ "lastUpdated": "2026-12-25T18:24:17.301Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html",
+   "titel": "Finnischer Grenzschutz: Abgeschossener Marschflugkörper stammt aus Russland",
+   "link": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-25T18:09:04.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Der über Finnland abgeschossene Marschflugkörper stammt nach Angaben des finnischen Grenzschutzes aus Russland. Sein Land sei militärisch nicht bedroht gewesen, der Vorfall sei aber äußerst ernst, sagte Präsident Stubb. Von Christian Stichl",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
    "titel": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
    "link": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-25T16:17:26.000Z",
+   "zeit": "2026-12-25T17:47:16.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.",
@@ -1020,27 +1031,16 @@
    ],
    "text": "Drohnenpionier Florian Seibel gibt seinen Chefposten ab, wird aber den Vorsitz des Boards übernehmen. Sven Kruck führt den Münchner Börsenkandidaten ab Januar allein.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/video/world/asia/100000011295555/india-farmer-suicide-drought-el-nino.html",
-   "titel": "War and Drought Escalate India’s Farmer Suicide Crisis",
-   "link": "https://www.nytimes.com/video/world/asia/100000011295555/india-farmer-suicide-drought-el-nino.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-23T16:56:57.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "A record-breaking El Niño and the war in Iran have devastated farmers in India’s agricultural hub of Maharashtra, driving many into deep debt and a mental health crisis.",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 15,
+  "tagesschau": 16,
   "DW": 9,
-  "Spiegel Wirtschaft": 4,
+  "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 7,
   "Handelsblatt": 6,
   "BBC World": 10,
-  "NYT World": 16,
+  "NYT World": 15,
   "EIA Today in Energy": 0
  }
 }
