@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-25T10:24:19.586Z",
+ "lastUpdated": "2026-12-25T11:24:31.637Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
+   "titel": "Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’",
+   "link": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-25T11:16:30.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "During and after the Vatican’s Christmas Day Mass, Leo XIV highlighted the plight of children in war zones and warned about artificial intelligence.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/papst-weihnachten-messe-100.html",
+   "titel": "Weihnachtspredigt vom Papst: Ein eindringlicher Appell für Menschenwürde",
+   "link": "https://www.tagesschau.de/ausland/europa/papst-weihnachten-messe-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-25T10:55:26.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Papst Leo XIV. sieht die Menschheit durch Kriege und Unrecht bedroht - aber auch durch Gefahren von Künstlicher Intelligenz. In seiner Weihnachtspredigt forderte er, Menschlichkeit als Maßstab zu nutzen - und nicht Effizienz.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
    "titel": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
@@ -1006,28 +1028,6 @@
    "maerkte": [],
    "text": "The presence of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.dw.com/de/ukraine-krieg-heftige-angriffe-kurz-vor-weihnachts-waffenruhe/a-80288142",
-   "titel": "Ukraine-Krieg: Heftige Angriffe kurz vor Weihnachts-Waffenruhe",
-   "link": "https://www.dw.com/de/ukraine-krieg-heftige-angriffe-kurz-vor-weihnachts-waffenruhe/a-80288142?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-23T14:22:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Russland und die Ukraine haben über Weihnachten und den Jahreswechsel drei Feuerpausen vereinbart. Kurz bevor die Waffen schweigen sollen, gibt es heftige gegenseitige Angriffe.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o",
-   "titel": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
-   "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-23T14:08:12.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
-   "sprache": "en"
   }
  ],
  "quellen": {
@@ -1035,9 +1035,9 @@
   "DW": 10,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 7,
-  "Handelsblatt": 5,
+  "Handelsblatt": 4,
   "BBC World": 8,
-  "NYT World": 15,
+  "NYT World": 16,
   "EIA Today in Energy": 0
  }
 }
