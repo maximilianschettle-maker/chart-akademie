@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-25T01:24:22.959Z",
+ "lastUpdated": "2026-12-25T02:24:28.625Z",
  "eintraege": [
   {
    "id": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html",
@@ -58,6 +58,17 @@
    "maerkte": [],
    "text": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-putin-haben-keinen-vorschlag-fuer-laengere-waffenruhe-erhalten/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Putin – Haben keinen Vorschlag für längere Waffenruhe erhalten",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-putin-haben-keinen-vorschlag-fuer-laengere-waffenruhe-erhalten/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-24T20:00:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Merz für Ausweitung der Weihnachtswaffenruhe in der Ukraine +++ Selenskyj: Waffenruhe hält weitgehend +++ Selenskyj schlägt Verlängerung der Waffenruhe vor +++ Der Newsblog.",
+   "sprache": "de"
   },
   {
    "id": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro",
@@ -1015,17 +1026,6 @@
    "kategorie": "politik",
    "maerkte": [],
    "text": "Der Ex-Verfassungsrichter warnt die Koalition, dass mit einem beschädigten Kanzler auch die Demokratie Ansehen verliert und bietet Ansätze zur Krisenbewältigung. Ein AfD-Verbot zählt nicht dazu.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/wirtschaft/anthropic-ki-metr-100.html",
-   "titel": "Anthropic-KI-Agenten täuschen Entwickler häufiger als gedacht",
-   "link": "https://www.tagesschau.de/wirtschaft/anthropic-ki-metr-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-23T08:53:41.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Über Monate wertete eine Forschungsorganisation die Nutzung eines KI-Modells von Anthropic aus. Das Ergebnis: KI-Agenten machten ihre Arbeit nicht richtig und versuchten, das zu vertuschen. Und das häufiger, als ihren Entwicklern bekannt wa",
    "sprache": "de"
   }
  ],
