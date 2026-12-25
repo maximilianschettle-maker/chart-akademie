@@ -1,7 +1,20 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-25T19:24:12.765Z",
+ "lastUpdated": "2026-12-25T20:24:14.923Z",
  "eintraege": [
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/wie-die-huthi-rebellen-saudi-arabiens-zukunft-angreifen-accg-201782827.html",
+   "titel": "Huthi-Beschuss: Angriffe auf die Zukunft Saudi-Arabiens",
+   "link": "https://www.faz.net/aktuell/wirtschaft/wie-die-huthi-rebellen-saudi-arabiens-zukunft-angreifen-accg-201782827.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-25T19:54:25.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "Kronprinz Muhammad Bin Salman will Saudi-Arabiens Wirtschaft unabhängig von Öl-Einnahmen machen. Der Konflikt mit dem Jemen fügt dem ambitionierten Zukunftsprojekt großen Schaden zu.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html",
    "titel": "EU: Sorgenvoller Blick auf viele Wahlen",
@@ -26,13 +39,13 @@
   },
   {
    "id": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html",
-   "titel": "Finnischer Grenzschutz: Abgeschossener Marschflugkörper stammt aus Russland",
+   "titel": "Finnischer Grenzschutz: \"Es handelt sich um einen russischen Marschflugkörper\"",
    "link": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html",
    "quelle": "tagesschau",
    "zeit": "2026-12-25T18:09:04.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Der über Finnland abgeschossene Marschflugkörper stammt nach Angaben des finnischen Grenzschutzes aus Russland. Sein Land sei militärisch nicht bedroht gewesen, der Vorfall sei aber äußerst ernst, sagte Präsident Stubb. Von Christian Stichl",
+   "text": "Nach Angaben des finnischen Grenzschutzes handelt es sich bei dem abgeschossenen Flugobjekt um einen russischen Marschflugkörper. Sein Land sei militärisch nicht bedroht gewesen, der Vorfall sei aber äußerst ernst, sagte Präsident Stubb. Vo",
    "sprache": "de"
   },
   {
@@ -129,7 +142,7 @@
   },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/irankrieg-und-energiepreise-warum-der-schock-glimpflicher-ausfiel-als-befuerchtet-accg-201791248.html",
-   "titel": "Irankrieg: Der große Energiepreis-Schock – und warum er doch nicht so schlimm war",
+   "titel": "Irankrieg: Warum der große Energiepreis-Schock doch nicht so schlimm war",
    "link": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/irankrieg-und-energiepreise-warum-der-schock-glimpflicher-ausfiel-als-befuerchtet-accg-201791248.html",
    "quelle": "FAZ Wirtschaft",
    "zeit": "2026-12-25T13:22:59.000Z",
@@ -148,7 +161,7 @@
    "zeit": "2026-12-25T13:03:48.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+   "text": "Both sides accused each other of violations but neither reported major strikes on the first of three short ceasefires.",
    "sprache": "en"
   },
   {
@@ -1017,27 +1030,16 @@
    "maerkte": [],
    "text": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/us-sanktionen-abn-amro-in-der-klemme-201802110.html",
-   "titel": "US-Sanktionen: Die Macht eines einzelnen Geldhauses reicht nicht aus",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/us-sanktionen-abn-amro-in-der-klemme-201802110.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-23T18:39:55.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Amerika demonstriert seine Macht mit Sanktionen gegen den Internationalen Strafgerichtshof in Den Haag. Die Bank ABN Amro plant, aus Sorge vor Sanktionen Konten abzuwickeln. Nur die Politik kann hier gegenhalten.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 16,
-  "DW": 9,
+  "DW": 8,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 7,
   "Handelsblatt": 6,
-  "BBC World": 10,
-  "NYT World": 15,
+  "BBC World": 9,
+  "NYT World": 14,
   "EIA Today in Energy": 0
  }
 }
