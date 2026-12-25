@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-25T14:24:13.033Z",
+ "lastUpdated": "2026-12-25T14:52:23.389Z",
  "eintraege": [
   {
    "id": "https://www.tagesschau.de/ausland/europa/finnland-russische-rakete-100.html",
@@ -125,10 +125,9 @@
    "kategorie": "energie",
    "maerkte": [
     "gas",
-    "eurusd",
-    "ruestung"
+    "eurusd"
    ],
-   "text": "Niederländisches Gericht verbietet Meta Verkauf von KI-Brillen +++ Botschafter: USA planen LNG-Lieferungen für 45 Milliarden Dollar nach Europa +++ Rüstungsunternehmen Quantum Systems bekommt neuen Chef +++ alle Neuigkeiten im Unternehmen-L",
+   "text": "Niederländisches Gericht verbietet Meta Verkauf von KI-Brillen +++ Botschafter: USA planen LNG-Lieferungen für 45 Milliarden Dollar nach Europa +++alle Neuigkeiten im Unternehmen-Liveblog",
    "sprache": "de"
   },
   {
@@ -139,7 +138,7 @@
    "zeit": "2026-12-25T08:51:54.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Russland: Autoverkehr auf Krim-Brücke rollt wieder +++ Putin: Haben keinen Vorschlag für längere Waffenruhe erhalten +++ Merz für Ausweitung der Weihnachtswaffenruhe in der Ukraine +++ Der Newsblog.",
+   "text": "US-Militär: Waffenruhe zwischen Russland und der Ukraine hält +++ Stubb: Finnland hat russische Rakete abgeschossen +++ Russland: Autoverkehr auf Krim-Brücke rollt wieder +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -1034,7 +1033,7 @@
  ],
  "quellen": {
   "tagesschau": 16,
-  "DW": 11,
+  "DW": 10,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 7,
   "Handelsblatt": 5,
