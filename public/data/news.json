@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-25T20:24:14.923Z",
+ "lastUpdated": "2026-12-25T20:38:15.122Z",
  "eintraege": [
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/wie-die-huthi-rebellen-saudi-arabiens-zukunft-angreifen-accg-201782827.html",
@@ -142,11 +142,11 @@
   },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/irankrieg-und-energiepreise-warum-der-schock-glimpflicher-ausfiel-als-befuerchtet-accg-201791248.html",
-   "titel": "Irankrieg: Warum der große Energiepreis-Schock doch nicht so schlimm war",
+   "titel": "Irankrieg: Energiepreis-Schock: Weniger schlimme Folgen als befürchtet",
    "link": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/irankrieg-und-energiepreise-warum-der-schock-glimpflicher-ausfiel-als-befuerchtet-accg-201791248.html",
    "quelle": "FAZ Wirtschaft",
    "zeit": "2026-12-25T13:22:59.000Z",
-   "kategorie": "konflikte",
+   "kategorie": "energie",
    "maerkte": [
     "oel"
    ],
