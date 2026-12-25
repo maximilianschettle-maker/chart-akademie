@@ -1,7 +1,31 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-25T14:52:23.389Z",
+ "lastUpdated": "2026-12-25T15:24:14.504Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/kupfer-2027-erst-rekorde-dann-crash-was-folgt-2027-fuer-den-kupferpreis/100273679.html",
+   "titel": "Kupfer 2027: Erst Rekorde, dann Crash – was folgt 2027 für den Kupferpreis?",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/kupfer-2027-erst-rekorde-dann-crash-was-folgt-2027-fuer-den-kupferpreis/100273679.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-25T15:00:24.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "aktien"
+   ],
+   "text": "Der KI-Hype trieb den Kupferpreis in neue Höhen, doch Ende des Jahres ließ die Euphorie nach. Warum die Preisschwäche ein guter Einstiegspunkt sein könnte. Ein Ausblick.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-krieg-fordert-dieser-kriegsheld-praesident-selenskyj-heraus/100279377.html",
+   "titel": "Künftige Wahlen: Fordert dieser ukrainische Kriegsheld Präsident Selenskyj heraus?",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-fordert-dieser-kriegsheld-praesident-selenskyj-heraus/100279377.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-25T14:56:55.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Bei Umfragen liegt der frühere Oberbefehlshaber Waleri Saluschnyj, bisher Botschafter in London, vorn. Nun kündigt er überraschend seine Rückkehr in die Ukraine an.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/europa/finnland-russische-rakete-100.html",
    "titel": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen",
@@ -1007,36 +1031,14 @@
    "maerkte": [],
    "text": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/asien/weihnachten-nazareth-100.html",
-   "titel": "Weihnachten in Nazareth - Zwischen Flucht und Hoffnung",
-   "link": "https://www.tagesschau.de/ausland/asien/weihnachten-nazareth-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-23T16:33:28.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Es sind stille Weihnachten in Nazareth. Drei Jahre Krieg haben Spuren hinterlassen. Doch in den Feiertagen bringen weihnachtliche Klänge die Menschen zusammen - über Sorgen, Religion und Unsicherheit hinweg. Von Bettina Meier.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/23/world/asia/kazuo-odachi-dead.html",
-   "titel": "Kazuo Odachi, Kamikaze Pilot Who Survived World War II, Dies at 99",
-   "link": "https://www.nytimes.com/2026/12/23/world/asia/kazuo-odachi-dead.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-23T16:31:44.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "As a teenager, he flew seven missions for Japan toward the end of the war. He later wrote a memoir about his “appointment with annihilation.”",
-   "sprache": "en"
   }
  ],
  "quellen": {
   "tagesschau": 16,
-  "DW": 10,
+  "DW": 9,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 7,
-  "Handelsblatt": 5,
+  "Handelsblatt": 6,
   "BBC World": 9,
   "NYT World": 15,
   "EIA Today in Energy": 0
