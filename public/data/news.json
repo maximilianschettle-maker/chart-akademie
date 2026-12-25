@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-25T20:38:15.122Z",
+ "lastUpdated": "2026-12-25T21:24:15.659Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+   "titel": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+   "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-25T21:14:34.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/wie-die-huthi-rebellen-saudi-arabiens-zukunft-angreifen-accg-201782827.html",
    "titel": "Huthi-Beschuss: Angriffe auf die Zukunft Saudi-Arabiens",
@@ -1019,17 +1030,6 @@
    "maerkte": [],
    "text": "Bei Hanseatic Bank, Paycenter, Signal Iduna und Kontist sind Digitalangebote abgeschaltet – präventiv oder nach einem Vorfall. Behörden hatten vor KI-Angriffen über die Feiertage gewarnt.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
-   "titel": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-   "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-23T18:43:15.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-   "sprache": "en"
   }
  ],
  "quellen": {
@@ -1038,8 +1038,8 @@
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 7,
   "Handelsblatt": 6,
-  "BBC World": 9,
-  "NYT World": 14,
+  "BBC World": 8,
+  "NYT World": 13,
   "EIA Today in Energy": 0
  }
 }
