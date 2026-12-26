@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-26T19:24:10.864Z",
+ "lastUpdated": "2026-12-26T20:24:16.812Z",
  "eintraege": [
   {
    "id": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
@@ -67,7 +67,7 @@
    "zeit": "2026-12-26T18:10:00.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Die finnische Luftwaffe hatte am Mittwoch eine mutmaßlich russische Rakete über dem Zentrum Finnlands abgeschossen. Nun gab es einen weiteren Zwischenfall über dem Baltikum.",
+   "text": "Die finnische Luftwaffe hatte am Mittwoch eine mutmaßlich russische Rakete über dem Zentrum Finnlands abgeschossen. Auch Polen meldet ähnliche Vorfälle.",
    "sprache": "de"
   },
   {
@@ -1024,8 +1024,8 @@
   }
  ],
  "quellen": {
-  "tagesschau": 18,
-  "DW": 8,
+  "tagesschau": 17,
+  "DW": 7,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 4,
   "Handelsblatt": 4,
