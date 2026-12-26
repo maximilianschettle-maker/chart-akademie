@@ -1,7 +1,51 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-26T16:24:14.699Z",
+ "lastUpdated": "2026-12-26T17:24:17.210Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
+   "titel": "Why are tensions high between the US and Cuba right now?",
+   "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-26T17:10:46.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html",
+   "titel": "Drohung gegen US-Botschaft: Machtprobe mit schwerbewaffneter Miliz im Irak",
+   "link": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-26T17:01:02.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die irakische Regierung will zahlreiche Milizen im Land entwaffnen. Der Konflikt mit einer der mächtigsten von ihnen spitzt sich zu. Die Kataib Hisbollah droht mit einem Angriff auf die US-Botschaft.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
+   "titel": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
+   "link": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-26T16:53:01.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The threat from Kataib Hezbollah escalated the armed group’s dispute with the United States and the Iraqi government, which has moved to disarm militias in the country.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo",
+   "titel": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+   "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-26T16:48:08.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
    "titel": "Selenskyj warnt vor neuen russischen Angriffen",
@@ -60,17 +104,6 @@
    ],
    "text": "Miliz Kataib Hisbollah warnt Anwohner nahe US-Botschaft in Bagdad +++ Irakische Miliz reklamiert Angriff auf Kuwait für sich +++ Iran meldet erneute Explosionen an Tankern +++ Der Newsblog.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo",
-   "titel": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-   "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-26T13:50:26.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-   "sprache": "en"
   },
   {
    "id": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
@@ -383,17 +416,6 @@
    "maerkte": [],
    "text": "Bei Umfragen liegt der frühere Oberbefehlshaber Waleri Saluschnyj, bisher Botschafter in London, vorn. Nun kündigt er überraschend seine Rückkehr in die Ukraine an.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
-   "titel": "Why are tensions high between the US and Cuba right now?",
-   "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-25T14:55:53.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/ausland/europa/finnland-russische-rakete-100.html",
@@ -999,28 +1021,6 @@
    "maerkte": [],
    "text": "In Moskaus Zentrum glitzert die Neujahrsdekoration, doch viele Schaufenster bleiben dunkel. Russlands Wirtschaft stagniert, doch am Krieg will Putin nicht sparen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-erste-von-drei-waffenruhen-in-kraft-usa-ueberwachen-feuerpause/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Erste von drei Waffenruhen in Kraft – USA überwachen Feuerpause",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-erste-von-drei-waffenruhen-in-kraft-usa-ueberwachen-feuerpause/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-24T10:27:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Selenskyj schlägt Verlängerung der Waffenruhe vor +++ Russland und Ukraine tauschen erneut Leichen getöteter Soldaten aus +++ Russland meldet einzelne Verstöße gegen Waffenruhe +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/24/world/americas/chile-mining-chuquicamata.html",
-   "titel": "The Chilean Mining Town Swallowed Up by Its Own Success",
-   "link": "https://www.nytimes.com/2026/12/24/world/americas/chile-mining-chuquicamata.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-24T10:00:12.000Z",
-   "kategorie": "energie",
-   "maerkte": [],
-   "text": "Chuquicamata was once a thriving town in the Atacama Desert. Now, half of it lies buried beneath a mountain of rocks extracted from a giant copper mine next door.",
-   "sprache": "en"
   }
  ],
  "quellen": {
@@ -1028,7 +1028,7 @@
   "DW": 8,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 5,
-  "Handelsblatt": 6,
+  "Handelsblatt": 4,
   "BBC World": 9,
   "NYT World": 15,
   "EIA Today in Energy": 0
