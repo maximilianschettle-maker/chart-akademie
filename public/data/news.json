@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-26T22:50:54.165Z",
+ "lastUpdated": "2026-12-26T23:24:17.648Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo",
+   "titel": "Beirut suspends all flights as protests block roads again after Christmas pause",
+   "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-26T23:03:13.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
    "titel": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
@@ -90,17 +101,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The threat from Kataib Hezbollah escalated the armed group’s dispute with the United States and the Iraqi government, which has moved to disarm militias in the country.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo",
-   "titel": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-   "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-26T18:27:47.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
    "sprache": "en"
   },
   {
