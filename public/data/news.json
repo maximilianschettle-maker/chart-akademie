@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-26T21:24:13.834Z",
+ "lastUpdated": "2026-12-26T22:24:11.917Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+   "titel": "Hezbollah's top military commander targeted in air strike, Israel says",
+   "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-26T21:38:10.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
    "titel": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
@@ -1006,17 +1017,6 @@
    "maerkte": [],
    "text": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo",
-   "titel": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
-   "link": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-24T12:22:55.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
-   "sprache": "en"
   }
  ],
  "quellen": {
@@ -1025,8 +1025,8 @@
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 4,
   "Handelsblatt": 4,
-  "BBC World": 10,
-  "NYT World": 15,
+  "BBC World": 11,
+  "NYT World": 14,
   "EIA Today in Energy": 0
  }
 }
