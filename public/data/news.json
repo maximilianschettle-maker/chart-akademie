@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-26T14:18:58.755Z",
+ "lastUpdated": "2026-12-26T14:24:17.817Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
+   "titel": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
+   "link": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-26T14:20:04.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-irak-versetzt-streitkraefte-in-hoechste-alarmbereitschaft/100136895.html",
    "titel": "+++ Nahost-Konflikt +++: Irak versetzt Sicherheits- und Streitkräfte in höchste Alarmbereitschaft",
@@ -126,17 +137,6 @@
    "maerkte": [],
    "text": "Die finnische Luftwaffe hatte am Mittwoch eine mutmaßlich russische Rakete über dem Zentrum Finnlands abgeschossen. Nun gab es einen weiteren Zwischenfall.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
-   "titel": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
-   "link": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-26T10:01:33.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages.",
-   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html",
