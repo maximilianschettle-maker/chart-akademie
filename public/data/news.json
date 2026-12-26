@@ -1,13 +1,24 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-26T14:24:17.817Z",
+ "lastUpdated": "2026-12-26T15:24:12.562Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
+   "titel": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+   "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-26T15:19:58.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
    "titel": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
    "link": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-26T14:20:04.000Z",
+   "zeit": "2026-12-26T14:20:05.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages.",
@@ -42,7 +53,7 @@
    "titel": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
    "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-26T13:11:01.000Z",
+   "zeit": "2026-12-26T13:11:02.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
@@ -181,17 +192,6 @@
    "maerkte": [],
    "text": "Bei einem Angriff der islamistischen Miliz Boko Haram im Tschad sind nach Militärangaben 56 Soldaten getötet worden. Bei den folgenden Gefechten nahe der Grenze zum Niger seien auch viele Mitglieder der Miliz getötet worden.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
-   "titel": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-   "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-26T08:34:20.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-ukraine-russischer-angriff-auf-kiew-nach-ende-der-waffenruhe/27982126.html",
@@ -1028,11 +1028,11 @@
  "quellen": {
   "tagesschau": 18,
   "DW": 8,
-  "Spiegel Wirtschaft": 4,
+  "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 5,
   "Handelsblatt": 6,
   "BBC World": 9,
-  "NYT World": 16,
+  "NYT World": 15,
   "EIA Today in Energy": 0
  }
 }
