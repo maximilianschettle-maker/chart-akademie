@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-26T18:56:43.558Z",
+ "lastUpdated": "2026-12-26T19:24:10.864Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
+   "titel": "Selenskyj warnt vor neuen russischen Angriffen",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-26T19:15:12.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert. Der ukrainische Präsident Selenskyj warnt nun vor weiteren massiven Angriffen in den letzten Tagen des Jahres - Russland sammele aktuell dafür Raketen an.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo",
+   "titel": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+   "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-26T19:03:59.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
    "titel": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
@@ -91,17 +113,6 @@
    "maerkte": [],
    "text": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
-   "titel": "Selenskyj warnt vor neuen russischen Angriffen",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-26T15:56:28.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert. Der ukrainische Präsident Selenskyj warnt nun vor weiteren massiven Angriffen in den letzten Tagen des Jahres - Russland sammele aktuell dafür Raketen an.",
-   "sprache": "de"
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
@@ -1010,17 +1021,6 @@
    ],
    "text": "Botschafter: USA planen LNG-Lieferungen für 45 Milliarden Dollar nach Europa +++ Rüstungsunternehmen Quantum Systems bekommt neuen Chef +++ alle Neuigkeiten im Unternehmen-Liveblog",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/forderungen-nach-ausweitung-der-waffenruhe-im-ukraine-krieg/a-80291928",
-   "titel": "Forderungen nach Ausweitung der Waffenruhe im Ukraine-Krieg",
-   "link": "https://www.dw.com/de/forderungen-nach-ausweitung-der-waffenruhe-im-ukraine-krieg/a-80291928?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-24T11:51:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Eigentlich sind nur drei kurze Feuerpausen über Weihnachten und den Jahrswechsel vereinbart. Doch der ukrainische Präsident Selenskyj und europäische Spitzenpolitiker wollen mehr, unter ihnen Kanzler Merz.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1029,7 +1029,7 @@
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 4,
   "Handelsblatt": 4,
-  "BBC World": 10,
+  "BBC World": 11,
   "NYT World": 15,
   "EIA Today in Energy": 0
  }
