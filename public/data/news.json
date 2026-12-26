@@ -1,7 +1,40 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-26T02:24:16.435Z",
+ "lastUpdated": "2026-12-26T03:24:14.657Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+   "titel": "Russia Hammers Kyiv Minutes After Cease-Fire Ends",
+   "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-26T02:52:16.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/chile-umweltverschmutzung-kupfermine-100.html",
+   "titel": "Chile schließt Kupfermine wegen Umweltzerstörung",
+   "link": "https://www.tagesschau.de/ausland/amerika/chile-umweltverschmutzung-kupfermine-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-26T02:51:34.000Z",
+   "kategorie": "energie",
+   "maerkte": [],
+   "text": "Chile fördert ein Viertel des weltweiten Kupfers. Doch aus der Mine eines britischen Bergbaukonzerns treten seit Wochen giftige Flüssigkeiten aus. Nun wurde sie geschlossen - und die Staatsanwaltschaft ermittelt gegen den Vorstand.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html",
+   "titel": "Ukraine: Gleich nach der Waffenruhe fallen wieder Bomben",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-26T02:50:56.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die kurze Waffenruhe in der Ukraine ist erst seit wenigen Stunden vorbei - und schon schlagen russische Raketen wieder in der Hauptstadt Kiew ein. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Bomben gegeben.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
    "titel": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
@@ -993,53 +1026,16 @@
    ],
    "text": "Die USA und China verlängern ihre Handelspause bis zum 10. Juli 2027. Zusätzliche Zölle und verschärfte Exportkontrollen bleiben vorerst ausgesetzt und die Länder gewinnen Zeit für weitere Verhandlungen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/zollstreit-handelsstreit-pause-zwischen-usa-und-china-bis-juli-2027-verlaengert/100280069.html",
-   "titel": "Zollstreit: Handelsstreit-Pause zwischen USA und China bis Juli 2027 verlängert",
-   "link": "https://www.handelsblatt.com/politik/international/zollstreit-handelsstreit-pause-zwischen-usa-und-china-bis-juli-2027-verlaengert/100280069.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-23T22:45:06.000Z",
-   "kategorie": "handel",
-   "maerkte": [
-    "halbleiter"
-   ],
-   "text": "Die USA und China verlängern ihre Handelspause um sechs Monate. Zusätzliche Zölle und verschärfte Exportkontrollen bleiben vorerst ausgesetzt und die Länder gewinnen Zeit für weitere Verhandlungen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/zollstreit-handelsstreit-pause-zwischen-usa-und-china-sechs-monate-verlaengert/100280069.html",
-   "titel": "Zollstreit: Handelsstreit-Pause zwischen USA und China sechs Monate verlängert",
-   "link": "https://www.handelsblatt.com/politik/international/zollstreit-handelsstreit-pause-zwischen-usa-und-china-sechs-monate-verlaengert/100280069.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-23T22:45:06.000Z",
-   "kategorie": "handel",
-   "maerkte": [
-    "halbleiter"
-   ],
-   "text": "Die USA und China verlängern ihre Handelspause bis Juli 2027. Zusätzliche Zölle und verschärfte Exportkontrollen bleiben vorerst ausgesetzt und die Länder gewinnen Zeit für weitere Verhandlungen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/usa-und-china-verlaengern-frist-im-zollstreit/30026990.html",
-   "titel": "+++ US-Zollpolitik +++: USA und China verlängern Frist im Zollstreit",
-   "link": "https://www.handelsblatt.com/politik/international/usa-und-china-verlaengern-frist-im-zollstreit/30026990.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-23T21:43:00.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Internationale Handelskammer erwartet trotz neuer US-Zolldrohung keine Eskalation +++ US-Online-Handel verzeichnet am „Black Friday“ kräftiges Umsatzplus +++ Der Newsblog.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 17,
+  "tagesschau": 18,
   "DW": 8,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 7,
   "Handelsblatt": 6,
   "BBC World": 8,
-  "NYT World": 14,
+  "NYT World": 15,
   "EIA Today in Energy": 0
  }
 }
