@@ -1,7 +1,31 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-26T13:24:32.498Z",
+ "lastUpdated": "2026-12-26T14:18:58.755Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-irak-versetzt-streitkraefte-in-hoechste-alarmbereitschaft/100136895.html",
+   "titel": "+++ Nahost-Konflikt +++: Irak versetzt Sicherheits- und Streitkräfte in höchste Alarmbereitschaft",
+   "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-irak-versetzt-streitkraefte-in-hoechste-alarmbereitschaft/100136895.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-26T14:16:47.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "Miliz Kataib Hisbollah warnt Anwohner nahe US-Botschaft in Bagdad +++ Irakische Miliz reklamiert Angriff auf Kuwait für sich +++ Iran meldet erneute Explosionen an Tankern +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo",
+   "titel": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+   "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-26T13:50:26.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
    "titel": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
@@ -21,7 +45,7 @@
    "zeit": "2026-12-26T13:05:14.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+   "text": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
    "sprache": "en"
   },
   {
@@ -999,40 +1023,15 @@
    ],
    "text": "Wärmepumpen werden trotz gekürzter Förderung immer beliebter. Es ist auch Angst, die viele Hausbesitzer zum Umstieg bewegt. Worauf Sie dabei unbedingt achten sollten.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-und-topix-asien-boersen-nach-verlaengertem-handelsabkommen-im-aufwind/100280118.html",
-   "titel": "Nikkei und Topix: Asien-Börsen nach verlängertem Handelsabkommen zwischen USA und China im Aufwind",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-und-topix-asien-boersen-nach-verlaengertem-handelsabkommen-im-aufwind/100280118.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-24T08:58:58.000Z",
-   "kategorie": "handel",
-   "maerkte": [
-    "halbleiter",
-    "aktien"
-   ],
-   "text": "Die verlängerte Zollpause zwischen den beiden Ländern stützt Asiens Börsen. China droht jedoch mit Exportkontrollen für Seltene Erden. Auto-Aktien reagieren derweil auf eine mögliche Allianz.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
-   "titel": "Russia Attacks Ukraine Ahead of Christmas Truce",
-   "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-24T08:58:13.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 19,
+  "tagesschau": 18,
   "DW": 8,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 5,
   "Handelsblatt": 6,
-  "BBC World": 8,
+  "BBC World": 9,
   "NYT World": 16,
   "EIA Today in Energy": 0
  }
