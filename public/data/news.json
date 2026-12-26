@@ -1,7 +1,64 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-26T11:24:12.018Z",
+ "lastUpdated": "2026-12-26T12:24:30.317Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+   "titel": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
+   "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-26T11:49:48.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "aktien"
+   ],
+   "text": "Right-wing supporters of Benjamin Netanyahu, the former prime minister, were expected to protest in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.dw.com/de/islamisten-miliz-boko-haram-t%C3%B6tet-viele-soldaten-im-tschad/a-80297793",
+   "titel": "Islamisten-Miliz Boko Haram tötet viele Soldaten im Tschad",
+   "link": "https://www.dw.com/de/islamisten-miliz-boko-haram-tötet-viele-soldaten-im-tschad/a-80297793?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-26T11:42:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Bei einem Angriff der Terrorgruppe Boko Haram im Tschad sind zahlreiche Soldaten getötet worden. Auch auf Seiten der Dschihadisten kamen viele Kämpfer ums Leben.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+   "titel": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+   "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-26T11:36:11.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/kuba-usa-kriegsschiff-100.html",
+   "titel": "Sorgen vor Militäreinsatz: US-Drohungen inmitten der Krise in Kuba",
+   "link": "https://www.tagesschau.de/ausland/amerika/kuba-usa-kriegsschiff-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-26T11:27:32.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Kommt es zu einem Militärschlag gegen Kuba? Präsident Trump deutete dies wiederholt an. Nun wurde vor der Küste ein Schiff der US-Marine gesichtet - das nährt Spekulationen. Die Menschen in Kuba haben aber andere Sorgen. Von A.Demmer und F.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/kuba-us-kriegsschiff-vor-kuba-us-militaer-haelt-sich-bedeckt/100280318.html",
+   "titel": "Kuba: US-Kriegsschiff vor Kuba – US-Militär hält sich bedeckt",
+   "link": "https://www.handelsblatt.com/politik/international/kuba-us-kriegsschiff-vor-kuba-us-militaer-haelt-sich-bedeckt/100280318.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-26T11:21:06.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "An Heiligabend beobachten Kreuzfahrt-Touristen ein Schiff der US-Marine vor Kuba – inmitten der Spannungen zwischen beiden Ländern weckt dies neue Spekulationen um Washingtons Pläne.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
    "titel": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
@@ -155,17 +212,6 @@
    "maerkte": [],
    "text": "Kaum ist die zwischen Russland und der Ukraine vereinbarte Weihnachtswaffenruhe beendet, nimmt Moskau wieder Kyjiw ins Visier. Die Feuerpause war ohnehin von Verstößen geprägt.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-   "titel": "Russia Hammers Kyiv Minutes After Cease-Fire Ends",
-   "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-26T02:52:16.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
-   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/ausland/amerika/chile-umweltverschmutzung-kupfermine-100.html",
@@ -978,63 +1024,16 @@
    "maerkte": [],
    "text": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/angriffe-bahn-mitarbeiter-zahlen-100.html",
-   "titel": "Mehr Angriffe auf Mitarbeiter der Deutschen Bahn",
-   "link": "https://www.tagesschau.de/inland/angriffe-bahn-mitarbeiter-zahlen-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-24T08:48:06.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Der gewaltsame Tod eines Zugbegleiters im Februar hatte bundesweit Entsetzen ausgelöst. Nun zeigen neue Zahlen der deutschen Bahn: Bis Oktober dieses Jahres hat es mehr Angriffe auf Bahn-Beschäftigte gegeben als im Vorjahreszeitraum.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/energie-usa-planen-offenbar-grosse-lng-lieferungen-nach-europa/100280121.html",
-   "titel": "Gasversorgung: USA planen offenbar LNG-Lieferungen für 45 Milliarden Dollar nach Europa",
-   "link": "https://www.handelsblatt.com/politik/deutschland/energie-usa-planen-offenbar-grosse-lng-lieferungen-nach-europa/100280121.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-24T08:47:10.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "gas",
-    "eurusd"
-   ],
-   "text": "Laut einem US-Botschafter wollen die USA russisches Flüssigerdgas in Europa ersetzen. Über Belgien sollen die Lieferungen auf den Kontinent gelangen. Doch sie müssen mit Konkurrenz rechnen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c9m228j70d4go",
-   "titel": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-   "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-24T08:44:03.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-der-ausblick-ist-duester-ukraine-faellt-in-die-rezession/100274160.html",
-   "titel": "Ukraine: „Der Ausblick ist düster“ – Ukraine fällt in die Rezession",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-der-ausblick-ist-duester-ukraine-faellt-in-die-rezession/100274160.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-24T08:30:04.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die russischen Angriffe treffen die ukrainische Wirtschaft hart. Ökonomen erwarten, dass sich die Krise im neuen Jahr noch verschärft. Nur ein Sektor wächst noch.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 18,
-  "DW": 8,
+  "tagesschau": 19,
+  "DW": 9,
   "Spiegel Wirtschaft": 4,
-  "FAZ Wirtschaft": 6,
+  "FAZ Wirtschaft": 5,
   "Handelsblatt": 7,
   "BBC World": 8,
-  "NYT World": 15,
+  "NYT World": 16,
   "EIA Today in Energy": 0
  }
 }
