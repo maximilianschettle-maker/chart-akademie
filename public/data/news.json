@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-26T00:24:09.754Z",
+ "lastUpdated": "2026-12-26T01:18:33.124Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+   "titel": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+   "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-26T01:15:47.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/22/world/europe/franco-freda-dead.html",
    "titel": "Franco Freda, Neo-Fascist Behind 1969 Milan Bank Bombing, Dies at 85",
@@ -11,17 +22,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "In a 30-year journey through the courts, he was convicted and acquitted several times in the attack, which killed 17 people and injured 88.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
-   "titel": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-   "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-25T23:21:36.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
    "sprache": "en"
   },
   {
@@ -264,6 +264,17 @@
     "eurusd"
    ],
    "text": "Niederländisches Gericht verbietet Meta Verkauf von KI-Brillen +++ Botschafter: USA planen LNG-Lieferungen für 45 Milliarden Dollar nach Europa +++alle Neuigkeiten im Unternehmen-Liveblog",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-weihnachts-waffenruhe-in-der-ukraine-beendet-kiew-erneut-unter-beschuss/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Weihnachts-Waffenruhe in der Ukraine beendet – zahlreiche Verstöße",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-weihnachts-waffenruhe-in-der-ukraine-beendet-kiew-erneut-unter-beschuss/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-25T08:51:54.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "US-Militär: Waffenruhe zwischen Russland und der Ukraine hält +++ Stubb: Finnland hat russische Rakete abgeschossen +++ Russland: Autoverkehr auf Krim-Brücke rollt wieder +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -1019,17 +1030,6 @@
    "maerkte": [],
    "text": "Internationale Handelskammer erwartet trotz neuer US-Zolldrohung keine Eskalation +++ US-Online-Handel verzeichnet am „Black Friday“ kräftiges Umsatzplus +++ Der Newsblog.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
-   "titel": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
-   "link": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-23T20:25:24.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict.",
-   "sprache": "en"
   }
  ],
  "quellen": {
