@@ -1,7 +1,51 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-26T08:24:17.176Z",
+ "lastUpdated": "2026-12-26T09:24:14.375Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html",
+   "titel": "Nach Ende der Waffenruhe: Ukraine meldet neue Angriffe auf Kiew",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-26T09:18:59.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Kurz nach dem Ende der Waffenruhe in der Ukraine hat Russland erneut angegriffen. In Kiew starb mindestens ein Mensch, weitere wurden verletzt. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Angriffe gegeben.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/versicherung-zu-knapp-kalkuliert-cyberversicherer-muessen-preise-erhoehen/100278511.html",
+   "titel": "Versicherung: Zu knapp kalkuliert – Cyberversicherer müssen Preise erhöhen",
+   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/versicherung-zu-knapp-kalkuliert-cyberversicherer-muessen-preise-erhoehen/100278511.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-26T09:01:36.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "KI-gestützte Angriffe treiben die Schadenzahlen in die Höhe. Das trifft die Cyberversicherer nach jahrelangen Preisrückgängen. Munich Re sieht dennoch „riesiges Wachstumspotenzial“.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/afrika/boko-haram-tschad-102.html",
+   "titel": "Viele Tote bei Gefechten mit Boko Haram im Tschad",
+   "link": "https://www.tagesschau.de/ausland/afrika/boko-haram-tschad-102.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-26T08:38:19.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Bei einem Angriff der islamistischen Miliz Boko Haram im Tschad sind nach Militärangaben 56 Soldaten getötet worden. Bei den folgenden Gefechten nahe der Grenze zum Niger seien auch viele Mitglieder der Miliz getötet worden.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
+   "titel": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+   "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-26T08:34:20.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-finnland-meldet-erneute-russische-luftraumverletzung/27982126.html",
    "titel": "+++ Ukraine-Krieg +++: Finnland meldet nach Raketenabschuss erneute russische Luftraumverletzung",
@@ -66,17 +110,6 @@
    "kategorie": "energie",
    "maerkte": [],
    "text": "Chile fördert ein Viertel des weltweiten Kupfers. Doch aus der Mine eines britischen Bergbaukonzerns treten seit Wochen giftige Flüssigkeiten aus. Nun wurde sie geschlossen - und die Staatsanwaltschaft ermittelt gegen den Vorstand.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html",
-   "titel": "Nach Ende der Waffenruhe: Ukraine meldet neue Angriffe auf Kiew",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-26T02:50:56.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die kurze Waffenruhe in der Ukraine ist erst seit wenigen Stunden vorbei - und schon schlagen russische Raketen wieder in der Hauptstadt Kiew ein. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Angriffe gegeben.",
    "sprache": "de"
   },
   {
@@ -991,48 +1024,15 @@
    "maerkte": [],
    "text": "Die USA verlängern die Pause im Zoll- und Handelsstreit mit China. US-Präsident Trump kündigte an, dass der sogenannte Handelsfrieden nun bis zum 10. Juli kommenden Jahres dauern soll. Das sei mit China vereinbart worden.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/serbien-drohnen-als-ausloeser-fuer-explosionen-in-serbien-vermutet/100279995.html",
-   "titel": "Serbien: Drohnen als Auslöser für Explosionen in serbischer Munitionsfabrik vermutet",
-   "link": "https://www.handelsblatt.com/politik/international/serbien-drohnen-als-ausloeser-fuer-explosionen-in-serbien-vermutet/100279995.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-23T23:32:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Westliche Geheimdienste sehen Hinweise auf russische Sabotage durch einen gezielten Drohnenangriff auf eine Munitionsfabrik bei Belgrad. Der Verdacht fällt auf den russischen Militärgeheimdienst GRU.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-krieg-geheimdienste-vermuten-offenbar-russische-sabotage-bei-explosionen-in-serbien/100280071.html",
-   "titel": "Ukraine-Krieg: Geheimdienste vermuten offenbar russische Sabotage bei Explosionen in Serbien",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-geheimdienste-vermuten-offenbar-russische-sabotage-bei-explosionen-in-serbien/100280071.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-23T23:12:48.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "20 Menschen kamen bei schweren Explosionen in einer serbischen Sprengstofffabrik ums Leben, mehr als 1700 wurden verletzt. Westliche Geheimdienste haben einen Verdacht.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-erste-von-drei-waffenruhen-im-ukraine-krieg-in-kraft/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Erste von drei Waffenruhen im Ukraine-Krieg in Kraft",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-erste-von-drei-waffenruhen-im-ukraine-krieg-in-kraft/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-23T22:53:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Selenskyj schlägt Trump längere Waffenruhe vor +++ Geheimdienste vermuten offenbar russische Sabotage bei Explosionen in Serbien +++ Ukraine meldet Angriff auf Rot-Kreuz-Büros in Kiew +++ Der Newsblog.",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 18,
+  "tagesschau": 19,
   "DW": 8,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 7,
-  "Handelsblatt": 6,
-  "BBC World": 6,
+  "Handelsblatt": 7,
+  "BBC World": 7,
   "NYT World": 15,
   "EIA Today in Energy": 0
  }
