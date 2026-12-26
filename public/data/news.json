@@ -1,7 +1,31 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-26T20:24:16.812Z",
+ "lastUpdated": "2026-12-26T21:24:13.834Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
+   "titel": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
+   "link": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-26T20:45:09.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Saturday’s deaths in Riyadh were the first since 12 people were killed and over 300 injured after the Iran-allied group struck the city’s international airport in October.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+   "titel": "Thousands Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
+   "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-26T20:26:42.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "aktien"
+   ],
+   "text": "Right-wing supporters of Benjamin Netanyahu, the former prime minister, protested in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
    "titel": "Selenskyj warnt vor neuen russischen Angriffen",
@@ -22,19 +46,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-   "titel": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
-   "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-26T18:51:35.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "aktien"
-   ],
-   "text": "Right-wing supporters of Benjamin Netanyahu, the former prime minister, protested in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.",
    "sprache": "en"
   },
   {
@@ -135,6 +146,17 @@
    "maerkte": [],
    "text": "In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-israel-meldet-toetung-von-hochrangigem-hisbollah-mitglied-im-libanon/100136895.html",
+   "titel": "+++ Nahost-Konflikt +++: Israel meldet Tötung von hochrangigem Hisbollah-Mitglied im Libanon",
+   "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-israel-meldet-toetung-von-hochrangigem-hisbollah-mitglied-im-libanon/100136895.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-26T14:16:47.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Irak versetzt Streitkräfte in höchste Alarmbereitschaft +++ Miliz Kataib Hisbollah warnt Anwohner nahe US-Botschaft in Bagdad +++ Irakische Miliz reklamiert Angriff auf Kuwait für sich +++ Der Newsblog.",
+   "sprache": "de"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-irak-versetzt-streitkraefte-in-hoechste-alarmbereitschaft/100136895.html",
@@ -995,41 +1017,15 @@
    "maerkte": [],
    "text": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/asien/hisbollah-proteste-weihnachten-100.html",
-   "titel": "Hisbollah kündigt Protestpause über Weihnachten an",
-   "link": "https://www.tagesschau.de/ausland/asien/hisbollah-proteste-weihnachten-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-24T12:20:31.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Seit Wochen mobilisiert die Hisbollah-Miliz im Libanon ihre Anhänger für Proteste und Blockadeaktionen und sorgt vor allem in Beirut für Chaos. Hintergrund ist ein Machtkampf mit der Regierung. Jetzt soll es zwei Tage ruhig bleiben.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden-faz-200452404.html",
-   "titel": "Business-Ticker: Gericht verbietet Meta Verkauf von KI-Brillen in den Niederlanden",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden-faz-200452404.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-24T12:07:02.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "gas",
-    "eurusd",
-    "ruestung"
-   ],
-   "text": "Botschafter: USA planen LNG-Lieferungen für 45 Milliarden Dollar nach Europa +++ Rüstungsunternehmen Quantum Systems bekommt neuen Chef +++ alle Neuigkeiten im Unternehmen-Liveblog",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 17,
+  "tagesschau": 16,
   "DW": 7,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 4,
   "Handelsblatt": 4,
-  "BBC World": 11,
+  "BBC World": 10,
   "NYT World": 15,
   "EIA Today in Energy": 0
  }
