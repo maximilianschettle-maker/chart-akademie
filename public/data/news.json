@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-26T07:22:34.904Z",
+ "lastUpdated": "2026-12-26T08:24:17.176Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-finnland-meldet-erneute-russische-luftraumverletzung/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Finnland meldet nach Raketenabschuss erneute russische Luftraumverletzung",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-finnland-meldet-erneute-russische-luftraumverletzung/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-26T07:34:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Kiew erneut unter Beschuss +++ US-Militär: Waffenruhe zwischen Russland und der Ukraine hält +++ Stubb: Finnland hat russische Rakete abgeschossen +++ Der Newsblog.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo",
    "titel": "Al Jazeera network banned from operating in Pakistan",
@@ -1013,22 +1024,11 @@
    "maerkte": [],
    "text": "Selenskyj schlägt Trump längere Waffenruhe vor +++ Geheimdienste vermuten offenbar russische Sabotage bei Explosionen in Serbien +++ Ukraine meldet Angriff auf Rot-Kreuz-Büros in Kiew +++ Der Newsblog.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-geheimdienste-vermuten-offenbar-russische-sabotage-bei-explosionen-in-serbien/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Geheimdienste vermuten offenbar russische Sabotage bei Explosionen in Serbien",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-geheimdienste-vermuten-offenbar-russische-sabotage-bei-explosionen-in-serbien/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-23T22:53:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Erste von drei Waffenruhen im Ukraine-Krieg in Kraft +++ Selenskyj schlägt Trump längere Waffenruhe vor +++ Ukraine meldet Angriff auf Rot-Kreuz-Büros in Kiew +++ Der Newsblog.",
-   "sprache": "en"
   }
  ],
  "quellen": {
   "tagesschau": 18,
-  "DW": 9,
+  "DW": 8,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 7,
   "Handelsblatt": 6,
