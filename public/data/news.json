@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-26T10:24:14.976Z",
+ "lastUpdated": "2026-12-26T11:24:12.018Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+   "titel": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+   "link": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-26T10:54:18.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Officials attributed the move to regulatory violations. It followed government criticism over how the news network covered a fatal attack on a mining project in Pakistan.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.dw.com/de/us-kriegsschiff-vor-kubas-k%C3%BCste-gesichtet/a-80297619",
+   "titel": "US-Kriegsschiff vor Kubas Küste gesichtet",
+   "link": "https://www.dw.com/de/us-kriegsschiff-vor-kubas-küste-gesichtet/a-80297619?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-26T10:36:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "US-Präsident Trump will in den kommenden Wochen über einen Militäreinsatz gegen den Karibikstaat entscheiden. Während Havanna seine Verteidigungsvorbereitungen intensiviert, warnt China die USA vor einer Eskalation.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/verteidigung-finnland-mutmassliche-luftraumverletzung-durch-russland/100280312.html",
    "titel": "Verteidigung: Finnland: Mutmaßliche Luftraumverletzung durch Russland",
@@ -12,17 +34,6 @@
    "maerkte": [],
    "text": "Die finnische Luftwaffe hatte am Mittwoch eine mutmaßlich russische Rakete über dem Zentrum Finnlands abgeschossen. Nun gab es einen weiteren Zwischenfall.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
-   "titel": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
-   "link": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-26T10:08:14.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Officials attributed the move to regulatory violations. It followed government criticism over how the news network covered a fatal attack on a mining project in Pakistan.",
-   "sprache": "en"
   },
   {
    "id": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
@@ -47,6 +58,17 @@
    "sprache": "en"
   },
   {
+   "id": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html",
+   "titel": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-26T09:18:59.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Kurz nach dem Ende der Waffenruhe in der Ukraine hat Russland erneut angegriffen. In Kiew starb mindestens ein Mensch, weitere wurden verletzt. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Angriffe gegeben.",
+   "sprache": "de"
+  },
+  {
    "id": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html",
    "titel": "Nach Ende der Waffenruhe: Ukraine meldet neue Angriffe auf Kiew",
    "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html",
@@ -59,7 +81,7 @@
   },
   {
    "id": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/versicherung-zu-knapp-kalkuliert-cyberversicherer-muessen-preise-erhoehen/100278511.html",
-   "titel": "Versicherung: Zu knapp kalkuliert – Cyberversicherer müssen Preise erhöhen",
+   "titel": "Versicherung: Wie die aktuelle Angriffswelle den Markt für Cyberversicherungen verändert",
    "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/versicherung-zu-knapp-kalkuliert-cyberversicherer-muessen-preise-erhoehen/100278511.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-26T09:01:36.000Z",
@@ -1003,34 +1025,10 @@
    "maerkte": [],
    "text": "Die russischen Angriffe treffen die ukrainische Wirtschaft hart. Ökonomen erwarten, dass sich die Krise im neuen Jahr noch verschärft. Nur ein Sektor wächst noch.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/usa-und-china-verl%C3%A4ngern-pause-im-zollstreit-um-sechs-monate/a-80290657",
-   "titel": "USA und China verlängern Pause im Zollstreit um sechs Monate",
-   "link": "https://www.dw.com/de/usa-und-china-verlängern-pause-im-zollstreit-um-sechs-monate/a-80290657?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-24T07:23:00.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Der Handelsstreit zwischen den beiden größten Volkswirtschaften war im April 2025 eskaliert. Damals überzogen sie sich gegenseitig mit Zusatzzöllen. Doch es zeichnet sich Entspannung ab.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/zollstreit-usa-und-china-verlaengern-pause-im-zollstreit-um-sechs-monate/100280069.html",
-   "titel": "Zollstreit: USA und China verlängern Pause im Zollstreit um sechs Monate",
-   "link": "https://www.handelsblatt.com/politik/international/zollstreit-usa-und-china-verlaengern-pause-im-zollstreit-um-sechs-monate/100280069.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-24T06:46:17.000Z",
-   "kategorie": "handel",
-   "maerkte": [
-    "halbleiter"
-   ],
-   "text": "Die USA und China verlängern ihre Handelspause bis zum 10. Juli 2027. Zusätzliche Zölle und verschärfte Exportkontrollen bleiben vorerst ausgesetzt und die Länder gewinnen Zeit für Verhandlungen.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 19,
+  "tagesschau": 18,
   "DW": 8,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 6,
