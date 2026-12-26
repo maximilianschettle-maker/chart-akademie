@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-26T22:24:11.917Z",
+ "lastUpdated": "2026-12-26T22:50:54.165Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+   "titel": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+   "link": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-26T22:27:05.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Officials attributed the move to regulatory violations. It followed government criticism over how the news network covered a fatal attack on a mining project in Pakistan.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
+   "titel": "Israel Targets Senior Hezbollah Leader in Lebanon",
+   "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-26T22:26:50.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The Israeli military said it had carried out a strike against Bilal Abu Issa, Hezbollah’s chief of staff. The militant group did not immediately comment.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
    "titel": "Hezbollah's top military commander targeted in air strike, Israel says",
@@ -225,17 +247,6 @@
    "maerkte": [],
    "text": "An Heiligabend beobachten Kreuzfahrt-Touristen ein Schiff der US-Marine vor Kuba – inmitten der Spannungen zwischen beiden Ländern weckt dies neue Spekulationen um Washingtons Pläne.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
-   "titel": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
-   "link": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-26T10:54:18.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Officials attributed the move to regulatory violations. It followed government criticism over how the news network covered a fatal attack on a mining project in Pakistan.",
-   "sprache": "en"
   },
   {
    "id": "https://www.dw.com/de/us-kriegsschiff-vor-kubas-k%C3%BCste-gesichtet/a-80297619",
@@ -1006,17 +1017,6 @@
    "maerkte": [],
    "text": "Selenskyj: Waffenruhe hält weitgehend +++ Selenskyj schlägt Verlängerung der Waffenruhe vor +++ Russland und Ukraine tauschen erneut Leichen getöteter Soldaten aus +++ Der Newsblog.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cw0779pndgngo",
-   "titel": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-   "link": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-24T12:35:23.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
-   "sprache": "en"
   }
  ],
  "quellen": {
@@ -1026,7 +1026,7 @@
   "FAZ Wirtschaft": 4,
   "Handelsblatt": 4,
   "BBC World": 11,
-  "NYT World": 14,
+  "NYT World": 15,
   "EIA Today in Energy": 0
  }
 }
