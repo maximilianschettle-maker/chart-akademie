@@ -1,7 +1,51 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-26T09:24:14.375Z",
+ "lastUpdated": "2026-12-26T10:24:14.976Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/international/verteidigung-finnland-mutmassliche-luftraumverletzung-durch-russland/100280312.html",
+   "titel": "Verteidigung: Finnland: Mutmaßliche Luftraumverletzung durch Russland",
+   "link": "https://www.handelsblatt.com/politik/international/verteidigung-finnland-mutmassliche-luftraumverletzung-durch-russland/100280312.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-26T10:11:35.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die finnische Luftwaffe hatte am Mittwoch eine mutmaßlich russische Rakete über dem Zentrum Finnlands abgeschossen. Nun gab es einen weiteren Zwischenfall.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+   "titel": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+   "link": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-26T10:08:14.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Officials attributed the move to regulatory violations. It followed government criticism over how the news network covered a fatal attack on a mining project in Pakistan.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
+   "titel": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
+   "link": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-26T10:01:33.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+   "titel": "Russia resumes strikes across Ukraine after ceasefire ends",
+   "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-26T09:35:19.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html",
    "titel": "Nach Ende der Waffenruhe: Ukraine meldet neue Angriffe auf Kiew",
@@ -47,6 +91,17 @@
    "sprache": "en"
   },
   {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-ukraine-russischer-angriff-auf-kiew-nach-ende-der-waffenruhe/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Ukraine: Russischer Angriff auf Kiew nach Ende der Weihnachtswaffenruhe",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-ukraine-russischer-angriff-auf-kiew-nach-ende-der-waffenruhe/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-26T07:34:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Finnland meldet erneute russische Luftraumverletzung +++ Melnyk: AfD vertritt in Deutschland Putins Interessen +++ Stubb: Finnland hat russische Rakete abgeschossen +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-finnland-meldet-erneute-russische-luftraumverletzung/27982126.html",
    "titel": "+++ Ukraine-Krieg +++: Finnland meldet nach Raketenabschuss erneute russische Luftraumverletzung",
    "link": "https://www.handelsblatt.com/politik/international/ukraine-finnland-meldet-erneute-russische-luftraumverletzung/27982126.html",
@@ -78,17 +133,6 @@
    "maerkte": [],
    "text": "Kaum ist die zwischen Russland und der Ukraine vereinbarte Weihnachtswaffenruhe beendet, nimmt Moskau wieder Kyjiw ins Visier. Die Feuerpause war ohnehin von Verstößen geprägt.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
-   "titel": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
-   "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-26T04:59:12.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
-   "sprache": "en"
   },
   {
    "id": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
@@ -349,6 +393,20 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Papst Leo XIV. sieht die Menschheit durch Kriege und Unrecht bedroht - aber auch durch Gefahren von Künstlicher Intelligenz. In seiner Weihnachtspredigt forderte er, Menschlichkeit als Maßstab zu nutzen - und nicht Effizienz.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-weniger-rabatt-auf-beliebte-e-autos-bei-neukauf-faz-200452404.html",
+   "titel": "Business-Ticker: Weniger Rabatt auf beliebte E-Autos bei Neukauf",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-weniger-rabatt-auf-beliebte-e-autos-bei-neukauf-faz-200452404.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-25T09:38:45.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "gas",
+    "eurusd"
+   ],
+   "text": "China setzt Touchscreens im Auto Grenzen +++ Niederländisches Gericht verbietet Meta Verkauf von KI-Brillen +++ Botschafter: USA planen LNG-Lieferungen für 45 Milliarden Dollar nach Europa +++ alle Neuigkeiten im Unternehmen-Liveblog",
    "sprache": "de"
   },
   {
@@ -969,70 +1027,15 @@
    ],
    "text": "Die USA und China verlängern ihre Handelspause bis zum 10. Juli 2027. Zusätzliche Zölle und verschärfte Exportkontrollen bleiben vorerst ausgesetzt und die Länder gewinnen Zeit für Verhandlungen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html",
-   "titel": "Außenhandel: USA und China verlängern Pause im Zollstreit",
-   "link": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-24T05:26:01.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Die USA und China verlängern die Pause im Zoll- und Handelsstreit. Nachdem US-Präsident Trump dies ankündigt hatte, bestätigte China später, dass der sogenannte Handelsfrieden bis zum 10. Juli kommenden Jahres dauern soll.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/suv-boom-in-deutschland-erstmals-ueber-eine-million-neuzulassungen-accg-201803775.html",
-   "titel": "Neuzulassungen: Mehr als eine Million neue SUVs auf deutschen Straßen",
-   "link": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/suv-boom-in-deutschland-erstmals-ueber-eine-million-neuzulassungen-accg-201803775.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-24T03:32:27.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Breit, schwer – und oft elektrisch angetrieben: Mehr als jeder dritte neu zugelassene Wagen war 2026 ein SUV. Der Trend dürfte anhalten.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/23/world/americas/guatemalan-politicians-visas-us.html",
-   "titel": "Trump Administration Pulls the Visas of Several Guatemalan Politicians",
-   "link": "https://www.nytimes.com/2026/12/23/world/americas/guatemalan-politicians-visas-us.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-24T01:19:48.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "On Wednesday, the State Department announced the visa revocations of 20 politicians, including four hopefuls for the 2027 presidential elections.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.dw.com/de/iran-und-usa-wie-geht-der-konflikt-2027-weiter/a-80253525",
-   "titel": "Iran und USA: Wie geht der Konflikt 2027 weiter?",
-   "link": "https://www.dw.com/de/iran-und-usa-wie-geht-der-konflikt-2027-weiter/a-80253525?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-24T01:00:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die USA und Israel wollen den Iran-Krieg zwar erstmal ruhen lassen. Allerdings ist im akuten Konflikt keine Lösung in Sicht. Teheran bereitet sich auf eine längere Konfrontation vor.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/usa-china-handelsstreit-122.html",
-   "titel": "USA kündigen weitere Pause im Handelsstreit mit China an",
-   "link": "https://www.tagesschau.de/ausland/usa-china-handelsstreit-122.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-24T00:57:06.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Die USA verlängern die Pause im Zoll- und Handelsstreit mit China. US-Präsident Trump kündigte an, dass der sogenannte Handelsfrieden nun bis zum 10. Juli kommenden Jahres dauern soll. Das sei mit China vereinbart worden.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 19,
   "DW": 8,
   "Spiegel Wirtschaft": 4,
-  "FAZ Wirtschaft": 7,
+  "FAZ Wirtschaft": 6,
   "Handelsblatt": 7,
-  "BBC World": 7,
+  "BBC World": 8,
   "NYT World": 15,
   "EIA Today in Energy": 0
  }
