@@ -1,6 +1,6 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-27T02:24:18.491Z",
+ "lastUpdated": "2026-12-27T02:40:16.043Z",
  "eintraege": [
   {
    "id": "https://www.tagesschau.de/ausland/europa/osze-vorsitz-102.html",
@@ -190,6 +190,17 @@
    "maerkte": [],
    "text": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/it-sicherheit-hackerangriff-auf-chaos-computer-club/100280328.html",
+   "titel": "IT-Sicherheit: Deutschlands bekannteste Hacker werden selbst zum Angriffsziel",
+   "link": "https://www.handelsblatt.com/politik/deutschland/it-sicherheit-hackerangriff-auf-chaos-computer-club/100280328.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-26T16:06:03.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Ein Unbekannter wollte offenbar Teilnehmer des bevorstehenden Hackerkongresses von einem Besuch abhalten. Die Veranstalter konnten den Versand von Zehntausenden Nachrichten verhindern.",
+   "sprache": "de"
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
@@ -1004,19 +1015,6 @@
    "maerkte": [],
    "text": "It follows calls by Ukrainian President Volodymyr Zelensky, backed by several European countries, for a longer ceasefire lasting until Orthodox Christmas in January.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-iran-zerstoert-us-seedrohne-in-strasse-von-hormus/100136895.html",
-   "titel": "+++ Nahost-Konflikt +++: Iran zerstört US-Seedrohne in Straße von Hormus",
-   "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-iran-zerstoert-us-seedrohne-in-strasse-von-hormus/100136895.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-24T13:08:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "Huthi melden Angriffe auf Saudi-Arabien +++ Israel nimmt Krypto-Geldbörsen ins Visier +++ Hisbollah kündigt Protest-Stopp über Weihnachten an +++ Der Newsblog.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1024,7 +1022,7 @@
   "DW": 6,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 4,
-  "Handelsblatt": 5,
+  "Handelsblatt": 6,
   "BBC World": 11,
   "NYT World": 14,
   "EIA Today in Energy": 0
