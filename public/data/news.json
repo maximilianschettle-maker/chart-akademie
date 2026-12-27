@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-27T10:24:16.671Z",
+ "lastUpdated": "2026-12-27T11:24:14.042Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/international/israel-eisenkot-greift-erstmals-hisbollah-an-generalstabschef-getoetet/100280350.html",
+   "titel": "Israel: Eisenkot greift erstmals die Hisbollah an – Generalstabschef der Miliz getötet",
+   "link": "https://www.handelsblatt.com/politik/international/israel-eisenkot-greift-erstmals-hisbollah-an-generalstabschef-getoetet/100280350.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-27T10:34:49.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Zum ersten Mal seit Juni vollzieht Israel einen Luftangriff auf das Gebiet rund um Beirut. Experten vermuten, dass die Hisbollah zurückschlägt. Auch innenpolitisch kommt es in Israel zu neuen Spannungen.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
    "titel": "Hisbollah bestätigt Tod eines Kommandeurs durch Israel",
@@ -11,17 +22,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Die Hisbollah-Miliz hat den Tod ihres Generalstabschefs Abu Issa bestätigt. Er sei bei einem israelischen Angriff getötet worden. Es war der erste Angriff Israels seit Monaten - und der erste unter der Führung des neuen Premiers Eisenkot.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/israel-eisenkot-greift-erstmals-hisbollah-an-generalstabschef-getoetet/100280350.html",
-   "titel": "Israel: Eisenkot greift erstmals die Hisbollah an – Generalstabschef der Miliz getötet",
-   "link": "https://www.handelsblatt.com/politik/international/israel-eisenkot-greift-erstmals-hisbollah-an-generalstabschef-getoetet/100280350.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-27T10:07:44.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Zum ersten Mal seit Juni vollzieht Israel einen Luftangriff auf das Gebiet rund um Beirut. Experten vermuten, dass die Hisbollah zurückschlägt. Auch innenpolitisch kommt es in Israel zu neuen Spannungen.",
    "sprache": "de"
   },
   {
