@@ -1,7 +1,51 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-27T20:24:25.534Z",
+ "lastUpdated": "2026-12-27T21:24:16.951Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html",
+   "titel": "Saicic gewinnt laut Prognose Serbiens Präsidentenwahl",
+   "link": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-27T21:09:58.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Vor zwei Monaten triumphierte die Studentenliste bei Serbiens Parlamentswahlen über Langzeitmachthaber Vucic. Nun hat ihr Kandidat offenbar auch die Wahl für das höchste Staatsamt gewonnen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
+   "titel": "Serbia's student-led movement declares victory in presidential election",
+   "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-27T21:08:48.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
+   "titel": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
+   "link": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-27T20:48:54.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/usa-wird-keine-kapitulation-geben-kuba-wartet-auf-trumps-angriff/100280412.html",
+   "titel": "USA: „Wird keine Kapitulation geben“ – Kuba wartet auf Trumps Angriff",
+   "link": "https://www.handelsblatt.com/politik/international/usa-wird-keine-kapitulation-geben-kuba-wartet-auf-trumps-angriff/100280412.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-27T20:28:23.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die USA planen offenbar einen Angriff auf Kubas Drohnenflotte und entsenden ein Kriegsschiff und Tankflugzeuge. US-Demokraten und einzelne Republikaner warnen Präsident Trump vor einer Eskalation.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-drohungen-100.html",
    "titel": "FAQ: Kommt es zu einer Eskalation zwischen den USA und Kuba?",
@@ -12,17 +56,6 @@
    "maerkte": [],
    "text": "Seit Monaten erhöht die Trump-Regierung den Druck auf die kubanische Führung. Nun haben die USA ihre militärische Präsenz in der Region offenbar weiter verstärkt. Was deutet auf einen Militäreinsatz hin? Was spricht dagegen?",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
-   "titel": "Polls close in Serbia's election for new president weeks after Vučić ousted",
-   "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-27T20:01:39.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "The campaign has been overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured.",
-   "sprache": "en"
   },
   {
    "id": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html",
@@ -67,17 +100,6 @@
    "maerkte": [],
    "text": "An attack on a Russian plant came as Ukraine has been pushing hard to develop its own ballistic missiles and narrow a gap with Russia.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/usa-wird-keine-kapitulation-geben-kuba-wartet-auf-trumps-angriff/100280412.html",
-   "titel": "USA: „Wird keine Kapitulation geben“ – Kuba wartet auf Trumps Angriff",
-   "link": "https://www.handelsblatt.com/politik/international/usa-wird-keine-kapitulation-geben-kuba-wartet-auf-trumps-angriff/100280412.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-27T17:54:59.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die USA planen offenbar einen Angriff auf Kubas Drohnenflotte und entsenden ein Kriegsschiff und Tankflugzeuge. Die US-Demokraten warnen Präsident Trump vor einer Eskalation.",
-   "sprache": "de"
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
@@ -144,17 +166,6 @@
    "maerkte": [],
    "text": "Der \"Eiserne Felix\" war einer der gefürchtetsten Männer der frühen Sowjetunion. Dserschinskis Geheimpolizei verfolgte, folterte und ermordete. Jetzt soll seine 1991 gestürzte Statue wieder an ihren alten Platz in Moskau zurückkehren. Von S.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
-   "titel": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
-   "link": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-27T15:36:36.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn.",
-   "sprache": "en"
   },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/iceye-destinus-uforce-das-sind-europas-wichtigste-ruestungs-einhoerner-accg-201785848.html",
@@ -999,17 +1010,6 @@
     "eurusd"
    ],
    "text": "Niederländisches Gericht verbietet Meta Verkauf von KI-Brillen +++ Botschafter: USA planen LNG-Lieferungen für 45 Milliarden Dollar nach Europa +++alle Neuigkeiten im Unternehmen-Liveblog",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-weihnachts-waffenruhe-in-der-ukraine-beendet-kiew-erneut-unter-beschuss/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Weihnachts-Waffenruhe in der Ukraine beendet – zahlreiche Verstöße",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-weihnachts-waffenruhe-in-der-ukraine-beendet-kiew-erneut-unter-beschuss/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-25T08:51:54.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "US-Militär: Waffenruhe zwischen Russland und der Ukraine hält +++ Stubb: Finnland hat russische Rakete abgeschossen +++ Russland: Autoverkehr auf Krim-Brücke rollt wieder +++ Der Newsblog.",
    "sprache": "de"
   }
  ],
