@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-27T05:24:10.356Z",
+ "lastUpdated": "2026-12-27T06:24:11.964Z",
  "eintraege": [
+  {
+   "id": "https://www.spiegel.de/wirtschaft/rente-reformstau-in-berlin-warum-die-fruehrente-zum-endgegner-wird-a-c42dc8ed-ae43-48ce-93a0-e675db8e433d",
+   "titel": "Rente: Reformstau in Berlin – warum die Frührente zum Fluch wird",
+   "link": "https://www.spiegel.de/wirtschaft/rente-reformstau-in-berlin-warum-die-fruehrente-zum-endgegner-wird-a-c42dc8ed-ae43-48ce-93a0-e675db8e433d#ref=rss",
+   "quelle": "Spiegel Wirtschaft",
+   "zeit": "2026-12-27T05:40:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die abschlagsfreie Frührente ist eine Liebe der Deutschen gegen alle Vernunft. Das hat dieses Jahr mehr denn je verdeutlicht. Dabei wollte die schwarz-rote Koalition den Durchbruch schaffen. Beinahe wäre er ihr gelungen.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
    "titel": "Hezbollah's top military commander killed in Israeli air strike",
@@ -1004,23 +1015,12 @@
    "maerkte": [],
    "text": "Machtkämpfe am Horn von Afrika drohen, die Region zu erschüttern. Die Lage gleicht einem komplexen Schachspiel, bei dem der Krieg im Sudan den Nachbarstaat Äthiopien in einen größeren regionalen Konflikt hineinzieht.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/frankreich-wahl-melenchon-macht-weihnachten-zum-wahlkampf/100279481.html",
-   "titel": "Frankreich-Wahl: Mélenchon macht Weihnachten zum Wahlkampf",
-   "link": "https://www.handelsblatt.com/politik/international/frankreich-wahl-melenchon-macht-weihnachten-zum-wahlkampf/100279481.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-24T15:22:41.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Frankreichs Linke schickt junge Anhänger mit einer Broschüre an den Weihnachtstisch. Sie sollen Oma, Onkel und Schwester für Jean-Luc Mélenchon gewinnen. Auch die Konkurrenz nutzt das Fest.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 17,
   "DW": 6,
-  "Spiegel Wirtschaft": 3,
+  "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 3,
   "Handelsblatt": 6,
   "BBC World": 11,
