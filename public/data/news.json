@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-27T07:24:13.865Z",
+ "lastUpdated": "2026-12-27T08:24:21.782Z",
  "eintraege": [
+  {
+   "id": "https://www.dw.com/de/kuba-sieht-sich-f%C3%BCr-m%C3%B6glichen-us-milit%C3%A4reinsatz-gewappnet/a-80299737",
+   "titel": "Kuba sieht sich für möglichen US-Militäreinsatz gewappnet",
+   "link": "https://www.dw.com/de/kuba-sieht-sich-für-möglichen-us-militäreinsatz-gewappnet/a-80299737?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-27T08:13:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "US-Präsident Donald Trump will in den kommenden Wochen über ein militärisches Eingreifen in Kuba entscheiden. Unterdessen haben die US-Streitkräfte zahlreiche Tankflugzeuge in die Nähe des Inselstaates verlegt.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.dw.com/de/golfstaaten-immer-mehr-frauen-in-f%C3%BChrungspositionen/a-80088657",
    "titel": "Golfstaaten: Immer mehr Frauen in Führungspositionen",
@@ -76,7 +87,7 @@
    "zeit": "2026-12-27T04:03:54.000Z",
    "kategorie": "politik",
    "maerkte": [],
-   "text": "Nach dem Wahlsieg der Studentische Liste stehen die Zeichen in Serbien auf Reform. Heute wählt das Land auch einen neuen Staatspräsidenten. Auch hier ist der Kandidat der Studentischen Liste klarer Favorit. Von Oliver Soos.",
+   "text": "Nach dem Wahlsieg der Studentischen Liste stehen die Zeichen in Serbien auf Reform. Heute wählt das Land nun einen neuen Staatspräsidenten. Auch hier ist der Kandidat der Studentischen Liste klarer Favorit. Von Oliver Soos.",
    "sprache": "de"
   },
   {
@@ -265,7 +276,7 @@
    "zeit": "2026-12-26T16:06:03.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Ein Unbekannter wollte offenbar Teilnehmer des bevorstehenden Hackerkongresses von einem Besuch abhalten. Die Veranstalter konnten den Versand von Zehntausenden Nachrichten verhindern.",
+   "text": "Ein Unbekannter wollte offenbar Teilnehmer des bevorstehenden Hackerkongresses von einem Besuch abhalten. Die Veranstalter konnten aber den Versand von Zehntausenden Nachrichten verhindern.",
    "sprache": "de"
   },
   {
@@ -289,6 +300,17 @@
    "maerkte": [],
    "text": "In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-hochrangiges-hisbollah-mitglied-im-libanon-getoetet/100136895.html",
+   "titel": "+++ Nahost-Konflikt +++: Hochrangiges Hisbollah-Mitglied im Libanon getötet",
+   "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-hochrangiges-hisbollah-mitglied-im-libanon-getoetet/100136895.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-26T14:16:47.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Irak versetzt Streitkräfte in höchste Alarmbereitschaft +++ Miliz Kataib Hisbollah warnt Anwohner nahe US-Botschaft in Bagdad +++ Irakische Miliz reklamiert Angriff auf Kuwait für sich +++ Der Newsblog.",
+   "sprache": "de"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-israel-meldet-toetung-von-hochrangigem-hisbollah-mitglied-im-libanon/100136895.html",
@@ -993,33 +1015,11 @@
    "maerkte": [],
    "text": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
-   "titel": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-24T16:31:03.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die Waffenruhe zwischen Russland und der Ukraine wird offenbar weitgehend eingehalten, auch wenn beide Seiten Verstöße melden. Zwei Tage lang sollen die Kämpfe ruhen. Mehrere EU-Regierungschef fordern eine Verlängerung.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/westjordanland-bethlehem-wartet-seit-vier-weihnachten-auf-seine-touristen/100278085.html",
-   "titel": "Deep Read: Weihnachten in der heiligen Stadt – Bethlehem wartet seit vier Jahren auf seine Touristen",
-   "link": "https://www.handelsblatt.com/politik/international/westjordanland-bethlehem-wartet-seit-vier-weihnachten-auf-seine-touristen/100278085.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-24T16:13:18.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Seit 2023 bleiben die Touristen am Geburtsort Jesu aus. Hotels stehen leer, Reiseveranstalter kämpfen ums Überleben. Doch die Unternehmer geben die Hoffnung nicht auf.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 17,
-  "DW": 7,
+  "tagesschau": 16,
+  "DW": 8,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 2,
   "Handelsblatt": 6,
