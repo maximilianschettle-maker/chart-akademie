@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-26T23:24:17.648Z",
+ "lastUpdated": "2026-12-27T00:24:16.123Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
+   "titel": "Erstmals seit Monaten wieder israelischer Luftangriff nahe Beirut",
+   "link": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-26T23:53:19.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Der Luftangriff fand nur wenige Kilometer südlich der libanesischen Hauptstadt Beirut statt. Laut israelischer Armee galt er dem Stabschef der Hisbollah. Noch wurde der Tod des hochrangingen Mitglieds der Miliz aber nicht bestätigt.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo",
    "titel": "Beirut suspends all flights as protests block roads again after Christmas pause",
@@ -1006,21 +1017,10 @@
    "maerkte": [],
    "text": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-merz-fuer-ausweitung-der-weihnachtswaffenruhe-in-der-ukraine/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Merz für Ausweitung der Weihnachtswaffenruhe in der Ukraine",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-merz-fuer-ausweitung-der-weihnachtswaffenruhe-in-der-ukraine/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-24T12:45:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Selenskyj: Waffenruhe hält weitgehend +++ Selenskyj schlägt Verlängerung der Waffenruhe vor +++ Russland und Ukraine tauschen erneut Leichen getöteter Soldaten aus +++ Der Newsblog.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 16,
+  "tagesschau": 17,
   "DW": 7,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 4,
