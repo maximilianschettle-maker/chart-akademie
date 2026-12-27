@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-27T01:24:16.676Z",
+ "lastUpdated": "2026-12-27T02:24:18.491Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/osze-vorsitz-102.html",
+   "titel": "OSZE einigt sich auf Vorsitzstaaten für die kommenden vier Jahre",
+   "link": "https://www.tagesschau.de/ausland/europa/osze-vorsitz-102.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-27T01:45:48.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Ein Durchbruch kurz vor Jahresende: Die OSZE hat sich auf vier Staaten verständigt, die in den kommenden Jahren rotierend den Vorsitz der Organisation übernehmen. Die Einigung wäre fast am Streit über den Ukraine-Krieg gescheitert.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
    "titel": "Hezbollah's top military commander targeted in air strike, Israel says",
@@ -1006,21 +1017,10 @@
    ],
    "text": "Huthi melden Angriffe auf Saudi-Arabien +++ Israel nimmt Krypto-Geldbörsen ins Visier +++ Hisbollah kündigt Protest-Stopp über Weihnachten an +++ Der Newsblog.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html",
-   "titel": "EU-Staatschefs fordern Verlängerung der Waffenruhe in der Ukraine",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-24T13:02:08.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die Waffenruhe in der Ukraine scheint bislang zu halten. Doch die zweitägige Feuerpause ist mehreren EU-Staatschefs zu kurz, darunter Kanzler Merz. Sie fordern, die Kämpfe für mindestens zwei Wochen auszusetzen.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 17,
+  "tagesschau": 18,
   "DW": 6,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 4,
