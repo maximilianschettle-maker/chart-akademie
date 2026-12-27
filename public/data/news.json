@@ -1,7 +1,40 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-27T06:24:11.964Z",
+ "lastUpdated": "2026-12-27T07:24:13.865Z",
  "eintraege": [
+  {
+   "id": "https://www.dw.com/de/golfstaaten-immer-mehr-frauen-in-f%C3%BChrungspositionen/a-80088657",
+   "titel": "Golfstaaten: Immer mehr Frauen in Führungspositionen",
+   "link": "https://www.dw.com/de/golfstaaten-immer-mehr-frauen-in-führungspositionen/a-80088657?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-27T07:03:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Trotz monatelanger Spannungen in der Region und der wirtschaftlichen Folgen des Iran-Krieges können Unternehmerinnen in den Golfstaaten auf ein erfolgreiches Jahr zurückblicken. Was treibt ihren Erfolg an?",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
+   "titel": "Hisbollah bestätigt Tod eines Kommandeurs durch Israel",
+   "link": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-27T06:58:19.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Hisbollah-Miliz hat den Tod ihres Generalstabschefs Abu Issa bestätigt. Er sei bei einem israelischen Angriff getötet worden. Es war der erste Angriff Israels seit Monaten - und der erste unter der Führung des neuen Premiers Eisenkot.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+   "titel": "Hezbollah's top military commander killed in Israeli air strike",
+   "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-27T06:48:17.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.spiegel.de/wirtschaft/rente-reformstau-in-berlin-warum-die-fruehrente-zum-endgegner-wird-a-c42dc8ed-ae43-48ce-93a0-e675db8e433d",
    "titel": "Rente: Reformstau in Berlin – warum die Frührente zum Fluch wird",
@@ -12,17 +45,6 @@
    "maerkte": [],
    "text": "Die abschlagsfreie Frührente ist eine Liebe der Deutschen gegen alle Vernunft. Das hat dieses Jahr mehr denn je verdeutlicht. Dabei wollte die schwarz-rote Koalition den Durchbruch schaffen. Beinahe wäre er ihr gelungen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
-   "titel": "Hezbollah's top military commander killed in Israeli air strike",
-   "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-27T05:17:18.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-   "sprache": "en"
   },
   {
    "id": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
@@ -47,17 +69,6 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
-   "titel": "Erstmals seit Monaten wieder israelischer Luftangriff nahe Beirut",
-   "link": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-27T04:47:51.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Der israelische Luftangriff fand nur wenige Kilometer südlich der libanesischen Hauptstadt Beirut statt. Dabei wurde der Stabsschef der Hisbollah-Miliz getötet. Laut Israels Armee galt der Angriff gezielt dem Kommandeur.",
-   "sprache": "de"
-  },
-  {
    "id": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html",
    "titel": "Serbien wählt nach dem Rücktritt von Vucic einen neuen Präsidenten",
    "link": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html",
@@ -65,8 +76,19 @@
    "zeit": "2026-12-27T04:03:54.000Z",
    "kategorie": "politik",
    "maerkte": [],
-   "text": "Nach dem Wahlsieg der Studentische Liste stehen die Zeichen in Serbien auf Reform. Nun wählt das Land auch einen neuen Staatspräsidenten. Auch hier ist der Kandidat der Studentischen Liste klarer Favorit. Von Oliver Soos.",
+   "text": "Nach dem Wahlsieg der Studentische Liste stehen die Zeichen in Serbien auf Reform. Heute wählt das Land auch einen neuen Staatspräsidenten. Auch hier ist der Kandidat der Studentischen Liste klarer Favorit. Von Oliver Soos.",
    "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo",
+   "titel": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+   "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-27T02:07:06.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/ausland/europa/osze-vorsitz-102.html",
@@ -993,37 +1015,15 @@
    "maerkte": [],
    "text": "Seit 2023 bleiben die Touristen am Geburtsort Jesu aus. Hotels stehen leer, Reiseveranstalter kämpfen ums Überleben. Doch die Unternehmer geben die Hoffnung nicht auf.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html",
-   "titel": "The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On",
-   "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-24T15:47:46.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "A ballet based on the life of Mykola Leontovych, the composer of Ukraine’s most famous song, will premiere weeks after a Russian attack damaged Kyiv’s opera house and killed a member of the orchestra.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.dw.com/de/sudan-und-%C3%A4thiopien-droht-am-horn-von-afrika-ein-neuer-krieg/a-80281085",
-   "titel": "Sudan und Äthiopien: Droht am Horn von Afrika ein neuer Krieg?",
-   "link": "https://www.dw.com/de/sudan-und-äthiopien-droht-am-horn-von-afrika-ein-neuer-krieg/a-80281085?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-24T15:28:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Machtkämpfe am Horn von Afrika drohen, die Region zu erschüttern. Die Lage gleicht einem komplexen Schachspiel, bei dem der Krieg im Sudan den Nachbarstaat Äthiopien in einen größeren regionalen Konflikt hineinzieht.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 17,
-  "DW": 6,
+  "DW": 7,
   "Spiegel Wirtschaft": 4,
-  "FAZ Wirtschaft": 3,
+  "FAZ Wirtschaft": 2,
   "Handelsblatt": 6,
-  "BBC World": 11,
+  "BBC World": 12,
   "NYT World": 16,
   "EIA Today in Energy": 0
  }
