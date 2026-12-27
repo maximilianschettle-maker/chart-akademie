@@ -1,17 +1,28 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-27T21:24:16.951Z",
+ "lastUpdated": "2026-12-27T22:24:10.021Z",
  "eintraege": [
   {
    "id": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html",
    "titel": "Saicic gewinnt laut Prognose Serbiens Präsidentenwahl",
    "link": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html",
    "quelle": "tagesschau",
-   "zeit": "2026-12-27T21:09:58.000Z",
+   "zeit": "2026-12-27T21:56:32.000Z",
    "kategorie": "politik",
    "maerkte": [],
    "text": "Vor zwei Monaten triumphierte die Studentenliste bei Serbiens Parlamentswahlen über Langzeitmachthaber Vucic. Nun hat ihr Kandidat offenbar auch die Wahl für das höchste Staatsamt gewonnen.",
    "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
+   "titel": "Will Serbia’s New Government Take On Russia?",
+   "link": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-27T21:30:21.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "A Sunday election completed a tumultuous political transition, ushering in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
+   "sprache": "en"
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
@@ -110,17 +121,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
-   "titel": "Will Serbia’s New Government Take On Russia?",
-   "link": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-27T16:54:42.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "A Sunday election is likely to usher in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
    "sprache": "en"
   },
   {
