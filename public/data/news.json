@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-27T00:24:16.123Z",
+ "lastUpdated": "2026-12-27T01:24:16.676Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+   "titel": "Hezbollah's top military commander targeted in air strike, Israel says",
+   "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-27T00:38:41.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/krypto-hacker-erbeuten-firmengelder-bei-kryptoboerse-coinbase/100280358.html",
+   "titel": "Krypto: Hacker erbeuten Firmengelder bei Kryptobörse Coinbase",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/krypto-hacker-erbeuten-firmengelder-bei-kryptoboerse-coinbase/100280358.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-27T00:32:21.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Kundengelder seien von dem Angriff nicht betroffen, erklärt das Unternehmen. Man arbeite nun daran, das gestohlene Firmengeld zurückzuholen.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
    "titel": "Erstmals seit Monaten wieder israelischer Luftangriff nahe Beirut",
@@ -44,17 +66,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The Israeli military said it had carried out a strike against Bilal Abu Issa, Hezbollah’s chief of staff. The militant group did not immediately comment.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
-   "titel": "Hezbollah's top military commander targeted in air strike, Israel says",
-   "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-26T21:38:10.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
    "sprache": "en"
   },
   {
@@ -1006,27 +1017,16 @@
    "maerkte": [],
    "text": "Die Waffenruhe in der Ukraine scheint bislang zu halten. Doch die zweitägige Feuerpause ist mehreren EU-Staatschefs zu kurz, darunter Kanzler Merz. Sie fordern, die Kämpfe für mindestens zwei Wochen auszusetzen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
-   "titel": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-   "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-24T12:52:12.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-   "sprache": "en"
   }
  ],
  "quellen": {
   "tagesschau": 17,
-  "DW": 7,
+  "DW": 6,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 4,
-  "Handelsblatt": 4,
+  "Handelsblatt": 5,
   "BBC World": 11,
-  "NYT World": 15,
+  "NYT World": 14,
   "EIA Today in Energy": 0
  }
 }
