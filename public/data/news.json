@@ -1,7 +1,40 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-27T19:24:11.630Z",
+ "lastUpdated": "2026-12-27T20:24:25.534Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-drohungen-100.html",
+   "titel": "FAQ: Kommt es zu einer Eskalation zwischen den USA und Kuba?",
+   "link": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-drohungen-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-27T20:12:12.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Seit Monaten erhöht die Trump-Regierung den Druck auf die kubanische Führung. Nun haben die USA ihre militärische Präsenz in der Region offenbar weiter verstärkt. Was deutet auf einen Militäreinsatz hin? Was spricht dagegen?",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
+   "titel": "Polls close in Serbia's election for new president weeks after Vučić ousted",
+   "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-27T20:01:39.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "The campaign has been overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html",
+   "titel": "Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia",
+   "link": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-27T19:34:21.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The attack followed weeks of warnings about a military buildup by the Sudanese paramilitaries, known as the Rapid Support Forces, inside Ethiopia’s border.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
    "titel": "Erneut Tote bei russischen Angriffen in der Ukraine",
@@ -299,6 +332,17 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Trotz monatelanger Spannungen in der Region und der wirtschaftlichen Folgen des Iran-Krieges können Unternehmerinnen in den Golfstaaten auf ein erfolgreiches Jahr zurückblicken. Was treibt ihren Erfolg an?",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.spiegel.de/wirtschaft/rente-rueckschlag-bei-reformvorhaben-warum-die-fruehrente-zum-fluch-wird-a-c42dc8ed-ae43-48ce-93a0-e675db8e433d",
+   "titel": "Rente: Rückschlag bei Reformvorhaben – warum die Frührente zum Fluch wird",
+   "link": "https://www.spiegel.de/wirtschaft/rente-rueckschlag-bei-reformvorhaben-warum-die-fruehrente-zum-fluch-wird-a-c42dc8ed-ae43-48ce-93a0-e675db8e433d#ref=rss",
+   "quelle": "Spiegel Wirtschaft",
+   "zeit": "2026-12-27T05:40:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die abschlagsfreie Frührente ist eine Liebe der Deutschen gegen alle Vernunft. Das hat dieses Jahr mehr denn je verdeutlicht. Dabei wollte die schwarz-rote Koalition den Durchbruch schaffen. Beinahe wäre er ihr gelungen.",
    "sprache": "de"
   },
   {
@@ -967,60 +1011,16 @@
    "maerkte": [],
    "text": "US-Militär: Waffenruhe zwischen Russland und der Ukraine hält +++ Stubb: Finnland hat russische Rakete abgeschossen +++ Russland: Autoverkehr auf Krim-Brücke rollt wieder +++ Der Newsblog.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-weihnachts-waffenruhe-in-der-ukraine-beendet-zahlreiche-verstoesse/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Weihnachts-Waffenruhe in der Ukraine beendet – zahlreiche Verstöße",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-weihnachts-waffenruhe-in-der-ukraine-beendet-zahlreiche-verstoesse/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-25T08:51:54.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "US-Militär: Waffenruhe zwischen Russland und der Ukraine hält +++ Stubb: Finnland hat russische Rakete abgeschossen +++ Russland: Autoverkehr auf Krim-Brücke rollt wieder +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-ukrainisches-militaer-meldet-viele-gefechte-trotz-waffenruhe/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Ukrainisches Militär meldet viele Gefechte trotz Waffenruhe",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-ukrainisches-militaer-meldet-viele-gefechte-trotz-waffenruhe/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-25T08:51:54.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "US-Militär: Waffenruhe zwischen Russland und der Ukraine hält +++ Stubb: Finnland hat russische Rakete abgeschossen +++ Russland: Autoverkehr auf Krim-Brücke rollt wieder +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/china-kfw-chefvolkswirt-fordert-importquoten-und-zoelle-fuer-die-volksrepublik-a-88903e57-5ccb-4240-a076-26126db52233",
-   "titel": "China: KfW-Chefvolkswirt fordert Importquoten und Zölle für die Volksrepublik",
-   "link": "https://www.spiegel.de/wirtschaft/china-kfw-chefvolkswirt-fordert-importquoten-und-zoelle-fuer-die-volksrepublik-a-88903e57-5ccb-4240-a076-26126db52233#ref=rss",
-   "quelle": "Spiegel Wirtschaft",
-   "zeit": "2026-12-25T08:44:00.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Zölle oder Importquoten – die EU soll stärker gegen chinesische Waren zu Dumpingpreisen vorgehen, fordert der Chefvolkswirt der staatlichen Förderbank KfW. Europa müsse China auf Abstand halten.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html",
-   "titel": "Folgen von El Niño: Südamerika erwartet weitere Überschwemmungen",
-   "link": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-25T08:33:08.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Steigende Pegelstände, überflutete Straßen: In mehreren Ländern Südamerikas kämpfen die Menschen mit den Folgen verheerender Überschwemmungen. Es gibt zahlreiche Tote. In Paraguay wurde der Notstand ausgerufen.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 16,
+  "tagesschau": 17,
   "DW": 6,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 2,
   "Handelsblatt": 6,
   "BBC World": 10,
-  "NYT World": 15,
+  "NYT World": 16,
   "EIA Today in Energy": 0
  }
 }
