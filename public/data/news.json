@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-27T12:24:10.022Z",
+ "lastUpdated": "2026-12-27T13:24:12.291Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+   "titel": "Funeral procession taking place for Hezbollah commander killed in Israeli strike",
+   "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-27T12:53:59.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/verteidigung-finnland-und-polen-melden-mutmassliche-luftraumverletzungen-durch-russland/100280312.html",
+   "titel": "Verteidigung: Finnland und Polen melden mutmaßliche Luftraumverletzungen durch Russland",
+   "link": "https://www.handelsblatt.com/politik/international/verteidigung-finnland-und-polen-melden-mutmassliche-luftraumverletzungen-durch-russland/100280312.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-27T12:48:56.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die finnische Luftwaffe hatte am Mittwoch eine mutmaßlich russische Rakete über dem Zentrum Finnlands abgeschossen. Auch Polen meldet ähnliche Vorfälle.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o",
    "titel": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
@@ -157,17 +179,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
-   "titel": "Hezbollah's top military commander killed in Israeli air strike",
-   "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-27T06:48:17.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.spiegel.de/wirtschaft/rente-reformstau-in-berlin-warum-die-fruehrente-zum-endgegner-wird-a-c42dc8ed-ae43-48ce-93a0-e675db8e433d",
    "titel": "Rente: Reformstau in Berlin – warum die Frührente zum Fluch wird",
    "link": "https://www.spiegel.de/wirtschaft/rente-reformstau-in-berlin-warum-die-fruehrente-zum-endgegner-wird-a-c42dc8ed-ae43-48ce-93a0-e675db8e433d#ref=rss",
@@ -311,17 +322,6 @@
    "maerkte": [],
    "text": "The threat from Kataib Hezbollah escalated the armed group’s dispute with the United States and the Iraqi government, which has moved to disarm militias in the country.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/verteidigung-finnland-und-polen-melden-mutmassliche-luftraumverletzungen-durch-russland/100280312.html",
-   "titel": "Verteidigung: Finnland und Polen melden mutmaßliche Luftraumverletzungen durch Russland",
-   "link": "https://www.handelsblatt.com/politik/international/verteidigung-finnland-und-polen-melden-mutmassliche-luftraumverletzungen-durch-russland/100280312.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-26T18:10:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die finnische Luftwaffe hatte am Mittwoch eine mutmaßlich russische Rakete über dem Zentrum Finnlands abgeschossen. Auch Polen meldet ähnliche Vorfälle.",
-   "sprache": "de"
   },
   {
    "id": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
@@ -1018,7 +1018,7 @@
   }
  ],
  "quellen": {
-  "tagesschau": 17,
+  "tagesschau": 16,
   "DW": 8,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 1,
