@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-27T18:24:16.377Z",
+ "lastUpdated": "2026-12-27T19:24:11.630Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
+   "titel": "Erneut Tote bei russischen Angriffen in der Ukraine",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-27T19:19:57.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Bei erneuten Angriffen sind in der Ukraine mindestens zwölf Menschen ums Leben gekommen. Die Ukraine setzte Präsident Selenskyj zufolge erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet ein.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/europa/eisenkot-herzog-sicherheitsrat-100.html",
    "titel": "Sicherheitsrat Israels berät: Eisenkot und Herzog verurteilen Gewalt",
@@ -111,17 +122,6 @@
    "maerkte": [],
    "text": "Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
-   "titel": "Mindestens vier Tote bei russischen Angriffen in der Ukraine",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-27T15:19:49.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Bei erneuten Angriffen sind in der Ukraine mindestens vier Menschen ums Leben gekommen. Die Ukraine setzte Präsident Selenskyj zufolge erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet ein.",
-   "sprache": "de"
   },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/iceye-destinus-uforce-das-sind-europas-wichtigste-ruestungs-einhoerner-accg-201785848.html",
