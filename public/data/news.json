@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-27T02:40:16.043Z",
+ "lastUpdated": "2026-12-27T04:24:09.662Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html",
+   "titel": "Serbien wählt nach dem Rücktritt von Vucic einen neuen Präsidenten",
+   "link": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-27T04:03:54.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Nach dem Wahlsieg der Studentische Liste stehen die Zeichen in Serbien auf Reform. Nun wählt das Land auch einen neuen Staatspräsidenten. Auch hier ist der Kandidat der Studentischen Liste klarer Favorit. Von Oliver Soos.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/europa/osze-vorsitz-102.html",
    "titel": "OSZE einigt sich auf Vorsitzstaaten für die kommenden vier Jahre",
@@ -1004,24 +1015,13 @@
    "maerkte": [],
    "text": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo",
-   "titel": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
-   "link": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-24T13:22:27.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "It follows calls by Ukrainian President Volodymyr Zelensky, backed by several European countries, for a longer ceasefire lasting until Orthodox Christmas in January.",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 18,
+  "tagesschau": 17,
   "DW": 6,
   "Spiegel Wirtschaft": 3,
-  "FAZ Wirtschaft": 4,
+  "FAZ Wirtschaft": 3,
   "Handelsblatt": 6,
   "BBC World": 11,
   "NYT World": 14,
