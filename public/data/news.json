@@ -1,38 +1,109 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-28T08:24:21.010Z",
+ "lastUpdated": "2026-12-28T09:24:13.423Z",
  "eintraege": [
   {
    "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
    "titel": "Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba",
    "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
    "quelle": "NYT World",
-   "zeit": "2026-12-28T08:22:47.000Z",
+   "zeit": "2026-12-28T09:18:39.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "The president said American forces had destroyed a military facility and naval shipyard in Havana and warned of further attacks if Cuba retaliated. The extent of the damage was not immediately clear.",
+   "text": "The president said the attack targeted Cuba’s drone and missile program and warned of further strikes if Cuba retaliated. Mr. Trump told The New York Times that ground troops were not involved in the operation.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-100.html",
-   "titel": "US-Militär hat laut Trump Ziele in Kuba angegriffen",
-   "link": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-28T08:21:23.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Seit Tagen hatten sich die Zeichen für eine mögliche Eskalation verdichtet: Nun haben die USA laut Präsident Trump Kuba angegriffen. Im Hafen der Hauptstadt Havanna seien militärische Anlagen getroffen worden.",
-   "sprache": "de"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/usa-us-militaer-hat-kuba-angegriffen/100280550.html",
    "titel": "Raketen auf Havanna: Trump bestätigt Militärschlag: USA haben Kuba angegriffen",
    "link": "https://www.handelsblatt.com/politik/international/usa-us-militaer-hat-kuba-angegriffen/100280550.html",
    "quelle": "Handelsblatt",
-   "zeit": "2026-12-28T08:19:25.000Z",
+   "zeit": "2026-12-28T09:14:41.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Das US-Militär hat nach Angaben von Präsident Donald Trump Kuba angegriffen. Trump sprach von einem Präzisionsschlag auf eine Militärbasis und Werft im Hafen von Havanna.",
+   "text": "Das US-Militär hat nach Angaben von Präsident Donald Trump Kuba angegriffen. Trump sprach von Präzisionsschlägen auf eine Militärbasis und eine Werft im Hafen von Havanna.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/afrika/massaker-mosambik-kirche-100.html",
+   "titel": "Viele Tote bei Angriff auf Kirche in Mosambik",
+   "link": "https://www.tagesschau.de/ausland/afrika/massaker-mosambik-kirche-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-28T09:14:03.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Im Norden Mosambiks gibt es immer wieder Angriffe islamistischer Terroristen. Hunderttausende sind deshalb auf der Flucht. Jüngst sind in dem südostafrikanischen Land nun 34 Christen ermordet worden.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/usa-die-usa-werden-solche-waffen-in-reichweite-unserer-kuesten-nicht-dulden/29669594.html",
+   "titel": "+++ Newsblog USA +++: Hegseth zu Kuba: „Die USA werden solche Waffen in Reichweite unserer Küsten nicht dulden“",
+   "link": "https://www.handelsblatt.com/politik/international/usa-die-usa-werden-solche-waffen-in-reichweite-unserer-kuesten-nicht-dulden/29669594.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-28T09:14:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Kubas Vize-Außenminister: „Wir werden gewinnen!“ +++ SPD-Politiker: US-Angriff eklatanter Bruch des Völkerrechts +++ US-Luftfahrtbehörde sperrt kubanischen Luftraum +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/usa-starten-laut-trump-pr%C3%A4zisionsangriff-auf-kuba/a-80303578",
+   "titel": "USA starten laut Trump \"Präzisionsangriff\" auf Kuba",
+   "link": "https://www.dw.com/de/usa-starten-laut-trump-präzisionsangriff-auf-kuba/a-80303578?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-28T09:08:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Präsident Donald Trump hat seine Drohung wahr gemacht: Das US-Militär hat eine Militäranlage in Kuba angegriffen. Weitere Drohungen gegen den kommunistischen Karibikstaat stehen im Raum.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-weihnachten-100.html",
+   "titel": "Marktbericht: DAX tastet sich in Richtung Rekordhoch",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-weihnachten-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-28T09:05:55.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "aktien"
+   ],
+   "text": "Trotz der US-amerikanischen Angriffe auf Kuba ist der Deutsche Aktienindex mit leichten Gewinnen in den Tag gestartet. Damit setzt sich die vergangene Woche gestartete Jahresendrally weiter fort.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-100.html",
+   "titel": "US-Militär hat laut Trump Ziele in Kuba angegriffen",
+   "link": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-28T08:59:02.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Seit Tagen hatten sich die Zeichen für eine mögliche Eskalation verdichtet: Nun haben die USA laut Präsident Trump Kuba angegriffen. Im Hafen der Hauptstadt Havanna seien militärische Anlagen getroffen worden.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+   "titel": "Why has the US struck Cuba and what do we know so far?",
+   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-28T08:56:46.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-sechster-gewinntag-in-folge-dax-startet-erneut-im-plus/100280554.html",
+   "titel": "Dax aktuell: Sechster Gewinntag in Folge? Dax startet erneut im Plus",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-sechster-gewinntag-in-folge-dax-startet-erneut-im-plus/100280554.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-28T08:46:18.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "halbleiter",
+    "aktien"
+   ],
+   "text": "Der Angriff der USA auf Kuba, das umstrittene Chip-Gesetz, die Lage im Libanon: eine lange Liste an geopolitischen Unsicherheitsfaktoren. Doch zunächst setzt der Dax seine Gewinnserie fort.",
    "sprache": "de"
   },
   {
@@ -81,7 +152,7 @@
   },
   {
    "id": "https://www.spiegel.de/wirtschaft/trump-bezeichnet-us-notenbank-als-groessten-und-gefaehrlichsten-feind-der-usa-a-48356228-1ed3-4e9a-a891-5c19402fb5f5",
-   "titel": "Trump bezeichnet US-Notenbank als »größten und gefährlichsten Feind« der USA",
+   "titel": "Fed: Donald Trump bezeichnet US-Notenbank als »größten und gefährlichsten Feind« der USA",
    "link": "https://www.spiegel.de/wirtschaft/trump-bezeichnet-us-notenbank-als-groessten-und-gefaehrlichsten-feind-der-usa-a-48356228-1ed3-4e9a-a891-5c19402fb5f5#ref=rss",
    "quelle": "Spiegel Wirtschaft",
    "zeit": "2026-12-28T07:31:00.000Z",
@@ -942,82 +1013,14 @@
    "maerkte": [],
    "text": "In a 30-year journey through the courts, he was convicted and acquitted several times in the attack, which killed 17 people and injured 88.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
-   "titel": "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding",
-   "link": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-25T22:30:54.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Decades-old laws to protect civilian life are circumvented as belligerents widen the definition of “dual use” targets, which might also have a military role.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html",
-   "titel": "Weihnachts-Waffenruhe im Ukraine-Krieg offiziell zu Ende",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-25T21:40:36.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Im Krieg gegen die Ukraine ist die befristete Weihnachts-Waffenruhe am Abend ausgelaufen. Die Feuerpause brachte dem Hinterland der Ukraine weitgehende Ruhe. Viele erlebten ein Weihnachtsfest ohne Angst vor Luftangriffen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/wie-die-huthi-rebellen-saudi-arabiens-zukunft-angreifen-accg-201782827.html",
-   "titel": "Huthi-Beschuss: Angriffe auf die Zukunft Saudi-Arabiens",
-   "link": "https://www.faz.net/aktuell/wirtschaft/wie-die-huthi-rebellen-saudi-arabiens-zukunft-angreifen-accg-201782827.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-25T19:54:25.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "Kronprinz Muhammad Bin Salman will Saudi-Arabiens Wirtschaft unabhängig von Öl-Einnahmen machen. Der Konflikt mit dem Jemen fügt dem ambitionierten Zukunftsprojekt großen Schaden zu.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html",
-   "titel": "EU: Sorgenvoller Blick auf viele Wahlen",
-   "link": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-25T19:21:23.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "In drei großen EU-Ländern wird 2027 gewählt - in Frankreich, Italien und Polen. In Brüssel stellt man sich darauf ein, dass EU-kritische Stimmen in den Wahlen gestärkt werden oder sich behaupten können. Von S. Fritz.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/rutger-bregman-wir-sollten-moralisch-gierig-sein-und-dabei-wie-banker-und-berater-vorgehen-a-b8bc2095-d7d1-43a0-9def-e4be8148950c",
-   "titel": "Rutger Bregman: »Wir sollten moralisch gierig sein. Und dabei wie Banker und Berater vorgehen«",
-   "link": "https://www.spiegel.de/wirtschaft/rutger-bregman-wir-sollten-moralisch-gierig-sein-und-dabei-wie-banker-und-berater-vorgehen-a-b8bc2095-d7d1-43a0-9def-e4be8148950c#ref=rss",
-   "quelle": "Spiegel Wirtschaft",
-   "zeit": "2026-12-25T19:05:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Ein Viertel der Angestellten in westlichen Ländern hält den eigenen Job für sinnlos. Bestsellerautor Rutger Bregman wirbt Toptalente bei Banken und Kanzleien ab – und lässt sie für Tierwohl und Tabakverbote kämpfen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html",
-   "titel": "Finnischer Grenzschutz: \"Es handelt sich um einen russischen Marschflugkörper\"",
-   "link": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-25T18:09:04.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Nach Angaben des finnischen Grenzschutzes handelt es sich bei dem abgeschossenen Flugobjekt um einen russischen Marschflugkörper. Sein Land sei militärisch nicht bedroht gewesen, der Vorfall sei aber äußerst ernst, sagte Präsident Stubb. Vo",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 13,
-  "DW": 7,
-  "Spiegel Wirtschaft": 5,
+  "tagesschau": 15,
+  "DW": 8,
+  "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 4,
-  "Handelsblatt": 6,
+  "Handelsblatt": 8,
   "BBC World": 8,
   "NYT World": 17,
   "EIA Today in Energy": 0
