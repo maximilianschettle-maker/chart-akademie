@@ -1,7 +1,42 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-28T06:24:15.285Z",
+ "lastUpdated": "2026-12-28T07:24:39.401Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/unternehmen/energie/klima-klimawandel-kostet-deutschland-in-diesem-jahr-20-milliarden-euro/100271028.html",
+   "titel": "Wirtschaftsrisiko: Die Folgen des Klimawandels kosten Deutschland in diesem Jahr 20 Milliarden Euro",
+   "link": "https://www.handelsblatt.com/unternehmen/energie/klima-klimawandel-kostet-deutschland-in-diesem-jahr-20-milliarden-euro/100271028.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-28T07:05:36.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "Hitze, Niedrigwasser, Waldbrände und Energiepreise haben 2026 so hohe Kosten verursacht wie noch nie. Das Handelsblatt Research Institute zeigt mit exklusiven Berechnungen die Auswirkungen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.spiegel.de/wirtschaft/rente-kommissions-chef-warnt-vor-versagen-bei-reformen-a-e5e8ea7a-a4fd-4e4b-ad1d-9466968e6086",
+   "titel": "Rente: Kommissions-Chef warnt vor »Versagen« bei Reformen",
+   "link": "https://www.spiegel.de/wirtschaft/rente-kommissions-chef-warnt-vor-versagen-bei-reformen-a-e5e8ea7a-a4fd-4e4b-ad1d-9466968e6086#ref=rss",
+   "quelle": "Spiegel Wirtschaft",
+   "zeit": "2026-12-28T07:01:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die Koalition wollte die Rentenreform noch vor Weihnachten durchs Kabinett bringen, doch der Zeitplan geriet ins Stocken. Nun wächst die Sorge vor einem historischen Versagen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/afd-in-sachsen-anhalt-und-berlin-haushaltsprobleme-belasten-beide-lager-accg-201807451.html",
+   "titel": "Haushaltslage: Schöne Bescherung",
+   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/afd-in-sachsen-anhalt-und-berlin-haushaltsprobleme-belasten-beide-lager-accg-201807451.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-28T06:42:46.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Der AfD-geführten Landesregierung in Sachsen-Anhalt fehlt ein Haushalt für 2027. Ein Linksbündnis für Berlin verhandelt noch über den rot-grün-roten Koalitionsvertrag. Die Finanzlage schränkt beide politischen Lager ein.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/deutschland/waffen-deutsche-ruestungsexporte-erreichen-rekordwert-von-20-milliarden-euro/100280522.html",
    "titel": "Waffen: 20 Milliarden Euro: Deutsche Rüstungsexporte erreichen Rekordwert",
@@ -975,52 +1010,15 @@
    "maerkte": [],
    "text": "Der finnische Präsident Alexander Stubb spricht von einem ernsten Vorfall. Eine direkte militärische Bedrohung seines Landes sieht er aber aktuell nicht.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
-   "titel": "China warns of global economic chaos over US chip law",
-   "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-25T14:01:20.000Z",
-   "kategorie": "handel",
-   "maerkte": [
-    "halbleiter"
-   ],
-   "text": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/irankrieg-und-energiepreise-warum-der-schock-glimpflicher-ausfiel-als-befuerchtet-accg-201791248.html",
-   "titel": "Irankrieg: Energiepreis-Schock: Weniger schlimme Folgen als befürchtet",
-   "link": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/irankrieg-und-energiepreise-warum-der-schock-glimpflicher-ausfiel-als-befuerchtet-accg-201791248.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-25T13:22:59.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "Der Irankrieg bedrohte in diesem Jahr die Versorgung mit Öl und Gas. Die Weltwirtschaft steckt das überraschend gut weg. Warum das Krisenmanagement funktioniert hat – und was uns jetzt trotzdem noch droht.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
-   "titel": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-   "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-25T13:03:48.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Both sides accused each other of violations but neither reported major strikes on the first of three short ceasefires.",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 14,
+  "tagesschau": 13,
   "DW": 6,
   "Spiegel Wirtschaft": 4,
-  "FAZ Wirtschaft": 2,
+  "FAZ Wirtschaft": 3,
   "Handelsblatt": 6,
-  "BBC World": 10,
+  "BBC World": 9,
   "NYT World": 16,
   "EIA Today in Energy": 0
  }
