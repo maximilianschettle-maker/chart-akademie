@@ -1,7 +1,34 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-28T05:24:34.808Z",
+ "lastUpdated": "2026-12-28T06:24:15.285Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/waffen-deutsche-ruestungsexporte-erreichen-rekordwert-von-20-milliarden-euro/100280522.html",
+   "titel": "Waffen: 20 Milliarden Euro: Deutsche Rüstungsexporte erreichen Rekordwert",
+   "link": "https://www.handelsblatt.com/politik/deutschland/waffen-deutsche-ruestungsexporte-erreichen-rekordwert-von-20-milliarden-euro/100280522.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-28T05:30:32.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "eurusd",
+    "ruestung"
+   ],
+   "text": "Der Ukraine-Krieg treibt die deutschen Rüstungsexporte in die Höhe. Besonders heikel sind aber die Lieferungen in ein Land, das nun wieder unter den zehn wichtigsten Empfängern ist.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-explosionen-und-grossbrand-in-beirut-erneut-hisbollah-proteste/100136895.html",
+   "titel": "+++ Nahost-Konflikt +++: Explosionen und Großbrand in Beirut – Erneute Proteste der Hisbollah",
+   "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-explosionen-und-grossbrand-in-beirut-erneut-hisbollah-proteste/100136895.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-28T05:30:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "Insider: Drei israelische Angriffe auf südliche Vororte Beiruts +++ Tanker vor Küste Omans von unbekanntem Projektil getroffen +++ Iranischer Vertreter: Vance schlug direkte Gespräche vor +++ Der Newsblog.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/serbien-saicic-gewinnt-praesidentschaftswahlen-deutlich/100280402.html",
    "titel": "Studentenbewegung: Saicic gewinnt Präsidentschaftswahlen in Serbien deutlich",
@@ -985,32 +1012,10 @@
    "maerkte": [],
    "text": "Both sides accused each other of violations but neither reported major strikes on the first of three short ceasefires.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/geopolitik-europas-bester-mann-ist-der-kanadische-regierungschef/100275610.html",
-   "titel": "Politiker des Jahres: „Ein Mann, der das Spiel drehen will“ – Europas bester Mann ist ein Kanadier",
-   "link": "https://www.handelsblatt.com/politik/international/geopolitik-europas-bester-mann-ist-der-kanadische-regierungschef/100275610.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-25T13:00:16.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Kanadas Premier zeigt Stärken, die in unserer krisengebeutelten Zeit gebraucht werden. Er ist bereit, mit uns zusammen für den Erhalt von Freiheit, Demokratie und Souveränität zu kämpfen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/papst-beklagt-an-weihnachten-kriege-und-risiken-der-technik/a-80294989",
-   "titel": "Papst beklagt an Weihnachten Kriege und Risiken der Technik",
-   "link": "https://www.dw.com/de/papst-beklagt-an-weihnachten-kriege-und-risiken-der-technik/a-80294989?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-25T12:28:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Mit dem Segen \"Urbi et orbi\" wendet sich der Papst an die ganze Menschheit. Dieses Jahr thematisiert Leo XIV. Risiken der Technik und die Lage in Krisengebieten. Dazu gibt es Stimmen auch deutscher Kirchen.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 15,
+  "tagesschau": 14,
   "DW": 6,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 2,
