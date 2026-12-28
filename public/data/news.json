@@ -1,7 +1,73 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-28T17:24:11.230Z",
+ "lastUpdated": "2026-12-28T18:24:17.995Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+   "titel": "Live Updates: Trump Claims Cuba Poses ‘Direct’ Threat as He Seeks to Justify Attack",
+   "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+   "quelle": "NYT World",
+   "zeit": "2026-12-28T18:20:23.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no threat and vowed to defend its sovereignty.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/kuba-trump-verteidigt-den-militaerschlag-gegen-breite-kritik/100280662.html",
+   "titel": "Angriff auf Kuba: „Direkte Bedrohung“ für die USA – Trump verteidigt den Militärschlag gegen breite Kritik",
+   "link": "https://www.handelsblatt.com/politik/international/kuba-trump-verteidigt-den-militaerschlag-gegen-breite-kritik/100280662.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-28T18:16:33.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "In Amerika stößt die Attacke auf Kuba parteiübergreifend auf Ablehnung. Der US-Präsident begründet sie mit angeblichen Angriffsplänen des kubanischen Regimes. Beweise legt er nicht vor.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/28/world/americas/miami-cuba-strikes-reactions.html",
+   "titel": "Cuban Americans in Florida Respond With Jubilation to U.S. Strikes",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/miami-cuba-strikes-reactions.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-28T18:11:05.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Hundreds of Cuban Americans gathered at historic celebration spots to demonstrate their support for military action to overthrow the island’s government.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/kuba-man-legt-sich-schlafen-und-weiss-nicht-ob-man-wieder-aufwacht/100280678.html",
+   "titel": "US-Bombardement: Angriff auf Kuba: „Man legt sich schlafen und weiß nicht, ob man wieder aufwacht“",
+   "link": "https://www.handelsblatt.com/politik/international/kuba-man-legt-sich-schlafen-und-weiss-nicht-ob-man-wieder-aufwacht/100280678.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-28T17:52:08.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die meisten Menschen auf der Karibikinsel haben erst aus den sozialen Netzwerken vom nächtlichen Bombardement erfahren. Eine Einwohnerin Havannas berichtet.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
+   "titel": "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-28T17:38:38.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The military operation, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/trump-greift-kuba-an-der-lange-wirtschaftliche-niedergang-201809859.html",
+   "titel": "Angriff auf Havanna: Der Niedergang der kubanischen Wirtschaft",
+   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/trump-greift-kuba-an-der-lange-wirtschaftliche-niedergang-201809859.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-28T17:29:55.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Mit dem Angriff auf Kuba treffen die Vereinigten Staaten ein Land, das ohnehin schon am Boden liegt. Trumps Sanktionen sind dafür mitverantwortlich.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
    "titel": "What to Know About the U.S. Military Strikes on Cuba",
@@ -11,17 +77,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "American officials said the United States had destroyed a military facility and naval shipyard.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-   "titel": "Live Updates: Trump Claims Cuba Poses ‘Direct’ Threat as He Seeks to Justify Attack",
-   "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-   "quelle": "NYT World",
-   "zeit": "2026-12-28T17:18:06.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The U.S. strikes on a Cuban navy base were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no threat and vowed to defend its sovereignty.",
    "sprache": "en"
   },
   {
@@ -123,7 +178,7 @@
    "titel": "Here’s What World Leaders Are Saying About the U.S. Strike on Cuba",
    "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-28T16:07:57.000Z",
+   "zeit": "2026-12-28T16:07:58.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Allies and adversaries largely condemned the attack and urged restraint, with some saying that the strikes violated international law.",
@@ -152,15 +207,15 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
-   "titel": "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-28T15:53:08.000Z",
+   "id": "https://www.handelsblatt.com/politik/international/usa-aussenminister-rubio-soll-zuegig-gespraeche-mit-kubas-regierung-fuehren/29669594.html",
+   "titel": "+++ Newsblog USA +++: „Heute oder morgen“: US-Außenminister Rubio soll zügig Gespräche mit Kubas Regierung führen",
+   "link": "https://www.handelsblatt.com/politik/international/usa-aussenminister-rubio-soll-zuegig-gespraeche-mit-kubas-regierung-fuehren/29669594.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-28T15:36:00.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "The military operation, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control of Congress.",
-   "sprache": "en"
+   "text": "Kuba beantragt UN-Dringlichkeitssitzungen +++ EU-Spitzen fordern Deeskalation nach US-Angriff auf Kuba +++ Kuba bricht diplomatische Beziehungen zu USA ab +++ Der Newsblog.",
+   "sprache": "de"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/usa-trump-erklaert-militaerische-ziele-in-kuba-fuer-erreicht/29669594.html",
@@ -219,7 +274,7 @@
   },
   {
    "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-angriff-auf-kuba-politisch-unklug-voelkerrechtswidrig-sittenwidrig/100280555.html",
-   "titel": "Kommentar: Trumps Angriff auf Kuba – politisch unklug, völkerrechtswidrig, sittenwidrig",
+   "titel": "Kommentar: Die Attacke auf Kuba war politisch unklug, völkerrechtswidrig und sittenwidrig",
    "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-angriff-auf-kuba-politisch-unklug-voelkerrechtswidrig-sittenwidrig/100280555.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-28T14:38:40.000Z",
@@ -430,7 +485,7 @@
    "zeit": "2026-12-28T11:53:56.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Die USA haben Ziele in Kuba angegriffen. Sicherheitsexperte Lange rechnet mit weiteren Militäroperationen. Im Interview erklärt er, was Washington erreichen will und was der Iran damit zu tun hat.",
+   "text": "Die USA haben Ziele in Kuba angegriffen. Sicherheitsexperte Lange rechnet mit weiteren Militäroperationen. Im Interview erklärt er, was Washington erreichen will und was Iran damit zu tun hat.",
    "sprache": "de"
   },
   {
@@ -967,68 +1022,13 @@
    "maerkte": [],
    "text": "Zum ersten Mal seit Juni vollzieht Israel einen Luftangriff auf das Gebiet rund um Beirut. Experten vermuten, dass die Hisbollah zurückschlägt. Auch innenpolitisch kommt es in Israel zu neuen Spannungen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
-   "titel": "Hisbollah bestätigt Tod eines Kommandeurs durch Israel",
-   "link": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-27T10:11:58.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die Hisbollah-Miliz hat den Tod ihres Generalstabschefs Abu Issa bestätigt. Er sei bei einem israelischen Angriff getötet worden. Es war der erste Angriff Israels seit Monaten - und der erste unter der Führung des neuen Premiers Eisenkot.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
-   "titel": "How Ukraine Is Fighting Russia Around the World",
-   "link": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-27T10:01:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Dispatching special forces, drone teams and technology, Ukraine has opened multiple fronts against Russia from Africa to the Middle East.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html",
-   "titel": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
-   "link": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-27T09:38:33.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Tankflugzeuge, ein Kriegsschiff und Drohungen - die US-Regierung erhöht den Druck auf Kuba. Planen die USA einen Angriff? Von den US-Demokraten kommen warnende Worte in Richtung des US-Präsidenten. Kubas Regierung gibt sich entschlossen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/israel-t%C3%B6tet-ranghohen-hisbollah-kommandeur-im-libanon/a-80300070",
-   "titel": "Israel tötet ranghohen Hisbollah-Kommandeur im Libanon",
-   "link": "https://www.dw.com/de/israel-tötet-ranghohen-hisbollah-kommandeur-im-libanon/a-80300070?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-27T09:24:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Seit der Waffenruhe im Juni hatte Israel kein Ziel so nahe an der libanesischen Hauptstadt Beirut angegriffen. Nur einen Tag nach der Tötung eines Hisbollah-Kommandeurs meldet der Libanon einen weiteren Luftangriff.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo",
-   "titel": "Beirut flights to resume after street protests stopped air travel",
-   "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-27T09:18:03.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
-   "sprache": "en"
   }
  ],
  "quellen": {
   "tagesschau": 17,
   "DW": 10,
   "Spiegel Wirtschaft": 4,
-  "FAZ Wirtschaft": 2,
+  "FAZ Wirtschaft": 4,
   "Handelsblatt": 9,
   "BBC World": 11,
   "NYT World": 24,
