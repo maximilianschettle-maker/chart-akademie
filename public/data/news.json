@@ -1,37 +1,49 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-28T21:24:18.649Z",
+ "lastUpdated": "2026-12-28T22:24:18.975Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/28/world/americas/hours-after-us-attacks-havana-trump-warns-were-not-finished.html",
+   "titel": "Hours After U.S. Attacks Havana, Trump Warns: ‘We’re Not Finished’",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/hours-after-us-attacks-havana-trump-warns-were-not-finished.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-28T22:17:34.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The predawn strike on a Cuban facility that the Trump administration says contained offensive weaponry comes as the president pushes for regime change in the country. But experts questioned the threat posed by Havana’s weapons.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
+   "titel": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
+   "link": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-28T22:15:01.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "A spate of violence, mostly during antigovernment protests encouraged by former Prime Minister Benjamin Netanyahu, has left some Arabs afraid for their lives.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
+   "titel": "Liveblog zu US-Angriff: ++ Díaz-Canel schwört Bevölkerung auf Widerstand ein ++",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-28T22:12:21.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Bei einer Demonstration in Havanna hat Kubas Präsident Díaz-Canel seine Landsleute auf Widerstand gegen die USA eingeschworen. Der UN-Sicherheitsrat will am Dienstag zu einer Sondersitzung zusammenkommen.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
    "titel": "Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders",
    "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
    "quelle": "NYT World",
-   "zeit": "2026-12-28T21:18:11.000Z",
+   "zeit": "2026-12-28T22:06:52.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
-   "titel": "Liveblog zu US-Angriff: ++ Díaz-Canel greift \"Minderheit in Florida\" an ++",
-   "link": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-28T21:08:53.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Der kubanischen Präsident Díaz-Canel hat einer \"Minderheit in Florida\" vorgeworfen, über den Umgang der USA mit seinem Land bestimmen zu wollen. EU-Kommissionschefin von der Leyen hat nach dem US-Angriff die Einhaltung des Völkerrechts gefo",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world",
-   "titel": "Protests against the U.S. attack on Cuba break out in cities around the world.",
-   "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world",
-   "quelle": "NYT World",
-   "zeit": "2026-12-28T20:58:36.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
    "sprache": "en"
   },
   {
@@ -39,7 +51,7 @@
    "titel": "What Trump Wants in Cuba",
    "link": "https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-28T20:52:13.000Z",
+   "zeit": "2026-12-28T21:56:40.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The U.S. strikes on Havana represent a major escalation in the president’s push for regional dominance.",
@@ -50,10 +62,20 @@
    "titel": "Outgunned and Alone, Cuba Has Little Ability to Retaliate After U.S. Strikes",
    "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-28T20:51:06.000Z",
+   "zeit": "2026-12-28T21:36:08.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "After U.S. attacks on Havana, Cuba’s aging military leaves it with few ways to strike back, while former U.S. officials question whether the drones cited by President Trump pose a meaningful threat.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world",
+   "titel": "Protests against the U.S. attack on Cuba break out in cities around the world.",
+   "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world",
+   "quelle": "NYT World",
+   "zeit": "2026-12-28T20:58:36.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
    "sprache": "en"
   },
   {
@@ -83,7 +105,7 @@
    "titel": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat",
    "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-28T19:55:37.000Z",
+   "zeit": "2026-12-28T19:55:38.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Weapons experts say the images posted by President Trump appeared to be of short- to medium-range systems that were unlikely to pose an immediate security risk to the mainland United States.",
@@ -314,17 +336,6 @@
    "maerkte": [],
    "text": "Die Bundesregierung sieht im Angriff der US-Streitkräfte auf Kuba einen möglichen Völkerrechtsverstoß. Sie verweist unter anderem auf das in der UN-Charta verankerte Gewaltverbot. Deutliche Kritik kommt vom Vizekanzler.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
-   "titel": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
-   "link": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-28T15:58:43.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "A spate of violence, mostly during antigovernment protests encouraged by former Prime Minister Benjamin Netanyahu, has left some Arabs afraid for their lives.",
-   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/usa-aussenminister-rubio-soll-zuegig-gespraeche-mit-kubas-regierung-fuehren/29669594.html",
@@ -1006,19 +1017,6 @@
    "maerkte": [],
    "text": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-explosionen-in-beirut-erneut-hisbollah-proteste/100136895.html",
-   "titel": "+++ Nahost-Konflikt +++: Explosionen in Beirut – erneut Hisbollah-Proteste",
-   "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-explosionen-in-beirut-erneut-hisbollah-proteste/100136895.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-27T16:20:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "Insider: Drei israelische Angriffe auf südliche Vororte Beiruts +++ Tanker vor Küste Omans von unbekanntem Projektil getroffen +++ Iranischer Vertreter: Vance schlug direkte Gespräche vor +++ Der Newsblog.",
-   "sprache": "de"
   }
  ],
  "quellen": {
