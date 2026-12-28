@@ -1,17 +1,149 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-28T14:24:16.210Z",
+ "lastUpdated": "2026-12-28T15:24:18.515Z",
  "eintraege": [
   {
    "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-   "titel": "Live Updates: U.S. Attack on Cuba Targets Drones and Missiles, Trump Says",
+   "titel": "Live Updates: Trump Speaks at Mar-a-Lago After U.S. Attack on Cuba",
    "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
    "quelle": "NYT World",
-   "zeit": "2026-12-28T14:23:58.000Z",
+   "zeit": "2026-12-28T15:19:28.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "President Trump said Cuba’s weapons could endanger the United States, though analysts said it was unclear how much of a threat they posed. Cuba rejected the U.S. rationale and said it had severed diplomatic ties with Washington.",
+   "text": "President Trump has said the strike was in response to “a large accumulation” of weapons in Cuba. Analysts, though, said it was unclear how much of a threat they posed.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
+   "titel": "Liveblog zum US-Angriff: ++ Trump spricht von \"direkter Bedrohung\" für USA ++",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-28T15:19:27.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "In seiner ersten Stellungnahme nach dem Militäreinsatz hat US-Präsident Trump von einem vollen Erfolg gesprochen. Kubas Außenminister verkündete den Abbruch der diplomatischen Beziehungen zu den USA.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
+   "titel": "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-28T15:19:25.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The military operation, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control of Congress.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/usa-us-militaer-hat-kuba-angegriffen-sorge-vor-weiteren-schritten/100280550.html",
+   "titel": "Raketen auf Havanna: US-Präsident erklärt alle Ziele in Kuba für erreicht – aber warnt vor Gegenschlägen",
+   "link": "https://www.handelsblatt.com/politik/international/usa-us-militaer-hat-kuba-angegriffen-sorge-vor-weiteren-schritten/100280550.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-28T15:19:10.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "US-Präsident Donald Trump bestätigt einen Militärschlag gegen den Karibikstaat und warnt Kuba vor Vergeltungsmaßnahmen. Sicherheitsexperten äußern Zweifel an der Begründung für den Angriff.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
+   "titel": "What to Know About the U.S. Military Strike on Cuba",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-28T15:17:51.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "American officials had said in recent days that they were ramping up plans for military or covert strikes on the island.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html",
+   "titel": "Cuba Strike Is Trump’s Latest Western Hemisphere Power Play",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-28T15:11:58.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The United States has used military force to assert dominance in the region, including by capturing Venezuela’s leader and launching deadly boat strikes.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
+   "titel": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
+   "link": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-28T15:06:30.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "A spate of violence, mostly during antigovernment protests encouraged by former Prime Minister Benjamin Netanyahu, has left some Arabs afraid for their lives.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o",
+   "titel": "Cuban drone pictures shared by US 'underwhelming' - analyst",
+   "link": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-28T14:47:15.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/kuba-diese-karten-zeigen-die-brisanz-der-situation/100280588.html",
+   "titel": "USA: Trumps Angriff auf Kuba – Was Daten zum Schiffs- und Flugverkehr über seine Ziele verraten",
+   "link": "https://www.handelsblatt.com/politik/international/kuba-diese-karten-zeigen-die-brisanz-der-situation/100280588.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-28T14:42:40.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Attacke gegen den Inselstaat kam nicht überraschend. Dennoch bleibt die entscheidende Frage offen: Warum geht US-Präsident Trump dieses Wagnis ein? Eine Annäherung in drei Karten.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-angriff-auf-kuba-politisch-unklug-voelkerrechtswidrig-sittenwidrig/100280555.html",
+   "titel": "Kommentar: Trumps Angriff auf Kuba – politisch unklug, völkerrechtswidrig, sittenwidrig",
+   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-angriff-auf-kuba-politisch-unklug-voelkerrechtswidrig-sittenwidrig/100280555.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-28T14:38:40.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Es ist nicht untypisch, dass US-Präsidenten innenpolitische Schwäche mit außenpolitischen Abenteuern kompensieren wollen. Doch Donald Trump droht, sich zu übernehmen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-missile-program-threat-us.html",
+   "titel": "Unclear if Cuba’s Drone Program Could Threaten U.S., Experts Say",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-missile-program-threat-us.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-28T14:34:50.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The administration has cited Cuba’s drone and missile program to justify its strike.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.dw.com/de/kuba-bricht-nach-angriff-diplomatische-beziehungen-zu-usa-ab/a-80303578",
+   "titel": "Kuba bricht nach Angriff diplomatische Beziehungen zu USA ab",
+   "link": "https://www.dw.com/de/kuba-bricht-nach-angriff-diplomatische-beziehungen-zu-usa-ab/a-80303578?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-28T14:34:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Nach dem US-Angriff auf Kuba bricht der Karibikstaat seine diplomatischen Beziehungen zu den USA ab. Das gab Außenminister Rodríguez Parrilla in Havanna bekannt.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/usa-kuba-bricht-diplomatische-beziehungen-zu-usa-ab/29669594.html",
+   "titel": "+++ Newsblog USA +++: Kuba bricht diplomatische Beziehungen zu USA ab – US-Diplomaten müssen Havanna verlassen",
+   "link": "https://www.handelsblatt.com/politik/international/usa-kuba-bricht-diplomatische-beziehungen-zu-usa-ab/29669594.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-28T14:30:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Kubas Präsident bezeichnet US-Angriff als „völlig ungerechtfertigt“ +++ Exil-Kubaner feiern in Miami +++ Bundesregierung fordert Diplomatie und Deeskalation +++ Der Newsblog.",
+   "sprache": "de"
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
@@ -58,17 +190,6 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
-   "titel": "What to Know About the U.S. Military Strike on Cuba",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-28T14:09:46.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "American officials had said in recent days that they were ramping up plans for military or covert strikes on the island.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.faz.net/aktuell/wirtschaft/so-hat-trump-kubas-wirtschaft-den-rest-gegeben-201809644.html",
    "titel": "Angriff von Trump: So hat Trump Kubas Wirtschaft den Rest gegeben",
    "link": "https://www.faz.net/aktuell/wirtschaft/so-hat-trump-kubas-wirtschaft-den-rest-gegeben-201809644.html",
@@ -80,47 +201,14 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
-   "titel": "Liveblog zum US-Angriff: ++ Kuba will militärische Eskalation vermeiden ++",
-   "link": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-28T14:01:20.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Kubas Präsident Diaz-Canel will eine militärische Eskalation vermeiden - und hat die US-Begründung für die Angriffe zurückgewiesen. Laut US-Außenminister Rubio richtete sich die Attacke gegen ein Drohnenprogramm.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/usa-us-militaer-hat-kuba-angegriffen-sorge-vor-weiteren-schritten/100280550.html",
-   "titel": "Raketen auf Havanna: US-Militär hat Kuba angegriffen – Sorge vor weiteren Schritten",
-   "link": "https://www.handelsblatt.com/politik/international/usa-us-militaer-hat-kuba-angegriffen-sorge-vor-weiteren-schritten/100280550.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-28T13:53:35.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "US-Präsident Donald Trump bestätigt einen Militärschlag gegen den Karibikstaat und warnt Kuba vor Vergeltungsmaßnahmen. Sicherheitsexperten äußern Zweifel an der Begründung für den Angriff.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
-   "titel": "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-28T13:49:54.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The military operation, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control of Congress.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.handelsblatt.com/politik/international/kuba-es-ist-eine-rueckkehr-imperialistischer-politik-amerikas/100280608.html",
-   "titel": "Kuba: Carlo Masala: „Es ist eine Rückkehr imperialistischer Politik Amerikas“",
+   "titel": "Interview: Carlo Masala: „Ich glaube, dass die Trump-Regierung wenige Dinge zu Ende denkt“",
    "link": "https://www.handelsblatt.com/politik/international/kuba-es-ist-eine-rueckkehr-imperialistischer-politik-amerikas/100280608.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-28T13:44:28.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Der Politikwissenschaftler Carlo Masala zieht Parallelen zwischen dem Ukraine-Krieg und den US-Militärschlägen gegen Kuba. Die Begründung für das Vorgehen der USA hält er für vorgeschoben.",
+   "text": "Der Politikwissenschaftler Carlo Masala zieht Parallelen zwischen den US-Militärschlägen gegen Kuba und dem Ukraine-Krieg. Die Begründung für das Vorgehen der USA hält er für vorgeschoben.",
    "sprache": "de"
   },
   {
@@ -157,17 +245,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-missile-program-threat-us.html",
-   "titel": "Unclear if Cuba’s Drone Program Could Threaten U.S., Experts Say",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-missile-program-threat-us.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-28T13:07:35.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The administration has cited Cuba’s drone and missile program to justify its strike.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strike-trump-congress.html",
    "titel": "U.S. Strike on Cuba Draws Swift Rebukes From Lawmakers",
    "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strike-trump-congress.html",
@@ -188,17 +265,6 @@
    "maerkte": [],
    "text": "Die USA haben am frühen Montagmorgen Ziele auf Kuba angegriffen. Das Ausmaß der Angriffe ist noch unklar. Die Kritik an Präsident Donald Trumps Vorgehen wächst. Kritiker nennen den Militäreinsatz völkerrechtswidrig.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html",
-   "titel": "Cuba Strike Is Trump’s Latest Western Hemisphere Power Play",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-28T12:35:24.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The United States has used military force to assert dominance in the region, including by capturing Venezuela’s leader and launching deadly boat strikes.",
-   "sprache": "en"
   },
   {
    "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/cubas-president-says-the-us-rationale-for-the-attack-is-slanderous-and-false",
@@ -950,82 +1016,16 @@
    "maerkte": [],
    "text": "Die abschlagsfreie Frührente ist eine Liebe der Deutschen gegen alle Vernunft. Das hat dieses Jahr mehr denn je verdeutlicht. Dabei wollte die schwarz-rote Koalition den Durchbruch schaffen. Beinahe wäre er ihr gelungen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html",
-   "titel": "In Shenzhen’s Electronics Bazaar, a Chinese Dream and a U.S. Headache",
-   "link": "https://www.nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-27T05:01:11.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The city’s hardware market celebrates grit and self-made fortunes. It is also where parts for Russia’s war machine can change hands.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html",
-   "titel": "Serbien wählt nach dem Rücktritt von Vucic einen neuen Präsidenten",
-   "link": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-27T04:03:54.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Nach dem Wahlsieg der Studentischen Liste stehen die Zeichen in Serbien auf Reform. Heute wählt das Land nun den Vucic-Nachfolger. Auch hier ist der Kandidat der Studentischen Liste klarer Favorit. Von Oliver Soos.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/osze-vorsitz-102.html",
-   "titel": "OSZE einigt sich auf Vorsitzstaaten für die kommenden vier Jahre",
-   "link": "https://www.tagesschau.de/ausland/europa/osze-vorsitz-102.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-27T01:45:48.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Ein Durchbruch kurz vor Jahresende: Die OSZE hat sich auf vier Staaten verständigt, die in den kommenden Jahren rotierend den Vorsitz der Organisation übernehmen. Die Einigung wäre fast am Streit über den Ukraine-Krieg gescheitert.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
-   "titel": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
-   "link": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-26T22:27:05.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Officials attributed the move to regulatory violations. It followed government criticism over how the news network covered a fatal attack on a mining project in Pakistan.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
-   "titel": "Israel Targets Senior Hezbollah Leader in Lebanon",
-   "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-26T22:26:50.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The Israeli military said it had carried out a strike against Bilal Abu Issa, Hezbollah’s chief of staff. The militant group did not immediately comment.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
-   "titel": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
-   "link": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-26T20:45:10.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Saturday’s deaths in Riyadh were the first since 12 people were killed and over 300 injured after the Iran-allied group struck the city’s international airport in October.",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 18,
+  "tagesschau": 17,
   "DW": 10,
   "Spiegel Wirtschaft": 4,
-  "FAZ Wirtschaft": 4,
+  "FAZ Wirtschaft": 3,
   "Handelsblatt": 10,
-  "BBC World": 10,
-  "NYT World": 23,
+  "BBC World": 11,
+  "NYT World": 24,
   "EIA Today in Energy": 0
  }
 }
