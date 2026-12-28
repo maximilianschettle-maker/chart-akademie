@@ -1,7 +1,129 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-28T12:24:11.548Z",
+ "lastUpdated": "2026-12-28T13:24:21.096Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
+   "titel": "What to Know About the U.S. Military Strike on Cuba",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-28T13:23:40.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "American officials had said in recent days that they were ramping up plans for military or covert strikes on the island.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+   "titel": "Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba",
+   "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+   "quelle": "NYT World",
+   "zeit": "2026-12-28T13:21:36.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The president said the attack targeted Cuba’s drone and missile program. It was unclear how much of a threat Cuba’s weakened military posed to the United States. Cuba’s president called the U.S. rationale “false.”",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/usa-kubas-praesident-haelt-us-angriff-fuer-voellig-ungerechtfertigt/29669594.html",
+   "titel": "+++ Newsblog USA +++: Kubanischer Präsident bezeichnet US-Angriff als „völlig ungerechtfertigt“",
+   "link": "https://www.handelsblatt.com/politik/international/usa-kubas-praesident-haelt-us-angriff-fuer-voellig-ungerechtfertigt/29669594.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-28T13:20:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Exil-Kubaner feiern in Miami +++ Bundesregierung fordert Diplomatie und Deeskalation +++ Kuba weist US-Begründung für Angriff zurück +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+   "titel": "Why has the US struck Cuba and what do we know so far?",
+   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-28T13:10:17.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
+   "titel": "Liveblog zum US-Angriff: ++ Kuba will militärische Eskalation vermeiden ++",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-28T13:09:05.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Kubas Präsident Diaz-Canel will eine militärische Eskalation vermeiden - und hat die US-Begründung für die Angriffe zurückgewiesen. Laut US-Außenminister Rubio richtete sich die Attacke gegen ein Drohnenprogramm.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-missile-program-threat-us.html",
+   "titel": "Unclear if Cuba’s Drone Program Could Threaten U.S., Experts Say",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-missile-program-threat-us.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-28T13:07:35.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The administration has cited Cuba’s drone and missile program to justify its strike.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strike-trump-congress.html",
+   "titel": "U.S. Strike on Cuba Draws Swift Rebukes From Lawmakers",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strike-trump-congress.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-28T13:02:52.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The military operation, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control of Congress.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.dw.com/de/us-angriffe-auf-kuba-was-bislang-bekannt-ist/a-80305829",
+   "titel": "US-Angriffe auf Kuba: Was bislang bekannt ist",
+   "link": "https://www.dw.com/de/us-angriffe-auf-kuba-was-bislang-bekannt-ist/a-80305829?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-28T12:54:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die USA haben am frühen Montagmorgen Ziele auf Kuba angegriffen. Das Ausmaß der Angriffe ist noch unklar. Die Kritik an Präsident Donald Trumps Vorgehen wächst. Kritiker nennen den Militäreinsatz völkerrechtswidrig.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html",
+   "titel": "Cuba Strike Is Trump’s Latest Western Hemisphere Power Play",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-28T12:35:24.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The United States has used military force to assert dominance in the region, including by capturing Venezuela’s leader and launching deadly boat strikes.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/cubas-president-says-the-us-rationale-for-the-attack-is-slanderous-and-false",
+   "titel": "Cuba’s president says the U.S. rationale for the attack is ‘slanderous and false.’",
+   "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/cubas-president-says-the-us-rationale-for-the-attack-is-slanderous-and-false",
+   "quelle": "NYT World",
+   "zeit": "2026-12-28T12:29:08.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/us-angriff-kuba-maerkte-100.html",
+   "titel": "Was der US-Angriff auf Kuba für die Finanzmärkte bedeutet",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/us-angriff-kuba-maerkte-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-28T12:23:34.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "aktien"
+   ],
+   "text": "Der US-Angriff auf Kuba verschärft die geopolitische Lage. Während der DAX recht robust bleibt, geraten Kryptowährungen unter Druck. Was bedeutet die Eskalation für die Finanzmärkte? Von Michelle Goddemeier.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/usa-us-militaer-hat-kuba-angegriffen-sorge-vor-weiteren-schritten/100280550.html",
    "titel": "Raketen auf Havanna: US-Militär hat Kuba angegriffen – Sorge vor weiteren Schritten",
@@ -25,27 +147,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-   "titel": "Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba",
-   "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-   "quelle": "NYT World",
-   "zeit": "2026-12-28T12:17:50.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The president said the attack targeted Cuba’s drone and missile program and warned of further strikes if Cuba retaliated. Mr. Trump told The New York Times that ground troops were not involved in the operation.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/cubas-president-says-the-us-rationale-for-the-attack-is-slanderous-and-false",
-   "titel": "Cuba’s president says the U.S. rationale for the attack is ‘slanderous and false.’",
-   "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/cubas-president-says-the-us-rationale-for-the-attack-is-slanderous-and-false",
-   "quelle": "NYT World",
-   "zeit": "2026-12-28T12:16:13.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "sprache": "en"
-  },
-  {
    "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-sechster-gewinntag-in-folge-dax-gibt-tagesplus-wieder-her/100280554.html",
    "titel": "Dax aktuell: Sechster Gewinntag in Folge? Dax gibt Tagesplus wieder her",
    "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-sechster-gewinntag-in-folge-dax-gibt-tagesplus-wieder-her/100280554.html",
@@ -60,39 +161,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.handelsblatt.com/politik/international/usa-kubas-praesident-haelt-us-angriff-fuer-voellig-ungerechtfertigt/29669594.html",
-   "titel": "+++ Newsblog USA +++: Kubanischer Präsident bezeichnet US-Angriff als „völlig ungerechtfertigt“",
-   "link": "https://www.handelsblatt.com/politik/international/usa-kubas-praesident-haelt-us-angriff-fuer-voellig-ungerechtfertigt/29669594.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-28T12:11:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Bundesregierung fordert Diplomatie und Deeskalation +++ Kuba weist US-Begründung für Angriff zurück +++ US-Luftfahrtbehörde erklärt kubanischen Luftraum für gesperrt +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
-   "titel": "Liveblog zum US-Angriff: ++ Kuba will militärische Eskalation vermeiden ++",
-   "link": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-28T12:09:17.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Kubas Präsident Diaz-Canel will eine militärische Eskalation vermeiden - und hat die US-Begründung für die Angriffe zurückgewiesen. Laut US-Außenminister Rubio richtete sich die Attacke gegen ein Drohnenprogramm.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html",
-   "titel": "Cuba Strike Is Trump’s Latest Western Hemisphere Power Play",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-28T12:07:18.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The United States has used military force to assert dominance in the region, including by capturing Venezuela’s leader and launching deadly boat strikes.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.bbc.co.uk/news/videos/c6evvem420gro",
    "titel": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
    "link": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
@@ -102,6 +170,17 @@
    "maerkte": [],
    "text": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/unternehmen/energie/energie-iran-krieg-bremst-oel-und-gasverbrauch-in-deutschland/100273113.html",
+   "titel": "Energiewende: Der Iran-Krieg bremst den Ölverbrauch der Deutschen drastisch – ein langfristiger Trend?",
+   "link": "https://www.handelsblatt.com/unternehmen/energie/energie-iran-krieg-bremst-oel-und-gasverbrauch-in-deutschland/100273113.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-28T12:04:13.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Bundesbürger haben 2026 elf Prozent weniger Mineralöl verbraucht, der Solarausbau übertraf die Ziele hingegen deutlich. Was Experten für 2027 erwarten.",
+   "sprache": "de"
   },
   {
    "id": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-100.html",
@@ -115,17 +194,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strike-trump-congress.html",
-   "titel": "U.S. Strike on Cuba Draws Swift Rebukes from Lawmakers",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strike-trump-congress.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-28T11:51:30.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The military operation, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control of Congress.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.handelsblatt.com/politik/international/usa-die-usa-werden-solche-waffen-in-reichweite-unserer-kuesten-nicht-dulden/29669594.html",
    "titel": "+++ Newsblog USA +++: Hegseth zu Kuba: „Die USA werden solche Waffen in Reichweite unserer Küsten nicht dulden“",
    "link": "https://www.handelsblatt.com/politik/international/usa-die-usa-werden-solche-waffen-in-reichweite-unserer-kuesten-nicht-dulden/29669594.html",
@@ -135,17 +203,6 @@
    "maerkte": [],
    "text": "Díaz-Canel: Kuba will militärische Eskalation vermeiden +++ Kubas Präsident spricht von begrenztem Angriff: Ein Mensch bei verletzt +++ Kubas Verteidigungsrat berät über Reaktion +++ Der Newsblog.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
-   "titel": "Why has the US struck Cuba and what do we know so far?",
-   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-28T11:41:32.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-100.html",
@@ -168,19 +225,8 @@
    "maerkte": [
     "halbleiter"
    ],
-   "text": "Noch vor einigen Tagen hatte US-Präsident Trump angekündigt, ein Gesetz zu schärfen Exportkontrollen bei KI-Chips zu unterzeichnen. Nach Drohungen aus China lässt er das Gesetz nun ohne seine Unterschrift passieren.",
+   "text": "Noch vor einigen Tagen hatte US-Präsident Trump angekündigt, ein Gesetz zu schärferen Exportkontrollen bei KI-Chips zu unterzeichnen. Nach Drohungen aus China lässt er das Gesetz nun ohne seine Unterschrift passieren.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
-   "titel": "What to Know About the U.S. Military Strike on Cuba",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-28T11:16:44.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "American officials had said in recent days that they were ramping up plans for military or covert strikes on the island.",
-   "sprache": "en"
   },
   {
    "id": "https://www.dw.com/de/usa-starten-laut-trump-pr%C3%A4zisionsangriff-auf-kuba/a-80303578",
@@ -969,60 +1015,16 @@
    "maerkte": [],
    "text": "Ein Unbekannter wollte offenbar Teilnehmer des bevorstehenden Hackerkongresses von einem Besuch abhalten. Die Veranstalter konnten aber den Versand von Zehntausenden Nachrichten verhindern.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
-   "titel": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-   "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-26T15:19:58.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
-   "titel": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
-   "link": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-26T14:20:05.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-hochrangiges-hisbollah-mitglied-im-libanon-getoetet/100136895.html",
-   "titel": "+++ Nahost-Konflikt +++: Hochrangiges Hisbollah-Mitglied im Libanon getötet",
-   "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-hochrangiges-hisbollah-mitglied-im-libanon-getoetet/100136895.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-26T14:16:47.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Irak versetzt Streitkräfte in höchste Alarmbereitschaft +++ Miliz Kataib Hisbollah warnt Anwohner nahe US-Botschaft in Bagdad +++ Irakische Miliz reklamiert Angriff auf Kuwait für sich +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-israel-meldet-toetung-von-hochrangigem-hisbollah-mitglied-im-libanon/100136895.html",
-   "titel": "+++ Nahost-Konflikt +++: Israel meldet Tötung von hochrangigem Hisbollah-Mitglied im Libanon",
-   "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-israel-meldet-toetung-von-hochrangigem-hisbollah-mitglied-im-libanon/100136895.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-26T14:16:47.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Irak versetzt Streitkräfte in höchste Alarmbereitschaft +++ Miliz Kataib Hisbollah warnt Anwohner nahe US-Botschaft in Bagdad +++ Irakische Miliz reklamiert Angriff auf Kuwait für sich +++ Der Newsblog.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 17,
-  "DW": 9,
+  "tagesschau": 18,
+  "DW": 10,
   "Spiegel Wirtschaft": 4,
-  "FAZ Wirtschaft": 4,
-  "Handelsblatt": 8,
+  "FAZ Wirtschaft": 3,
+  "Handelsblatt": 9,
   "BBC World": 10,
-  "NYT World": 21,
+  "NYT World": 22,
   "EIA Today in Energy": 0
  }
 }
