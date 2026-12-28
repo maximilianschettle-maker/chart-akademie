@@ -1,16 +1,128 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-28T10:24:23.212Z",
+ "lastUpdated": "2026-12-28T11:24:18.619Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-100.html",
+   "titel": "US-Militär hat Ziele in Kuba angegriffen - Militärische Anlagen getroffen",
+   "link": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-28T11:22:49.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Seit Tagen verdichteten sich die Zeichen: Nun haben die USA Kuba angegriffen. Im Hafen von Havanna seien militärische Anlagen getroffen worden. Die kubanische Regierung wirft den USA einen Bruch des Völkerrechts vor.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
    "titel": "Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba",
    "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
    "quelle": "NYT World",
-   "zeit": "2026-12-28T10:22:55.000Z",
+   "zeit": "2026-12-28T11:20:24.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The president said the attack targeted Cuba’s drone and missile program and warned of further strikes if Cuba retaliated. Mr. Trump told The New York Times that ground troops were not involved in the operation.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.dw.com/de/trump-r%C3%BCckt-von-exportbeschr%C3%A4nkungen-f%C3%BCr-ki-chips-ab/a-80304730",
+   "titel": "Trump rückt von Exportbeschränkungen für KI-Chips ab",
+   "link": "https://www.dw.com/de/trump-rückt-von-exportbeschränkungen-für-ki-chips-ab/a-80304730?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-28T11:19:00.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "halbleiter"
+   ],
+   "text": "Noch vor einigen Tagen hatte US-Präsident Trump angekündigt, ein Gesetz zu schärfen Exportkontrollen bei KI-Chips zu unterzeichnen. Nach Drohungen aus China lässt er das Gesetz nun ohne seine Unterschrift passieren.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
+   "titel": "What to Know About the U.S. Military Strike on Cuba",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-28T11:16:44.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "American officials had said in recent days that they were ramping up plans for military or covert strikes on the island.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
+   "titel": "Liveblog zum US-Angriff: ++ Havanna kritisiert \"Verstoß gegen Völkerrecht\" ++",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-28T11:16:32.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die kubanische Regierung hat den US-Angriff auf ihr Land verurteilt. Laut US-Außenminister Rubio richtete sich die Attacke auf Kuba gegen das Drohnenprogramm des Landes.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/usa-starten-laut-trump-pr%C3%A4zisionsangriff-auf-kuba/a-80303578",
+   "titel": "USA starten laut Trump \"Präzisionsangriff\" auf Kuba",
+   "link": "https://www.dw.com/de/usa-starten-laut-trump-präzisionsangriff-auf-kuba/a-80303578?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-28T11:02:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Präsident Donald Trump hat seine Drohung wahr gemacht: Das US-Militär hat eine Militäranlage in Kuba angegriffen. Weitere Drohungen gegen den kommunistischen Karibikstaat stehen im Raum.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/usa-us-militaer-hat-kuba-angegriffen-sorge-vor-weiteren-schritten/100280550.html",
+   "titel": "Raketen auf Havanna: US-Militär hat Kuba angegriffen – Sorge vor weiteren Schritten",
+   "link": "https://www.handelsblatt.com/politik/international/usa-us-militaer-hat-kuba-angegriffen-sorge-vor-weiteren-schritten/100280550.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-28T10:50:21.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "US-Präsident Donald Trump bestätigt einen Militärschlag gegen den Karibikstaat und warnt Kuba vor Vergeltungsmaßnahmen. Die Gründe, die er nennt, stellen Sicherheitsexperten infrage.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/hintergrund-kuba-100.html",
+   "titel": "Fragen und Antworten zur Lage in Kuba",
+   "link": "https://www.tagesschau.de/ausland/amerika/hintergrund-kuba-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-28T10:30:29.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Eine massive Wirtschaftskrise, Versorgungs- und Energieprobleme sowie der Verlust von wichtigen Verbündeten - auch vor dem US-Angriff befand sich Kuba in einer äußerst schwierigen Lange. Die wichtigsten Fragen und Antworten.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/usa-die-usa-werden-solche-waffen-in-reichweite-unserer-kuesten-nicht-dulden/29669594.html",
+   "titel": "+++ Newsblog USA +++: Hegseth zu Kuba: „Die USA werden solche Waffen in Reichweite unserer Küsten nicht dulden“",
+   "link": "https://www.handelsblatt.com/politik/international/usa-die-usa-werden-solche-waffen-in-reichweite-unserer-kuesten-nicht-dulden/29669594.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-28T10:30:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Kubas Verteidigungsrat berät über Reaktion +++ Kubas Staatsmedien bestätigen US-Militärschlag +++ Kuba ist laut Trump „bereit für Gespräche“ +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+   "titel": "Why has the US struck Cuba and what do we know so far?",
+   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-28T10:28:26.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html",
+   "titel": "Trump Says U.S. Strike on Cuba Targeted ‘Large Accumulation’ of Weapons",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-28T10:27:35.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "“We had to take it out,” President Trump told The New York Times. He said the strike did not involve ground troops, but he would not say what the longer-term goals of the operation were.",
    "sprache": "en"
   },
   {
@@ -25,48 +137,15 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-100.html",
-   "titel": "US-Militär hat Ziele in Kuba angegriffen - Militärische Anlagen getroffen",
-   "link": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-28T10:12:24.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Seit Tagen verdichteten sich die Zeichen: Nun haben die USA Kuba angegriffen. Im Hafen von Havanna seien militärische Anlagen getroffen worden. Die kubanische Regierung wirft den USA einen Bruch des Völkerrechts vor.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
-   "titel": "Liveblog zum US-Angriff: ++ Havanna kritisiert \"Verstoß gegen Völkerrecht\" ++",
-   "link": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-28T10:12:22.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die kubanische Regierung hat den US-Angriff auf ihr Land verurteilt. Laut US-Außenminister Rubio richtete sich die Attacke auf Kuba gegen das Drohnenprogramm des Landes. Alle Entwicklungen im Liveblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
-   "titel": "Why has the US struck Cuba and what do we know so far?",
-   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+   "id": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo",
+   "titel": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
+   "link": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
    "quelle": "BBC World",
-   "zeit": "2026-12-28T10:11:54.000Z",
+   "zeit": "2026-12-28T09:35:35.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+   "text": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/usa-die-usa-werden-solche-waffen-in-reichweite-unserer-kuesten-nicht-dulden/29669594.html",
-   "titel": "+++ Newsblog USA +++: Hegseth zu Kuba: „Die USA werden solche Waffen in Reichweite unserer Küsten nicht dulden“",
-   "link": "https://www.handelsblatt.com/politik/international/usa-die-usa-werden-solche-waffen-in-reichweite-unserer-kuesten-nicht-dulden/29669594.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-28T10:04:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Demokratin Jayapal wirft Trump illegale Eskalation gegen Kuba vor +++ Trump: Keine weiteren US-Angriffe geplant +++ Russische Regierung reagiert auf US-Angriffe +++ Der Newsblog.",
-   "sprache": "de"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/usa-us-militaer-hat-kuba-angegriffen/100280550.html",
@@ -88,17 +167,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Im Norden Mosambiks gibt es immer wieder Angriffe islamistischer Terroristen. Hunderttausende sind deshalb auf der Flucht. Jüngst sind in dem südostafrikanischen Land nun 34 Christen ermordet worden.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/usa-starten-laut-trump-pr%C3%A4zisionsangriff-auf-kuba/a-80303578",
-   "titel": "USA starten laut Trump \"Präzisionsangriff\" auf Kuba",
-   "link": "https://www.dw.com/de/usa-starten-laut-trump-präzisionsangriff-auf-kuba/a-80303578?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-28T09:08:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Präsident Donald Trump hat seine Drohung wahr gemacht: Das US-Militär hat eine Militäranlage in Kuba angegriffen. Weitere Drohungen gegen den kommunistischen Karibikstaat stehen im Raum.",
    "sprache": "de"
   },
   {
@@ -199,6 +267,17 @@
    "sprache": "de"
   },
   {
+   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/wie-der-haushalt-in-sachsen-anhalt-und-berlin-beide-lager-belastet-accg-201807451.html",
+   "titel": "Haushaltslage: Schöne Bescherung",
+   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/wie-der-haushalt-in-sachsen-anhalt-und-berlin-beide-lager-belastet-accg-201807451.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-28T06:42:46.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Der AfD-geführten Landesregierung in Sachsen-Anhalt fehlt ein Haushalt für 2027. Ein Linksbündnis für Berlin verhandelt noch über den rot-grün-roten Koalitionsvertrag. Die Finanzlage schränkt beide politischen Lager ein.",
+   "sprache": "de"
+  },
+  {
    "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/afd-in-sachsen-anhalt-und-berlin-haushaltsprobleme-belasten-beide-lager-accg-201807451.html",
    "titel": "Haushaltslage: Schöne Bescherung",
    "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/afd-in-sachsen-anhalt-und-berlin-haushaltsprobleme-belasten-beide-lager-accg-201807451.html",
@@ -230,10 +309,8 @@
    "quelle": "Handelsblatt",
    "zeit": "2026-12-28T05:30:00.000Z",
    "kategorie": "konflikte",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "Insider: Drei israelische Angriffe auf südliche Vororte Beiruts +++ Tanker vor Küste Omans von unbekanntem Projektil getroffen +++ Iranischer Vertreter: Vance schlug direkte Gespräche vor +++ Der Newsblog.",
+   "maerkte": [],
+   "text": "Iran lehnt Gespräche mit USA unter aktuellen Konditionen weiter ab +++ Angeblich erneute Angriffe Israels auf die libanesische Hauptstadt – Israels Militär dementiert +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -936,93 +1013,16 @@
    "maerkte": [],
    "text": "Kurz nach dem Ende der Waffenruhe in der Ukraine hat Russland erneut angegriffen. In Kiew starb mindestens ein Mensch, weitere wurden verletzt. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Angriffe gegeben.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html",
-   "titel": "Nach Ende der Waffenruhe: Ukraine meldet neue Angriffe auf Kiew",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-26T09:18:59.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Kurz nach dem Ende der Waffenruhe in der Ukraine hat Russland erneut angegriffen. In Kiew starb mindestens ein Mensch, weitere wurden verletzt. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Angriffe gegeben.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/versicherung-zu-knapp-kalkuliert-cyberversicherer-muessen-preise-erhoehen/100278511.html",
-   "titel": "Versicherung: Wie die aktuelle Angriffswelle den Markt für Cyberversicherungen verändert",
-   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/versicherung-zu-knapp-kalkuliert-cyberversicherer-muessen-preise-erhoehen/100278511.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-26T09:01:36.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "KI-gestützte Angriffe treiben die Schadenzahlen in die Höhe. Das trifft die Cyberversicherer nach jahrelangen Preisrückgängen. Munich Re sieht dennoch „riesiges Wachstumspotenzial“.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/afrika/boko-haram-tschad-102.html",
-   "titel": "Viele Tote bei Gefechten mit Boko Haram im Tschad",
-   "link": "https://www.tagesschau.de/ausland/afrika/boko-haram-tschad-102.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-26T08:38:19.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Bei einem Angriff der islamistischen Miliz Boko Haram im Tschad sind nach Militärangaben 56 Soldaten getötet worden. Bei den folgenden Gefechten nahe der Grenze zum Niger seien auch viele Mitglieder der Miliz getötet worden.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-ukraine-russischer-angriff-auf-kiew-nach-ende-der-waffenruhe/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Ukraine: Russischer Angriff auf Kiew nach Ende der Weihnachtswaffenruhe",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-ukraine-russischer-angriff-auf-kiew-nach-ende-der-waffenruhe/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-26T07:34:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Finnland meldet erneute russische Luftraumverletzung +++ Melnyk: AfD vertritt in Deutschland Putins Interessen +++ Stubb: Finnland hat russische Rakete abgeschossen +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-finnland-meldet-erneute-russische-luftraumverletzung/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Finnland meldet nach Raketenabschuss erneute russische Luftraumverletzung",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-finnland-meldet-erneute-russische-luftraumverletzung/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-26T07:34:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Kiew erneut unter Beschuss +++ US-Militär: Waffenruhe zwischen Russland und der Ukraine hält +++ Stubb: Finnland hat russische Rakete abgeschossen +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo",
-   "titel": "Al Jazeera network banned from operating in Pakistan",
-   "link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-26T07:05:51.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.dw.com/de/kurze-waffenruhe-im-ukraine-krieg-vorbei-kyjiw-unter-beschuss/a-80297048",
-   "titel": "Kurze Waffenruhe im Ukraine-Krieg vorbei - Kyjiw unter Beschuss",
-   "link": "https://www.dw.com/de/kurze-waffenruhe-im-ukraine-krieg-vorbei-kyjiw-unter-beschuss/a-80297048?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-26T06:53:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Kaum ist die zwischen Russland und der Ukraine vereinbarte Weihnachtswaffenruhe beendet, nimmt Moskau wieder Kyjiw ins Visier. Die Feuerpause war ohnehin von Verstößen geprägt.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 16,
-  "DW": 9,
+  "DW": 10,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 4,
   "Handelsblatt": 8,
-  "BBC World": 8,
-  "NYT World": 17,
+  "BBC World": 9,
+  "NYT World": 18,
   "EIA Today in Energy": 0
  }
 }
