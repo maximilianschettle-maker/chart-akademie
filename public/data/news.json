@@ -1,28 +1,149 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-28T13:24:21.096Z",
+ "lastUpdated": "2026-12-28T14:24:16.210Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+   "titel": "Live Updates: U.S. Attack on Cuba Targets Drones and Missiles, Trump Says",
+   "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+   "quelle": "NYT World",
+   "zeit": "2026-12-28T14:23:58.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "President Trump said Cuba’s weapons could endanger the United States, though analysts said it was unclear how much of a threat they posed. Cuba rejected the U.S. rationale and said it had severed diplomatic ties with Washington.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+   "titel": "Why has the US struck Cuba and what do we know so far?",
+   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-28T14:23:43.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/videos/ckr553070prvo",
+   "titel": "Why has the US launched an attack on Cuba?",
+   "link": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-28T14:19:07.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/russland-putin-fico-100.html",
+   "titel": "Slowakischer Regierungschef Fico trifft Putin in Moskau",
+   "link": "https://www.tagesschau.de/ausland/asien/russland-putin-fico-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-28T14:16:50.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Der slowakische Regierungschef Fico gilt derzeit als russlandfreundlichster Regierungschef in der EU. Nun hat er erneut Kremlchef Putin getroffen. Dabei warb er für engere Beziehungen mit der EU - und kritisierte die Sanktionen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html",
+   "titel": "Here’s What World Leaders Are Saying About the U.S. Strike on Cuba",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-28T14:13:49.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Allies and adversaries largely condemned the attack and urged restraint, with some saying that the strikes violated international law.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
    "titel": "What to Know About the U.S. Military Strike on Cuba",
    "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-28T13:23:40.000Z",
+   "zeit": "2026-12-28T14:09:46.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "American officials had said in recent days that they were ramping up plans for military or covert strikes on the island.",
    "sprache": "en"
   },
   {
-   "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-   "titel": "Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba",
-   "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-   "quelle": "NYT World",
-   "zeit": "2026-12-28T13:21:36.000Z",
+   "id": "https://www.faz.net/aktuell/wirtschaft/so-hat-trump-kubas-wirtschaft-den-rest-gegeben-201809644.html",
+   "titel": "Angriff von Trump: So hat Trump Kubas Wirtschaft den Rest gegeben",
+   "link": "https://www.faz.net/aktuell/wirtschaft/so-hat-trump-kubas-wirtschaft-den-rest-gegeben-201809644.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-28T14:01:31.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "The president said the attack targeted Cuba’s drone and missile program. It was unclear how much of a threat Cuba’s weakened military posed to the United States. Cuba’s president called the U.S. rationale “false.”",
+   "text": "Gut ging es Kubas Wirtschaft schon seit Jahrzehnten nicht. Doch seit der Pandemie hat sich die Lage Kubas drastisch verschärft. Und dann hatten die USA noch zusätzliche Druckmittel.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
+   "titel": "Liveblog zum US-Angriff: ++ Kuba will militärische Eskalation vermeiden ++",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-28T14:01:20.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Kubas Präsident Diaz-Canel will eine militärische Eskalation vermeiden - und hat die US-Begründung für die Angriffe zurückgewiesen. Laut US-Außenminister Rubio richtete sich die Attacke gegen ein Drohnenprogramm.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/usa-us-militaer-hat-kuba-angegriffen-sorge-vor-weiteren-schritten/100280550.html",
+   "titel": "Raketen auf Havanna: US-Militär hat Kuba angegriffen – Sorge vor weiteren Schritten",
+   "link": "https://www.handelsblatt.com/politik/international/usa-us-militaer-hat-kuba-angegriffen-sorge-vor-weiteren-schritten/100280550.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-28T13:53:35.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "US-Präsident Donald Trump bestätigt einen Militärschlag gegen den Karibikstaat und warnt Kuba vor Vergeltungsmaßnahmen. Sicherheitsexperten äußern Zweifel an der Begründung für den Angriff.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
+   "titel": "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-28T13:49:54.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The military operation, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control of Congress.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/kuba-es-ist-eine-rueckkehr-imperialistischer-politik-amerikas/100280608.html",
+   "titel": "Kuba: Carlo Masala: „Es ist eine Rückkehr imperialistischer Politik Amerikas“",
+   "link": "https://www.handelsblatt.com/politik/international/kuba-es-ist-eine-rueckkehr-imperialistischer-politik-amerikas/100280608.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-28T13:44:28.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Der Politikwissenschaftler Carlo Masala zieht Parallelen zwischen dem Ukraine-Krieg und den US-Militärschlägen gegen Kuba. Die Begründung für das Vorgehen der USA hält er für vorgeschoben.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-explosionen-und-grossbrand-in-beirut-erneut-hisbollah-proteste/100136895.html",
+   "titel": "+++ Nahost-Konflikt +++: Explosionen und Großbrand in Beirut – Erneute Proteste der Hisbollah",
+   "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-explosionen-und-grossbrand-in-beirut-erneut-hisbollah-proteste/100136895.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-28T13:41:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Palästinensisches Gesundheitsministerium zählt 75.000 Tote in Gaza-Konflikt +++ Iran bestätigt Nachricht aus Washington, bezeichnet sie aber zugleich als irrelevant +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/us-angriff-kuba-reaktionen-100.html",
+   "titel": "Bundesregierung bezweifelt Einhaltung des Völkerrechts",
+   "link": "https://www.tagesschau.de/ausland/amerika/us-angriff-kuba-reaktionen-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-28T13:32:31.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Bundesregierung sieht im Angriff der US-Streitkräfte auf Kuba einen möglichen Völkerrechtsverstoß. Sie verweist unter anderem auf das in der UN-Charta verankerte Gewaltverbot. Deutliche Kritik kommt vom Vizekanzler.",
+   "sprache": "de"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/usa-kubas-praesident-haelt-us-angriff-fuer-voellig-ungerechtfertigt/29669594.html",
@@ -33,28 +154,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Exil-Kubaner feiern in Miami +++ Bundesregierung fordert Diplomatie und Deeskalation +++ Kuba weist US-Begründung für Angriff zurück +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
-   "titel": "Why has the US struck Cuba and what do we know so far?",
-   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-28T13:10:17.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
-   "titel": "Liveblog zum US-Angriff: ++ Kuba will militärische Eskalation vermeiden ++",
-   "link": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-28T13:09:05.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Kubas Präsident Diaz-Canel will eine militärische Eskalation vermeiden - und hat die US-Begründung für die Angriffe zurückgewiesen. Laut US-Außenminister Rubio richtete sich die Attacke gegen ein Drohnenprogramm.",
    "sprache": "de"
   },
   {
@@ -125,17 +224,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.handelsblatt.com/politik/international/usa-us-militaer-hat-kuba-angegriffen-sorge-vor-weiteren-schritten/100280550.html",
-   "titel": "Raketen auf Havanna: US-Militär hat Kuba angegriffen – Sorge vor weiteren Schritten",
-   "link": "https://www.handelsblatt.com/politik/international/usa-us-militaer-hat-kuba-angegriffen-sorge-vor-weiteren-schritten/100280550.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-28T12:22:38.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "US-Präsident Donald Trump bestätigt einen Militärschlag gegen den Karibikstaat und warnt Kuba vor Vergeltungsmaßnahmen. Sicherheitsexperten äußern Zweifel an der Begründung für den Angriff.",
-   "sprache": "de"
-  },
-  {
    "id": "https://www.tagesschau.de/ausland/amerika/usa-forderungen-kuba-100.html",
    "titel": "Angriffe der USA: Was Trump von Kuba verlangt",
    "link": "https://www.tagesschau.de/ausland/amerika/usa-forderungen-kuba-100.html",
@@ -144,6 +232,20 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Offiziell begründete US-Präsident Trump den Militärschlag gegen Kuba mit dessen Raketen- und Drohnenarsenal. Doch zwischen Washington und Havanna gibt es noch weitere Streitpunkte. Von Samuel Jackisch.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-sechster-gewinntag-in-folge-dax-legt-am-montag-erneut-zu/100280554.html",
+   "titel": "Dax aktuell: Sechster Gewinntag in Folge? Dax legt am Montag erneut zu",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-sechster-gewinntag-in-folge-dax-legt-am-montag-erneut-zu/100280554.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-28T12:11:50.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "halbleiter",
+    "aktien"
+   ],
+   "text": "Der Angriff der USA auf Kuba, das umstrittene Chip-Gesetz, die Lage im Libanon: eine lange Liste an geopolitischen Unsicherheitsfaktoren. Der Dax aber zeigt sich vorerst stabil.",
    "sprache": "de"
   },
   {
@@ -439,17 +541,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-explosionen-und-grossbrand-in-beirut-erneut-hisbollah-proteste/100136895.html",
-   "titel": "+++ Nahost-Konflikt +++: Explosionen und Großbrand in Beirut – Erneute Proteste der Hisbollah",
-   "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-explosionen-und-grossbrand-in-beirut-erneut-hisbollah-proteste/100136895.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-28T05:30:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Iran lehnt Gespräche mit USA unter aktuellen Konditionen weiter ab +++ Angeblich erneute Angriffe Israels auf die libanesische Hauptstadt – Israels Militär dementiert +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
    "id": "https://www.handelsblatt.com/politik/international/serbien-saicic-gewinnt-praesidentschaftswahlen-deutlich/100280402.html",
    "titel": "Studentenbewegung: Saicic gewinnt Präsidentschaftswahlen in Serbien deutlich",
    "link": "https://www.handelsblatt.com/politik/international/serbien-saicic-gewinnt-praesidentschaftswahlen-deutlich/100280402.html",
@@ -514,6 +605,17 @@
    "maerkte": [],
    "text": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.dw.com/de/wie-russland-transmenschen-medizinische-hilfe-erschwert/a-80054730",
+   "titel": "Wie Russland Transmenschen medizinische Hilfe erschwert",
+   "link": "https://www.dw.com/de/wie-russland-transmenschen-medizinische-hilfe-erschwert/a-80054730?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-27T20:55:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Seit Russland 2023 Geschlechtsangleichungen verboten hat, kämpfen Transmenschen um medizinische Versorgung. Viele meiden aus Angst vor Diskriminierung Arztbesuche oder besorgen sich Hormone auf dem Schwarzmarkt.",
+   "sprache": "de"
   },
   {
    "id": "https://www.dw.com/de/leben-nach-dem-verbot-wie-transmenschen-in-russland-heute-%C3%BCberleben/a-80054730",
@@ -914,117 +1016,16 @@
    "maerkte": [],
    "text": "Saturday’s deaths in Riyadh were the first since 12 people were killed and over 300 injured after the Iran-allied group struck the city’s international airport in October.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-   "titel": "Thousands Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
-   "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-26T20:26:42.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "aktien"
-   ],
-   "text": "Right-wing supporters of Benjamin Netanyahu, the former prime minister, protested in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
-   "titel": "Selenskyj warnt vor neuen russischen Angriffen",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-26T19:15:12.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert. Der ukrainische Präsident Selenskyj warnt nun vor weiteren massiven Angriffen in den letzten Tagen des Jahres - Russland sammele aktuell dafür Raketen an.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo",
-   "titel": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-   "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-26T19:03:59.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
-   "titel": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
-   "link": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-26T18:51:15.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The threat from Kataib Hezbollah escalated the armed group’s dispute with the United States and the Iraqi government, which has moved to disarm militias in the country.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-   "titel": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-   "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-26T17:51:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
-   "titel": "Why are tensions high between the US and Cuba right now?",
-   "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-26T17:10:46.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html",
-   "titel": "Drohung gegen US-Botschaft: Machtprobe mit schwerbewaffneter Miliz im Irak",
-   "link": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-26T17:01:02.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die irakische Regierung will zahlreiche Milizen im Land entwaffnen. Der Konflikt mit einer der mächtigsten von ihnen spitzt sich zu. Die Kataib Hisbollah droht mit einem Angriff auf die US-Botschaft.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo",
-   "titel": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-   "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-26T16:48:08.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/it-sicherheit-hackerangriff-auf-chaos-computer-club/100280328.html",
-   "titel": "IT-Sicherheit: Deutschlands bekannteste Hacker werden selbst zum Angriffsziel",
-   "link": "https://www.handelsblatt.com/politik/deutschland/it-sicherheit-hackerangriff-auf-chaos-computer-club/100280328.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-26T16:06:03.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Ein Unbekannter wollte offenbar Teilnehmer des bevorstehenden Hackerkongresses von einem Besuch abhalten. Die Veranstalter konnten aber den Versand von Zehntausenden Nachrichten verhindern.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 18,
   "DW": 10,
   "Spiegel Wirtschaft": 4,
-  "FAZ Wirtschaft": 3,
-  "Handelsblatt": 9,
+  "FAZ Wirtschaft": 4,
+  "Handelsblatt": 10,
   "BBC World": 10,
-  "NYT World": 22,
+  "NYT World": 23,
   "EIA Today in Energy": 0
  }
 }
