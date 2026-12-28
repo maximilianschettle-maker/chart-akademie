@@ -1,16 +1,59 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-28T22:40:30.929Z",
+ "lastUpdated": "2026-12-28T23:24:09.664Z",
  "eintraege": [
   {
    "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
    "titel": "Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders",
    "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
    "quelle": "NYT World",
-   "zeit": "2026-12-28T22:31:58.000Z",
+   "zeit": "2026-12-28T23:19:01.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html",
+   "titel": "Outgunned and Alone, Cuba Has Little Ability to Retaliate After U.S. Strikes",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-28T23:00:02.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "After U.S. attacks on Havana, Cuba’s aging military leaves it with few ways to strike back, while former U.S. officials question whether the drones cited by President Trump pose a meaningful threat.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
+   "titel": "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-28T22:48:02.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The military operation, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world",
+   "titel": "Protests against the U.S. attack on Cuba break out in cities around the world.",
+   "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world",
+   "quelle": "NYT World",
+   "zeit": "2026-12-28T22:44:30.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
+   "titel": "After U.S. Strikes Cuba, Trump Warns ‘We’re Not Finished’",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-28T22:42:55.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The predawn strike on a Cuban facility that the Trump administration says contained offensive weaponry comes as the president pushes for regime change in the country. But experts questioned the threat posed by Havana’s weapons.",
    "sprache": "en"
   },
   {
@@ -33,17 +76,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "On Monday, several right-wing American allies — joining left-wing critics — expressed concern over U.S. military action in Havana.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
-   "titel": "After U.S. Strikes Cuba, Trump Warns ‘We’re Not Finished’",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-28T22:17:34.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The predawn strike on a Cuban facility that the Trump administration says contained offensive weaponry comes as the president pushes for regime change in the country. But experts questioned the threat posed by Havana’s weapons.",
    "sprache": "en"
   },
   {
@@ -88,38 +120,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The U.S. strikes on Havana represent a major escalation in the president’s push for regional dominance.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html",
-   "titel": "Outgunned and Alone, Cuba Has Little Ability to Retaliate After U.S. Strikes",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-28T21:36:08.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "After U.S. attacks on Havana, Cuba’s aging military leaves it with few ways to strike back, while former U.S. officials question whether the drones cited by President Trump pose a meaningful threat.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world",
-   "titel": "Protests against the U.S. attack on Cuba break out in cities around the world.",
-   "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world",
-   "quelle": "NYT World",
-   "zeit": "2026-12-28T20:58:36.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
-   "titel": "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-28T20:48:11.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The military operation, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control.",
    "sprache": "en"
   },
   {
