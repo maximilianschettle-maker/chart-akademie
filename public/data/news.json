@@ -1,28 +1,39 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-29T02:24:16.294Z",
+ "lastUpdated": "2026-12-29T03:24:17.231Z",
  "eintraege": [
   {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+   "titel": "Liveblog zu US-Angriff: ++ EU-Staaten fordern Deeskalation ++",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-29T03:18:07.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die große Mehrheit der EU-Länder hat sich besorgt über das militärische Vorgehen der USA gegen Kuba gezeigt. Die Demokraten im US-Kongress fordern von der Trump-Regierung Aufklärung.",
+   "sprache": "de"
+  },
+  {
    "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-   "titel": "Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders",
+   "titel": "Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana",
    "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
    "quelle": "NYT World",
-   "zeit": "2026-12-29T02:16:17.000Z",
+   "zeit": "2026-12-29T03:17:17.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.",
    "sprache": "en"
   },
   {
-   "id": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
-   "titel": "Liveblog zu US-Angriff: ++ EU-Staaten fordern Deeskalation ++",
-   "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-29T02:13:04.000Z",
+   "id": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+   "titel": "Why has the US struck Cuba and what do we know so far?",
+   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-29T02:58:07.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Die große Mehrheit der EU-Länder hat sich besorgt über das militärische Vorgehen der USA gegen Kuba gezeigt. Die Demokraten im US-Kongress fordern von der Trump-Regierung Aufklärung.",
-   "sprache": "de"
+   "text": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/ausland/europa/royals-grossbritannien-100.html",
@@ -73,7 +84,7 @@
    "titel": "Amid U.S. Strikes, Cuba Has No Good Choices",
    "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-options.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-28T23:45:17.000Z",
+   "zeit": "2026-12-28T23:45:18.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "After the U.S. attack, Cuba is faced with a far more powerful adversary intent on toppling its government, while its allies watch from afar.",
@@ -197,17 +208,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The U.S. strikes on Havana represent a major escalation in the president’s push for regional dominance.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
-   "titel": "Why has the US struck Cuba and what do we know so far?",
-   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-28T20:28:25.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
    "sprache": "en"
   },
   {
@@ -1020,11 +1020,11 @@
   }
  ],
  "quellen": {
-  "tagesschau": 20,
+  "tagesschau": 19,
   "DW": 10,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 4,
-  "Handelsblatt": 10,
+  "Handelsblatt": 9,
   "BBC World": 11,
   "NYT World": 30,
   "EIA Today in Energy": 0
