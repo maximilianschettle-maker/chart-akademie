@@ -1,17 +1,61 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-29T14:24:27.649Z",
+ "lastUpdated": "2026-12-29T15:24:17.309Z",
  "eintraege": [
   {
    "id": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
    "titel": "Live Updates: World Leaders Question U.S. Rationale in Cuba Attack",
    "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
    "quelle": "NYT World",
-   "zeit": "2026-12-29T14:18:00.000Z",
+   "zeit": "2026-12-29T15:20:50.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "The U.N. Security Council also planned an emergency session on Tuesday to discuss the American strikes in Havana.",
+   "text": "Britain’s prime minister said his nation “can’t support” the strikes but did not directly criticize the United States. The U.N. Security Council was holding an emergency session to discuss the U.S. attack in Havana.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
+   "titel": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
+   "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-29T15:04:37.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Bashar al-Assad’s fall in Syria was seen as a blow for the Lebanese militants and their backer, Iran. A Times investigation found that Hezbollah used the wreckage of the regime to rebuild.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.dw.com/de/tschechiens-regierung-will-n%C3%A4chtlichen-alkoholverkauf-einschr%C3%A4nken/a-80313335",
+   "titel": "Tschechiens Regierung will nächtlichen Alkoholverkauf einschränken",
+   "link": "https://www.dw.com/de/tschechiens-regierung-will-nächtlichen-alkoholverkauf-einschränken/a-80313335?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-29T14:51:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Billiges Bier rund um die Uhr gehört in Tschechien zum Alltag. Angesichts Tausender Todesfälle jährlich will die Regierung den nächtlichen Alkoholverkauf einschränken - aber nicht alle Koalitionspartner ziehen mit.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-102.html",
+   "titel": "Auch London distanziert sich von US-Angriffen auf Kuba",
+   "link": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-102.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-29T14:47:17.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Zunächst war die britische Regierung zurückhaltend - jetzt hat sie erklärt, den US-Militäreinsatz auf Kuba nicht zu unterstützen. Und die Bundesregierung? Ein Statement von Kanzler Merz gibt es noch nicht - was ihm Kritik einbringt.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+   "titel": "Liveblog zu US-Angriff: ++ Grüne fordern klare Position von Kanzler Merz ++",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-29T14:27:33.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Grünen fordern von Bundeskanzler Merz, sich klar zu den US-Angriffen auf Kuba zu positionieren. Die USA haben die für Kuba geltende Reisewarnung heraufgesetzt - wegen der Gefahr von \"Unruhen\".",
+   "sprache": "de"
   },
   {
    "id": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strikes-law-experts.html",
@@ -60,17 +104,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
-   "titel": "Liveblog zu US-Angriff: ++ Grüne fordern klare Position von Kanzler Merz ++",
-   "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-29T13:51:16.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die Grünen fordern von Bundeskanzler Merz, sich klar zu den US-Angriffen auf Kuba zu positionieren. Die USA haben die für Kuba geltende Reisewarnung heraufgesetzt - wegen der Gefahr von \"Unruhen\".",
-   "sprache": "de"
-  },
-  {
    "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/us-angriff-auf-kuba-wie-flugverbote-den-karibik-urlaub-beeinflussen-accg-201812524.html",
    "titel": "Kuba: US-Angriff wirbelt Reiseverkehr in der Karibik durcheinander",
    "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/us-angriff-auf-kuba-wie-flugverbote-den-karibik-urlaub-beeinflussen-accg-201812524.html",
@@ -79,17 +112,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Der Reiseverkehr nach Kuba kommt zum Erliegen. Für deutsche Urlauber sind die Folgen dennoch gering. Im Tourismus hatte Kuba schon lange einen drastischen Niedergang erlebt.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-102.html",
-   "titel": "Auch London distanziert sich von US-Angriffen auf Kuba",
-   "link": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-102.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-29T13:28:55.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Zunächst war die britische Regierung zurückhaltend - jetzt hat sie erklärt, den US-Militäreinsatz auf Kuba nicht zu unterstützen. Und die Bundesregierung? Ein Statement von Kanzler Merz gibt es noch nicht - was ihm Kritik einbringt.",
    "sprache": "de"
   },
   {
@@ -223,17 +245,6 @@
    "maerkte": [],
    "text": "Miersch tritt erneut als SPD-Fraktionsvorsitzender an +++ SPD-Fraktionsmanager will geheime Kanzlerwahl abschaffen +++ Koalitionsbruch im Bund wäre laut Kretschmer „Harakiri“ +++ Der Newsblog.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
-   "titel": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
-   "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-29T10:04:29.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Bashar al-Assad’s fall in Syria was seen as a blow for the Lebanese militants and their backer, Iran. A Times investigation found that Hezbollah used the wreckage of the regime to rebuild.",
-   "sprache": "en"
   },
   {
    "id": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
@@ -995,25 +1006,14 @@
    "maerkte": [],
    "text": "Nach dem US-Angriff auf Kuba bricht der Karibikstaat seine diplomatischen Beziehungen zu den USA ab. Das gab Außenminister Rodríguez Parrilla in Havanna bekannt.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/usa-kubas-praesident-haelt-us-angriff-fuer-voellig-ungerechtfertigt/29669594.html",
-   "titel": "+++ Newsblog USA +++: Kubanischer Präsident bezeichnet US-Angriff als „völlig ungerechtfertigt“",
-   "link": "https://www.handelsblatt.com/politik/international/usa-kubas-praesident-haelt-us-angriff-fuer-voellig-ungerechtfertigt/29669594.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-28T13:20:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Exil-Kubaner feiern in Miami +++ Bundesregierung fordert Diplomatie und Deeskalation +++ Kuba weist US-Begründung für Angriff zurück +++ Der Newsblog.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 21,
-  "DW": 11,
+  "DW": 12,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 6,
-  "Handelsblatt": 7,
+  "Handelsblatt": 5,
   "BBC World": 12,
   "NYT World": 28,
   "EIA Today in Energy": 1
