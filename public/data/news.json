@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-29T21:18:41.325Z",
+ "lastUpdated": "2026-12-29T21:24:12.894Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
+   "titel": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
+   "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-29T21:17:53.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "For months before Monday’s military strike, Cubans endured blackouts, food lines and soaring prices. Those hardships also represent a threat to the Cuban government’s survival.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
    "titel": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
@@ -166,17 +177,6 @@
    "maerkte": [],
    "text": "Die rechte Partei Vox hat verkündet, für den Politiker der konservativen Volkspartei zu stimmen. Ob die beiden Parteien eine Koalition eingehen werden, ist allerdings weiter unklar.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
-   "titel": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
-   "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-29T16:11:41.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "For months before Monday’s military strike, Cubans endured blackouts, food lines and soaring prices. Those hardships also represent a threat to the Cuban government’s survival.",
-   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/geldanlage-das-wurde-in-diesem-jahr-aus-100.000-euro-startkapital/100274066.html",
