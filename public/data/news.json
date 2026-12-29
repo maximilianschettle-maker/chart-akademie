@@ -1,7 +1,73 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-29T05:24:10.271Z",
+ "lastUpdated": "2026-12-29T06:24:16.883Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+   "titel": "Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana",
+   "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+   "quelle": "NYT World",
+   "zeit": "2026-12-29T06:07:30.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+   "titel": "Liveblog zu US-Angriff: ++ Außenminister Rubio soll vor Kongress aussagen ++",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-29T06:05:37.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Nach dem US-Militärschlag gegen Kuba erhöhen die Demokraten den Druck auf die Trump-Regierung. Außenminister Rubio soll vor dem Kongress aussagen. Der UN-Sicherheitsrat kommt heute zu einer Dringlichkeitssitzung zusammen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html",
+   "titel": "What Trump Wants in Cuba",
+   "link": "https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-29T05:51:53.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The U.S. strikes on Havana represent a major escalation in the president’s push for regional dominance.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html",
+   "titel": "Here’s What World Leaders Are Saying About the U.S. Strike on Cuba",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-29T05:47:02.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Allies and adversaries largely condemned the attack and urged restraint, with some saying that the strikes violated international law.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html",
+   "titel": "SPD-Politiker Wiese will geheime Kanzlerwahl abschaffen",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-29T05:40:30.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Den Kanzler wählt der Bundestag bisher in geheimer Abstimmung. Bei der Wahl von Friedrich Merz sorgte das vergangenes Jahr zunächst für eine Überraschung. Nun bereitet die SPD offenbar einen Antrag vor, um die Regeln zu ändern.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-droht-kuba-der-naechste-angriff/100280599.html",
+   "titel": "Morning Briefing: Droht Kuba der nächste Angriff?",
+   "link": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-droht-kuba-der-naechste-angriff/100280599.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-29T05:36:47.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Nach dem Angriff der USA auf Kuba droht US-Präsident Donald Trump mit weiteren Militärschlägen. Schon jetzt zeigen sich die geopolitischen Folgen.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
    "titel": "Why has the US struck Cuba and what do we know so far?",
@@ -58,26 +124,15 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-   "titel": "Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana",
-   "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-   "quelle": "NYT World",
-   "zeit": "2026-12-29T03:24:27.000Z",
+   "id": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o",
+   "titel": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+   "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-29T02:49:28.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.",
+   "text": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
-   "titel": "Liveblog zu US-Angriff: ++ EU-Staaten fordern Deeskalation ++",
-   "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-29T03:18:07.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die große Mehrheit der EU-Länder hat sich besorgt über das militärische Vorgehen der USA gegen Kuba gezeigt. Die Demokraten im US-Kongress fordern von der Trump-Regierung Aufklärung.",
-   "sprache": "de"
   },
   {
    "id": "https://www.tagesschau.de/ausland/europa/royals-grossbritannien-100.html",
@@ -89,6 +144,17 @@
    "maerkte": [],
    "text": "Der Bruder des Königs wird verhaftet, Prinz Harry und seine Familie kehren zurück, ein Buch über Prinzessin Diana enthält schwere Vorwürfe gegen König Charles - es war wahrlich kein leichtes Jahr für die britischen Royals. Von Lisa-Maria Rö",
    "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo",
+   "titel": "Democrats push war powers measure after Trump's strikes on Cuba",
+   "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-29T01:41:10.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/ausland/amerika/kuba-reaktion-auf-us-angriff-100.html",
@@ -121,6 +187,17 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The naval station, the oldest American military installation abroad, has been at the center of several controversies in more than a century of operation.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o",
+   "titel": "Bombs and severed ties: What's next after US strikes on Cuba?",
+   "link": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-29T01:01:47.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
    "sprache": "en"
   },
   {
@@ -161,7 +238,7 @@
    "titel": "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress",
    "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-28T22:48:02.000Z",
+   "zeit": "2026-12-28T22:48:03.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The military operation, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control.",
@@ -182,7 +259,7 @@
    "titel": "After U.S. Strikes Cuba, Trump Warns ‘We’re Not Finished’",
    "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-28T22:42:55.000Z",
+   "zeit": "2026-12-28T22:42:56.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The predawn strike on a Cuban facility that the Trump administration says contained offensive weaponry comes as the president pushes for regime change in the country. But experts questioned the threat posed by Havana’s weapons.",
@@ -242,17 +319,6 @@
    "maerkte": [],
    "text": "Bei einer Demonstration in Havanna hat Kubas Präsident Díaz-Canel seine Landsleute auf Widerstand gegen die USA eingeschworen. Der UN-Sicherheitsrat will am Dienstag zu einer Sondersitzung zusammenkommen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html",
-   "titel": "What Trump Wants in Cuba",
-   "link": "https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-28T21:56:40.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The U.S. strikes on Havana represent a major escalation in the president’s push for regional dominance.",
-   "sprache": "en"
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/c9m223jg817po",
@@ -457,17 +523,6 @@
    "maerkte": [],
    "text": "Der US-Präsident brüstet sich mit einem „erfolgreichen Präzisionsschlag“. Experten warnen vor einer Welt, in der souveräne Staaten zur Beute von Großmächten werden.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html",
-   "titel": "Here’s What World Leaders Are Saying About the U.S. Strike on Cuba",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-28T16:07:58.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Allies and adversaries largely condemned the attack and urged restraint, with some saying that the strikes violated international law.",
-   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/ausland/amerika/us-angriff-kuba-reaktionen-100.html",
@@ -959,73 +1014,15 @@
    "maerkte": [],
    "text": "Die Koalition wollte die Rentenreform noch vor Weihnachten durchs Kabinett bringen, doch der Zeitplan geriet ins Stocken. Nun wächst die Sorge vor einem historischen Versagen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/wie-der-haushalt-in-sachsen-anhalt-und-berlin-beide-lager-belastet-accg-201807451.html",
-   "titel": "Haushaltslage: Schöne Bescherung",
-   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/wie-der-haushalt-in-sachsen-anhalt-und-berlin-beide-lager-belastet-accg-201807451.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-28T06:42:46.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Der AfD-geführten Landesregierung in Sachsen-Anhalt fehlt ein Haushalt für 2027. Ein Linksbündnis für Berlin verhandelt noch über den rot-grün-roten Koalitionsvertrag. Die Finanzlage schränkt beide politischen Lager ein.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/afd-in-sachsen-anhalt-und-berlin-haushaltsprobleme-belasten-beide-lager-accg-201807451.html",
-   "titel": "Haushaltslage: Schöne Bescherung",
-   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/afd-in-sachsen-anhalt-und-berlin-haushaltsprobleme-belasten-beide-lager-accg-201807451.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-28T06:42:46.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Der AfD-geführten Landesregierung in Sachsen-Anhalt fehlt ein Haushalt für 2027. Ein Linksbündnis für Berlin verhandelt noch über den rot-grün-roten Koalitionsvertrag. Die Finanzlage schränkt beide politischen Lager ein.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/waffen-deutsche-ruestungsexporte-erreichen-rekordwert-von-20-milliarden-euro/100280522.html",
-   "titel": "Waffen: 20 Milliarden Euro: Deutsche Rüstungsexporte erreichen Rekordwert",
-   "link": "https://www.handelsblatt.com/politik/deutschland/waffen-deutsche-ruestungsexporte-erreichen-rekordwert-von-20-milliarden-euro/100280522.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-28T05:30:32.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "eurusd",
-    "ruestung"
-   ],
-   "text": "Der Ukraine-Krieg treibt die deutschen Rüstungsexporte in die Höhe. Besonders heikel sind aber die Lieferungen in ein Land, das nun wieder unter den zehn wichtigsten Empfängern ist.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/serbien-saicic-gewinnt-praesidentschaftswahlen-deutlich/100280402.html",
-   "titel": "Studentenbewegung: Saicic gewinnt Präsidentschaftswahlen in Serbien deutlich",
-   "link": "https://www.handelsblatt.com/politik/international/serbien-saicic-gewinnt-praesidentschaftswahlen-deutlich/100280402.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-28T03:24:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die Prognose der Wahlforscher ist klar: Der Kandidat der Studentenbewegung, Radomir Saicic, gewinnt die die Wahl mit mehr als 80 Prozent. Doch der Machtwechsel in Serbien ist noch nicht abgeschlossen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
-   "titel": "Serbia's student-led movement declares victory in presidential election",
-   "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-28T03:10:33.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 19,
+  "tagesschau": 20,
   "DW": 10,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 4,
-  "Handelsblatt": 9,
-  "BBC World": 12,
+  "Handelsblatt": 8,
+  "BBC World": 13,
   "NYT World": 32,
   "EIA Today in Energy": 0
  }
