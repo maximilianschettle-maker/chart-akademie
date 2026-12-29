@@ -1,7 +1,95 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-29T11:24:10.744Z",
+ "lastUpdated": "2026-12-29T12:24:17.860Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+   "titel": "Live Updates: World Leaders Weigh Response to Cuba Attack as U.N. Prepares to Meet",
+   "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+   "quelle": "NYT World",
+   "zeit": "2026-12-29T12:14:27.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "U.S. allies and others tempered their criticism of the Trump administration’s strike on a naval shipyard in Havana. The U.N. Security Council planned an emergency meeting on Tuesday to discuss the attack.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html",
+   "titel": "SPD-Politiker Wiese will geheime Kanzlerwahl abschaffen",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-29T12:03:54.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Den Kanzler wählt der Bundestag bisher in geheimer Abstimmung. Bei der Wahl von Friedrich Merz sorgte das vergangenes Jahr zunächst für eine Überraschung. Nun bereitet die SPD offenbar einen Antrag vor, um die Regeln zu ändern.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html",
+   "titel": "Ukraine und Russland vereinbaren weiteren Gefangenenaustausch",
+   "link": "https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-29T11:59:20.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Mitte Dezember hatten Russland und die Ukraine jeweils 1.000 Kriegsgefangene freigelassen, nun sollen weitere folgen. Insgesamt 1.400 Soldaten sollen bis Neujahr nach Hause können. Vermittelt hatten den Austausch die USA.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/ukraine-drei-tote-bei-russischer-attacke-auf-saporischschja/a-80312894",
+   "titel": "Ukraine: Drei Tote bei russischer Attacke auf Saporischschja",
+   "link": "https://www.dw.com/de/ukraine-drei-tote-bei-russischer-attacke-auf-saporischschja/a-80312894?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-29T11:47:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die erste Festtagsfeuerpause ist vorbei und die Angriffe im Ukraine-Krieg gehen weiter. Hoffnung können sich immerhin weitere Kriegsgefangene machen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+   "titel": "Liveblog zu US-Angriff: ++ Grüne fordern klare Position von Kanzler Merz ++",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-29T11:46:19.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Grünen fordern von Bundeskanzler Merz, sich klar zu den US-Angriffen auf Kuba zu positionieren. Die USA haben die für Kuba geltende Reisewarnung heraufgesetzt - wegen der Gefahr von \"Unruhen\".",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/gesellschaft/gewalt-gegen-frauen-schutz-100.html",
+   "titel": "Zwischen Rekordzahlen und Reformen: Wie steht es um den Schutz von Frauen?",
+   "link": "https://www.tagesschau.de/inland/gesellschaft/gewalt-gegen-frauen-schutz-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-29T11:42:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Gewalt gegen Frauen nimmt weiter zu. Während die Zahlen der Betroffenen steigen, kämpfen Beratungsstellen und Frauenhäuser um verlässliche Unterstützung - und Betroffene um Sicherheit. Doch es gibt auch Grund zur Hoffnung. Von Kim Lucia Ruo",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/kuba-gefahr-fuer-die-usa-so-stark-ist-das-kubanische-militaer/100280655.html",
+   "titel": "Kuba: Gefahr für die USA? So stark ist das kubanische Militär",
+   "link": "https://www.handelsblatt.com/politik/international/kuba-gefahr-fuer-die-usa-so-stark-ist-das-kubanische-militaer/100280655.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-29T11:30:40.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Basis der militärischen Streitkräfte ist das Personal – ideologisch geschulte Kämpfer, Reservisten und Zivilisten in hoher Zahl. Doch was können Drohnen, Luftwaffe und Marine?",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/us-angriffe-auf-kuba-eine-wirtschaft-am-abgrund/a-80312419",
+   "titel": "US-Angriffe auf Kuba: Eine Wirtschaft am Abgrund",
+   "link": "https://www.dw.com/de/us-angriffe-auf-kuba-eine-wirtschaft-am-abgrund/a-80312419?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-29T11:29:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die US-Luftangriffe treffen Kuba inmitten der schwersten Wirtschaftskrise seit Jahrzehnten. Die US-Blockade und hausgemachte wirtschaftspolitische Fehler haben das Land in diese Lage gebracht.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro",
    "titel": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
@@ -25,17 +113,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-   "titel": "Live Updates: World Leaders Denounce Attack on Cuba as Trump Warns He’s ‘Not Finished’",
-   "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-   "quelle": "NYT World",
-   "zeit": "2026-12-29T11:01:37.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Many governments stopped short of directly criticizing the United States after its strikes on a naval shipyard in Havana. The U.N. Security Council planned an emergency meeting on Tuesday to discuss the attack.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-fast-jeder-zweite-buerger-rechnet-2027-mit-einem-kanzlerwechsel/100137034.html",
    "titel": "+++ Bundespolitik +++: Fast jeder zweite Bürger rechnet 2027 mit einem Kanzlerwechsel",
    "link": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-fast-jeder-zweite-buerger-rechnet-2027-mit-einem-kanzlerwechsel/100137034.html",
@@ -44,17 +121,6 @@
    "kategorie": "politik",
    "maerkte": [],
    "text": "Miersch tritt erneut als SPD-Fraktionsvorsitzender an +++ SPD-Fraktionsmanager will geheime Kanzlerwahl abschaffen +++ Koalitionsbruch im Bund wäre laut Kretschmer „Harakiri“ +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
-   "titel": "Liveblog zu US-Angriff: ++ Grüne fordern klare Position von Kanzler Merz ++",
-   "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-29T10:31:46.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die Grünen fordern von Bundeskanzler Merz, sich klar zu den US-Angriffen auf Kuba zu positionieren. Die USA haben die für Kuba geltende Reisewarnung heraufgesetzt - wegen der Gefahr von \"Unruhen\".",
    "sprache": "de"
   },
   {
@@ -262,17 +328,6 @@
    "maerkte": [],
    "text": "Allies and adversaries largely condemned the attack and urged restraint, with some saying that the strikes violated international law.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html",
-   "titel": "SPD-Politiker Wiese will geheime Kanzlerwahl abschaffen",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-29T05:40:30.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Den Kanzler wählt der Bundestag bisher in geheimer Abstimmung. Bei der Wahl von Friedrich Merz sorgte das vergangenes Jahr zunächst für eine Überraschung. Nun bereitet die SPD offenbar einen Antrag vor, um die Regeln zu ändern.",
-   "sprache": "de"
   },
   {
    "id": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-der-us-angriff-spaltet-den-westen/100280599.html",
@@ -956,73 +1011,16 @@
    "maerkte": [],
    "text": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/unternehmen/energie/energie-iran-krieg-bremst-oel-und-gasverbrauch-in-deutschland/100273113.html",
-   "titel": "Energiewende: Der Iran-Krieg bremst den Ölverbrauch der Deutschen drastisch – ein langfristiger Trend?",
-   "link": "https://www.handelsblatt.com/unternehmen/energie/energie-iran-krieg-bremst-oel-und-gasverbrauch-in-deutschland/100273113.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-28T12:04:13.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die Bundesbürger haben 2026 elf Prozent weniger Mineralöl verbraucht, der Solarausbau übertraf die Ziele hingegen deutlich. Was Experten für 2027 erwarten.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-100.html",
-   "titel": "US-Angriff auf Kuba: Sicherheitsexperte Lange zu Trumps Plänen",
-   "link": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-28T11:53:56.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die USA haben Ziele in Kuba angegriffen. Sicherheitsexperte Lange rechnet mit weiteren Militäroperationen. Im Interview erklärt er, was Washington erreichen will und was Iran damit zu tun hat.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/usa-die-usa-werden-solche-waffen-in-reichweite-unserer-kuesten-nicht-dulden/29669594.html",
-   "titel": "+++ Newsblog USA +++: Hegseth zu Kuba: „Die USA werden solche Waffen in Reichweite unserer Küsten nicht dulden“",
-   "link": "https://www.handelsblatt.com/politik/international/usa-die-usa-werden-solche-waffen-in-reichweite-unserer-kuesten-nicht-dulden/29669594.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-28T11:49:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Díaz-Canel: Kuba will militärische Eskalation vermeiden +++ Kubas Präsident spricht von begrenztem Angriff: Ein Mensch bei verletzt +++ Kubas Verteidigungsrat berät über Reaktion +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-100.html",
-   "titel": "US-Militär hat Ziele in Kuba angegriffen - Militärische Anlagen getroffen",
-   "link": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-28T11:22:49.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Seit Tagen verdichteten sich die Zeichen: Nun haben die USA Kuba angegriffen. Im Hafen von Havanna seien militärische Anlagen getroffen worden. Die kubanische Regierung wirft den USA einen Bruch des Völkerrechts vor.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/trump-r%C3%BCckt-von-exportbeschr%C3%A4nkungen-f%C3%BCr-ki-chips-ab/a-80304730",
-   "titel": "Trump rückt von Exportbeschränkungen für KI-Chips ab",
-   "link": "https://www.dw.com/de/trump-rückt-von-exportbeschränkungen-für-ki-chips-ab/a-80304730?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-28T11:19:00.000Z",
-   "kategorie": "handel",
-   "maerkte": [
-    "halbleiter"
-   ],
-   "text": "Noch vor einigen Tagen hatte US-Präsident Trump angekündigt, ein Gesetz zu schärferen Exportkontrollen bei KI-Chips zu unterzeichnen. Nach Drohungen aus China lässt er das Gesetz nun ohne seine Unterschrift passieren.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 19,
-  "DW": 9,
+  "tagesschau": 21,
+  "DW": 11,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 4,
-  "Handelsblatt": 8,
+  "Handelsblatt": 7,
   "BBC World": 13,
-  "NYT World": 30,
+  "NYT World": 29,
   "EIA Today in Energy": 0
  }
 }
