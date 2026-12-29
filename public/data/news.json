@@ -1,16 +1,60 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-29T01:24:20.254Z",
+ "lastUpdated": "2026-12-29T02:24:16.294Z",
  "eintraege": [
   {
    "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
    "titel": "Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders",
    "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
    "quelle": "NYT World",
-   "zeit": "2026-12-29T01:10:49.000Z",
+   "zeit": "2026-12-29T02:16:17.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+   "titel": "Liveblog zu US-Angriff: ++ EU-Staaten fordern Deeskalation ++",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-29T02:13:04.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die große Mehrheit der EU-Länder hat sich besorgt über das militärische Vorgehen der USA gegen Kuba gezeigt. Die Demokraten im US-Kongress fordern von der Trump-Regierung Aufklärung.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/royals-grossbritannien-100.html",
+   "titel": "Kein leichtes Jahr für die britische Königsfamilie",
+   "link": "https://www.tagesschau.de/ausland/europa/royals-grossbritannien-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-29T01:52:48.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Der Bruder des Königs wird verhaftet, Prinz Harry und seine Familie kehren zurück, ein Buch über Prinzessin Diana enthält schwere Vorwürfe gegen König Charles - es war wahrlich kein leichtes Jahr für die britischen Royals. Von Lisa-Maria Rö",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/kuba-reaktion-auf-us-angriff-100.html",
+   "titel": "Kubas Präsident schließt nach US-Angriffen Gespräche unter Zwang aus",
+   "link": "https://www.tagesschau.de/ausland/amerika/kuba-reaktion-auf-us-angriff-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-29T01:33:06.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "In Havanna haben Tausende Menschen gegen die Angriffe der USA demonstriert. In einer kämpferischen Rede wies der kubanische Präsident Vorwürfe zurück, sein Land bedrohe die USA. Gesprächen mit Washington erteilte er eine Absage.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-guantanamo-bay.html",
+   "titel": "What Is the Guantánamo Bay Base in Cuba?",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-guantanamo-bay.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-29T01:21:15.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The naval station, the oldest American military installation abroad, has been at the center of several controversies in more than a century of operation.",
    "sprache": "en"
   },
   {
@@ -973,54 +1017,10 @@
    "maerkte": [],
    "text": "Seit Russland 2023 Geschlechtsangleichungen verboten hat, kämpfen Transmenschen um medizinische Versorgung. Viele meiden aus Angst vor Diskriminierung Arztbesuche oder besorgen sich Hormone auf dem Schwarzmarkt.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/usa-wird-keine-kapitulation-geben-kuba-wartet-auf-trumps-angriff/100280412.html",
-   "titel": "USA: „Wird keine Kapitulation geben“ – Kuba wartet auf Trumps Angriff",
-   "link": "https://www.handelsblatt.com/politik/international/usa-wird-keine-kapitulation-geben-kuba-wartet-auf-trumps-angriff/100280412.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-27T20:28:23.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die USA planen offenbar einen Angriff auf Kubas Drohnenflotte und entsenden ein Kriegsschiff und Tankflugzeuge. US-Demokraten und einzelne Republikaner warnen Trump vor einer Eskalation.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-drohungen-100.html",
-   "titel": "FAQ: Kommt es zu einer Eskalation zwischen den USA und Kuba?",
-   "link": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-drohungen-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-27T20:12:12.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Seit Monaten erhöht die Trump-Regierung den Druck auf die kubanische Führung. Nun haben die USA ihre militärische Präsenz in der Region offenbar weiter verstärkt. Was deutet auf einen Militäreinsatz hin? Was spricht dagegen?",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html",
-   "titel": "Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia",
-   "link": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-27T19:34:21.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The attack followed weeks of warnings about a military buildup by the Sudanese paramilitaries, known as the Rapid Support Forces, inside Ethiopia’s border.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
-   "titel": "Erneut Tote bei russischen Angriffen in der Ukraine",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-27T19:19:57.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Bei erneuten Angriffen sind in der Ukraine mindestens zwölf Menschen ums Leben gekommen. Die Ukraine setzte Präsident Selenskyj zufolge erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet ein.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 18,
+  "tagesschau": 20,
   "DW": 10,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 4,
