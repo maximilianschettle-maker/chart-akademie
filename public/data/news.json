@@ -1,17 +1,50 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-29T18:24:11.831Z",
+ "lastUpdated": "2026-12-29T19:24:15.039Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html",
+   "titel": "Putin Apologized For Missile Over Finland. Here’s What We Know",
+   "link": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-29T19:19:58.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "A downed missile and a rare apology from President Vladimir V. Putin of Russia have unsettled Finland at a time when Europe is already on edge.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
    "titel": "Live Updates: U.S. and Cuba Spar at U.N. Meeting",
    "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
    "quelle": "NYT World",
-   "zeit": "2026-12-29T18:19:31.000Z",
+   "zeit": "2026-12-29T19:03:40.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country with no intention or ability to attack the U.S.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+   "titel": "Liveblog zu US-Angriff: ++ US-Botschafter verteidigt Vorgehen vor UN-Sicherheitsrat ++",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-29T18:56:45.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Auf der Sondersitzung des Sicherheitsrats der Vereinten Nationen haben die USA ihren Militäreinsatz gegen Kuba verteidigt. Russlands Präsident Putin hat sich in einem Telefonat mit Kubas Präsident Diaz-Canel solidarisch erklärt.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/technik/ki/google-hacker-erbeuten-softwarecode-von-zwei-google-ki-modellen/100280926.html",
+   "titel": "Google: Hacker erbeuten Softwarecode von zwei Google-KI-Modellen",
+   "link": "https://www.handelsblatt.com/technik/ki/google-hacker-erbeuten-softwarecode-von-zwei-google-ki-modellen/100280926.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-29T18:50:12.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Angriff über Weihnachten: Unbekannte Hacker konnten Softwarecode von zwei KI-Modellen von Google kopieren. Es ist nicht der erste Versuch, KI-Technologie zu stehlen.",
+   "sprache": "de"
   },
   {
    "id": "https://www.tagesschau.de/inland/regional/brandenburg/cottbus-synagoge-100.html",
@@ -25,19 +58,8 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
-   "titel": "Liveblog zu US-Angriff: ++ US-Botschafter verteidigt Vorgehen vor UN-Sicherheitsrat ++",
-   "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-29T17:52:20.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Auf der Sondersitzung des Sicherheitsrats der Vereinten Nationen haben die USA ihren Militäreinsatz gegen Kuba verteidigt. Russlands Präsident Putin hat sich in einem Telefonat mit Kubas Präsident Diaz-Canel solidarisch erklärt.",
-   "sprache": "de"
-  },
-  {
    "id": "https://www.handelsblatt.com/politik/deutschland/benzin-und-diesel-spritpreisdeckel-wird-hoehere-preise-nicht-ausgleichen/100278999.html",
-   "titel": "Doppel-Interview: „Der Spritpreisdeckel wird höhere Preise nicht ausgleichen“",
+   "titel": "Doppel-Interview: „Wer die Entlastungen für unerheblich hält, ist weit weg von der Lebensrealität vieler Menschen“",
    "link": "https://www.handelsblatt.com/politik/deutschland/benzin-und-diesel-spritpreisdeckel-wird-hoehere-preise-nicht-ausgleichen/100278999.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-29T17:04:00.000Z",
@@ -987,38 +1009,16 @@
    "maerkte": [],
    "text": "Kuba beantragt UN-Dringlichkeitssitzungen +++ EU-Spitzen fordern Deeskalation nach US-Angriff auf Kuba +++ Kuba bricht diplomatische Beziehungen zu USA ab +++ Der Newsblog.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/usa-trump-erklaert-militaerische-ziele-in-kuba-fuer-erreicht/29669594.html",
-   "titel": "+++ Newsblog USA +++: Trump erklärt Ziele für erreicht – Rubio soll nun zügig Gespräche mit Kubas Regierung führen",
-   "link": "https://www.handelsblatt.com/politik/international/usa-trump-erklaert-militaerische-ziele-in-kuba-fuer-erreicht/29669594.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-28T15:36:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Kuba beantragt UN-Dringlichkeitssitzungen +++ EU-Spitzen fordern Deeskalation nach US-Angriff auf Kuba +++ Kuba bricht diplomatische Beziehungen zu USA ab +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/usa-us-militaer-hat-kuba-angegriffen-sorge-vor-weiteren-schritten/100280550.html",
-   "titel": "Raketen auf Havanna: US-Präsident erklärt alle Ziele in Kuba für erreicht – aber warnt vor Gegenschlägen",
-   "link": "https://www.handelsblatt.com/politik/international/usa-us-militaer-hat-kuba-angegriffen-sorge-vor-weiteren-schritten/100280550.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-28T15:19:10.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "US-Präsident Donald Trump bestätigt einen Militärschlag gegen den Karibikstaat und warnt Kuba vor Vergeltungsmaßnahmen. Sicherheitsexperten äußern Zweifel an der Begründung für den Angriff.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 21,
+  "tagesschau": 20,
   "DW": 12,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 5,
-  "Handelsblatt": 7,
+  "Handelsblatt": 8,
   "BBC World": 11,
-  "NYT World": 28,
+  "NYT World": 29,
   "EIA Today in Energy": 1
  }
 }
