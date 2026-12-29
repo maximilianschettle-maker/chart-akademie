@@ -1,7 +1,62 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-29T04:24:28.143Z",
+ "lastUpdated": "2026-12-29T05:24:10.271Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+   "titel": "Why has the US struck Cuba and what do we know so far?",
+   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-29T05:18:53.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro",
+   "titel": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+   "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-29T05:11:42.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html",
+   "titel": "After U.S. Strikes, Cubans Worry What Comes Next",
+   "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-29T05:01:31.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Some were shocked and some were thrilled by the U.S. military action. But afterward, it was day-to-day worries that preoccupied people in Havana.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
+   "titel": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
+   "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-29T05:01:12.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Bashar al-Assad’s fall in Syria was seen as a blow for the Lebanese militants and their backer, Iran. A Times investigation found that Hezbollah used the wreckage of the regime to rebuild.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html",
+   "titel": "Inside Our Search for Hezbollah’s New Arms Smugglers and Recruits",
+   "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-29T05:01:05.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "We spent months meeting with jumpy weapons traders and bitter soldiers from Syria’s ousted Assad regime. They described a clandestine world of arms stashes, cash shipments and dreams of insurgency.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
    "titel": "Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana",
@@ -23,17 +78,6 @@
    "maerkte": [],
    "text": "Die große Mehrheit der EU-Länder hat sich besorgt über das militärische Vorgehen der USA gegen Kuba gezeigt. Die Demokraten im US-Kongress fordern von der Trump-Regierung Aufklärung.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
-   "titel": "Why has the US struck Cuba and what do we know so far?",
-   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-29T02:58:07.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/ausland/europa/royals-grossbritannien-100.html",
@@ -208,6 +252,17 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The U.S. strikes on Havana represent a major escalation in the president’s push for regional dominance.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c9m223jg817po",
+   "titel": "Putin admits Russian cruise missile entered Finnish airspace",
+   "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-28T20:03:17.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
    "sprache": "en"
   },
   {
@@ -962,61 +1017,6 @@
    "maerkte": [],
    "text": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
-   "titel": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
-   "link": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-28T01:58:20.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c3n0019vj08do",
-   "titel": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-   "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-28T01:13:42.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html",
-   "titel": "Saicic gewinnt laut Teilergebnis Serbiens Präsidentenwahl",
-   "link": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-27T23:36:34.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Vor zwei Monaten triumphierte die Studentenliste bei Serbiens Parlamentswahlen über Langzeitmachthaber Vucic. Nun hat ihr Kandidat offenbar auch die Wahl für das höchste Staatsamt gewonnen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
-   "titel": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-   "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-27T23:05:52.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.dw.com/de/wie-russland-transmenschen-medizinische-hilfe-erschwert/a-80054730",
-   "titel": "Wie Russland Transmenschen medizinische Hilfe erschwert",
-   "link": "https://www.dw.com/de/wie-russland-transmenschen-medizinische-hilfe-erschwert/a-80054730?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-27T20:55:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Seit Russland 2023 Geschlechtsangleichungen verboten hat, kämpfen Transmenschen um medizinische Versorgung. Viele meiden aus Angst vor Diskriminierung Arztbesuche oder besorgen sich Hormone auf dem Schwarzmarkt.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1025,8 +1025,8 @@
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 4,
   "Handelsblatt": 9,
-  "BBC World": 11,
-  "NYT World": 30,
+  "BBC World": 12,
+  "NYT World": 32,
   "EIA Today in Energy": 0
  }
 }
