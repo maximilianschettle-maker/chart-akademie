@@ -1,7 +1,62 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-29T16:24:10.909Z",
+ "lastUpdated": "2026-12-29T17:24:18.791Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+   "titel": "Live Updates: World Leaders Question U.S. Rationale in Cuba Attack",
+   "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+   "quelle": "NYT World",
+   "zeit": "2026-12-29T17:18:15.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Britain’s prime minister said his nation “can’t support” the strikes but did not directly criticize the United States. The U.N. Security Council was holding an emergency session to discuss the U.S. attack in Havana.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+   "titel": "Liveblog zu US-Angriff: ++ Putin zeigt sich solidarisch mit Kuba ++",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-29T16:52:40.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Russlands Präsident Putin hat sich in einem Telefonat mit Kubas Präsident Diaz-Canel solidarisch erklärt. In Deutschland fordern die Grünen eine klare Positionierung von Bundeskanzler Merz zum US-Angriff.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
+   "titel": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
+   "link": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-29T16:47:42.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Saudi Arabia has not commented on the Iran-backed militia’s claims. The Yemeni government began an operation months ago to retake the city, Mokha, from the Houthis, with Saudi support.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o",
+   "titel": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+   "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-29T16:44:33.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/usa-russland-und-china-verurteilen-angriff-auf-kuba-im-un-sicherheitsrat/29669594.html",
+   "titel": "+++ Newsblog USA +++: „Vorsätzlich, unprovoziert und rechtswidrig“: Russland und China verurteilen US-Angriff auf Kuba im UN-Sicherheitsrat",
+   "link": "https://www.handelsblatt.com/politik/international/usa-russland-und-china-verurteilen-angriff-auf-kuba-im-un-sicherheitsrat/29669594.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-29T16:42:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Putin nicht vorab von Trump über Kuba-Angriff informiert +++ Proteste gegen Attacke auf Havanna +++ Der Newsblog.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/wahlen-spaniens-rechtspopulisten-machen-weg-fuer-feijoo-frei/100280853.html",
    "titel": "Wahlen: Spaniens Rechtspopulisten machen Weg für Feijóo frei",
@@ -22,17 +77,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "For months before Monday’s military strike, Cubans endured blackouts, food lines and soaring prices. Those hardships also represent a threat to the Cuban government’s survival.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-   "titel": "Live Updates: World Leaders Question U.S. Rationale in Cuba Attack",
-   "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-   "quelle": "NYT World",
-   "zeit": "2026-12-29T16:10:21.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Britain’s prime minister said his nation “can’t support” the strikes but did not directly criticize the United States. The U.N. Security Council was holding an emergency session to discuss the U.S. attack in Havana.",
    "sprache": "en"
   },
   {
@@ -70,17 +114,6 @@
    "maerkte": [],
    "text": "A music producer captured the sound of U.S. strikes targeting a naval shipyard in Havana from his balcony on Monday.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
-   "titel": "Liveblog zu US-Angriff: ++ Putin zeigt sich solidarisch mit Kuba ++",
-   "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-29T15:54:55.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Russlands Präsident Putin hat sich in einem Telefonat mit Kubas Präsident Diaz-Canel solidarisch erklärt. In Deutschland fordern die Grünen eine klare Positionierung von Bundeskanzler Merz zum US-Angriff.",
-   "sprache": "de"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/usa-un-sicherheitsrat-kommt-zu-sondersitzung-zusammen/29669594.html",
@@ -420,7 +453,7 @@
   },
   {
    "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
-   "titel": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat",
+   "titel": "Cuban Drones Photos Posted by Trump Don’t Indicate Immediate Security Risk, Weapons Experts Say",
    "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
    "quelle": "NYT World",
    "zeit": "2026-12-29T07:32:08.000Z",
@@ -976,48 +1009,15 @@
    "maerkte": [],
    "text": "Die Attacke gegen den Inselstaat kam nicht überraschend. Dennoch bleibt die entscheidende Frage offen: Warum geht US-Präsident Trump dieses Wagnis ein? Eine Annäherung in drei Karten.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-angriff-auf-kuba-politisch-unklug-voelkerrechtswidrig-sittenwidrig/100280555.html",
-   "titel": "Kommentar: Die Attacke auf Kuba war politisch unklug, völkerrechtswidrig und sittenwidrig",
-   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-angriff-auf-kuba-politisch-unklug-voelkerrechtswidrig-sittenwidrig/100280555.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-28T14:38:40.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Es ist nicht untypisch, dass US-Präsidenten innenpolitische Schwäche mit außenpolitischen Abenteuern kompensieren wollen. Doch Donald Trump droht, sich zu übernehmen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/usa-kuba-bricht-diplomatische-beziehungen-zu-usa-ab/29669594.html",
-   "titel": "+++ Newsblog USA +++: Kuba bricht diplomatische Beziehungen zu USA ab – US-Diplomaten müssen Havanna verlassen",
-   "link": "https://www.handelsblatt.com/politik/international/usa-kuba-bricht-diplomatische-beziehungen-zu-usa-ab/29669594.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-28T14:30:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Kubas Präsident bezeichnet US-Angriff als „völlig ungerechtfertigt“ +++ Exil-Kubaner feiern in Miami +++ Bundesregierung fordert Diplomatie und Deeskalation +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/videos/ckr553070prvo",
-   "titel": "Why has the US launched an attack on Cuba?",
-   "link": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-28T14:19:07.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
-   "sprache": "en"
   }
  ],
  "quellen": {
   "tagesschau": 21,
   "DW": 12,
   "Spiegel Wirtschaft": 3,
-  "FAZ Wirtschaft": 6,
+  "FAZ Wirtschaft": 5,
   "Handelsblatt": 7,
-  "BBC World": 13,
+  "BBC World": 12,
   "NYT World": 28,
   "EIA Today in Energy": 1
  }
