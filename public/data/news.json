@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-29T13:24:32.174Z",
+ "lastUpdated": "2026-12-29T13:40:45.059Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+   "titel": "Liveblog zu US-Angriff: ++ Grüne fordern klare Position von Kanzler Merz ++",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-29T13:31:37.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Grünen fordern von Bundeskanzler Merz, sich klar zu den US-Angriffen auf Kuba zu positionieren. Die USA haben die für Kuba geltende Reisewarnung heraufgesetzt - wegen der Gefahr von \"Unruhen\".",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-102.html",
+   "titel": "Auch London distanziert sich von US-Angriffen auf Kuba",
+   "link": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-102.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-29T13:28:55.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Zunächst war die britische Regierung zurückhaltend - jetzt hat sie erklärt, den US-Militäreinsatz auf Kuba nicht zu unterstützten. Und die Bundesregierung? Ein Statement von Kanzler Merz gibt es noch nicht - was ihm Kritik einbringt.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
    "titel": "Live Updates: World Leaders Weigh Response to Cuba Attack as U.N. Prepares to Meet",
@@ -77,17 +99,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Die erste Festtagsfeuerpause ist vorbei und die Angriffe im Ukraine-Krieg gehen weiter. Hoffnung können sich immerhin weitere Kriegsgefangene machen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
-   "titel": "Liveblog zu US-Angriff: ++ Grüne fordern klare Position von Kanzler Merz ++",
-   "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-29T11:46:19.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die Grünen fordern von Bundeskanzler Merz, sich klar zu den US-Angriffen auf Kuba zu positionieren. Die USA haben die für Kuba geltende Reisewarnung heraufgesetzt - wegen der Gefahr von \"Unruhen\".",
    "sprache": "de"
   },
   {
@@ -993,20 +1004,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Offiziell begründete US-Präsident Trump den Militärschlag gegen Kuba mit dessen Raketen- und Drohnenarsenal. Doch zwischen Washington und Havanna gibt es noch weitere Streitpunkte. Von Samuel Jackisch.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-sechster-gewinntag-in-folge-dax-legt-am-montag-erneut-zu/100280554.html",
-   "titel": "Dax aktuell: Sechster Gewinntag in Folge? Dax legt am Montag erneut zu",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-sechster-gewinntag-in-folge-dax-legt-am-montag-erneut-zu/100280554.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-28T12:11:50.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "halbleiter",
-    "aktien"
-   ],
-   "text": "Der Angriff der USA auf Kuba, das umstrittene Chip-Gesetz, die Lage im Libanon: eine lange Liste an geopolitischen Unsicherheitsfaktoren. Der Dax aber zeigt sich vorerst stabil.",
    "sprache": "de"
   }
  ],
