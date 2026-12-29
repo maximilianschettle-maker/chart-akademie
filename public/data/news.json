@@ -1,7 +1,90 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-29T06:24:16.883Z",
+ "lastUpdated": "2026-12-29T07:24:18.730Z",
  "eintraege": [
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/griechenland-als-vorbild-was-deutschland-von-mitsotakis-lernen-koennte-201782243.html",
+   "titel": "Reformen: Was Deutschland von Griechenland lernen kann",
+   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/griechenland-als-vorbild-was-deutschland-von-mitsotakis-lernen-koennte-201782243.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-29T07:04:53.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Wirtschaftswachstum, Überschüsse im Haushalt und ein gesunkener Schuldenstand: Die Bilanz von Ministerpräsident Mitsotakis kann sich sehen lassen. Einen Wahlsieg im Frühjahr sichert ihm das aber noch nicht.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+   "titel": "Liveblog zu US-Angriff: ++ Außenminister Rubio soll vor Kongress aussagen ++",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-29T07:01:23.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Nach dem US-Militärschlag gegen Kuba erhöhen die Demokraten den Druck auf die Trump-Regierung. Außenminister Rubio soll vor dem Kongress aussagen. Der UN-Sicherheitsrat kommt heute zu einer Dringlichkeitssitzung zusammen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-trump-hat-die-usa-mit-seinem-angriff-auf-kuba-laecherlich-gemacht/100280664.html",
+   "titel": "Kommentar: Trump hat die USA mit seinem Angriff auf Kuba lächerlich gemacht",
+   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-trump-hat-die-usa-mit-seinem-angriff-auf-kuba-laecherlich-gemacht/100280664.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-29T06:45:35.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Hobby-Drohnen als Gefahr für die größte Militärmacht der Welt? Die Außenpolitik des Präsidenten wird immer grotesker und schadet dem Ansehen der USA.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-jahresendrally-100.html",
+   "titel": "Marktbericht: Deutsche Aktien weiter gefragt",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-jahresendrally-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-29T06:35:07.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "aktien"
+   ],
+   "text": "Der Angriff der USA auf Kuba hat der Jahresendrally an den Börsen einen Dämpfer verpasst. Dabei zeigt sich ein gemischtes Bild an den Finanzmärkten. Für den DAX könnte es weiter aufwärts gehen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/unternehmen/industrie/cxmt-von-us-liste-gestrichen-chinas-chipriese-erzielt-teilerfolg/100280778.html",
+   "titel": "Halbleiter: Von schwarzer Liste der USA gestrichen – Chinas Chipriese CXMT erzielt Teilerfolg",
+   "link": "https://www.handelsblatt.com/unternehmen/industrie/cxmt-von-us-liste-gestrichen-chinas-chipriese-erzielt-teilerfolg/100280778.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-29T06:35:04.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "halbleiter"
+   ],
+   "text": "CXMT, Hersteller von DRAM-Chips, war zeitweise das wertvollste Unternehmen in China. Das Pentagon hat nun eine der wichtigsten Tochterfirmen von seiner schwarzen Liste genommen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.spiegel.de/wirtschaft/apple-ist-der-wertvollste-konzern-deutsche-unternehmen-fallen-zurueck-a-94ed8451-d362-469a-bf73-9eaf7d19c8e5",
+   "titel": "Apple ist der wertvollste Konzern – deutsche Unternehmen fallen zurück",
+   "link": "https://www.spiegel.de/wirtschaft/apple-ist-der-wertvollste-konzern-deutsche-unternehmen-fallen-zurueck-a-94ed8451-d362-469a-bf73-9eaf7d19c8e5#ref=rss",
+   "quelle": "Spiegel Wirtschaft",
+   "zeit": "2026-12-29T06:25:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "aktien"
+   ],
+   "text": "Wenn man die Bewertung an den Börsen als Maßstab nimmt, war es kein gutes Jahr für die deutsche Wirtschaft. Im Ranking der wertvollsten Konzerne verlieren heimische Unternehmen deutlich.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-einschaetzung-bedrohungslage-experten-100.html",
+   "titel": "Erhebliche Zweifel an Bedrohung der USA durch Kuba",
+   "link": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-einschaetzung-bedrohungslage-experten-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-29T06:23:56.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Trump-Regierung rechtfertigt die Angriffe auf Kuba mit einer unmittelbaren Bedrohung der USA. Doch Experten bezweifeln, dass von dem Inselstaat eine Gefahr ausgeht. Auch die Demokraten hegen starke Zweifel daran. Von Samuel Jackisch.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
    "titel": "Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana",
@@ -14,14 +97,14 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
-   "titel": "Liveblog zu US-Angriff: ++ Außenminister Rubio soll vor Kongress aussagen ++",
-   "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-29T06:05:37.000Z",
-   "kategorie": "konflikte",
+   "id": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-fast-jeder-zweite-buerger-rechnet-2027-mit-einem-kanzlerwechsel/100137034.html",
+   "titel": "+++ Bundespolitik +++: Fast jeder zweite Bürger rechnet 2027 mit einem Kanzlerwechsel",
+   "link": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-fast-jeder-zweite-buerger-rechnet-2027-mit-einem-kanzlerwechsel/100137034.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-29T06:05:58.000Z",
+   "kategorie": "politik",
    "maerkte": [],
-   "text": "Nach dem US-Militärschlag gegen Kuba erhöhen die Demokraten den Druck auf die Trump-Regierung. Außenminister Rubio soll vor dem Kongress aussagen. Der UN-Sicherheitsrat kommt heute zu einer Dringlichkeitssitzung zusammen.",
+   "text": "SPD-Fraktionsmanager will geheime Kanzlerwahl abschaffen +++ Koalitionsbruch im Bund wäre laut Kretschmer „Harakiri“ +++ Klüssendorf kündigt Wende in SPD-Außen- und Sicherheitspolitik an +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -55,6 +138,17 @@
    "kategorie": "politik",
    "maerkte": [],
    "text": "Den Kanzler wählt der Bundestag bisher in geheimer Abstimmung. Bei der Wahl von Friedrich Merz sorgte das vergangenes Jahr zunächst für eine Überraschung. Nun bereitet die SPD offenbar einen Antrag vor, um die Regeln zu ändern.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-der-us-angriff-spaltet-den-westen/100280599.html",
+   "titel": "Morning Briefing: Der US-Angriff spaltet den Westen",
+   "link": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-der-us-angriff-spaltet-den-westen/100280599.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-29T05:36:47.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Nach dem Angriff der USA auf Kuba droht US-Präsident Donald Trump mit weiteren Militärschlägen. Schon jetzt zeigen sich die geopolitischen Folgen.",
    "sprache": "de"
   },
   {
@@ -504,7 +598,7 @@
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/kuba-trumps-luftangriff-auf-havanna-die-rueckkehr-des-imperialismus/100280615.html",
-   "titel": "Attacke auf Havanna: USA drohen Kuba mit weiteren Angriffen – die Rückkehr des Imperialismus",
+   "titel": "Attacke auf Havanna: Trumps Luftangriff auf Kuba: Die Rückkehr des Imperialismus",
    "link": "https://www.handelsblatt.com/politik/international/kuba-trumps-luftangriff-auf-havanna-die-rueckkehr-des-imperialismus/100280615.html",
    "quelle": "Handelsblatt",
    "zeit": "2026-12-28T16:14:21.000Z",
@@ -917,111 +1011,14 @@
    "maerkte": [],
    "text": "Im Norden Mosambiks gibt es immer wieder Angriffe islamistischer Terroristen. Hunderttausende sind deshalb auf der Flucht. Jüngst sind in dem südostafrikanischen Land nun 34 Christen ermordet worden.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-weihnachten-100.html",
-   "titel": "Marktbericht: DAX tastet sich in Richtung Rekordhoch",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-weihnachten-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-28T09:05:55.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "aktien"
-   ],
-   "text": "Trotz der US-amerikanischen Angriffe auf Kuba ist der Deutsche Aktienindex mit leichten Gewinnen in den Tag gestartet. Damit setzt sich die vergangene Woche gestartete Jahresendrally weiter fort.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-sechster-gewinntag-in-folge-dax-startet-erneut-im-plus/100280554.html",
-   "titel": "Dax aktuell: Sechster Gewinntag in Folge? Dax startet erneut im Plus",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-sechster-gewinntag-in-folge-dax-startet-erneut-im-plus/100280554.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-28T08:46:18.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "halbleiter",
-    "aktien"
-   ],
-   "text": "Der Angriff der USA auf Kuba, das umstrittene Chip-Gesetz, die Lage im Libanon: eine lange Liste an geopolitischen Unsicherheitsfaktoren. Doch zunächst setzt der Dax seine Gewinnserie fort.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/news-kompakt-trump-meldet-us-angriff-auf-ziele-in-kuba/a-80302688",
-   "titel": "News kompakt: Trump meldet US-Angriff auf Ziele in Kuba",
-   "link": "https://www.dw.com/de/news-kompakt-trump-meldet-us-angriff-auf-ziele-in-kuba/a-80302688?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-28T08:00:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Laut US-Präsident Trump hat das US-Militär zwei Militäranlagen in Kubas Hauptstadt Havanna zerstört. Der Chemieprofessor Radomir Saičić wird mit deutlichem Vorsprung Serbiens neuer Präsident. Der DW-Nachrichtenüberblick.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/fuenf-namen-die-diese-woche-zaehlen-von-elliott-hill-bis-sarah-jones-accg-201805660.html",
-   "titel": "Mode, Medien und Mann an der Kriegsfront: Fünf Köpfe, auf die Sie diese Woche achten sollten",
-   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/fuenf-namen-die-diese-woche-zaehlen-von-elliott-hill-bis-sarah-jones-accg-201805660.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-28T07:59:28.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Vom neuen Ausrüster der Fußball-Nationalmannschaft bis zur Spezialistin für Wetterextreme: Wer von Montag bis Sonntag eine Rolle spielt – und warum.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-trumps-riskantes-kuba-kalkuel/100280423.html",
-   "titel": "Kommentar: Trumps riskantes Kuba-Kalkül",
-   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-trumps-riskantes-kuba-kalkuel/100280423.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-28T07:37:02.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Der befürchtetet US-Militärangriff auf Kuba ist eingetreten. Wie so oft dürfte der US-Präsident die Folgen nicht zu Ende gedacht haben. Doch das macht sie nicht weniger riskant.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/trump-bezeichnet-us-notenbank-als-groessten-und-gefaehrlichsten-feind-der-usa-a-48356228-1ed3-4e9a-a891-5c19402fb5f5",
-   "titel": "Fed: Donald Trump bezeichnet US-Notenbank als »größten und gefährlichsten Feind« der USA",
-   "link": "https://www.spiegel.de/wirtschaft/trump-bezeichnet-us-notenbank-als-groessten-und-gefaehrlichsten-feind-der-usa-a-48356228-1ed3-4e9a-a891-5c19402fb5f5#ref=rss",
-   "quelle": "Spiegel Wirtschaft",
-   "zeit": "2026-12-28T07:31:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "eurusd"
-   ],
-   "text": "Die Klatsche bei den US-Wahlen zum Kongress hatte US-Präsident Trump zunächst zu etwas mehr Zurückhaltung veranlasst. Die Mäßigung hat jetzt ein Ende, wie die jüngste Attacke gegen die Fed zeigt.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/unternehmen/energie/klima-klimawandel-kostet-deutschland-in-diesem-jahr-20-milliarden-euro/100271028.html",
-   "titel": "Wirtschaftsrisiko: Die Folgen des Klimawandels kosten Deutschland in diesem Jahr 20 Milliarden Euro",
-   "link": "https://www.handelsblatt.com/unternehmen/energie/klima-klimawandel-kostet-deutschland-in-diesem-jahr-20-milliarden-euro/100271028.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-28T07:05:36.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "eurusd"
-   ],
-   "text": "Hitze, Niedrigwasser, Waldbrände und Energiepreise haben 2026 so hohe Kosten verursacht wie noch nie. Das Handelsblatt Research Institute zeigt mit exklusiven Berechnungen die Auswirkungen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/rente-kommissions-chef-warnt-vor-versagen-bei-reformen-a-e5e8ea7a-a4fd-4e4b-ad1d-9466968e6086",
-   "titel": "Rente: Kommissions-Chef warnt vor »Versagen« bei Reformen",
-   "link": "https://www.spiegel.de/wirtschaft/rente-kommissions-chef-warnt-vor-versagen-bei-reformen-a-e5e8ea7a-a4fd-4e4b-ad1d-9466968e6086#ref=rss",
-   "quelle": "Spiegel Wirtschaft",
-   "zeit": "2026-12-28T07:01:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die Koalition wollte die Rentenreform noch vor Weihnachten durchs Kabinett bringen, doch der Zeitplan geriet ins Stocken. Nun wächst die Sorge vor einem historischen Versagen.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 20,
-  "DW": 10,
-  "Spiegel Wirtschaft": 3,
-  "FAZ Wirtschaft": 4,
-  "Handelsblatt": 8,
+  "tagesschau": 19,
+  "DW": 9,
+  "Spiegel Wirtschaft": 4,
+  "FAZ Wirtschaft": 5,
+  "Handelsblatt": 9,
   "BBC World": 13,
   "NYT World": 32,
   "EIA Today in Energy": 0
