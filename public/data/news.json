@@ -1,7 +1,62 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-29T09:24:15.506Z",
+ "lastUpdated": "2026-12-29T10:24:17.379Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+   "titel": "Liveblog zu US-Angriff: ++ USA verschärfen Reisewarnung für Kuba ++",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-29T10:11:41.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die USA haben die für Kuba geltende Reisewarnung heraufgesetzt - wegen der Gefahr von \"Unruhen\". US-Außenminister Rubio soll vor dem Kongress zu den US-Angriffen aussagen. Der UN-Sicherheitsrat befasst sich heute mit dem Militärschlag.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
+   "titel": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
+   "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-29T10:04:29.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Bashar al-Assad’s fall in Syria was seen as a blow for the Lebanese militants and their backer, Iran. A Times investigation found that Hezbollah used the wreckage of the regime to rebuild.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
+   "titel": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
+   "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-29T10:01:52.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "For months before Monday’s military strike, Cubans endured blackouts, food lines and soaring prices. Those hardships also represent a threat to the Cuban government’s survival.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/usa-reisewarnung-fuer-kuba-rubio-vor-us-kongress-geladen/29669594.html",
+   "titel": "+++ Newsblog USA +++: Bundesregierung erlässt Reisewarnung für Kuba – Demokraten laden Rubio vor US-Kongress",
+   "link": "https://www.handelsblatt.com/politik/international/usa-reisewarnung-fuer-kuba-rubio-vor-us-kongress-geladen/29669594.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-29T10:01:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Putin nicht vorab von Trump über Kuba-Angriff informiert +++ Proteste gegen US-Angriffe gehen weiter +++ US-Außenminister soll vor dem Auswärtigen Ausschuss des Senats aussagen +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/trump-nach-us-milit%C3%A4rschlag-gegen-kuba-unter-druck/a-80311906",
+   "titel": "Trump nach US-Militärschlag gegen Kuba unter Druck",
+   "link": "https://www.dw.com/de/trump-nach-us-militärschlag-gegen-kuba-unter-druck/a-80311906?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-29T09:48:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "China und Russland trommeln wegen der Luftschläge in Havanna den UN-Sicherheitsrat zusammen. Experten haben Zweifel an den Angaben von US-Präsident Trump. Und auch die Opposition in den USA geht auf Konfrontationskurs.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
    "titel": "After U.S. Strikes Cuba, Trump Warns, ‘We’re Not Finished’",
@@ -25,28 +80,6 @@
    ],
    "text": "Der Angriff der USA auf Kuba hat der Jahresendrally an den Börsen einen Dämpfer verpasst. Trotzdem setzen sich in Frankfurt die Kursgewinne fort.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
-   "titel": "Liveblog zu US-Angriff: ++ USA verschärfen Reisewarnung für Kuba ++",
-   "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-29T09:04:40.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die USA haben die für Kuba geltende Reisewarnung heraufgesetzt - wegen der Gefahr von \"Unruhen\". US-Außenminister Rubio soll vor dem Kongress zu den US-Angriffen aussagen. Der UN-Sicherheitsrat befasst sich heute mit dem Militärschlag.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
-   "titel": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
-   "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-29T08:45:36.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Bashar al-Assad’s fall in Syria was seen as a blow for the Lebanese militants and their backer, Iran. A Times investigation found that Hezbollah used the wreckage of the regime to rebuild.",
-   "sprache": "en"
   },
   {
    "id": "https://www.dw.com/de/news-kompakt-un-sicherheitsrat-ber%C3%A4t-zu-us-angriff-auf-kuba/a-80311441",
@@ -980,39 +1013,6 @@
    "maerkte": [],
    "text": "Eine massive Wirtschaftskrise, Versorgungs- und Energieprobleme sowie der Verlust von wichtigen Verbündeten - auch vor dem US-Angriff befand sich Kuba in einer äußerst schwierigen Lange. Die wichtigsten Fragen und Antworten.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html",
-   "titel": "Trump Says U.S. Strike on Cuba Targeted ‘Large Accumulation’ of Weapons",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-28T10:27:35.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "“We had to take it out,” President Trump told The New York Times. He said the strike did not involve ground troops, but he would not say what the longer-term goals of the operation were.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
-   "titel": "Will Serbia’s New Government Take On Russia?",
-   "link": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-28T10:13:06.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "A Sunday election completed a tumultuous political transition, ushering in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo",
-   "titel": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
-   "link": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-28T09:35:35.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
-   "sprache": "en"
   }
  ],
  "quellen": {
@@ -1020,9 +1020,9 @@
   "DW": 9,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 5,
-  "Handelsblatt": 8,
+  "Handelsblatt": 9,
   "BBC World": 13,
-  "NYT World": 32,
+  "NYT World": 31,
   "EIA Today in Energy": 0
  }
 }
