@@ -1,17 +1,72 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-30T11:24:32.105Z",
+ "lastUpdated": "2026-12-30T12:24:14.416Z",
  "eintraege": [
   {
    "id": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
-   "titel": "Liveblog zu US-Angriff: ++ Papst ruft zu Gesprächen zwischen USA und Kuba auf ++",
+   "titel": "Liveblog zu US-Angriff: ++ Bundesregierung: Angriff nicht im Einklang mit Völkerrecht ++",
    "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
    "quelle": "tagesschau",
-   "zeit": "2026-12-30T10:58:07.000Z",
+   "zeit": "2026-12-30T12:17:29.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Papst Leo XIV. hat nach den US-Angriffen auf Kuba Gespräche zwischen beiden Ländern angemahnt. Bei einem Treffen mit Staatschefs aus Lateinamerika und der Karibik begründete Trump den Angriff nun auch mit dem Kampf gegen den Kommunismus.",
+   "text": "Die Bundesregierung stellt die völkerrechtliche Legitimität des US-Angriffs auf Kuba deutlicher als zuvor infrage. Papst Leo XIV. hat nach den US-Angriffen auf Kuba Gespräche zwischen beiden Ländern angemahnt.",
    "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
+   "titel": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-30T12:14:04.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Wenige Stunden vor der geplanten Silvester-Waffenruhe hat Russland die Ukraine nochmals massiv mit Raketen und Drohnen attackiert. Auch Russland meldete Angriffe mit Toten und Verletzten. Heute sollen Gefangene ausgetauscht werden.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+   "titel": "What reasons are US leaders giving for Cuba strikes?",
+   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-30T11:43:44.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.dw.com/de/ukraine-bergleute-nach-russischen-angriffen-eingeschlossen/a-80319784",
+   "titel": "Ukraine: Bergleute nach russischen Angriffen eingeschlossen",
+   "link": "https://www.dw.com/de/ukraine-bergleute-nach-russischen-angriffen-eingeschlossen/a-80319784?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-30T11:31:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Kurz vor der vereinbarten Waffenruhe zum Jahreswechsel hat Russland die Ukraine mit einer massiven Angriffswelle überzogen. In zahlreichen Regionen sind die Strom-, Wasser- und Wärmeversorgung beeinträchtigt.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo",
+   "titel": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-30T11:29:11.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
+   "titel": "Behind Trump’s Western Hemisphere Power Play",
+   "link": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-30T11:25:56.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The Monroe Doctrine once aimed to keep European powers out of the Americas. David E. Sanger, our White House and national security correspondent, explains how President Trump’s “Donroe Doctrine” expands that rationale to justify U.S. milita",
+   "sprache": "en"
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
@@ -246,17 +301,6 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
-   "titel": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-30T03:59:08.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Russland hat nach ukrainischen Angaben in der Nacht wieder Kiew aus der Luft angegriffen. Der ukrainische Präsident Selenskyj hatte zuvor vor einem russischen Großangriff vor einer zweitägigen Feuerpause zum Jahreswechsel gewarnt.",
-   "sprache": "de"
-  },
-  {
    "id": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
    "titel": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
    "link": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
@@ -356,17 +400,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
-   "titel": "Behind Trump’s Western Hemisphere Power Play",
-   "link": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-30T00:05:49.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The Monroe Doctrine once aimed to keep European powers out of the Americas. David E. Sanger, our White House and national security correspondent, explains how President Trump’s “Donroe Doctrine” expands that rationale to justify U.S. milita",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
    "titel": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
    "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
@@ -431,17 +464,6 @@
    "maerkte": [],
    "text": "Der US-Militärschlag gegen Kuba eröffnet eine neue Phase im Konflikt zwischen Washington und Havanna. Eine Analyse über die Ziele von Donald Trump und über die Chancen auf eine Verhandlungslösung.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
-   "titel": "Why has the US struck Cuba and what do we know so far?",
-   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-29T19:26:38.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/technik/ki/google-hacker-erbeuten-softwarecode-von-zwei-google-ki-modellen/100280926.html",
@@ -991,38 +1013,16 @@
    "maerkte": [],
    "text": "Allies and adversaries largely condemned the attack and urged restraint, with some saying that the strikes violated international law.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-der-us-angriff-spaltet-den-westen/100280599.html",
-   "titel": "Morning Briefing: Der US-Angriff spaltet den Westen",
-   "link": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-der-us-angriff-spaltet-den-westen/100280599.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-29T05:36:47.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Nach dem Angriff der USA auf Kuba droht US-Präsident Donald Trump mit weiteren Militärschlägen. Schon jetzt zeigen sich die geopolitischen Folgen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-droht-kuba-der-naechste-angriff/100280599.html",
-   "titel": "Morning Briefing: Droht Kuba der nächste Angriff?",
-   "link": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-droht-kuba-der-naechste-angriff/100280599.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-29T05:36:47.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Nach dem Angriff der USA auf Kuba droht US-Präsident Donald Trump mit weiteren Militärschlägen. Schon jetzt zeigen sich die geopolitischen Folgen.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 18,
-  "DW": 12,
-  "Spiegel Wirtschaft": 4,
+  "tagesschau": 16,
+  "DW": 11,
+  "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 6,
-  "Handelsblatt": 10,
-  "BBC World": 10,
-  "NYT World": 31,
+  "Handelsblatt": 9,
+  "BBC World": 11,
+  "NYT World": 29,
   "EIA Today in Energy": 1
  }
 }
