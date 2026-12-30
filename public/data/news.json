@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-30T08:24:18.273Z",
+ "lastUpdated": "2026-12-30T09:24:28.870Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/inland/innenpolitik/cdu-dilemma-ausbilck-2027-100.html",
+   "titel": "Folgen für Wahlkämpfe und Koalitionen: Wie die AfD die Merz-CDU verändert",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/cdu-dilemma-ausbilck-2027-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-30T09:23:36.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Die AfD-Minderheitsregierung in Sachsen-Anhalt birgt für die Merz-CDU ein hohes Risiko. Was im Landtag geschieht, könnte Wahlkämpfe, Koalitionen und die Parteispitze erschüttern - die fünf größten Probleme der CDU. Von Tina Handel.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/meinung/kommentare/editorial-ist-zuversicht-reiner-selbstbetrug/100280336.html",
+   "titel": "Editorial: Ist Zuversicht reiner Selbstbetrug?",
+   "link": "https://www.handelsblatt.com/meinung/kommentare/editorial-ist-zuversicht-reiner-selbstbetrug/100280336.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-30T08:38:44.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Angriff auf Kuba, vertagte Reformen, fehlende Investitionen: Die Krisen scheinen jeden Fortschritt zu überdecken. Doch es gibt Beispiele, die Hoffnung machen – ohne die Lage schönzufärben.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-machtfrage-100.html",
    "titel": "Extremisten oder Staat - wer hat die Macht im Libanon?",
@@ -151,7 +173,7 @@
    "titel": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
    "link": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-30T05:01:05.000Z",
+   "zeit": "2026-12-30T05:01:06.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”",
@@ -173,7 +195,7 @@
    "titel": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
    "link": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-30T03:59:05.000Z",
+   "zeit": "2026-12-30T03:59:06.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The North Korean leader said the American attack on Cuba provided his country with a fresh incentive to defend his country with a nuclear arsenal against U.S. “savagery.”",
@@ -991,32 +1013,10 @@
    "maerkte": [],
    "text": "The naval station, the oldest American military installation abroad, has been at the center of several controversies in more than a century of operation.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o",
-   "titel": "Bombs and severed ties: What's next after US strikes on Cuba?",
-   "link": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-29T01:01:47.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-options.html",
-   "titel": "Amid U.S. Strikes, Cuba Has No Good Choices",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-options.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-28T23:45:18.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "After the U.S. attack, Cuba is faced with a far more powerful adversary intent on toppling its government, while its allies watch from afar.",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 21,
+  "tagesschau": 20,
   "DW": 11,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 5,
