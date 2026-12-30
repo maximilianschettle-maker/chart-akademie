@@ -1,10 +1,21 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-30T17:45:40.505Z",
+ "lastUpdated": "2026-12-30T18:24:14.108Z",
  "eintraege": [
   {
+   "id": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo",
+   "titel": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-30T17:46:28.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+   "sprache": "en"
+  },
+  {
    "id": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no",
-   "titel": "Analysis: Rubio and Vance navigate 2028 tightrope after Cuba attack",
+   "titel": "Analysis: Vance and Rubio navigate 2028 tightrope after Cuba attack",
    "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
    "quelle": "BBC World",
    "zeit": "2026-12-30T17:35:51.000Z",
@@ -68,17 +79,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo",
-   "titel": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-30T16:25:19.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
    "sprache": "en"
   },
   {
@@ -1019,7 +1019,7 @@
   }
  ],
  "quellen": {
-  "tagesschau": 19,
+  "tagesschau": 18,
   "DW": 11,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 5,
