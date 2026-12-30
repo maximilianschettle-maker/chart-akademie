@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-30T01:24:29.054Z",
+ "lastUpdated": "2026-12-30T01:55:53.796Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html",
+   "titel": "Congress Plans to Vote Next Week on Halting Military Action in Cuba",
+   "link": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-30T01:42:01.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Democrats who had already planned to push through a measure to end the war with Iran said they would also put forward a resolution to shut down military action in Cuba.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+   "titel": "Liveblog zu US-Angriff: ++ Kuba nimmt offenbar mehrere Regime-Gegner fest ++",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-30T01:23:57.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "In Kuba sind offenbar nach dem US-Angriff mehrere Dissidenten verhaftet worden. Russlands Präsident Putin erklärte sich in einem Telefonat mit Kubas Präsident Diaz-Canel solidarisch mit dem Land.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
    "titel": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
@@ -11,6 +33,17 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+   "titel": "Google says cutting-edge AI code stolen in Christmas hack",
+   "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-30T01:21:01.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
    "sprache": "en"
   },
   {
@@ -36,17 +69,6 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html",
-   "titel": "Congress Plans to Vote Next Week on Halting Military Action in Cuba",
-   "link": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-29T22:32:24.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Democrats who had already planned to push through a measure to end the war with Iran said they would also put forward a resolution to shut down military action in Cuba.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
    "titel": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
    "link": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
@@ -56,17 +78,6 @@
    "maerkte": [],
    "text": "The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat. Much of the world criticized the attack. but offered Cuba little beyond words.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
-   "titel": "Liveblog zu US-Angriff: ++ Kuba nimmt offenbar mehrere Regime-Gegner fest ++",
-   "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-29T21:59:03.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "In Kuba sind offenbar nach dem US-Angriff mehrere Dissidenten verhaftet worden. Russlands Präsident Putin erklärte sich in einem Telefonat mit Kubas Präsident Diaz-Canel solidarisch mit dem Land.",
-   "sprache": "de"
   },
   {
    "id": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
@@ -991,17 +1002,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Die meisten Menschen auf der Karibikinsel haben erst aus den sozialen Netzwerken vom nächtlichen Bombardement erfahren. Eine Einwohnerin Havannas berichtet.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/trump-greift-kuba-an-der-lange-wirtschaftliche-niedergang-201809859.html",
-   "titel": "Angriff auf Havanna: Der Niedergang der kubanischen Wirtschaft",
-   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/trump-greift-kuba-an-der-lange-wirtschaftliche-niedergang-201809859.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-28T17:29:55.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Mit dem Angriff auf Kuba treffen die Vereinigten Staaten ein Land, das ohnehin schon am Boden liegt. Trumps Sanktionen sind dafür mitverantwortlich.",
    "sprache": "de"
   }
  ],
