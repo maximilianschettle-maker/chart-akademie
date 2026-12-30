@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-30T21:24:11.195Z",
+ "lastUpdated": "2026-12-30T22:24:19.326Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
+   "titel": "Tonnenweise illegale Pyrotechnik in mehreren Bundesländern beschlagnahmt",
+   "link": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-30T21:38:30.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Böller, Raketen und Kugelbomben: Polizisten haben in mehreren Bundesländern tonnenweise illegale Pyrotechnik beschlagnahmt. Besonders große Funde machten die Ermittler nahe Stuttgart, in Berlin und in Dortmund.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
+   "titel": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
+   "link": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-30T21:25:28.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The North Korean leader said the American attack on Cuba provided his country with a fresh incentive to defend his country with a nuclear arsenal against U.S. “savagery.”",
+   "sprache": "en"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-156.html",
    "titel": "Angriffe und Gefangenenaustausch vor neuer Waffenruhe in Ukraine",
@@ -36,17 +58,6 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
-   "titel": "Tonnenweise illegale Pyrotechnik in mehreren Bundesländern beschlagnahmt",
-   "link": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-30T20:49:46.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Böller, Raketen und Kugelbomben: Polizisten haben in mehreren Bundesländern tonnenweise illegale Pyrotechnik beschlagnahmt. Besonders große Funde machten die Ermittler nahe Stuttgart und in Dortmund.",
-   "sprache": "de"
-  },
-  {
    "id": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
    "titel": "Behind Trump’s Western Hemisphere Power Play",
    "link": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
@@ -77,6 +88,17 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The Turkish government has long coveted the American-made F-35 fighter, but was forbidden to acquire it while the Russian weapons were on its soil.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro",
+   "titel": "Watch: On the ground in Cuba after US strikes",
+   "link": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-30T19:59:03.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
    "sprache": "en"
   },
   {
@@ -204,6 +226,17 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Nach dem Militärschlag gegen Kuba beharren die USA mehr denn je auf einen Regimewechsel in dem seit 1959 kommunistisch geführten Karibikstaat. Doch wer hat dort überhaupt das Sagen? Wie groß ist der Einfluss der Castro-Familie? Ein Überblic",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-zweite-von-drei-kurzen-feuerpausen-im-ukraine-krieg-beginnt/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Zweite von drei kurzen Feuerpausen im Ukraine-Krieg beginnt",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-zweite-von-drei-kurzen-feuerpausen-im-ukraine-krieg-beginnt/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-30T15:45:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Trump spricht mit Putin +++ Ukraine: Weiterer Gefangenenaustausch für Anfang geplant +++ Selenskyj: Russland setzt bei Angriff nordkoreanische Raketen ein +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -659,17 +692,6 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
-   "titel": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
-   "link": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-30T03:59:06.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The North Korean leader said the American attack on Cuba provided his country with a fresh incentive to defend his country with a nuclear arsenal against U.S. “savagery.”",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html",
    "titel": "Trump Hosts Latin American Leaders in Florida a Day After Cuba Strike",
    "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html",
@@ -998,28 +1020,6 @@
    "maerkte": [],
    "text": "Zunächst war die britische Regierung zurückhaltend - jetzt hat sie erklärt, den US-Militäreinsatz auf Kuba nicht zu unterstützen. Und die Bundesregierung? Ein Statement von Kanzler Merz gibt es noch nicht - was ihm Kritik einbringt.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strikes-law-experts.html",
-   "titel": "Law Experts Condemn Strike on Cuba",
-   "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strikes-law-experts.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-29T14:11:25.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "More than 120 people, most of them faculty members at U.S. universities and law schools, signed a letter saying that the attack violated international law.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html",
-   "titel": "Hezbollah Has New Arms Smugglers. Here’s How We Met Them.",
-   "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-29T13:56:48.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "We spent months meeting with jumpy weapons traders and bitter soldiers from Syria’s ousted Assad regime. They described a clandestine world of arms stashes, cash shipments and dreams of insurgency.",
-   "sprache": "en"
   }
  ],
  "quellen": {
@@ -1028,8 +1028,8 @@
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 4,
   "Handelsblatt": 7,
-  "BBC World": 11,
-  "NYT World": 26,
+  "BBC World": 10,
+  "NYT World": 25,
   "EIA Today in Energy": 1
  }
 }
