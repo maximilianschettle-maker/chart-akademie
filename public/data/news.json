@@ -1,7 +1,40 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-30T19:24:16.861Z",
+ "lastUpdated": "2026-12-30T20:24:17.178Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html",
+   "titel": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
+   "link": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-30T20:05:08.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The co-pilot who attacked the captain in the cockpit was inspired by Al Qaeda to try to hijack the plane, the Emirati authorities say.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html",
+   "titel": "Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles",
+   "link": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-30T19:59:42.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The Turkish government has long coveted the American-made F-35 fighter, but was forbidden to acquire it while the Russian weapons were on its soil.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o",
+   "titel": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+   "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-30T19:17:46.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no",
    "titel": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
@@ -987,48 +1020,15 @@
    "maerkte": [],
    "text": "Der Reiseverkehr nach Kuba kommt zum Erliegen. Für deutsche Urlauber sind die Folgen dennoch gering. Im Tourismus hatte Kuba schon lange einen drastischen Niedergang erlebt.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html",
-   "titel": "Many Cubans Worry More About Daily Survival Than Further Attacks",
-   "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-29T13:03:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Some were shocked and some were thrilled by the U.S. military action. But afterward, it was day-to-day worries that preoccupied people in Havana.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/ba-chefin-andrea-nahles-fordert-wohnheime-fuer-azubis-accg-201811837.html",
-   "titel": "BA-Chefin fordert: Wohnheime für Azubis",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/ba-chefin-andrea-nahles-fordert-wohnheime-fuer-azubis-accg-201811837.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-29T12:35:56.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Selten war es um den Lehrstellenmarkt in Deutschland so schlecht bestellt wie derzeit. Mancherorts gibt es zu viele Ausbildungsplätze, anderswo zu viele Bewerber.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html",
-   "titel": "SPD-Politiker Wiese will geheime Kanzlerwahl abschaffen",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-29T12:03:54.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Den Kanzler wählt der Bundestag bisher in geheimer Abstimmung. Bei der Wahl von Friedrich Merz sorgte das vergangenes Jahr zunächst für eine Überraschung. Nun bereitet die SPD offenbar einen Antrag vor, um die Regeln zu ändern.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 18,
   "DW": 11,
   "Spiegel Wirtschaft": 3,
-  "FAZ Wirtschaft": 5,
+  "FAZ Wirtschaft": 4,
   "Handelsblatt": 7,
-  "BBC World": 10,
+  "BBC World": 11,
   "NYT World": 26,
   "EIA Today in Energy": 1
  }
