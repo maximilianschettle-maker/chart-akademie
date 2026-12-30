@@ -1,17 +1,87 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-30T14:24:19.900Z",
+ "lastUpdated": "2026-12-30T15:24:28.604Z",
  "eintraege": [
   {
    "id": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
    "titel": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
    "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-30T14:05:54.000Z",
+   "zeit": "2026-12-30T15:10:50.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-krieg-geht-putins-rechnung-doch-auf-wie-europa-verlieren-kann/100279012.html",
+   "titel": "Ukraine: Geht Putins Rechnung doch auf? Wie Europa den Ukraine-Krieg verlieren kann",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-geht-putins-rechnung-doch-auf-wie-europa-verlieren-kann/100279012.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-30T15:03:03.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Russlands Präsident hofft, dass die EU die Unterstützung Kiews aufgibt. Mit dem Vormarsch der Rechten in Europa und dem möglichen Scheitern des EU-Haushalts rückt dieses Szenario näher.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o",
+   "titel": "Bishop says more than 30 Christians beheaded in Mozambique",
+   "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-30T15:01:36.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The latest attacks have drawn condemnation from countries around the world.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/rohstoffe-weiterhin-krieg-im-iran-was-heisst-das-fuer-oel-und-gas-2027/100273678.html",
+   "titel": "Rohstoffe: Weiterhin Krieg im Iran – Was heißt das für Öl und Gas 2027?",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/rohstoffe-weiterhin-krieg-im-iran-was-heisst-das-fuer-oel-und-gas-2027/100273678.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-30T14:58:33.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "Bei Öl und Gas blicken Anleger auf ein Krisenjahr zurück. Der Irankrieg hält an, doch Analysten rechnen nach einem turbulenten Jahr mit sinkenden Preisen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.spiegel.de/wirtschaft/service/bgh-tesla-fahrer-bekommt-nach-unfall-kein-extra-geld-fuer-teureres-modell-a-2b947498-0abc-4123-91e3-90a10500d76b",
+   "titel": "BGH: Tesla-Fahrer bekommt nach Unfall kein Extrageld für teureres Modell",
+   "link": "https://www.spiegel.de/wirtschaft/service/bgh-tesla-fahrer-bekommt-nach-unfall-kein-extra-geld-fuer-teureres-modell-a-2b947498-0abc-4123-91e3-90a10500d76b#ref=rss",
+   "quelle": "Spiegel Wirtschaft",
+   "zeit": "2026-12-30T14:52:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Nach einem unverschuldeten Unfall wollte ein Tesla-Fahrer von der Versicherung ein neues Auto bezahlt bekommen. Sein bisheriges Modell war nicht lieferbar, er orderte ein teureres. Der BGH bremste den Mann nun.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/gefangenenaustausch-ukraine-russland-114.html",
+   "titel": "Weiterer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
+   "link": "https://www.tagesschau.de/ausland/gefangenenaustausch-ukraine-russland-114.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-30T14:29:43.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Bis morgen wollen die Ukraine und Russland 1.400 Kriegsgefangene freilassen - pünktlich zu Neujahr. Schon Anfang des Monats hatte es einen Austausch gegeben.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/verteidigung-bundesregierung-reserviert-flaechen-fuer-militaerische-nutzung/100281097.html",
+   "titel": "Verteidigung: Bundesregierung reserviert Flächen für das geplante Wachstum der Bundeswehr",
+   "link": "https://www.handelsblatt.com/politik/deutschland/verteidigung-bundesregierung-reserviert-flaechen-fuer-militaerische-nutzung/100281097.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-30T14:11:34.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "ruestung"
+   ],
+   "text": "115 ehemalige militärische Liegenschaften werden nicht wie ursprünglich geplant für die zivile Nutzung freigegeben. Was die Bundeswehr dort konkret plant, steht aber noch nicht fest.",
+   "sprache": "de"
   },
   {
    "id": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
@@ -21,7 +91,7 @@
    "zeit": "2026-12-30T14:05:51.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Wenige Stunden vor der geplanten Silvester-Waffenruhe hat Russland die Ukraine nochmals massiv mit Raketen und Drohnen attackiert. Auch Russland meldete Angriffe mit Toten und Verletzten. Zudem wurden je 350 Gefangene ausgetauscht.",
+   "text": "Wenige Stunden vor der geplanten Silvester-Waffenruhe hat Russland die Ukraine nochmals massiv mit Raketen und Drohnen attackiert. Auch Russland meldete Angriffe mit Toten und Verletzten.",
    "sprache": "de"
   },
   {
@@ -946,83 +1016,15 @@
    ],
    "text": "Der Angriff der USA auf Kuba hat der Jahresendrally an den Börsen einen Dämpfer verpasst. Trotzdem setzen sich in Frankfurt die Kursgewinne fort.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/news-kompakt-un-sicherheitsrat-ber%C3%A4t-zu-us-angriff-auf-kuba/a-80311441",
-   "titel": "News kompakt: UN-Sicherheitsrat berät zu US-Angriff auf Kuba",
-   "link": "https://www.dw.com/de/news-kompakt-un-sicherheitsrat-berät-zu-us-angriff-auf-kuba/a-80311441?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-29T08:00:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Russland und China haben wegen des US-Angriffs gegen Kuba eine Sondersitzung des UN-Sicherheitsrats beantragt. Weltweit wird 2027 voraussichtlich jedes zwölfte Kind humanitäre Hilfe brauchen. Der DW-Nachrichtenüberblick.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/innenpolitik/bsw-kujat-bundespraesident-100.html",
-   "titel": "Wahl des Bundespräsidenten: BSW schickt Ex-General Kujat ins Rennen",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/bsw-kujat-bundespraesident-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-29T07:58:31.000Z",
-   "kategorie": "politik",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "Das BSW stellt einen eigenen Kandidaten für die Wahl des Bundespräsidenten oder der Bundespräsidentin im Februar auf: Harald Kujat. Der Ex-Generalinspekteur der Bundeswehr dürfte aber nur geringe Chancen haben.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-   "titel": "Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana",
-   "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-   "quelle": "NYT World",
-   "zeit": "2026-12-29T07:41:30.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html",
-   "titel": "Strikes on Cuba Highlight Latin America’s Split Over U.S. Policy",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-29T07:33:26.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "On Monday, several right-wing American allies — joining left-wing critics — expressed concern over U.S. military action in Havana.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
-   "titel": "Cuban Drones Photos Posted by Trump Don’t Indicate Immediate Security Risk, Weapons Experts Say",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-29T07:32:08.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Weapons experts say the images posted by President Trump appeared to be of short- to medium-range systems that were unlikely to pose an immediate security risk to the mainland United States.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/griechenland-als-vorbild-was-deutschland-von-mitsotakis-lernen-koennte-201782243.html",
-   "titel": "Reformen: Was Deutschland von Griechenland lernen kann",
-   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/griechenland-als-vorbild-was-deutschland-von-mitsotakis-lernen-koennte-201782243.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-29T07:04:53.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Wirtschaftswachstum, Überschüsse im Haushalt und ein gesunkener Schuldenstand: Die Bilanz von Ministerpräsident Mitsotakis kann sich sehen lassen. Einen Wahlsieg im Frühjahr sichert ihm das aber noch nicht.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 17,
   "DW": 11,
-  "Spiegel Wirtschaft": 2,
-  "FAZ Wirtschaft": 6,
+  "Spiegel Wirtschaft": 3,
+  "FAZ Wirtschaft": 5,
   "Handelsblatt": 7,
-  "BBC World": 8,
+  "BBC World": 9,
   "NYT World": 27,
   "EIA Today in Energy": 1
  }
