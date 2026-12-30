@@ -1,17 +1,61 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-30T02:24:12.058Z",
+ "lastUpdated": "2026-12-30T03:24:13.489Z",
  "eintraege": [
   {
    "id": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
    "titel": "Google says cutting-edge AI code stolen in Christmas hack",
    "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
    "quelle": "BBC World",
-   "zeit": "2026-12-30T02:07:18.000Z",
+   "zeit": "2026-12-30T03:05:57.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
+   "titel": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
+   "link": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-30T02:59:05.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat. Much of the world criticized the attack, but offered Cuba little beyond words.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/koalition-diese-fuenf-probleme-nimmt-kanzler-merz-mit-ins-neue-jahr/100273802.html",
+   "titel": "Koalition: Diese fünf Probleme nimmt Kanzler Merz mit ins neue Jahr",
+   "link": "https://www.handelsblatt.com/politik/deutschland/koalition-diese-fuenf-probleme-nimmt-kanzler-merz-mit-ins-neue-jahr/100273802.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-30T02:57:27.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Für Friedrich Merz fängt 2027 ähnlich kompliziert an, wie 2026 geendet hat. Welche Baustellen den Kanzler nach den Feiertagen erwarten – und wie er sie bearbeiten will.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/un-sicherheitsrat-usa-kuba-100.html",
+   "titel": "UN-Sicherheitsrat zu Kuba: Mahnungen, Kritik und Rechtfertigungen",
+   "link": "https://www.tagesschau.de/ausland/amerika/un-sicherheitsrat-usa-kuba-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-30T02:49:12.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Wieder einmal ging es im UN-Sicherheitsrat um einen US-Militärschlag, wieder einmal gab es Kritik am Vorgehen der Trump-Regierung - auch von Verbündeten. Der US-Vertreter gab sich unbeeindruckt. Von Martin Ganslmeier.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-netanjahu-raeumt-residenz-laut-berichten-vorerst-nicht/100136895.html",
+   "titel": "+++ Nahost-Konflikt +++: Netanjahu räumt Residenz laut Berichten vorerst nicht",
+   "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-netanjahu-raeumt-residenz-laut-berichten-vorerst-nicht/100136895.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-30T01:52:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Explosionen und Großbrand in Beirut – erneut Hisbollah-Proteste +++ Iran verstärkt Waffen- und Geldlieferungen an Miliz im Irak +++ Der Newsblog.",
+   "sprache": "de"
   },
   {
    "id": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html",
@@ -69,22 +113,11 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
-   "titel": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
-   "link": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-29T21:59:24.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat. Much of the world criticized the attack. but offered Cuba little beyond words.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
    "titel": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
    "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-29T21:17:53.000Z",
+   "zeit": "2026-12-29T21:17:54.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "For months before Monday’s military strike, Cubans endured blackouts, food lines and soaring prices. Those hardships also represent a threat to the Cuban government’s survival.",
@@ -970,39 +1003,6 @@
    "maerkte": [],
    "text": "In Amerika stößt die Attacke auf Kuba parteiübergreifend auf Ablehnung. Der US-Präsident begründet sie mit angeblichen Angriffsplänen des kubanischen Regimes. Beweise legt er nicht vor.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/kuba-trump-verteidigt-den-militaerschlag-gegen-breite-kritik/100280662.html",
-   "titel": "Angriff auf Kuba: „Direkte Bedrohung“ für die USA – Trump verteidigt den Militärschlag gegen breite Kritik",
-   "link": "https://www.handelsblatt.com/politik/international/kuba-trump-verteidigt-den-militaerschlag-gegen-breite-kritik/100280662.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-28T18:16:33.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "In Amerika stößt die Attacke auf Kuba parteiübergreifend auf Ablehnung. Der US-Präsident begründet sie mit angeblichen Angriffsplänen des kubanischen Regimes. Beweise legt er nicht vor.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/28/world/americas/miami-cuba-strikes-reactions.html",
-   "titel": "Cuban Americans in Florida Respond With Jubilation to U.S. Strikes",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/miami-cuba-strikes-reactions.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-28T18:11:06.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Hundreds of Cuban Americans gathered at historic celebration spots to demonstrate their support for military action to overthrow the island’s government.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/kuba-man-legt-sich-schlafen-und-weiss-nicht-ob-man-wieder-aufwacht/100280678.html",
-   "titel": "US-Bombardement: Angriff auf Kuba: „Man legt sich schlafen und weiß nicht, ob man wieder aufwacht“",
-   "link": "https://www.handelsblatt.com/politik/international/kuba-man-legt-sich-schlafen-und-weiss-nicht-ob-man-wieder-aufwacht/100280678.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-28T17:52:08.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die meisten Menschen auf der Karibikinsel haben erst aus den sozialen Netzwerken vom nächtlichen Bombardement erfahren. Eine Einwohnerin Havannas berichtet.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1010,7 +1010,7 @@
   "DW": 13,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 6,
-  "Handelsblatt": 8,
+  "Handelsblatt": 9,
   "BBC World": 12,
   "NYT World": 29,
   "EIA Today in Energy": 1
