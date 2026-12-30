@@ -1,13 +1,83 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-30T12:24:14.416Z",
+ "lastUpdated": "2026-12-30T13:24:14.602Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo",
+   "titel": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-30T13:14:06.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
+   "titel": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
+   "link": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-30T13:05:19.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat. Much of the world criticized the attack but offered Cuba little beyond words.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o",
+   "titel": "A Ukrainian's double life as a stage director and air defence volunteer",
+   "link": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-30T13:02:34.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/kuba-in-der-krise-forscher-bert-hoffmann-ueber-strom-oel-und-die-wirtschaft-accg-201814611.html",
+   "titel": "Kuba-Fachmann im Interview: „Wenn Strom kommt, kochen sie die Bohnen für den nächsten Tag“",
+   "link": "https://www.faz.net/aktuell/wirtschaft/kuba-in-der-krise-forscher-bert-hoffmann-ueber-strom-oel-und-die-wirtschaft-accg-201814611.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-30T13:02:30.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "Bert Hoffmann forscht seit vielen Jahren über Kuba und war vor einem Monat noch dort. Er sagt, wie knapp Öl, Strom und Wasser sind, wie die Menschen sich in der Not behelfen und wie die Regierung die Wirtschaft wirklich liberalisiert.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+   "titel": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+   "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-30T13:02:18.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/unternehmen/energie/energie-viele-solaranlagen-verlieren-die-foerderung-was-jetzt-zu-tun-ist/100280657.html",
+   "titel": "Energie: Hunderttausende Solaranlagen verlieren ihre Förderung – was jetzt zu tun ist",
+   "link": "https://www.handelsblatt.com/unternehmen/energie/energie-viele-solaranlagen-verlieren-die-foerderung-was-jetzt-zu-tun-ist/100280657.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-30T12:55:47.000Z",
+   "kategorie": "politik",
+   "maerkte": [
+    "anleihen"
+   ],
+   "text": "Ende 2026 fallen die teuersten Solaranlagen nach 20 Jahren aus der EEG-Förderung. Für den Bundeshaushalt ist das eine Milliarden-Entlastung. Für den Eigentümer stellen sich ganz andere Fragen.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
    "titel": "Liveblog zu US-Angriff: ++ Bundesregierung: Angriff nicht im Einklang mit Völkerrecht ++",
    "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
    "quelle": "tagesschau",
-   "zeit": "2026-12-30T12:17:29.000Z",
+   "zeit": "2026-12-30T12:32:30.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Die Bundesregierung stellt die völkerrechtliche Legitimität des US-Angriffs auf Kuba deutlicher als zuvor infrage. Papst Leo XIV. hat nach den US-Angriffen auf Kuba Gespräche zwischen beiden Ländern angemahnt.",
@@ -36,6 +106,17 @@
    "sprache": "en"
   },
   {
+   "id": "https://www.dw.com/de/ukraine-bergleute-nach-russischen-angriffen-zeitweise-eingeschlossen/a-80319784",
+   "titel": "Ukraine: Bergleute nach russischen Angriffen zeitweise eingeschlossen",
+   "link": "https://www.dw.com/de/ukraine-bergleute-nach-russischen-angriffen-zeitweise-eingeschlossen/a-80319784?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-30T11:31:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Kurz vor der vereinbarten Waffenruhe zum Jahreswechsel hat Russland die Ukraine mit einer massiven Angriffswelle überzogen. In zahlreichen Regionen sind die Strom-, Wasser- und Wärmeversorgung beeinträchtigt.",
+   "sprache": "de"
+  },
+  {
    "id": "https://www.dw.com/de/ukraine-bergleute-nach-russischen-angriffen-eingeschlossen/a-80319784",
    "titel": "Ukraine: Bergleute nach russischen Angriffen eingeschlossen",
    "link": "https://www.dw.com/de/ukraine-bergleute-nach-russischen-angriffen-eingeschlossen/a-80319784?maca=de-rss-de-all-1119-xml-mrss",
@@ -45,17 +126,6 @@
    "maerkte": [],
    "text": "Kurz vor der vereinbarten Waffenruhe zum Jahreswechsel hat Russland die Ukraine mit einer massiven Angriffswelle überzogen. In zahlreichen Regionen sind die Strom-, Wasser- und Wärmeversorgung beeinträchtigt.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo",
-   "titel": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-30T11:29:11.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-   "sprache": "en"
   },
   {
    "id": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
@@ -332,17 +402,6 @@
    "maerkte": [],
    "text": "Der Ifo-Präsident spricht im Handelsblatt-Interview darüber, warum Reformen Deutschland so schwerfallen, wie die Industrie der Zukunft aussehen könnte und Europa China auch mal drohen sollte.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
-   "titel": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
-   "link": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-30T02:59:05.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat. Much of the world criticized the attack, but offered Cuba little beyond words.",
-   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/politik/deutschland/koalition-diese-fuenf-probleme-nimmt-kanzler-merz-mit-ins-neue-jahr/100273802.html",
@@ -954,65 +1013,6 @@
    "maerkte": [],
    "text": "Hobby-Drohnen als Gefahr für die größte Militärmacht der Welt? Die Außenpolitik des Präsidenten wird immer grotesker und schadet dem Ansehen der USA.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/unternehmen/industrie/cxmt-von-us-liste-gestrichen-chinas-chipriese-erzielt-teilerfolg/100280778.html",
-   "titel": "Halbleiter: Von schwarzer Liste der USA gestrichen – Chinas Chipriese CXMT erzielt Teilerfolg",
-   "link": "https://www.handelsblatt.com/unternehmen/industrie/cxmt-von-us-liste-gestrichen-chinas-chipriese-erzielt-teilerfolg/100280778.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-29T06:35:04.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "halbleiter"
-   ],
-   "text": "CXMT, Hersteller von DRAM-Chips, war zeitweise das wertvollste Unternehmen in China. Das Pentagon hat nun eine der wichtigsten Tochterfirmen von seiner schwarzen Liste genommen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/apple-ist-der-wertvollste-konzern-deutsche-unternehmen-fallen-zurueck-a-94ed8451-d362-469a-bf73-9eaf7d19c8e5",
-   "titel": "Apple ist der wertvollste Konzern – deutsche Unternehmen fallen zurück",
-   "link": "https://www.spiegel.de/wirtschaft/apple-ist-der-wertvollste-konzern-deutsche-unternehmen-fallen-zurueck-a-94ed8451-d362-469a-bf73-9eaf7d19c8e5#ref=rss",
-   "quelle": "Spiegel Wirtschaft",
-   "zeit": "2026-12-29T06:25:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "aktien"
-   ],
-   "text": "Wenn man die Bewertung an den Börsen als Maßstab nimmt, war es kein gutes Jahr für die deutsche Wirtschaft. Im Ranking der wertvollsten Konzerne verlieren heimische Unternehmen deutlich.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-einschaetzung-bedrohungslage-experten-100.html",
-   "titel": "Erhebliche Zweifel an Bedrohung der USA durch Kuba",
-   "link": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-einschaetzung-bedrohungslage-experten-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-29T06:23:56.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die Trump-Regierung rechtfertigt die Angriffe auf Kuba mit einer unmittelbaren Bedrohung der USA. Doch Experten können keine Gefahr erkennen, die von dem Inselstaat ausgeht. Auch die Demokraten hegen starke Zweifel. Von Samuel Jackisch.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html",
-   "titel": "What Trump Wants in Cuba",
-   "link": "https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-29T05:51:54.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The U.S. strikes on Havana represent a major escalation in the president’s push for regional dominance.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html",
-   "titel": "Here’s What World Leaders Are Saying About the U.S. Strike on Cuba",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-29T05:47:03.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Allies and adversaries largely condemned the attack and urged restraint, with some saying that the strikes violated international law.",
-   "sprache": "en"
   }
  ],
  "quellen": {
@@ -1020,9 +1020,9 @@
   "DW": 11,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 6,
-  "Handelsblatt": 9,
-  "BBC World": 11,
-  "NYT World": 29,
+  "Handelsblatt": 7,
+  "BBC World": 12,
+  "NYT World": 28,
   "EIA Today in Energy": 1
  }
 }
