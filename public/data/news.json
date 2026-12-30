@@ -1,16 +1,60 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-30T16:24:20.206Z",
+ "lastUpdated": "2026-12-30T17:24:14.163Z",
  "eintraege": [
   {
-   "id": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
-   "titel": "Mehrere Tonnen illegaler Pyrotechnik in Dortmund und Berlin beschlagnahmt",
-   "link": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-30T16:12:21.000Z",
+   "id": "https://www.dw.com/de/deutschlands-au%C3%9Fenpolitische-herausforderungen-2027/a-80132972",
+   "titel": "Deutschlands außenpolitische Herausforderungen 2027",
+   "link": "https://www.dw.com/de/deutschlands-außenpolitische-herausforderungen-2027/a-80132972?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-30T16:56:00.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Böller, Raketen und Kugelbomben: Polizisten haben in mehreren Bundesländern tonnenweise illegale Pyrotechnik beschlagnahmt. Besonders große Funde gelangen den Ermittlern in Dortmund und Berlin-Lichtenberg.",
+   "text": "Neben wenigen Hoffnungsschimmern sieht die Bundesregierung außenpolitisch weiterhin viele dunkle Wolken. Und die eigene Bevölkerung ist kriegs- und krisenmüde geworden.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
+   "titel": "Tonnenweise illegale Pyrotechnik in mehreren Bundesländern beschlagnahmt",
+   "link": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-30T16:40:39.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Böller, Raketen und Kugelbomben: Polizisten haben in mehreren Bundesländern tonnenweise illegale Pyrotechnik beschlagnahmt. Besonders große Funde machten die Ermittler nahe Stuttgart und in Dortmund.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+   "titel": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+   "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-30T16:27:15.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo",
+   "titel": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-30T16:25:19.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/innenpolitik/agrarpolitik-herausforderungen-2027-100.html",
+   "titel": "Daran muss die Agrarpolitik 2027 arbeiten",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/agrarpolitik-herausforderungen-2027-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-30T16:24:47.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Bundesagrarminister Rainer nimmt einige ungelöste Probleme mit ins neue Jahr. An manchen davon arbeitet die Agrarpolitik schon seit Jahrzehnten. Doch es sind auch uneingelöste Versprechen aus dem Koalitionsvertrag dabei. Von Lorenz Storch.",
    "sprache": "de"
   },
   {
@@ -21,7 +65,7 @@
    "zeit": "2026-12-30T16:12:12.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "The Cuban president strikes a defiant note two days after the US military launched an attack against a Cuban shipyard.",
+   "text": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
    "sprache": "en"
   },
   {
@@ -34,17 +78,6 @@
    "maerkte": [],
    "text": "Nach dem Militärschlag gegen Kuba beharren die USA mehr denn je auf einen Regimewechsel in dem seit 1959 kommunistisch geführten Karibikstaat. Doch wer hat dort überhaupt das Sagen? Wie groß ist der Einfluss der Castro-Familie? Ein Überblic",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
-   "titel": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
-   "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-30T15:52:13.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.",
-   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-trump-spricht-mit-putin-ueber-ukraine-krieg/27982126.html",
@@ -205,17 +238,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo",
-   "titel": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-30T13:14:06.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
    "sprache": "en"
   },
   {
@@ -992,38 +1014,16 @@
    "maerkte": [],
    "text": "Die US-Luftangriffe treffen Kuba inmitten der schwersten Wirtschaftskrise seit Jahrzehnten. Die US-Blockade und hausgemachte wirtschaftspolitische Fehler haben das Land in diese Lage gebracht.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro",
-   "titel": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-   "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-29T11:22:35.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.dw.com/de/unicef-mehr-als-200-millionen-kinder-brauchen-2027-hilfe/a-80312452",
-   "titel": "UNICEF: Mehr als 200 Millionen Kinder brauchen 2027 Hilfe",
-   "link": "https://www.dw.com/de/unicef-mehr-als-200-millionen-kinder-brauchen-2027-hilfe/a-80312452?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-29T11:15:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Etwa jedes zwölfte Kind weltweit wird nach einer Schätzung von UNICEF Deutschland im kommenden Jahr humanitäre Hilfe benötigen. Zu den Hauptgründen zählt das Hilfswerk Hunger, Kriege und die Folgen des Klimawandels.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 20,
-  "DW": 10,
+  "tagesschau": 19,
+  "DW": 11,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 5,
-  "Handelsblatt": 8,
+  "Handelsblatt": 7,
   "BBC World": 9,
-  "NYT World": 27,
+  "NYT World": 26,
   "EIA Today in Energy": 1
  }
 }
