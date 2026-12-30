@@ -1,7 +1,40 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-30T07:24:11.350Z",
+ "lastUpdated": "2026-12-30T08:24:18.273Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-machtfrage-100.html",
+   "titel": "Extremisten oder Staat - wer hat die Macht im Libanon?",
+   "link": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-machtfrage-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-30T08:20:38.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Libanons Regierung steht unter internationalem Druck. Sie soll die Hisbollah entwaffnen. Doch Anhänger der schiitischen Miliz protestieren seit Wochen. Wer hat im Libanon das Gewaltmonopol? Von Sabina Matthay.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
+   "titel": "Liveblog zu US-Angriff: ++ Nordkorea verurteilt US-Angriff und will aufrüsten ++",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-30T08:15:28.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Nordkoreas Machthaber Kim hat die US-Angriffe auf Kuba verurteilt und seine Pläne zum Ausbau des Atomwaffenarsenals bekräftigt. Brasiliens Präsident da Silva bekundete seinem kubanischen Kollegen seine Solidarität.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/kuba-militaerschlag-diente-laut-trump-dem-kampf-gegen-den-kommunismus/100281032.html",
+   "titel": "Kuba: „Wir werden weitermachen“ – Trump begründet Militärschlag mit Kampf gegen den Kommunismus",
+   "link": "https://www.handelsblatt.com/politik/international/kuba-militaerschlag-diente-laut-trump-dem-kampf-gegen-den-kommunismus/100281032.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-30T07:43:35.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Bislang hatte der US-Präsident von einem Präventivschlag gesprochen. Nun schwenkt er um – und kündigt indirekt weitere Maßnahmen an, um die kubanische Führung zu stürzen.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
    "titel": "Cuba Updates: Nations Spar at U.N. Meeting Over U.S. Attack on Havana",
@@ -60,17 +93,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Trump hat wiederholt klar gemacht, dass er den Sturz der kubanischen Führung will. Nun versichert US-Außenminister Rubio: \"Wir wollen keine Vorherrschaft.\" Offenbar gibt es Gespräche mit Kuba - doch wer könnte an die Spitze rücken?",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
-   "titel": "Liveblog zu US-Angriff: ++ Nordkorea verurteilt US-Angriff und will aufrüsten ++",
-   "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-30T06:33:57.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Nordkoreas Machthaber Kim hat die US-Angriffe auf Kuba verurteilt und seine Pläne zum Ausbau des Atomwaffenarsenals bekräftigt. Brasiliens Präsident da Silva bekundete seinem kubanischen Kollegen seine Solidarität.",
    "sprache": "de"
   },
   {
@@ -286,7 +308,7 @@
    "zeit": "2026-12-29T20:35:10.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Kurz vor Weihnachten war an der internationalen Raumstation ISS einer der beiden Kühlkreisläufe ausgefallen. Zur Reparatur mussten sich zwei Astronauten dreimal nach draußen wagen. Jetzt ist der Schaden behoben.",
+   "text": "Kurz vor Weihnachten war an der internationalen Raumstation ISS einer der Kühlkreisläufe ausgefallen. Zur Reparatur mussten sich zwei Astronauten dreimal nach draußen wagen. Jetzt ist der Schaden behoben.",
    "sprache": "de"
   },
   {
@@ -991,33 +1013,11 @@
    "maerkte": [],
    "text": "After the U.S. attack, Cuba is faced with a far more powerful adversary intent on toppling its government, while its allies watch from afar.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
-   "titel": "What to Know About the U.S. Military Strikes on Cuba",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-28T23:45:02.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The attack drastically escalated the Trump administration’s campaign to topple Cuba’s Communist government.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html",
-   "titel": "Outgunned and Alone, Cuba Has Little Ability to Retaliate After U.S. Strikes",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-28T23:00:02.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "After U.S. attacks on Havana, Cuba’s aging military leaves it with few ways to strike back, while former U.S. officials question whether the drones cited by President Trump pose a meaningful threat.",
-   "sprache": "en"
   }
  ],
  "quellen": {
   "tagesschau": 21,
-  "DW": 12,
+  "DW": 11,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 5,
   "Handelsblatt": 9,
