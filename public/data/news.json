@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-30T04:24:17.903Z",
+ "lastUpdated": "2026-12-30T05:24:20.207Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+   "titel": "Cuba Updates: Nations Spar at U.N. Meeting Over U.S. Attack on Havana",
+   "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+   "quelle": "NYT World",
+   "zeit": "2026-12-30T05:12:18.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country. President Trump is hosting Latin American leaders for dinner at his South Florida club.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
+   "titel": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
+   "link": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-30T05:01:05.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”",
+   "sprache": "en"
+  },
   {
    "id": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
    "titel": "Liveblog zu US-Angriff: ++ Trump bestätigt Gespräche mit Havanna ++",
@@ -33,17 +55,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The North Korean leader said the American attack on Cuba provided his country with a fresh incentive to defend his country with a nuclear arsenal against U.S. “savagery.”",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-   "titel": "Cuba Updates: Nations Spar at U.N. Meeting Over U.S. Attack on Havana",
-   "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-   "quelle": "NYT World",
-   "zeit": "2026-12-30T03:57:27.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country. President Trump is hosting Latin American leaders for dinner at his South Florida club.",
    "sprache": "en"
   },
   {
@@ -992,17 +1003,6 @@
    "maerkte": [],
    "text": "The United States has used military force to assert dominance in the region, including by capturing Venezuela’s leader and launching deadly boat strikes.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/us-strike-cuba-marco-rubio-florida",
-   "titel": "Cuba politics are personal for Rubio, and crucial for Florida Republicans.",
-   "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/us-strike-cuba-marco-rubio-florida",
-   "quelle": "NYT World",
-   "zeit": "2026-12-28T19:21:51.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The military strikes on Cuba may not win over Americans who hoped President Trump would reject foreign entanglements. But they are popular in Florida.",
-   "sprache": "en"
   }
  ],
  "quellen": {
@@ -1011,8 +1011,8 @@
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 6,
   "Handelsblatt": 9,
-  "BBC World": 12,
-  "NYT World": 31,
+  "BBC World": 11,
+  "NYT World": 30,
   "EIA Today in Energy": 1
  }
 }
