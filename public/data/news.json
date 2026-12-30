@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-30T01:55:53.796Z",
+ "lastUpdated": "2026-12-30T02:24:12.058Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+   "titel": "Google says cutting-edge AI code stolen in Christmas hack",
+   "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-30T02:07:18.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html",
    "titel": "Congress Plans to Vote Next Week on Halting Military Action in Cuba",
@@ -33,17 +44,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
-   "titel": "Google says cutting-edge AI code stolen in Christmas hack",
-   "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-30T01:21:01.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
    "sprache": "en"
   },
   {
