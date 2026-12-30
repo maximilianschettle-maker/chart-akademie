@@ -1,7 +1,51 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-30T09:24:28.870Z",
+ "lastUpdated": "2026-12-30T10:24:19.811Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html",
+   "titel": "He Helped Beat Back Heroin but Worries About the Next Drug War",
+   "link": "https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-30T10:16:19.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Portugal pioneered a novel approach to addiction, showing that decriminalization can work better than prosecution. Could it still work in the age of synthetics?",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html",
+   "titel": "A Far-Right Ascent in France Casts a Shadow Over the European Project",
+   "link": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-30T10:01:20.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "The election of Marine Le Pen, the far-right front-runner for the French presidency, would pose one of the biggest tests yet to the idea of an integrated Europe.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
+   "titel": "Liveblog zu US-Angriff: ++ Trump begründet Angriff mit Kampf gegen Kommunismus ++",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-30T09:57:23.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Bei einem Treffen mit Staatschefs aus Lateinamerika und der Karibik hat US-Präsident Trump den Angriff auf Kuba nun auch mit dem Kampf gegen den Kommunismus begründet. Nordkoreas Machthaber Kim verurteilte die US-Attacke.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/elon-musk-fast-billionaer-wer-gewann-und-verlor-im-superreichen-ranking-accg-201814658.html",
+   "titel": "Neue Rangliste: Das sind die Gewinner und Verlierer unter den Milliardären",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/elon-musk-fast-billionaer-wer-gewann-und-verlor-im-superreichen-ranking-accg-201814658.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-30T09:32:17.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Amerikanische Technologieunternehmer führen die Rangliste der Superreichen an. Wer war in diesem Jahr besonders erfolgreich? Und wer ist der reichste Europäer?",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/inland/innenpolitik/cdu-dilemma-ausbilck-2027-100.html",
    "titel": "Folgen für Wahlkämpfe und Koalitionen: Wie die AfD die Merz-CDU verändert",
@@ -11,6 +55,17 @@
    "kategorie": "politik",
    "maerkte": [],
    "text": "Die AfD-Minderheitsregierung in Sachsen-Anhalt birgt für die Merz-CDU ein hohes Risiko. Was im Landtag geschieht, könnte Wahlkämpfe, Koalitionen und die Parteispitze erschüttern - die fünf größten Probleme der CDU. Von Tina Handel.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/usa-melden-gespr%C3%A4che-mit-kuba-nach-milit%C3%A4rschlag/a-80318572",
+   "titel": "USA melden Gespräche mit Kuba nach Militärschlag",
+   "link": "https://www.dw.com/de/usa-melden-gespräche-mit-kuba-nach-militärschlag/a-80318572?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-30T09:23:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die US-Regierung strebt einen politischen Wandel auf der Karibikinsel an, will nach eigenen Angaben aber nicht die Kontrolle übernehmen. Kuba lehnt einen Dialog unter Druck ab. International sind die Reaktionen geteilt.",
    "sprache": "de"
   },
   {
@@ -33,17 +88,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Libanons Regierung steht unter internationalem Druck. Sie soll die Hisbollah entwaffnen. Doch Anhänger der schiitischen Miliz protestieren seit Wochen. Wer hat im Libanon das Gewaltmonopol? Von Sabina Matthay.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
-   "titel": "Liveblog zu US-Angriff: ++ Nordkorea verurteilt US-Angriff und will aufrüsten ++",
-   "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-30T08:15:28.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Nordkoreas Machthaber Kim hat die US-Angriffe auf Kuba verurteilt und seine Pläne zum Ausbau des Atomwaffenarsenals bekräftigt. Brasiliens Präsident da Silva bekundete seinem kubanischen Kollegen seine Solidarität.",
    "sprache": "de"
   },
   {
@@ -969,60 +1013,16 @@
    "maerkte": [],
    "text": "Der Bruder des Königs wird verhaftet, Prinz Harry und seine Familie kehren zurück, ein Buch über Prinzessin Diana enthält schwere Vorwürfe gegen König Charles - es war wahrlich kein leichtes Jahr für die britischen Royals. Von Lisa-Maria Rö",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo",
-   "titel": "Democrats push war powers measure after Trump's strikes on Cuba",
-   "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-29T01:41:10.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/kuba-reaktion-auf-us-angriff-100.html",
-   "titel": "Kubas Präsident schließt nach US-Angriffen Gespräche unter Zwang aus",
-   "link": "https://www.tagesschau.de/ausland/amerika/kuba-reaktion-auf-us-angriff-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-29T01:33:06.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "In Havanna haben Tausende Menschen gegen die Angriffe der USA demonstriert. In einer kämpferischen Rede wies der kubanische Präsident Vorwürfe zurück, sein Land bedrohe die USA. Gesprächen mit Washington erteilte er eine Absage.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-guantanamo-bay.html",
-   "titel": "What Is the Guantánamo Bay Base in Cuba?",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-guantanamo-bay.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-29T01:21:15.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The naval station, the oldest American military installation abroad, has been at the center of several controversies in more than a century of operation.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/28/world/americas/guantanamo-bay-cuba-explainer.html",
-   "titel": "What Is the Guantánamo Bay Base in Cuba?",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/guantanamo-bay-cuba-explainer.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-29T01:09:14.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The naval station, the oldest American military installation abroad, has been at the center of several controversies in more than a century of operation.",
-   "sprache": "en"
   }
  ],
  "quellen": {
   "tagesschau": 20,
-  "DW": 11,
+  "DW": 12,
   "Spiegel Wirtschaft": 4,
-  "FAZ Wirtschaft": 5,
+  "FAZ Wirtschaft": 6,
   "Handelsblatt": 9,
   "BBC World": 10,
-  "NYT World": 30,
+  "NYT World": 31,
   "EIA Today in Energy": 1
  }
 }
