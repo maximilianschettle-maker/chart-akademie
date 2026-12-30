@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-30T22:24:19.326Z",
+ "lastUpdated": "2026-12-30T23:24:16.211Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
+   "titel": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-30T23:00:35.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "In seiner Neujahrsansprache ruft Kanzler Merz zu Zuversicht und Zusammenhalt auf. Spaltung dürfe das Land nicht prägen. Nach viel Kritik an der Koalition kündigt er Entschlossenheit an - bei Sozialreformen und in der Wirtschaftspolitik.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
    "titel": "Tonnenweise illegale Pyrotechnik in mehreren Bundesländern beschlagnahmt",
@@ -1009,17 +1020,6 @@
    "maerkte": [],
    "text": "The US \"precision strike\" on Havana marks a new escalation in a rivalry that has lasted more than six decades.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-102.html",
-   "titel": "Auch London distanziert sich von US-Angriffen auf Kuba",
-   "link": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-102.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-29T14:47:17.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Zunächst war die britische Regierung zurückhaltend - jetzt hat sie erklärt, den US-Militäreinsatz auf Kuba nicht zu unterstützen. Und die Bundesregierung? Ein Statement von Kanzler Merz gibt es noch nicht - was ihm Kritik einbringt.",
-   "sprache": "de"
   }
  ],
  "quellen": {
