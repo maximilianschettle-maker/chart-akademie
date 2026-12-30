@@ -1,7 +1,91 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-30T06:24:10.728Z",
+ "lastUpdated": "2026-12-30T07:24:11.350Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+   "titel": "Cuba Updates: Nations Spar at U.N. Meeting Over U.S. Attack on Havana",
+   "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+   "quelle": "NYT World",
+   "zeit": "2026-12-30T07:20:57.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country. President Trump is hosting Latin American leaders for dinner at his South Florida club.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/wirtschaft/konjunktur/truger-steuererhoehungen-100.html",
+   "titel": "Wirtschaftsweiser Truger erwartet höhere Steuern",
+   "link": "https://www.tagesschau.de/wirtschaft/konjunktur/truger-steuererhoehungen-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-30T07:06:44.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Auf den Haushalt für 2027 konnte sich die Koalition nur nach langem Ringen mühsam einigen. Doch auch im Jahr darauf müssen Milliardenlücken gestopft werden. Der Wirtschaftsweise Truger hält Steuererhöhungen deshalb für kaum vermeidbar.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-netanjahu-will-vorerst-nicht-aus-der-staatsresidenz-ausziehen/100136895.html",
+   "titel": "+++ Nahost-Konflikt +++: Netanjahu will vorerst nicht aus der Staatsresidenz ausziehen",
+   "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-netanjahu-will-vorerst-nicht-aus-der-staatsresidenz-ausziehen/100136895.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-30T07:00:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "Huthis greifen wohl saudische Ölanlagen an +++ Mission der UN-Soldaten im Libanon endet in dieser Woche +++ Trump äußert sich erneut zur Straße von Hormus +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/geldanlage-was-wurde-2026-aus-100.000-euro-startkapital/100274066.html",
+   "titel": "Aktien, Anleihen, Bitcoin: Die große Handelsblatt-Bilanz: Das wurde in diesem Jahr aus 100.000 Euro Startkapital",
+   "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/geldanlage-was-wurde-2026-aus-100.000-euro-startkapital/100274066.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-30T06:35:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "eurusd",
+    "anleihen"
+   ],
+   "text": "2026 war unter dem Strich ein gutes Jahr für viele Anlagen, aber es ging teils heftig auf und ab. Wer gut aufgestellt ins neue Jahr gehen will, sollte die bisherigen Entwicklungen kennen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/usa-kuba-gespraeche-104.html",
+   "titel": "Nach US-Militärschlag in Kuba: Machtwechsel - aber \"keine Vorherrschaft\"?",
+   "link": "https://www.tagesschau.de/ausland/amerika/usa-kuba-gespraeche-104.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-30T06:34:34.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Trump hat wiederholt klar gemacht, dass er den Sturz der kubanischen Führung will. Nun versichert US-Außenminister Rubio: \"Wir wollen keine Vorherrschaft.\" Offenbar gibt es Gespräche mit Kuba - doch wer könnte an die Spitze rücken?",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
+   "titel": "Liveblog zu US-Angriff: ++ Nordkorea verurteilt US-Angriff und will aufrüsten ++",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-30T06:33:57.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Nordkoreas Machthaber Kim hat die US-Angriffe auf Kuba verurteilt und seine Pläne zum Ausbau des Atomwaffenarsenals bekräftigt. Brasiliens Präsident da Silva bekundete seinem kubanischen Kollegen seine Solidarität.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html",
+   "titel": "Marktbericht: Wenig Energie für den Endspurt",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-30T06:30:35.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "aktien"
+   ],
+   "text": "Fast sieht es so aus, als könnte dem DAX zum Jahresende die Puste ausgehen. Die neuen US-Gesetze gegen KI-Ausfuhren nach China und der US-Angriff auf Kuba lasten auf der Stimmung.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/geldanlage-das-wurde-in-diesem-jahr-aus-100.000-euro-startkapital/100274066.html",
    "titel": "Aktien, Anleihen, Bitcoin: Die große Handelsblatt-Bilanz: Das wurde in diesem Jahr aus 100.000 Euro Startkapital",
@@ -30,14 +114,14 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-   "titel": "Cuba Updates: Nations Spar at U.N. Meeting Over U.S. Attack on Havana",
-   "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-   "quelle": "NYT World",
-   "zeit": "2026-12-30T05:12:18.000Z",
+   "id": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo",
+   "titel": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+   "link": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-30T06:10:02.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country. President Trump is hosting Latin American leaders for dinner at his South Florida club.",
+   "text": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.",
    "sprache": "en"
   },
   {
@@ -50,17 +134,6 @@
    "maerkte": [],
    "text": "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
-   "titel": "Liveblog zu US-Angriff: ++ Trump bestätigt Gespräche mit Havanna ++",
-   "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-30T04:02:24.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Nach den Angriffen auf Kuba bestätigt US-Präsident Trump Gespräche von Außenminister Rubio mit der Regierung in Havanna. Rubio betonte, die USA wollten Kuba nicht übernehmen. Die Entwicklungen im Liveblog.",
-   "sprache": "de"
   },
   {
    "id": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
@@ -137,17 +210,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Wieder einmal ging es im UN-Sicherheitsrat um einen US-Militärschlag, wieder einmal gab es Kritik am Vorgehen der Trump-Regierung - auch von Verbündeten. Der US-Vertreter gab sich unbeeindruckt. Von Martin Ganslmeier.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-netanjahu-will-vorerst-nicht-aus-der-staatsresidenz-ausziehen/100136895.html",
-   "titel": "+++ Nahost-Konflikt +++: Netanjahu will vorerst nicht aus der Staatsresidenz ausziehen",
-   "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-netanjahu-will-vorerst-nicht-aus-der-staatsresidenz-ausziehen/100136895.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-30T01:52:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Explosionen und Großbrand in Beirut – erneut Hisbollah-Proteste +++ Iran verstärkt Waffen- und Geldlieferungen an Miliz im Irak +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -951,67 +1013,13 @@
    "maerkte": [],
    "text": "After U.S. attacks on Havana, Cuba’s aging military leaves it with few ways to strike back, while former U.S. officials question whether the drones cited by President Trump pose a meaningful threat.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
-   "titel": "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-28T22:48:03.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The military operation, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world",
-   "titel": "Protests against the U.S. attack on Cuba break out in cities around the world.",
-   "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world",
-   "quelle": "NYT World",
-   "zeit": "2026-12-28T22:44:30.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/28/world/americas/hours-after-us-attacks-havana-trump-warns-were-not-finished.html",
-   "titel": "Hours After U.S. Attacks Havana, Trump Warns: ‘We’re Not Finished’",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/hours-after-us-attacks-havana-trump-warns-were-not-finished.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-28T22:17:34.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The predawn strike on a Cuban facility that the Trump administration says contained offensive weaponry comes as the president pushes for regime change in the country. But experts questioned the threat posed by Havana’s weapons.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
-   "titel": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
-   "link": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-28T22:15:01.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "A spate of violence, mostly during antigovernment protests encouraged by former Prime Minister Benjamin Netanyahu, has left some Arabs afraid for their lives.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
-   "titel": "Liveblog zu US-Angriff: ++ Díaz-Canel schwört Bevölkerung auf Widerstand ein ++",
-   "link": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-28T22:12:21.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Bei einer Demonstration in Havanna hat Kubas Präsident Díaz-Canel seine Landsleute auf Widerstand gegen die USA eingeschworen. Der UN-Sicherheitsrat will am Dienstag zu einer Sondersitzung zusammenkommen.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 20,
-  "DW": 13,
+  "tagesschau": 21,
+  "DW": 12,
   "Spiegel Wirtschaft": 4,
-  "FAZ Wirtschaft": 6,
+  "FAZ Wirtschaft": 5,
   "Handelsblatt": 9,
   "BBC World": 10,
   "NYT World": 30,
