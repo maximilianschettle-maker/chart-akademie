@@ -1,13 +1,68 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-30T03:24:13.489Z",
+ "lastUpdated": "2026-12-30T04:24:17.903Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
+   "titel": "Liveblog zu US-Angriff: ++ Trump bestätigt Gespräche mit Havanna ++",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-30T04:02:24.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Nach den Angriffen auf Kuba bestätigt US-Präsident Trump Gespräche von Außenminister Rubio mit der Regierung in Havanna. Rubio betonte, die USA wollten Kuba nicht übernehmen. Die Entwicklungen im Liveblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
+   "titel": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-30T03:59:08.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Russland hat nach ukrainischen Angaben in der Nacht wieder Kiew aus der Luft angegriffen. Der ukrainische Präsident Selenskyj hatte zuvor vor einem russischen Großangriff vor einer zweitägigen Feuerpause zum Jahreswechsel gewarnt.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
+   "titel": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
+   "link": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-30T03:59:05.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The North Korean leader said the American attack on Cuba provided his country with a fresh incentive to defend his country with a nuclear arsenal against U.S. “savagery.”",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+   "titel": "Cuba Updates: Nations Spar at U.N. Meeting Over U.S. Attack on Havana",
+   "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+   "quelle": "NYT World",
+   "zeit": "2026-12-30T03:57:27.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country. President Trump is hosting Latin American leaders for dinner at his South Florida club.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html",
+   "titel": "Trump Hosts Latin American Leaders in Florida a Day After Cuba Strike",
+   "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-30T03:55:36.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The meeting served as a loyalty test after the U.S. attack divided world leaders. Most leaders lavished praise on Mr. Trump. A few spoke out.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
    "titel": "Google says cutting-edge AI code stolen in Christmas hack",
    "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
    "quelle": "BBC World",
-   "zeit": "2026-12-30T03:05:57.000Z",
+   "zeit": "2026-12-30T03:43:45.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
@@ -88,17 +143,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-   "titel": "Live Updates: U.S. and Cuba Spar at U.N. Meeting",
-   "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-   "quelle": "NYT World",
-   "zeit": "2026-12-30T00:21:25.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country with no intention or ability to attack the U.S.",
    "sprache": "en"
   },
   {
@@ -227,7 +271,7 @@
    "titel": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
    "link": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-29T16:47:42.000Z",
+   "zeit": "2026-12-29T16:47:43.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Saudi Arabia has not commented on the Iran-backed militia’s claims. The Yemeni government began an operation months ago to retake the city, Mokha, from the Houthis, with Saudi support.",
@@ -959,60 +1003,16 @@
    "maerkte": [],
    "text": "The military strikes on Cuba may not win over Americans who hoped President Trump would reject foreign entanglements. But they are popular in Florida.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-krieg-putin-entschuldigt-sich-fuer-russische-rakete-ueber-finnland/100280703.html",
-   "titel": "Ukraine-Krieg: Putin entschuldigt sich für russische Rakete über Finnland",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-putin-entschuldigt-sich-fuer-russische-rakete-ueber-finnland/100280703.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-28T19:18:33.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Russlands Präsident hat seinem finnischen Amtskollegen versichert, bei der Luftraumverletzung habe es sich um ein Versehen gehandelt. Putin sei sich der Schwere des Vorfalls bewusst.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/us-angriffe-auf-kuba-was-bislang-bekannt-ist/a-80305829",
-   "titel": "US-Angriffe auf Kuba: Was bislang bekannt ist",
-   "link": "https://www.dw.com/de/us-angriffe-auf-kuba-was-bislang-bekannt-ist/a-80305829?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-28T19:11:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die USA haben am frühen Montagmorgen Ziele auf Kuba angegriffen. Das Ausmaß der Angriffe ist noch unklar. Die Kritik an Präsident Donald Trumps Vorgehen wächst. Kritiker nennen den Militäreinsatz völkerrechtswidrig.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/telefonat-stubb-putin-100.html",
-   "titel": "Russischer Marschflugkörper in Finnland: Putin spricht von \"technischer Störung\"",
-   "link": "https://www.tagesschau.de/ausland/europa/telefonat-stubb-putin-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-28T18:57:36.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "In der vergangenen Woche war ein russischer Marschflugkörper in den finnischen Luftraum eingedrungen. Nun hat Russlands Präsident Putin in einem Telefonat mit seinem finnischen Amtskollegen Stubb Bedauern geäußert.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/kuba-scharfe-us-kritik-an-trump-nach-militaerschlag/100280662.html",
-   "titel": "Angriff auf Kuba: „Direkte Bedrohung“ für die USA? Scharfe Kritik an Trump nach Militärschlag",
-   "link": "https://www.handelsblatt.com/politik/international/kuba-scharfe-us-kritik-an-trump-nach-militaerschlag/100280662.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-28T18:16:33.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "In Amerika stößt die Attacke auf Kuba parteiübergreifend auf Ablehnung. Der US-Präsident begründet sie mit angeblichen Angriffsplänen des kubanischen Regimes. Beweise legt er nicht vor.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 19,
+  "tagesschau": 20,
   "DW": 13,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 6,
   "Handelsblatt": 9,
   "BBC World": 12,
-  "NYT World": 29,
+  "NYT World": 31,
   "EIA Today in Energy": 1
  }
 }
