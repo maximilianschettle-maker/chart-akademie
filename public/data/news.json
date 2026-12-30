@@ -1,7 +1,62 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-30T20:24:17.178Z",
+ "lastUpdated": "2026-12-30T21:24:11.195Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-156.html",
+   "titel": "Angriffe und Gefangenenaustausch vor neuer Waffenruhe in Ukraine",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-156.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-30T21:17:57.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Zum Jahreswechsel sollen erneut für 48 Stunden die Waffen schweigen. Gleichzeitig tauschen die Ukraine und Russland weitere Kriegsgefangene aus. Kurz vor Inkrafttreten der Feuerpause gab es aber nochmals heftige Angriffe.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+   "titel": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+   "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-30T21:07:09.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
+   "titel": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+   "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-30T21:03:27.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
+   "titel": "Tonnenweise illegale Pyrotechnik in mehreren Bundesländern beschlagnahmt",
+   "link": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-30T20:49:46.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Böller, Raketen und Kugelbomben: Polizisten haben in mehreren Bundesländern tonnenweise illegale Pyrotechnik beschlagnahmt. Besonders große Funde machten die Ermittler nahe Stuttgart und in Dortmund.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
+   "titel": "Behind Trump’s Western Hemisphere Power Play",
+   "link": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-30T20:39:46.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The Monroe Doctrine once aimed to keep European powers out of the Americas. David E. Sanger, our White House and national security correspondent, explains how President Trump’s “Donroe Doctrine” expands that rationale to justify U.S. milita",
+   "sprache": "en"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html",
    "titel": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
@@ -106,17 +161,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
-   "titel": "Tonnenweise illegale Pyrotechnik in mehreren Bundesländern beschlagnahmt",
-   "link": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-30T16:40:39.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Böller, Raketen und Kugelbomben: Polizisten haben in mehreren Bundesländern tonnenweise illegale Pyrotechnik beschlagnahmt. Besonders große Funde machten die Ermittler nahe Stuttgart und in Dortmund.",
-   "sprache": "de"
-  },
-  {
    "id": "https://www.handelsblatt.com/politik/deutschland/ruestungsfirma-bundesanwaltschaft-vermutet-russland-hinter-geplantem-anschlag/100281156.html",
    "titel": "Ermittlungen: Bundesanwaltschaft vermutet Russland hinter geplantem Anschlag auf Rüstungsunternehmen",
    "link": "https://www.handelsblatt.com/politik/deutschland/ruestungsfirma-bundesanwaltschaft-vermutet-russland-hinter-geplantem-anschlag/100281156.html",
@@ -128,17 +172,6 @@
    ],
    "text": "Zwei Männer sollen in Südbaden einen Anschlag auf einen Drohnenzulieferer geplant haben. Die Bundesanwaltschaft ermittelt – und auch die Bundesregierung äußert sich.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
-   "titel": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
-   "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-30T16:27:15.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.",
-   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/inland/innenpolitik/agrarpolitik-herausforderungen-2027-100.html",
@@ -226,17 +259,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The latest attacks have drawn condemnation from countries around the world.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
-   "titel": "Behind Trump’s Western Hemisphere Power Play",
-   "link": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-30T15:30:20.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The Monroe Doctrine once aimed to keep European powers out of the Americas. David E. Sanger, our White House and national security correspondent, explains how President Trump’s “Donroe Doctrine” expands that rationale to justify U.S. milita",
    "sprache": "en"
   },
   {
@@ -998,33 +1020,11 @@
    "maerkte": [],
    "text": "We spent months meeting with jumpy weapons traders and bitter soldiers from Syria’s ousted Assad regime. They described a clandestine world of arms stashes, cash shipments and dreams of insurgency.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/unternehmen/dienstleister/kuba-wie-sich-us-unternehmer-fuer-kubas-oeffnung-in-stellung-bringen/100280707.html",
-   "titel": "Karibikinsel: Einer spricht direkt mit Trump: Wie sich US-Unternehmer für Kubas Öffnung in Stellung bringen",
-   "link": "https://www.handelsblatt.com/unternehmen/dienstleister/kuba-wie-sich-us-unternehmer-fuer-kubas-oeffnung-in-stellung-bringen/100280707.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-29T13:56:41.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Trump verspricht Kuba nach dem Militärschlag einen politischen Neuanfang. US-Investoren sondieren bereits Geschäftschancen – darunter einige mit engen Verbindungen ins Umfeld der US-Regierung.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/us-angriff-auf-kuba-wie-flugverbote-den-karibik-urlaub-beeinflussen-accg-201812524.html",
-   "titel": "Kuba: US-Angriff wirbelt Reiseverkehr in der Karibik durcheinander",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/us-angriff-auf-kuba-wie-flugverbote-den-karibik-urlaub-beeinflussen-accg-201812524.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-29T13:51:06.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Der Reiseverkehr nach Kuba kommt zum Erliegen. Für deutsche Urlauber sind die Folgen dennoch gering. Im Tourismus hatte Kuba schon lange einen drastischen Niedergang erlebt.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 18,
-  "DW": 11,
+  "tagesschau": 19,
+  "DW": 10,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 4,
   "Handelsblatt": 7,
