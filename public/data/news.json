@@ -1,27 +1,93 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-30T15:24:28.604Z",
+ "lastUpdated": "2026-12-30T16:24:20.206Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
+   "titel": "Mehrere Tonnen illegaler Pyrotechnik in Dortmund und Berlin beschlagnahmt",
+   "link": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-30T16:12:21.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Böller, Raketen und Kugelbomben: Polizisten haben in mehreren Bundesländern tonnenweise illegale Pyrotechnik beschlagnahmt. Besonders große Funde gelangen den Ermittlern in Dortmund und Berlin-Lichtenberg.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko",
+   "titel": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+   "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-30T16:12:12.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The Cuban president strikes a defiant note two days after the US military launched an attack against a Cuban shipyard.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/kuba-fuehrung-uebersicht-100.html",
+   "titel": "Hintergrund: Wer hat welche Macht in Kuba?",
+   "link": "https://www.tagesschau.de/ausland/kuba-fuehrung-uebersicht-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-30T15:58:29.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Nach dem Militärschlag gegen Kuba beharren die USA mehr denn je auf einen Regimewechsel in dem seit 1959 kommunistisch geführten Karibikstaat. Doch wer hat dort überhaupt das Sagen? Wie groß ist der Einfluss der Castro-Familie? Ein Überblic",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
    "titel": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
    "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-30T15:10:50.000Z",
+   "zeit": "2026-12-30T15:52:13.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.",
    "sprache": "en"
   },
   {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-krieg-geht-putins-rechnung-doch-auf-wie-europa-verlieren-kann/100279012.html",
-   "titel": "Ukraine: Geht Putins Rechnung doch auf? Wie Europa den Ukraine-Krieg verlieren kann",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-geht-putins-rechnung-doch-auf-wie-europa-verlieren-kann/100279012.html",
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-trump-spricht-mit-putin-ueber-ukraine-krieg/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Trump spricht mit Putin – Selenskyj: Russland setzt bei Angriff Raketen aus Nordkorea ein",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-trump-spricht-mit-putin-ueber-ukraine-krieg/27982126.html",
    "quelle": "Handelsblatt",
-   "zeit": "2026-12-30T15:03:03.000Z",
+   "zeit": "2026-12-30T15:45:00.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Russlands Präsident hofft, dass die EU die Unterstützung Kiews aufgibt. Mit dem Vormarsch der Rechten in Europa und dem möglichen Scheitern des EU-Haushalts rückt dieses Szenario näher.",
+   "text": "Moskau: Je 350 Gefangene mit Kiew ausgetauscht +++ Alle 223 Bergleute in Krywyj Rih in Sicherheit +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
+   "titel": "Liveblog zu US-Angriff: ++ Bundesregierung: Angriff nicht im Einklang mit Völkerrecht ++",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-30T15:40:45.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Bundesregierung stellt die völkerrechtliche Legitimität des US-Angriffs auf Kuba deutlicher als zuvor infrage. Papst Leo XIV. hat nach den US-Angriffen auf Kuba Gespräche zwischen beiden Ländern angemahnt.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/bundesregierung-kuba-102.html",
+   "titel": "Bundesregierung distanziert sich deutlich vom US-Angriff auf Kuba",
+   "link": "https://www.tagesschau.de/inland/bundesregierung-kuba-102.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-30T15:38:25.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Unmittelbar nach dem US-Militärschlag gegen Kuba hatte die Bundesregierung ihre völkerrechtlichen Zweifel noch vorsichtig formuliert. Nun schärft sie ihre Position nach und geht deutlich auf Distanz zu Washington.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
+   "titel": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-30T15:37:06.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Wenige Stunden vor der geplanten Silvester-Waffenruhe hat Russland die Ukraine nochmals massiv mit Raketen und Drohnen attackiert. Auch Russland meldete Angriffe mit Toten und Verletzten.",
    "sprache": "de"
   },
   {
@@ -29,11 +95,33 @@
    "titel": "Bishop says more than 30 Christians beheaded in Mozambique",
    "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
    "quelle": "BBC World",
-   "zeit": "2026-12-30T15:01:36.000Z",
+   "zeit": "2026-12-30T15:35:16.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The latest attacks have drawn condemnation from countries around the world.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
+   "titel": "Behind Trump’s Western Hemisphere Power Play",
+   "link": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-30T15:30:20.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The Monroe Doctrine once aimed to keep European powers out of the Americas. David E. Sanger, our White House and national security correspondent, explains how President Trump’s “Donroe Doctrine” expands that rationale to justify U.S. milita",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-krieg-geht-putins-rechnung-doch-auf-wie-europa-verlieren-kann/100279012.html",
+   "titel": "Ukraine-Unterstützung: Geht Putins Rechnung doch auf? Wie Europa den Ukraine-Krieg verlieren kann",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-geht-putins-rechnung-doch-auf-wie-europa-verlieren-kann/100279012.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-30T15:03:03.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Russlands Präsident hofft, dass die EU die Unterstützung Kiews aufgibt. Mit dem Vormarsch der Rechten in Europa und dem möglichen Scheitern des EU-Haushalts rückt dieses Szenario näher.",
+   "sprache": "de"
   },
   {
    "id": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/rohstoffe-weiterhin-krieg-im-iran-was-heisst-das-fuer-oel-und-gas-2027/100273678.html",
@@ -84,17 +172,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
-   "titel": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-30T14:05:51.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Wenige Stunden vor der geplanten Silvester-Waffenruhe hat Russland die Ukraine nochmals massiv mit Raketen und Drohnen attackiert. Auch Russland meldete Angriffe mit Toten und Verletzten.",
-   "sprache": "de"
-  },
-  {
    "id": "https://www.eia.gov/todayinenergy/detail.php",
    "titel": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil",
    "link": "https://www.eia.gov/todayinenergy/detail.php?id=68684",
@@ -117,17 +194,6 @@
    "kategorie": "politik",
    "maerkte": [],
    "text": "Millionen Menschen in Italien leben in Schwarzbauten. Melonis Lösung: Eine Neuauflage der Bauamnestie, die illegal errichtete Häuser im Nachhinein legalisieren soll. Kritiker werten das als Stimmenfang für die Wahl 2027. Von A. Giordano.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
-   "titel": "Liveblog zu US-Angriff: ++ Bundesregierung: Angriff nicht im Einklang mit Völkerrecht ++",
-   "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-30T13:55:13.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die Bundesregierung stellt die völkerrechtliche Legitimität des US-Angriffs auf Kuba deutlicher als zuvor infrage. Papst Leo XIV. hat nach den US-Angriffen auf Kuba Gespräche zwischen beiden Ländern angemahnt.",
    "sprache": "de"
   },
   {
@@ -232,17 +298,6 @@
    "maerkte": [],
    "text": "Kurz vor der vereinbarten Waffenruhe zum Jahreswechsel hat Russland die Ukraine mit einer massiven Angriffswelle überzogen. In zahlreichen Regionen sind die Strom-, Wasser- und Wärmeversorgung beeinträchtigt.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
-   "titel": "Behind Trump’s Western Hemisphere Power Play",
-   "link": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-30T11:25:56.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The Monroe Doctrine once aimed to keep European powers out of the Americas. David E. Sanger, our White House and national security correspondent, explains how President Trump’s “Donroe Doctrine” expands that rationale to justify U.S. milita",
-   "sprache": "en"
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
@@ -959,71 +1014,14 @@
    "maerkte": [],
    "text": "Etwa jedes zwölfte Kind weltweit wird nach einer Schätzung von UNICEF Deutschland im kommenden Jahr humanitäre Hilfe benötigen. Zu den Hauptgründen zählt das Hilfswerk Hunger, Kriege und die Folgen des Klimawandels.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-fast-jeder-zweite-buerger-rechnet-2027-mit-einem-kanzlerwechsel/100137034.html",
-   "titel": "+++ Bundespolitik +++: Fast jeder zweite Bürger rechnet 2027 mit einem Kanzlerwechsel",
-   "link": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-fast-jeder-zweite-buerger-rechnet-2027-mit-einem-kanzlerwechsel/100137034.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-29T10:42:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Miersch tritt erneut als SPD-Fraktionsvorsitzender an +++ SPD-Fraktionsmanager will geheime Kanzlerwahl abschaffen +++ Koalitionsbruch im Bund wäre laut Kretschmer „Harakiri“ +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/usa-reisewarnung-fuer-kuba-rubio-vor-us-kongress-geladen/29669594.html",
-   "titel": "+++ Newsblog USA +++: Bundesregierung erlässt Reisewarnung für Kuba – Demokraten laden Rubio vor US-Kongress",
-   "link": "https://www.handelsblatt.com/politik/international/usa-reisewarnung-fuer-kuba-rubio-vor-us-kongress-geladen/29669594.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-29T10:01:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Putin nicht vorab von Trump über Kuba-Angriff informiert +++ Proteste gegen US-Angriffe gehen weiter +++ US-Außenminister soll vor dem Auswärtigen Ausschuss des Senats aussagen +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/trump-nach-us-milit%C3%A4rschlag-gegen-kuba-unter-druck/a-80311906",
-   "titel": "Trump nach US-Militärschlag gegen Kuba unter Druck",
-   "link": "https://www.dw.com/de/trump-nach-us-militärschlag-gegen-kuba-unter-druck/a-80311906?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-29T09:48:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "China und Russland trommeln wegen der Luftschläge in Havanna den UN-Sicherheitsrat zusammen. Experten haben Zweifel an den Angaben von US-Präsident Trump. Und auch die Opposition in den USA geht auf Konfrontationskurs.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
-   "titel": "After U.S. Strikes Cuba, Trump Warns, ‘We’re Not Finished’",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-29T09:18:35.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The predawn strike on a Cuban facility that the Trump administration said contained offensive weaponry came as the president pushed for regime change in the country. But experts questioned the threat posed by Havana’s weapons.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-jahresendrally-100.html",
-   "titel": "Marktbericht: Deutsche Aktien trotzen den Unsicherheiten",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-jahresendrally-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-29T09:16:03.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "aktien"
-   ],
-   "text": "Der Angriff der USA auf Kuba hat der Jahresendrally an den Börsen einen Dämpfer verpasst. Trotzdem setzen sich in Frankfurt die Kursgewinne fort.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 17,
-  "DW": 11,
+  "tagesschau": 20,
+  "DW": 10,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 5,
-  "Handelsblatt": 7,
+  "Handelsblatt": 8,
   "BBC World": 9,
   "NYT World": 27,
   "EIA Today in Energy": 1
