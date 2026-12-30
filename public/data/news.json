@@ -1,7 +1,34 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-30T05:24:20.207Z",
+ "lastUpdated": "2026-12-30T06:24:10.728Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/geldanlage-das-wurde-in-diesem-jahr-aus-100.000-euro-startkapital/100274066.html",
+   "titel": "Aktien, Anleihen, Bitcoin: Die große Handelsblatt-Bilanz: Das wurde in diesem Jahr aus 100.000 Euro Startkapital",
+   "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/geldanlage-das-wurde-in-diesem-jahr-aus-100.000-euro-startkapital/100274066.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-30T06:22:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "eurusd",
+    "anleihen"
+   ],
+   "text": "2026 war unter dem Strich ein gutes Jahr für viele Anlagen, aber es ging teils heftig auf und ab. Wer gut aufgestellt ins neue Jahr gehen will, sollte die bisherigen Entwicklungen kennen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.spiegel.de/wirtschaft/lng-aus-russland-was-der-eu-importstopp-fuer-die-gaspreise-bedeutet-a-42b4188e-9ed4-4035-b5c4-f06c6fb5ce94",
+   "titel": "LNG: Was der Stopp russischer Gasimporte für die EU bedeutet",
+   "link": "https://www.spiegel.de/wirtschaft/lng-aus-russland-was-der-eu-importstopp-fuer-die-gaspreise-bedeutet-a-42b4188e-9ed4-4035-b5c4-f06c6fb5ce94#ref=rss",
+   "quelle": "Spiegel Wirtschaft",
+   "zeit": "2026-12-30T06:20:00.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "gas"
+   ],
+   "text": "Die EU kappt mit dem neuen Jahr alle Gaslieferungen aus Russland. Damit endet eine 80-jährige Beziehung, die Europa erpressbar machte. Doch sehr viel besser wird die Lage nicht.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
    "titel": "Cuba Updates: Nations Spar at U.N. Meeting Over U.S. Attack on Havana",
@@ -110,6 +137,17 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Wieder einmal ging es im UN-Sicherheitsrat um einen US-Militärschlag, wieder einmal gab es Kritik am Vorgehen der Trump-Regierung - auch von Verbündeten. Der US-Vertreter gab sich unbeeindruckt. Von Martin Ganslmeier.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-netanjahu-will-vorerst-nicht-aus-der-staatsresidenz-ausziehen/100136895.html",
+   "titel": "+++ Nahost-Konflikt +++: Netanjahu will vorerst nicht aus der Staatsresidenz ausziehen",
+   "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-netanjahu-will-vorerst-nicht-aus-der-staatsresidenz-ausziehen/100136895.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-30T01:52:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Explosionen und Großbrand in Beirut – erneut Hisbollah-Proteste +++ Iran verstärkt Waffen- und Geldlieferungen an Miliz im Irak +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -274,7 +312,7 @@
    "zeit": "2026-12-29T17:04:00.000Z",
    "kategorie": "politik",
    "maerkte": [],
-   "text": "Die Fraktionsvizes Armand Zorn und Sepp Müller bilden eine der letzten Achsen der Koalition. Sie verraten, was sie vom neuen Spritpreisdeckel erwarten und was andere von ihnen lernen können.",
+   "text": "Die Fraktionsvizes Sepp Müller und Armand Zorn bilden eine der letzten Achsen der Koalition von CDU und SPD. Sie verraten, was sie vom Spritpreisdeckel erwarten und andere von ihnen lernen können.",
    "sprache": "de"
   },
   {
@@ -330,20 +368,6 @@
    "kategorie": "politik",
    "maerkte": [],
    "text": "Die rechte Partei Vox hat verkündet, für den Politiker der konservativen Volkspartei zu stimmen. Ob die beiden Parteien eine Koalition eingehen werden, ist allerdings weiter unklar.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/geldanlage-das-wurde-in-diesem-jahr-aus-100.000-euro-startkapital/100274066.html",
-   "titel": "Aktien, Anleihen, Bitcoin: Das wurde 2026 aus 100.000 Euro Startkapital",
-   "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/geldanlage-das-wurde-in-diesem-jahr-aus-100.000-euro-startkapital/100274066.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-29T16:04:47.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "eurusd",
-    "anleihen"
-   ],
-   "text": "2026 war unter dem Strich ein gutes Jahr für viele Anlagen, aber es ging teils heftig auf und ab. Wer gut aufgestellt ins neue Jahr gehen will, sollte die bisherigen Entwicklungen kennen.",
    "sprache": "de"
   },
   {
@@ -981,37 +1005,15 @@
    "maerkte": [],
    "text": "Bei einer Demonstration in Havanna hat Kubas Präsident Díaz-Canel seine Landsleute auf Widerstand gegen die USA eingeschworen. Der UN-Sicherheitsrat will am Dienstag zu einer Sondersitzung zusammenkommen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c9m223jg817po",
-   "titel": "Putin admits Russian cruise missile entered Finnish airspace",
-   "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-28T20:03:17.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html",
-   "titel": "Cuba Strike Is Trump’s Latest Western Hemisphere Power Play",
-   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-28T19:30:56.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The United States has used military force to assert dominance in the region, including by capturing Venezuela’s leader and launching deadly boat strikes.",
-   "sprache": "en"
   }
  ],
  "quellen": {
   "tagesschau": 20,
   "DW": 13,
-  "Spiegel Wirtschaft": 3,
+  "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 6,
   "Handelsblatt": 9,
-  "BBC World": 11,
+  "BBC World": 10,
   "NYT World": 30,
   "EIA Today in Energy": 1
  }
