@@ -1,7 +1,76 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-30T13:24:14.602Z",
+ "lastUpdated": "2026-12-30T14:24:19.900Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+   "titel": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+   "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-30T14:05:54.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
+   "titel": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-30T14:05:51.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Wenige Stunden vor der geplanten Silvester-Waffenruhe hat Russland die Ukraine nochmals massiv mit Raketen und Drohnen attackiert. Auch Russland meldete Angriffe mit Toten und Verletzten. Zudem wurden je 350 Gefangene ausgetauscht.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.eia.gov/todayinenergy/detail.php",
+   "titel": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil",
+   "link": "https://www.eia.gov/todayinenergy/detail.php?id=68684",
+   "quelle": "EIA Today in Energy",
+   "zeit": "2026-12-30T14:00:00.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "oel",
+    "gas"
+   ],
+   "text": "Pipelines that move crude oil produced in Saudi Arabia, the United Arab Emirates (UAE), and Iraq while avoiding the Strait of Hormuz have served as vital outlets for transporting crude oil out of the Middle East since March 2026. Several pi",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/italien-meloni-bauamnestie-100.html",
+   "titel": "Melonis umstrittene Bauamnestie: Stimmenfang mit Schwarzbauten?",
+   "link": "https://www.tagesschau.de/ausland/europa/italien-meloni-bauamnestie-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-30T13:56:25.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Millionen Menschen in Italien leben in Schwarzbauten. Melonis Lösung: Eine Neuauflage der Bauamnestie, die illegal errichtete Häuser im Nachhinein legalisieren soll. Kritiker werten das als Stimmenfang für die Wahl 2027. Von A. Giordano.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
+   "titel": "Liveblog zu US-Angriff: ++ Bundesregierung: Angriff nicht im Einklang mit Völkerrecht ++",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-30T13:55:13.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Bundesregierung stellt die völkerrechtliche Legitimität des US-Angriffs auf Kuba deutlicher als zuvor infrage. Papst Leo XIV. hat nach den US-Angriffen auf Kuba Gespräche zwischen beiden Ländern angemahnt.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
+   "titel": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
+   "link": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-30T13:33:52.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”",
+   "sprache": "en"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo",
    "titel": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
@@ -26,7 +95,7 @@
   },
   {
    "id": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o",
-   "titel": "A Ukrainian's double life as a stage director and air defence volunteer",
+   "titel": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
    "link": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
    "quelle": "BBC World",
    "zeit": "2026-12-30T13:02:34.000Z",
@@ -37,7 +106,7 @@
   },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/kuba-in-der-krise-forscher-bert-hoffmann-ueber-strom-oel-und-die-wirtschaft-accg-201814611.html",
-   "titel": "Kuba-Fachmann im Interview: „Wenn Strom kommt, kochen sie die Bohnen für den nächsten Tag“",
+   "titel": "Kuba-Fachmann im Interview: „In den USA gibt es Online-Supermärkte, da kann man Schweinefleisch für Verwandte in Kuba bestellen“",
    "link": "https://www.faz.net/aktuell/wirtschaft/kuba-in-der-krise-forscher-bert-hoffmann-ueber-strom-oel-und-die-wirtschaft-accg-201814611.html",
    "quelle": "FAZ Wirtschaft",
    "zeit": "2026-12-30T13:02:30.000Z",
@@ -47,17 +116,6 @@
    ],
    "text": "Bert Hoffmann forscht seit vielen Jahren über Kuba und war vor einem Monat noch dort. Er sagt, wie knapp Öl, Strom und Wasser sind, wie die Menschen sich in der Not behelfen und wie die Regierung die Wirtschaft wirklich liberalisiert.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
-   "titel": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
-   "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-30T13:02:18.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.",
-   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/unternehmen/energie/energie-viele-solaranlagen-verlieren-die-foerderung-was-jetzt-zu-tun-ist/100280657.html",
@@ -70,28 +128,6 @@
     "anleihen"
    ],
    "text": "Ende 2026 fallen die teuersten Solaranlagen nach 20 Jahren aus der EEG-Förderung. Für den Bundeshaushalt ist das eine Milliarden-Entlastung. Für den Eigentümer stellen sich ganz andere Fragen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
-   "titel": "Liveblog zu US-Angriff: ++ Bundesregierung: Angriff nicht im Einklang mit Völkerrecht ++",
-   "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-30T12:32:30.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die Bundesregierung stellt die völkerrechtliche Legitimität des US-Angriffs auf Kuba deutlicher als zuvor infrage. Papst Leo XIV. hat nach den US-Angriffen auf Kuba Gespräche zwischen beiden Ländern angemahnt.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
-   "titel": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-30T12:14:04.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Wenige Stunden vor der geplanten Silvester-Waffenruhe hat Russland die Ukraine nochmals massiv mit Raketen und Drohnen attackiert. Auch Russland meldete Angriffe mit Toten und Verletzten. Heute sollen Gefangene ausgetauscht werden.",
    "sprache": "de"
   },
   {
@@ -357,17 +393,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
-   "titel": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
-   "link": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-30T05:01:06.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”",
    "sprache": "en"
   },
   {
@@ -723,19 +748,6 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.eia.gov/todayinenergy/detail.php",
-   "titel": "U.S. natural gas pipeline exports to Mexico hit record high in 3rd quarter 2026",
-   "link": "https://www.eia.gov/todayinenergy/detail.php?id=68664",
-   "quelle": "EIA Today in Energy",
-   "zeit": "2026-12-29T14:00:00.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "gas"
-   ],
-   "text": "U.S. natural gas pipeline exports to Mexico averaged a record 7.6 billion cubic feet per day (Bcf/d) in the third quarter of 2026, marking the fourth consecutive year that summer exports set a record. Rising natural gas consumption in Mexic",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html",
    "titel": "Hezbollah Has New Arms Smugglers. Here’s How We Met Them.",
    "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html",
@@ -1002,27 +1014,16 @@
    "maerkte": [],
    "text": "Wirtschaftswachstum, Überschüsse im Haushalt und ein gesunkener Schuldenstand: Die Bilanz von Ministerpräsident Mitsotakis kann sich sehen lassen. Einen Wahlsieg im Frühjahr sichert ihm das aber noch nicht.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-trump-hat-die-usa-mit-seinem-angriff-auf-kuba-laecherlich-gemacht/100280664.html",
-   "titel": "Kommentar: Trump hat die USA mit seinem Angriff auf Kuba lächerlich gemacht",
-   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-trump-hat-die-usa-mit-seinem-angriff-auf-kuba-laecherlich-gemacht/100280664.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-29T06:45:35.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Hobby-Drohnen als Gefahr für die größte Militärmacht der Welt? Die Außenpolitik des Präsidenten wird immer grotesker und schadet dem Ansehen der USA.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 16,
+  "tagesschau": 17,
   "DW": 11,
-  "Spiegel Wirtschaft": 3,
+  "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 6,
   "Handelsblatt": 7,
-  "BBC World": 12,
-  "NYT World": 28,
+  "BBC World": 8,
+  "NYT World": 27,
   "EIA Today in Energy": 1
  }
 }
