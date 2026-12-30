@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-30T10:24:19.811Z",
+ "lastUpdated": "2026-12-30T11:24:32.105Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
+   "titel": "Liveblog zu US-Angriff: ++ Papst ruft zu Gesprächen zwischen USA und Kuba auf ++",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-30T10:58:07.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Papst Leo XIV. hat nach den US-Angriffen auf Kuba Gespräche zwischen beiden Ländern angemahnt. Bei einem Treffen mit Staatschefs aus Lateinamerika und der Karibik begründete Trump den Angriff nun auch mit dem Kampf gegen den Kommunismus.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+   "titel": "Google says cutting-edge AI code stolen in Christmas hack",
+   "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-30T10:47:35.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html",
    "titel": "He Helped Beat Back Heroin but Worries About the Next Drug War",
@@ -23,17 +45,6 @@
    "maerkte": [],
    "text": "The election of Marine Le Pen, the far-right front-runner for the French presidency, would pose one of the biggest tests yet to the idea of an integrated Europe.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
-   "titel": "Liveblog zu US-Angriff: ++ Trump begründet Angriff mit Kampf gegen Kommunismus ++",
-   "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-30T09:57:23.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Bei einem Treffen mit Staatschefs aus Lateinamerika und der Karibik hat US-Präsident Trump den Angriff auf Kuba nun auch mit dem Kampf gegen den Kommunismus begründet. Nordkoreas Machthaber Kim verurteilte die US-Attacke.",
-   "sprache": "de"
   },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/elon-musk-fast-billionaer-wer-gewann-und-verlor-im-superreichen-ranking-accg-201814658.html",
@@ -100,6 +111,17 @@
    "maerkte": [],
    "text": "Bislang hatte der US-Präsident von einem Präventivschlag gesprochen. Nun schwenkt er um – und kündigt indirekt weitere Maßnahmen an, um die kubanische Führung zu stürzen.",
    "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
+   "titel": "Trump says US talking to Cuba 'on daily basis' after strikes",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-30T07:34:28.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".",
+   "sprache": "en"
   },
   {
    "id": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
@@ -257,15 +279,15 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
-   "titel": "Google says cutting-edge AI code stolen in Christmas hack",
-   "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-30T03:43:45.000Z",
-   "kategorie": "konflikte",
+   "id": "https://www.handelsblatt.com/politik/deutschland/clemens-fuest-wenn-die-rentenreform-scheitert-ist-die-koalition-erledigt/100278745.html",
+   "titel": "Interview: Clemens Fuest: „Wenn die Rentenreform scheitert, ist die Koalition erledigt“",
+   "link": "https://www.handelsblatt.com/politik/deutschland/clemens-fuest-wenn-die-rentenreform-scheitert-ist-die-koalition-erledigt/100278745.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-30T03:00:00.000Z",
+   "kategorie": "politik",
    "maerkte": [],
-   "text": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-   "sprache": "en"
+   "text": "Der Ifo-Präsident spricht im Handelsblatt-Interview darüber, warum Reformen Deutschland so schwerfallen, wie die Industrie der Zukunft aussehen könnte und Europa China auch mal drohen sollte.",
+   "sprache": "de"
   },
   {
    "id": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
@@ -332,17 +354,6 @@
    "maerkte": [],
    "text": "In Kuba sind offenbar nach dem US-Angriff mehrere Dissidenten verhaftet worden. Russlands Präsident Putin erklärte sich in einem Telefonat mit Kubas Präsident Diaz-Canel solidarisch mit dem Land.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
-   "titel": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-30T01:21:28.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-   "sprache": "en"
   },
   {
    "id": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
@@ -442,6 +453,17 @@
    "maerkte": [],
    "text": "Angriff über Weihnachten: Unbekannte Hacker konnten Softwarecode von zwei KI-Modellen von Google kopieren. Es ist nicht der erste Versuch, KI-Technologie zu stehlen.",
    "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c6p99y8k31xgo",
+   "titel": "Why US strike on Cuba won't play out like its attack on Venezuela",
+   "link": "https://www.bbc.co.uk/news/articles/c6p99y8k31xgo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-29T18:35:25.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The US military action in Havana comes almost a year after the country seized Venezuela's leader, Nicolás Maduro.",
+   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/inland/regional/brandenburg/cottbus-synagoge-100.html",
@@ -991,36 +1013,14 @@
    "maerkte": [],
    "text": "Nach dem Angriff der USA auf Kuba droht US-Präsident Donald Trump mit weiteren Militärschlägen. Schon jetzt zeigen sich die geopolitischen Folgen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o",
-   "titel": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
-   "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-29T02:49:28.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/royals-grossbritannien-100.html",
-   "titel": "Kein leichtes Jahr für die britische Königsfamilie",
-   "link": "https://www.tagesschau.de/ausland/europa/royals-grossbritannien-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-29T01:52:48.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Der Bruder des Königs wird verhaftet, Prinz Harry und seine Familie kehren zurück, ein Buch über Prinzessin Diana enthält schwere Vorwürfe gegen König Charles - es war wahrlich kein leichtes Jahr für die britischen Royals. Von Lisa-Maria Rö",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 20,
+  "tagesschau": 18,
   "DW": 12,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 6,
-  "Handelsblatt": 9,
+  "Handelsblatt": 10,
   "BBC World": 10,
   "NYT World": 31,
   "EIA Today in Energy": 1
