@@ -1,16 +1,27 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-29T23:24:28.968Z",
+ "lastUpdated": "2026-12-30T00:24:14.651Z",
  "eintraege": [
   {
    "id": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
    "titel": "Live Updates: U.S. and Cuba Spar at U.N. Meeting",
    "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
    "quelle": "NYT World",
-   "zeit": "2026-12-29T22:50:36.000Z",
+   "zeit": "2026-12-30T00:21:25.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country with no intention or ability to attack the U.S.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
+   "titel": "Behind Trump’s Western Hemisphere Power Play",
+   "link": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-30T00:05:49.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The Monroe Doctrine once aimed to keep European powers out of the Americas. David E. Sanger, our White House and national security correspondent, explains how President Trump’s “Donroe Doctrine” expands that rationale to justify U.S. milita",
    "sprache": "en"
   },
   {
@@ -994,21 +1005,6 @@
    ],
    "text": "Der US-Angriff auf Kuba und neue Spannungen im Chipstreit mit China sorgen für Unsicherheit an den Börsen. Der DAX zeigte sich dennoch robust. Er stieg auf den höchsten Wert seit Mitte November.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-sechster-gewinntag-in-folge-dax-schliesst-erneut-im-plus/100280554.html",
-   "titel": "Dax aktuell: Sechster Dax-Gewinntag in Folge – Rüstungsaktie an der Spitze des Leitindex",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-sechster-gewinntag-in-folge-dax-schliesst-erneut-im-plus/100280554.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-28T16:50:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "ruestung",
-    "halbleiter",
-    "aktien"
-   ],
-   "text": "Der Angriff der USA auf Kuba, das umstrittene Chip-Gesetz aus Washington: Zum Wochenstart gab es viele geopolitische Unsicherheitsfaktoren. Der Dax aber zeigte sich unbeirrt.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1018,7 +1014,7 @@
   "FAZ Wirtschaft": 6,
   "Handelsblatt": 8,
   "BBC World": 12,
-  "NYT World": 29,
+  "NYT World": 30,
   "EIA Today in Energy": 1
  }
 }
