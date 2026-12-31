@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-30T23:24:16.211Z",
+ "lastUpdated": "2026-12-31T01:24:12.514Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o",
+   "titel": "Bishop says more than 30 Christians beheaded in Mozambique",
+   "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-31T01:16:09.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The latest attacks have drawn condemnation from countries around the world.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
    "titel": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
@@ -293,17 +304,6 @@
    "maerkte": [],
    "text": "Wenige Stunden vor der geplanten Silvester-Waffenruhe hat Russland die Ukraine nochmals massiv mit Raketen und Drohnen attackiert. Auch Russland meldete Angriffe mit Toten und Verletzten.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o",
-   "titel": "Bishop says more than 30 Christians beheaded in Mozambique",
-   "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-30T15:35:16.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The latest attacks have drawn condemnation from countries around the world.",
-   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-krieg-geht-putins-rechnung-doch-auf-wie-europa-verlieren-kann/100279012.html",
