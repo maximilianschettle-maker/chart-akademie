@@ -1,7 +1,51 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-31T07:24:18.542Z",
+ "lastUpdated": "2026-12-31T08:24:17.219Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/bus-unglueck-tuerkei-100.html",
+   "titel": "Silvester-Reise: Viele Opfer bei Busunglück in der Türkei",
+   "link": "https://www.tagesschau.de/ausland/europa/bus-unglueck-tuerkei-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-31T08:09:28.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Sie wollten in Georgien Silvester feiern und hatten sich mit dem Bus von Diyarbakir aus auf die Reise gemacht. Für mindestens 23 Menschen endete der Ausflug tödlich. Offenbar war der Bus bei Glätte zu schnell gefahren.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/finanzen/banken-versicherungen/commerzbank-bettina-orlopp-ist-die-kaempferin-des-jahres/100275606.html",
+   "titel": "Menschen des Jahres: „Machtspiele sind ihr ein Gräuel“ – Dennoch ist Bettina Orlopp die Kämpferin des Jahres",
+   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/commerzbank-bettina-orlopp-ist-die-kaempferin-des-jahres/100275606.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-31T08:00:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Bettina Orlopp kämpft für die Sache, nicht für sich selbst. Die Aufsichtsrätin Clara Streit kennt sie seit 1995 und hat sie nie anders erlebt. Eine Würdigung.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/gesellschaft/silvester-vorbereitungen-100.html",
+   "titel": "Polizei: Sorge vor gezielten Angriffen auf Einsatzkräfte an Silvester",
+   "link": "https://www.tagesschau.de/inland/gesellschaft/silvester-vorbereitungen-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-31T07:46:08.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Während sich viele auf ausgelassene Silvester-Feiern freuen, stehen Polizei und Rettungskräfte wohl vor einer arbeitsreichen Nacht. Die Polizei warnt vor gezielten Angriffen auf Einsatzkräfte.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/zoelle-trump-verhaengt-zoelle-auf-kupfer-preise-schnellen-hoch/100281231.html",
+   "titel": "Zölle: Trump verhängt Zölle auf Kupfer – Preise schnellen hoch",
+   "link": "https://www.handelsblatt.com/politik/international/zoelle-trump-verhaengt-zoelle-auf-kupfer-preise-schnellen-hoch/100281231.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-31T07:19:53.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Ab Januar 2027 werden 15 Prozent fällig, ein Jahr später soll der Satz auf 30 Prozent steigen. An den Rohstoffmärkten reagierten die Preise bereits deutlich.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.dw.com/de/koalitionsstreit-wahlen-afd-2027-schicksalsjahr-f%C3%BCr-kanzler-merz/a-80186909",
    "titel": "Koalitionsstreit, Wahlen, AfD - 2027 Schicksalsjahr für Kanzler Merz?",
@@ -976,58 +1020,14 @@
    "maerkte": [],
    "text": "Russland und China verurteilen Angriff auf Kuba im UN-Sicherheitsrat +++ Putin nicht vorab von Trump über Kuba-Angriff informiert +++ Proteste gegen Attacke auf Havanna +++ Der Newsblog.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/usa-russland-und-china-verurteilen-angriff-auf-kuba-im-un-sicherheitsrat/29669594.html",
-   "titel": "+++ Newsblog USA +++: „Vorsätzlich, unprovoziert und rechtswidrig“: Russland und China verurteilen US-Angriff auf Kuba im UN-Sicherheitsrat",
-   "link": "https://www.handelsblatt.com/politik/international/usa-russland-und-china-verurteilen-angriff-auf-kuba-im-un-sicherheitsrat/29669594.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-29T16:42:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Putin nicht vorab von Trump über Kuba-Angriff informiert +++ Proteste gegen Attacke auf Havanna +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/wahlen-spaniens-rechtspopulisten-machen-weg-fuer-feijoo-frei/100280853.html",
-   "titel": "Wahlen: Spaniens Rechtspopulisten machen Weg für Feijóo frei",
-   "link": "https://www.handelsblatt.com/politik/international/wahlen-spaniens-rechtspopulisten-machen-weg-fuer-feijoo-frei/100280853.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-29T16:13:19.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die rechte Partei Vox hat verkündet, für den Politiker der konservativen Volkspartei zu stimmen. Ob die beiden Parteien eine Koalition eingehen werden, ist allerdings weiter unklar.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/tschechiens-regierung-will-n%C3%A4chtlichen-alkoholverkauf-einschr%C3%A4nken/a-80313335",
-   "titel": "Tschechiens Regierung will nächtlichen Alkoholverkauf einschränken",
-   "link": "https://www.dw.com/de/tschechiens-regierung-will-nächtlichen-alkoholverkauf-einschränken/a-80313335?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-29T15:59:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Billiges Bier rund um die Uhr gehört in Tschechien zum Alltag. Angesichts Tausender Todesfälle jährlich will die Regierung den nächtlichen Alkoholverkauf einschränken - aber nicht alle Koalitionspartner ziehen mit.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/video/world/americas/100000011368217/cuba-havana-us-attack-reaction.html",
-   "titel": "Witness in Havana Recounts Moment U.S. Attacked",
-   "link": "https://www.nytimes.com/video/world/americas/100000011368217/cuba-havana-us-attack-reaction.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-29T15:58:15.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "A music producer captured the sound of U.S. strikes targeting a naval shipyard in Havana from his balcony on Monday.",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 17,
+  "tagesschau": 18,
   "DW": 11,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 2,
-  "Handelsblatt": 7,
+  "Handelsblatt": 8,
   "BBC World": 12,
   "NYT World": 23,
   "EIA Today in Energy": 1
