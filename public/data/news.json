@@ -1,7 +1,51 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-31T16:24:13.522Z",
+ "lastUpdated": "2026-12-31T17:24:35.175Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
+   "titel": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-31T17:07:55.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "In seiner Neujahrsansprache ruft Kanzler Merz zu Zuversicht und Zusammenhalt auf. Spaltung dürfe das Land nicht prägen. Nach viel Kritik an der Koalition kündigt er Entschlossenheit an - bei Sozialreformen und in der Wirtschaftspolitik.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.spiegel.de/wirtschaft/charkiw-russischer-drohnenangriff-inmitten-von-waffenruhe-ein-kind-getoetet-a-1c0d2241-9b1b-46d2-96cf-cf0e79043e6c",
+   "titel": "Charkiw: Russischer Drohnenangriff inmitten von Waffenruhe – ein Kind getötet",
+   "link": "https://www.spiegel.de/wirtschaft/charkiw-russischer-drohnenangriff-inmitten-von-waffenruhe-ein-kind-getoetet-a-1c0d2241-9b1b-46d2-96cf-cf0e79043e6c#ref=rss",
+   "quelle": "Spiegel Wirtschaft",
+   "zeit": "2026-12-31T17:00:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Waffenruhe zum Jahreswechsel zwischen Angreifer Russland und der Ukraine hat weitgehend gehalten. Doch ein mutmaßlicher Verstoß endete besonders tragisch.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/wien-neujahrskonzert-boykott-100.html",
+   "titel": "Wiener Neujahrskonzert: Sender-Boykott aus Solidarität mit Ukraine",
+   "link": "https://www.tagesschau.de/ausland/europa/wien-neujahrskonzert-boykott-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-31T16:49:39.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Weil diesmal ein Russe die Wiener Philharmoniker dirigiert, hat der ukrainische Sender die Übertragung des Neujahrskonzerts abgesagt. Mehrere baltische Länder schließen sich aus Solidarität an. Beim Orchester selbst reagiert man irritiert.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/ukraine-silvester-waffenruhe-kriegsgefangene-100.html",
+   "titel": "Jahreswechsel in der Ukraine zwischen Freude und gebrochener Waffenruhe",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-silvester-waffenruhe-kriegsgefangene-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-31T16:26:13.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Viele sind gezeichnet von Gewalt und Mangel, doch jetzt überwiegt die Freude: Zum Jahreswechsel wurden weitere Kriegsgefangene ausgetauscht. In Kiew hoffen die Menschen auf eine Nacht ohne Angriffe. Doch die Waffenruhe hält nur bedingt. Von",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/wirtschaft/unternehmen/autobranche-herausforderungen-china-konkurrenz-standort-innovation-100.html",
    "titel": "Chinesische Anbieter setzen deutsche Autobauer weiter unter Druck",
@@ -94,7 +138,7 @@
   },
   {
    "id": "https://www.spiegel.de/wirtschaft/zoelle-us-praesident-donald-trump-treibt-die-kupferpreise-nach-oben-a-a87bf54f-5c11-4868-a2bd-b016dc049cec",
-   "titel": "Zölle: US-Präsident Donald Trump treibt die Kupferpreise nach oben",
+   "titel": "Zölle: Donald Trump treibt die Kupferpreise nach oben",
    "link": "https://www.spiegel.de/wirtschaft/zoelle-us-praesident-donald-trump-treibt-die-kupferpreise-nach-oben-a-a87bf54f-5c11-4868-a2bd-b016dc049cec#ref=rss",
    "quelle": "Spiegel Wirtschaft",
    "zeit": "2026-12-31T13:31:00.000Z",
@@ -359,17 +403,6 @@
    "maerkte": [],
    "text": "The latest attacks have drawn condemnation from countries around the world.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
-   "titel": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-30T23:00:35.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "In seiner Neujahrsansprache ruft Kanzler Merz zu Zuversicht und Zusammenhalt auf. Spaltung dürfe das Land nicht prägen. Nach viel Kritik an der Koalition kündigt er Entschlossenheit an - bei Sozialreformen und in der Wirtschaftspolitik.",
-   "sprache": "de"
   },
   {
    "id": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
@@ -986,52 +1019,12 @@
    "maerkte": [],
    "text": "Trump hat wiederholt klar gemacht, dass er den Sturz der kubanischen Führung will. Nun versichert US-Außenminister Rubio: \"Wir wollen keine Vorherrschaft.\" Offenbar gibt es Gespräche mit Kuba - doch wer könnte an die Spitze rücken?",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html",
-   "titel": "Marktbericht: Wenig Energie für den Endspurt",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-30T06:30:35.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "aktien"
-   ],
-   "text": "Fast sieht es so aus, als könnte dem DAX zum Jahresende die Puste ausgehen. Die neuen US-Gesetze gegen KI-Ausfuhren nach China und der US-Angriff auf Kuba lasten auf der Stimmung.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/geldanlage-das-wurde-in-diesem-jahr-aus-100.000-euro-startkapital/100274066.html",
-   "titel": "Aktien, Anleihen, Bitcoin: Die große Handelsblatt-Bilanz: Das wurde in diesem Jahr aus 100.000 Euro Startkapital",
-   "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/geldanlage-das-wurde-in-diesem-jahr-aus-100.000-euro-startkapital/100274066.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-30T06:22:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "eurusd",
-    "anleihen"
-   ],
-   "text": "2026 war unter dem Strich ein gutes Jahr für viele Anlagen, aber es ging teils heftig auf und ab. Wer gut aufgestellt ins neue Jahr gehen will, sollte die bisherigen Entwicklungen kennen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/lng-aus-russland-was-der-eu-importstopp-fuer-die-gaspreise-bedeutet-a-42b4188e-9ed4-4035-b5c4-f06c6fb5ce94",
-   "titel": "LNG: Was der Stopp russischer Gasimporte für die EU bedeutet",
-   "link": "https://www.spiegel.de/wirtschaft/lng-aus-russland-was-der-eu-importstopp-fuer-die-gaspreise-bedeutet-a-42b4188e-9ed4-4035-b5c4-f06c6fb5ce94#ref=rss",
-   "quelle": "Spiegel Wirtschaft",
-   "zeit": "2026-12-30T06:20:00.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "gas"
-   ],
-   "text": "Die EU kappt mit dem neuen Jahr alle Gaslieferungen aus Russland. Damit endet eine 80-jährige Beziehung, die Europa erpressbar machte. Doch sehr viel besser wird die Lage nicht.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 17,
+  "tagesschau": 19,
   "DW": 10,
-  "Spiegel Wirtschaft": 3,
+  "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 4,
   "Handelsblatt": 6,
   "BBC World": 14,
