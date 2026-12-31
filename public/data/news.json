@@ -1,10 +1,69 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-31T09:24:14.158Z",
+ "lastUpdated": "2026-12-31T10:24:14.751Z",
  "eintraege": [
   {
+   "id": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o",
+   "titel": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+   "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-31T10:21:51.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
+   "titel": "The Year When Ukraine Went Back on the Offensive",
+   "link": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-31T10:01:25.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Operation Whale, Ukraine’s largest counteroffensive in years, shows that momentum on the battlefield is no longer going Russia’s way.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-us-sicherheitsberater-besprechen-weitere-schritte-gegen-iran/100136895.html",
+   "titel": "+++ Nahost-Konflikt +++: US-Sicherheitsberater besprechen weitere Schritte gegen Iran – Ölpreise steigen deutlich",
+   "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-us-sicherheitsberater-besprechen-weitere-schritte-gegen-iran/100136895.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-31T09:41:50.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "Iran: Tötung zweier Chemiker außerhalb Teherans +++ Iran: Keine Ernsthaftigkeit der USA bei Gesprächen über Kriegsende +++ Sieben Tanker in Straße von Hormus in Brand +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html",
+   "titel": "Trump setzt Importverbot für chinesische Autos in Kraft",
+   "link": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-31T09:39:06.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Mit US-Präsident Trumps Unterschrift tritt jetzt das im Dezember beschlossene Importverbot für chinesisch Autos in Kraft. China protestiert scharf und wirft den USA Protektionismus vor.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-trump-verhaengt-zoelle-auf-kupfer-preise-schnellen-hoch-faz-200452404.html",
+   "titel": "Business-Ticker: Trump verhängt Zölle auf Kupfer – Preise schnellen hoch",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-trump-verhaengt-zoelle-auf-kupfer-preise-schnellen-hoch-faz-200452404.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-31T09:22:20.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "Snapchat zahlt bis zu 500 Millionen Dollar nach Ermittlungen +++ Arbeitgeber-Chef Dulger warnt vor Schwesig +++ China will mit Kaufprämien den Absatz von E-Autos ankurbeln +++ alle Neuigkeiten im Unternehmen-Liveblog",
+   "sprache": "de"
+  },
+  {
    "id": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo",
-   "titel": "Exhausted Cubans want lives to improve but question whether US strikes will help",
+   "titel": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
    "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
    "quelle": "BBC World",
    "zeit": "2026-12-31T08:35:33.000Z",
@@ -77,17 +136,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o",
-   "titel": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-   "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-31T06:32:41.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
    "sprache": "en"
   },
   {
@@ -368,7 +416,7 @@
    "zeit": "2026-12-30T15:45:00.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Trump spricht mit Putin +++ Ukraine: Weiterer Gefangenenaustausch für Anfang geplant +++ Selenskyj: Russland setzt bei Angriff nordkoreanische Raketen ein +++ Der Newsblog.",
+   "text": "Flugzeuge mit ukrainischen Gefangenen in Belarus gelandet +++ Trump spricht mit Putin +++ Selenskyj: Russland setzt bei Angriff nordkoreanische Raketen ein +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -976,58 +1024,14 @@
    "maerkte": [],
    "text": "The US military action in Havana comes almost a year after the country seized Venezuela's leader, Nicolás Maduro.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/regional/brandenburg/cottbus-synagoge-100.html",
-   "titel": "Unbekannte stehlen Gedenktafel für zerstörte Synagoge in Cottbus",
-   "link": "https://www.tagesschau.de/inland/regional/brandenburg/cottbus-synagoge-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-29T18:18:50.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Eine Gedenktafel erinnerte in Cottbus an die jüdische Synagoge, die während der Novemberpogrome der Nationalsozialisten 1938 zerstört worden war. Über die Weihnachfsfeiertage wurde sie gestohlen. Der Staatsschutz ermittelt.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/benzin-und-diesel-spritpreisdeckel-wird-hoehere-preise-nicht-ausgleichen/100278999.html",
-   "titel": "Doppel-Interview: „Wer die Entlastungen für unerheblich hält, ist weit weg von der Lebensrealität vieler Menschen“",
-   "link": "https://www.handelsblatt.com/politik/deutschland/benzin-und-diesel-spritpreisdeckel-wird-hoehere-preise-nicht-ausgleichen/100278999.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-29T17:04:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die Fraktionsvizes Sepp Müller und Armand Zorn bilden eine der letzten Achsen der Koalition von CDU und SPD. Sie verraten, was sie vom Spritpreisdeckel erwarten und andere von ihnen lernen können.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
-   "titel": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
-   "link": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-29T16:47:43.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Saudi Arabia has not commented on the Iran-backed militia’s claims. The Yemeni government began an operation months ago to retake the city, Mokha, from the Houthis, with Saudi support.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o",
-   "titel": "Finland's president tells BBC how Putin apologised for downed Russian missile",
-   "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-29T16:44:33.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 17,
+  "tagesschau": 16,
   "DW": 11,
   "Spiegel Wirtschaft": 2,
-  "FAZ Wirtschaft": 2,
-  "Handelsblatt": 8,
+  "FAZ Wirtschaft": 4,
+  "Handelsblatt": 9,
   "BBC World": 13,
   "NYT World": 22,
   "EIA Today in Energy": 1
