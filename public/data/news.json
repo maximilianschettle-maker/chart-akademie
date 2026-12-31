@@ -1,7 +1,40 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-31T15:24:19.008Z",
+ "lastUpdated": "2026-12-31T16:24:13.522Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/wirtschaft/unternehmen/autobranche-herausforderungen-china-konkurrenz-standort-innovation-100.html",
+   "titel": "Chinesische Anbieter setzen deutsche Autobauer weiter unter Druck",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/autobranche-herausforderungen-china-konkurrenz-standort-innovation-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-31T15:47:30.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Für deutsche Autobauer war es kein gutes Jahr. Hohe Kosten, sinkende Umsätze, und chinesische Hersteller gewannen Marktanteile. Eigene Fehler verschärfen die Krise - bis 2030 droht weiterer Stellenabbau. Von Heidi Radvilas.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/gesellschaft/trends-2026-jahresrueckblick-100.html",
+   "titel": "Diese positiven Trends brachte 2026",
+   "link": "https://www.tagesschau.de/inland/gesellschaft/trends-2026-jahresrueckblick-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-31T15:29:34.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Neben Krieg und Krisen in Deutschland und der Welt gibt es sie: die guten Nachrichten - und das in fast allen Bereichen unseres Lebens. Trendforscher Eike Wenzel ist sich sogar sicher: Einige positive Kipppunkte sind erreicht. Von Laura Bis",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
+   "titel": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
+   "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-31T15:08:32.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html",
    "titel": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
@@ -124,7 +157,7 @@
    "zeit": "2026-12-31T11:57:00.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Nach dem US-Luftangriff auf von Havanna herrscht in Kubas Hauptstadt weitgehend Normalität. Den ersten Schock haben die Menschen überwunden, die Anspannung aber bleibt.",
+   "text": "Nach dem US-Luftangriff auf Havanna herrscht in Kubas Hauptstadt weitgehend Normalität. Den ersten Schock haben die Menschen überwunden, die Anspannung aber bleibt.",
    "sprache": "de"
   },
   {
@@ -993,49 +1026,16 @@
    ],
    "text": "Die EU kappt mit dem neuen Jahr alle Gaslieferungen aus Russland. Damit endet eine 80-jährige Beziehung, die Europa erpressbar machte. Doch sehr viel besser wird die Lage nicht.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo",
-   "titel": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
-   "link": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-30T06:10:02.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html",
-   "titel": "Trump Hosts Latin American Leaders in Florida a Day After Cuba Strike",
-   "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-30T03:55:37.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The meeting served as a loyalty test after the U.S. attack divided world leaders. Most leaders lavished praise on Mr. Trump. A few spoke out.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/clemens-fuest-wenn-die-rentenreform-scheitert-ist-die-koalition-erledigt/100278745.html",
-   "titel": "Interview: Clemens Fuest: „Wenn die Rentenreform scheitert, ist die Koalition erledigt“",
-   "link": "https://www.handelsblatt.com/politik/deutschland/clemens-fuest-wenn-die-rentenreform-scheitert-ist-die-koalition-erledigt/100278745.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-30T03:00:00.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Der Ifo-Präsident spricht im Handelsblatt-Interview darüber, warum Reformen Deutschland so schwerfallen, wie die Industrie der Zukunft aussehen könnte und Europa China auch mal drohen sollte.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 15,
+  "tagesschau": 17,
   "DW": 10,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 4,
   "Handelsblatt": 6,
   "BBC World": 14,
-  "NYT World": 22,
+  "NYT World": 20,
   "EIA Today in Energy": 1
  }
 }
