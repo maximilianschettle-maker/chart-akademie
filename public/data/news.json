@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-31T22:24:08.670Z",
+ "lastUpdated": "2026-12-31T23:24:10.412Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+   "titel": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-31T23:21:48.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+   "titel": "Already Battered by U.S. Tariffs, Canada’s Auto Industry Just Got Hit With New Ones",
+   "link": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-31T23:06:13.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo",
    "titel": "Fireworks, drones and bell tolling at new year celebrations across the world",
@@ -11,17 +33,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Large parts of Asia and the Middle East, including the United Arab Emirates, have welcomed 2027.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
-   "titel": "Battered by U.S. Tariffs, Canada’s Auto Industry Faces a New Trade Threat",
-   "link": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-31T21:49:58.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "President Trump said he would double tariffs on Canadian-made cars and auto parts. If he carries through with the threat, some warn, it may stall industry on both sides of the border.",
    "sprache": "en"
   },
   {
@@ -1002,17 +1013,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-   "titel": "Cuba Updates: Nations Spar at U.N. Meeting Over U.S. Attack on Havana",
-   "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-   "quelle": "NYT World",
-   "zeit": "2026-12-30T07:20:57.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country. President Trump is hosting Latin American leaders for dinner at his South Florida club.",
    "sprache": "en"
   }
  ],
