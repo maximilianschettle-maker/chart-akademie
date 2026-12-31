@@ -1,7 +1,55 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-31T12:24:17.477Z",
+ "lastUpdated": "2026-12-31T13:24:12.454Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-us-sicherheitsberater-besprechen-weitere-schritte-gegen-iran/100136895.html",
+   "titel": "+++ Nahost-Konflikt +++: US-Sicherheitsberater besprechen weitere Schritte gegen Iran – Ölpreise steigen deutlich",
+   "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-us-sicherheitsberater-besprechen-weitere-schritte-gegen-iran/100136895.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-31T13:15:15.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "Irans Außenminister warnt USA: „Wir sind bereit für Krieg“ +++ Iran: Tötung zweier Chemiker außerhalb Teherans +++ Iran: Keine Ernsthaftigkeit der USA bei Gesprächen +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/bus-unglueck-tuerkei-100.html",
+   "titel": "Silvester-Reise: Viele Opfer bei Busunglück in der Türkei",
+   "link": "https://www.tagesschau.de/ausland/europa/bus-unglueck-tuerkei-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-31T12:43:11.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Sie wollten in Georgien Silvester feiern und hatten sich mit dem Bus von Diyarbakir aus auf die Reise gemacht. Für mindestens 23 Menschen endete der Ausflug tödlich. Offenbar war der Bus bei Glätte zu schnell gefahren.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko",
+   "titel": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+   "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-31T12:33:17.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
+   "titel": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
+   "link": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-31T12:21:41.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The cameraman Eltayib Hassan was among three civilians killed in drone strikes, as clashes between Sudan and Ethiopia risk a wider conflict between the two countries.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html",
    "titel": "Iran ‘Ready for War,’ Foreign Minister Says, as U.S. Considers Strikes",
@@ -80,6 +128,17 @@
    "sprache": "de"
   },
   {
+   "id": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
+   "titel": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+   "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-31T11:01:54.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.",
+   "sprache": "en"
+  },
+  {
    "id": "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html",
    "titel": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
    "link": "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html",
@@ -124,19 +183,6 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-us-sicherheitsberater-besprechen-weitere-schritte-gegen-iran/100136895.html",
-   "titel": "+++ Nahost-Konflikt +++: US-Sicherheitsberater besprechen weitere Schritte gegen Iran – Ölpreise steigen deutlich",
-   "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-us-sicherheitsberater-besprechen-weitere-schritte-gegen-iran/100136895.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-31T09:41:50.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "Iran: Tötung zweier Chemiker außerhalb Teherans +++ Iran: Keine Ernsthaftigkeit der USA bei Gesprächen über Kriegsende +++ Sieben Tanker in Straße von Hormus in Brand +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
    "id": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html",
    "titel": "Trump setzt Importverbot für chinesische Autos in Kraft",
    "link": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html",
@@ -170,17 +216,6 @@
    "maerkte": [],
    "text": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/bus-unglueck-tuerkei-100.html",
-   "titel": "Silvester-Reise: Viele Opfer bei Busunglück in der Türkei",
-   "link": "https://www.tagesschau.de/ausland/europa/bus-unglueck-tuerkei-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-31T08:09:28.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Sie wollten in Georgien Silvester feiern und hatten sich mit dem Bus von Diyarbakir aus auf die Reise gemacht. Für mindestens 23 Menschen endete der Ausflug tödlich. Offenbar war der Bus bei Glätte zu schnell gefahren.",
-   "sprache": "de"
   },
   {
    "id": "https://www.handelsblatt.com/finanzen/banken-versicherungen/commerzbank-bettina-orlopp-ist-die-kaempferin-des-jahres/100275606.html",
@@ -991,49 +1026,16 @@
    "maerkte": [],
    "text": "Explosionen und Großbrand in Beirut – erneut Hisbollah-Proteste +++ Iran verstärkt Waffen- und Geldlieferungen an Miliz im Irak +++ Der Newsblog.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html",
-   "titel": "Congress Plans to Vote Next Week on Halting Military Action in Cuba",
-   "link": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-30T01:42:01.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Democrats who had already planned to push through a measure to end the war with Iran said they would also put forward a resolution to shut down military action in Cuba.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
-   "titel": "Liveblog zu US-Angriff: ++ Kuba nimmt offenbar mehrere Regime-Gegner fest ++",
-   "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-30T01:23:57.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "In Kuba sind offenbar nach dem US-Angriff mehrere Dissidenten verhaftet worden. Russlands Präsident Putin erklärte sich in einem Telefonat mit Kubas Präsident Diaz-Canel solidarisch mit dem Land.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
-   "titel": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
-   "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-29T21:17:54.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "For months before Monday’s military strike, Cubans endured blackouts, food lines and soaring prices. Those hardships also represent a threat to the Cuban government’s survival.",
-   "sprache": "en"
   }
  ],
  "quellen": {
   "tagesschau": 15,
-  "DW": 12,
+  "DW": 10,
   "Spiegel Wirtschaft": 2,
-  "FAZ Wirtschaft": 5,
-  "Handelsblatt": 8,
-  "BBC World": 13,
-  "NYT World": 22,
+  "FAZ Wirtschaft": 4,
+  "Handelsblatt": 7,
+  "BBC World": 14,
+  "NYT World": 23,
   "EIA Today in Energy": 1
  }
 }
