@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-31T19:24:13.140Z",
+ "lastUpdated": "2026-12-31T20:24:11.460Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
+   "titel": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+   "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-31T20:15:31.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
    "titel": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
@@ -99,17 +110,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
-   "titel": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-   "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-31T14:55:56.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
    "sprache": "en"
   },
   {
@@ -1028,7 +1028,7 @@
   "FAZ Wirtschaft": 3,
   "Handelsblatt": 6,
   "BBC World": 14,
-  "NYT World": 19,
+  "NYT World": 18,
   "EIA Today in Energy": 1
  }
 }
