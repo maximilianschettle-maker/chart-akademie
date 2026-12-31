@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-31T01:24:12.514Z",
+ "lastUpdated": "2026-12-31T02:24:26.926Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
+   "titel": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+   "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-31T01:52:39.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o",
    "titel": "Bishop says more than 30 Christians beheaded in Mozambique",
@@ -62,7 +73,7 @@
    "titel": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
    "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-30T21:07:09.000Z",
+   "zeit": "2026-12-30T21:07:10.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.",
@@ -1009,17 +1020,6 @@
    "maerkte": [],
    "text": "Der Bundestag wählt den Regierungschef seit Jahrzehnten in geheimer Abstimmung. Ein Vorschlag aus der SPD, dies zu ändern, stößt beim Koalitionspartner auf Ablehnung.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o",
-   "titel": "How the rivalry between the US and Cuba began",
-   "link": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-29T15:02:48.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The US \"precision strike\" on Havana marks a new escalation in a rivalry that has lasted more than six decades.",
-   "sprache": "en"
   }
  ],
  "quellen": {
@@ -1028,8 +1028,8 @@
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 4,
   "Handelsblatt": 7,
-  "BBC World": 10,
-  "NYT World": 25,
+  "BBC World": 11,
+  "NYT World": 24,
   "EIA Today in Energy": 1
  }
 }
