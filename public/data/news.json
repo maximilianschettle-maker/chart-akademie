@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-31T17:24:35.175Z",
+ "lastUpdated": "2026-12-31T18:24:35.531Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
+   "titel": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
+   "link": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-31T18:17:37.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The cameraman Eltayib Hassan was among three civilians killed in drone strikes, as clashes between Sudan and Ethiopia risk a wider conflict between the two countries.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
    "titel": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
@@ -172,17 +183,6 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
-   "titel": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
-   "link": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-31T12:21:41.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The cameraman Eltayib Hassan was among three civilians killed in drone strikes, as clashes between Sudan and Ethiopia risk a wider conflict between the two countries.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
    "titel": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
    "link": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
@@ -269,6 +269,17 @@
    "maerkte": [],
    "text": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-berichte-ueber-verstoesse-gegen-neujahrs-waffenruhe-im-ukraine-krieg/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Berichte über Verstöße gegen Neujahrs-Waffenruhe im Ukraine-Krieg",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-berichte-ueber-verstoesse-gegen-neujahrs-waffenruhe-im-ukraine-krieg/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2026-12-31T10:35:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "US-Vermittler streben offenbar neue Ukraine-Gespräche an +++ Armeechef: Ukraine hat 2026 mehr Land zurückerobert als in Vorjahren +++ Der Newsblog.",
+   "sprache": "de"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/ukraine-us-vermittler-streben-offenbar-neue-ukraine-gespraeche-an/27982126.html",
@@ -1008,27 +1019,16 @@
    ],
    "text": "2026 war unter dem Strich ein gutes Jahr für viele Anlagen, aber es ging teils heftig auf und ab. Wer gut aufgestellt ins neue Jahr gehen will, sollte die bisherigen Entwicklungen kennen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/usa-kuba-gespraeche-104.html",
-   "titel": "Nach US-Militärschlag in Kuba: Machtwechsel - aber \"keine Vorherrschaft\"?",
-   "link": "https://www.tagesschau.de/ausland/amerika/usa-kuba-gespraeche-104.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-30T06:34:34.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Trump hat wiederholt klar gemacht, dass er den Sturz der kubanischen Führung will. Nun versichert US-Außenminister Rubio: \"Wir wollen keine Vorherrschaft.\" Offenbar gibt es Gespräche mit Kuba - doch wer könnte an die Spitze rücken?",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 19,
   "DW": 10,
   "Spiegel Wirtschaft": 4,
-  "FAZ Wirtschaft": 4,
+  "FAZ Wirtschaft": 3,
   "Handelsblatt": 6,
   "BBC World": 14,
-  "NYT World": 20,
+  "NYT World": 19,
   "EIA Today in Energy": 1
  }
 }
