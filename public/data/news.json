@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-31T06:46:46.628Z",
+ "lastUpdated": "2026-12-31T07:24:18.542Z",
  "eintraege": [
+  {
+   "id": "https://www.dw.com/de/koalitionsstreit-wahlen-afd-2027-schicksalsjahr-f%C3%BCr-kanzler-merz/a-80186909",
+   "titel": "Koalitionsstreit, Wahlen, AfD - 2027 Schicksalsjahr für Kanzler Merz?",
+   "link": "https://www.dw.com/de/koalitionsstreit-wahlen-afd-2027-schicksalsjahr-für-kanzler-merz/a-80186909?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-31T07:01:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "2026 war für Kanzler Merz ein schlimmes Jahr: Die AfD hat seine CDU längst überholt, stellt erstmals einen Ministerpräsidenten. 2027 warten weitere Wahlen - und erneut viel Streit in der Koalitionsregierung mit der SPD.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
+   "titel": "New year ceasefire between Russia and Ukraine appears to be holding",
+   "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-31T06:49:42.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o",
    "titel": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
@@ -37,7 +59,7 @@
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
-   "titel": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+   "titel": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
    "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
    "quelle": "BBC World",
    "zeit": "2026-12-31T01:52:39.000Z",
@@ -110,17 +132,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
-   "titel": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-   "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-30T21:03:27.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
    "sprache": "en"
   },
   {
@@ -1009,24 +1020,13 @@
    "maerkte": [],
    "text": "A music producer captured the sound of U.S. strikes targeting a naval shipyard in Havana from his balcony on Monday.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/usa-un-sicherheitsrat-kommt-zu-sondersitzung-zusammen/29669594.html",
-   "titel": "+++ Newsblog USA +++: UN-Sicherheitsrat berät in Sondersitzung über US-Angriff auf Kuba",
-   "link": "https://www.handelsblatt.com/politik/international/usa-un-sicherheitsrat-kommt-zu-sondersitzung-zusammen/29669594.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-29T15:52:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Putin nicht vorab von Trump über Kuba-Angriff informiert +++ Proteste gegen Attacke auf Havanna +++ Grüne fordern klare Position von Kanzler Merz +++ Der Newsblog.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 17,
-  "DW": 10,
+  "DW": 11,
   "Spiegel Wirtschaft": 3,
-  "FAZ Wirtschaft": 3,
+  "FAZ Wirtschaft": 2,
   "Handelsblatt": 7,
   "BBC World": 12,
   "NYT World": 23,
