@@ -1,7 +1,40 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-31T20:24:11.460Z",
+ "lastUpdated": "2026-12-31T21:24:17.127Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo",
+   "titel": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+   "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-31T21:12:28.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html",
+   "titel": "Islamic State Militants Behead 34 Catholics in Mozambique",
+   "link": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-31T21:10:22.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "An insurgent group in the country’s north has carried out several attacks on churches in recent weeks, according to church leaders.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
+   "titel": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+   "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-31T20:51:03.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
    "titel": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
@@ -10,7 +43,7 @@
    "zeit": "2026-12-31T20:15:31.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+   "text": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day. The mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old boy an",
    "sprache": "en"
   },
   {
@@ -238,17 +271,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
-   "titel": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
-   "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-31T11:01:54.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html",
    "titel": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
    "link": "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html",
@@ -326,17 +348,6 @@
    ],
    "text": "Snapchat zahlt bis zu 500 Millionen Dollar nach Ermittlungen +++ Arbeitgeber-Chef Dulger warnt vor Schwesig +++ China will mit Kaufprämien den Absatz von E-Autos ankurbeln +++ alle Neuigkeiten im Unternehmen-Liveblog",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo",
-   "titel": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-   "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-31T08:35:33.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-   "sprache": "en"
   },
   {
    "id": "https://www.handelsblatt.com/finanzen/banken-versicherungen/commerzbank-bettina-orlopp-ist-die-kaempferin-des-jahres/100275606.html",
@@ -1005,20 +1016,6 @@
    ],
    "text": "Huthis greifen wohl saudische Ölanlagen an +++ Mission der UN-Soldaten im Libanon endet in dieser Woche +++ Trump äußert sich erneut zur Straße von Hormus +++ Der Newsblog.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/geldanlage-was-wurde-2026-aus-100.000-euro-startkapital/100274066.html",
-   "titel": "Aktien, Anleihen, Bitcoin: Die große Handelsblatt-Bilanz: Das wurde in diesem Jahr aus 100.000 Euro Startkapital",
-   "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/geldanlage-was-wurde-2026-aus-100.000-euro-startkapital/100274066.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-30T06:35:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "eurusd",
-    "anleihen"
-   ],
-   "text": "2026 war unter dem Strich ein gutes Jahr für viele Anlagen, aber es ging teils heftig auf und ab. Wer gut aufgestellt ins neue Jahr gehen will, sollte die bisherigen Entwicklungen kennen.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1028,7 +1025,7 @@
   "FAZ Wirtschaft": 3,
   "Handelsblatt": 6,
   "BBC World": 14,
-  "NYT World": 18,
+  "NYT World": 19,
   "EIA Today in Energy": 1
  }
 }
