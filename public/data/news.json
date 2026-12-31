@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-31T03:24:14.064Z",
+ "lastUpdated": "2026-12-31T04:24:12.091Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/kuba-usa-gespraeche-100.html",
+   "titel": "Nach US-Angriff: Kubas mögliches Verhandlungskalkül mit dem Kapital",
+   "link": "https://www.tagesschau.de/ausland/amerika/kuba-usa-gespraeche-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2026-12-31T04:10:29.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Wie geht es weiter nach dem US-Angriff auf Kuba? Die wirtschaftliche Not im Land wächst, Reformen geraten ins Stocken. Doch die Führung in Havanna könnte Investitionen und Privatisierungen als Verhandlungsmasse einsetzen. Von Fabian Grieger",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o",
+   "titel": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+   "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-31T04:03:45.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
    "titel": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
@@ -998,28 +1020,6 @@
    "maerkte": [],
    "text": "Bashar al-Assad’s fall in Syria was seen as a blow for the Lebanese militants and their backer, Iran. A Times investigation found that Hezbollah used the wreckage of the regime to rebuild.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/spanien-regierungsbildung-fejioo-100.html",
-   "titel": "Spaniens König beauftragt Chef der konservativen Volkspartei mit Regierungsbildung",
-   "link": "https://www.tagesschau.de/ausland/europa/spanien-regierungsbildung-fejioo-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-29T15:38:52.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "In Spanien steht ein Machtwechsel bevor: König Felipe VI. hat den Konservativen Feijóo mit der Bildung einer Regierung beauftragt. Offen ist, ob die rechtsnationale Partei Vox ihn nur unterstützt oder sogar mitregiert.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/bundestag-geheime-kanzlerwahl-differenzen-zwischen-union-und-spd/100280906.html",
-   "titel": "Für mehr Transparenz: Geheime Kanzlerwahl? Differenzen zwischen Union und SPD",
-   "link": "https://www.handelsblatt.com/politik/deutschland/bundestag-geheime-kanzlerwahl-differenzen-zwischen-union-und-spd/100280906.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-29T15:31:03.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Der Bundestag wählt den Regierungschef seit Jahrzehnten in geheimer Abstimmung. Ein Vorschlag aus der SPD, dies zu ändern, stößt beim Koalitionspartner auf Ablehnung.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1028,7 +1028,7 @@
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 4,
   "Handelsblatt": 7,
-  "BBC World": 11,
+  "BBC World": 12,
   "NYT World": 24,
   "EIA Today in Energy": 1
  }
