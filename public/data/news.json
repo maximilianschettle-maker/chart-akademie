@@ -1,16 +1,71 @@
 {
  "version": 1,
- "lastUpdated": "2026-12-31T11:24:07.667Z",
+ "lastUpdated": "2026-12-31T12:24:17.477Z",
  "eintraege": [
   {
    "id": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html",
    "titel": "Iran ‘Ready for War,’ Foreign Minister Says, as U.S. Considers Strikes",
    "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html",
    "quelle": "NYT World",
-   "zeit": "2026-12-31T11:14:20.000Z",
+   "zeit": "2026-12-31T12:18:57.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
+   "titel": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
+   "link": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
+   "quelle": "NYT World",
+   "zeit": "2026-12-31T12:00:50.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Several airlines and industry groups said the proposed 10 percent tariff on aircraft from Brazil could disrupt operations and lead to higher fares.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.dw.com/de/nach-dem-us-angriff-kuba-zwischen-angst-und-ungewissheit/a-80324120",
+   "titel": "Nach dem US-Angriff: Kuba zwischen Angst und Ungewissheit",
+   "link": "https://www.dw.com/de/nach-dem-us-angriff-kuba-zwischen-angst-und-ungewissheit/a-80324120?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-31T11:57:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Nach dem US-Luftangriff auf von Havanna herrscht in Kubas Hauptstadt weitgehend Normalität. Den ersten Schock haben die Menschen überwunden, die Anspannung aber bleibt.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/usa-vs-china-droht-der-handelswaffenstillstand-zu-zerbrechen-accg-201762096.html",
+   "titel": "Autoverbote und Sanktionen: Eine fast unvermeidliche Kollision mit China",
+   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/usa-vs-china-droht-der-handelswaffenstillstand-zu-zerbrechen-accg-201762096.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2026-12-31T11:52:21.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Die EU und die USA überziehen China mit Sanktionen. Washington legt nun mit einem Verbot von chinesischen Autos auf dem US-Markt nach. Peking hält dagegen. Unternehmen bleibt die Wahl zwischen Pest und Cholera.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/china-protestiert-gegen-us-auto-importverbot/a-80324700",
+   "titel": "China protestiert gegen US-Auto-Importverbot",
+   "link": "https://www.dw.com/de/china-protestiert-gegen-us-auto-importverbot/a-80324700?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2026-12-31T11:47:00.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "Die Volksrepublik gibt sich verschnupft und erklärt ihre \"entschiedene Ablehnung\". Mit dem Verbot hätten die USA \"den Begriff der nationalen Sicherheit überdehnt\", so das Außenministerium in Peking.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
+   "titel": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+   "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2026-12-31T11:25:36.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
    "sprache": "en"
   },
   {
@@ -58,17 +113,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/usa-vs-china-droht-der-handelswaffenstillstand-zu-zerbrechen-accg-201762096.html",
-   "titel": "Autoverbote und Sanktionen: Eine fast unvermeidliche Kollision mit China",
-   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/usa-vs-china-droht-der-handelswaffenstillstand-zu-zerbrechen-accg-201762096.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-31T10:32:56.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Die EU und die USA überziehen China mit Sanktionen. Washington legt nun mit einem Verbot von chinesischen Autos auf dem US-Markt nach. Peking hält dagegen. Unternehmen bleibt die Wahl zwischen Pest und Cholera.",
-   "sprache": "de"
-  },
-  {
    "id": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
    "titel": "The Year When Ukraine Went Back on the Offensive",
    "link": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
@@ -100,7 +144,7 @@
    "zeit": "2026-12-31T09:39:06.000Z",
    "kategorie": "handel",
    "maerkte": [],
-   "text": "Mit US-Präsident Trumps Unterschrift tritt jetzt das im Dezember beschlossene Importverbot für chinesisch Autos in Kraft. China protestiert scharf und wirft den USA Protektionismus vor.",
+   "text": "Mit US-Präsident Trumps Unterschrift tritt jetzt das im Dezember beschlossene Importverbot für chinesische Autos in Kraft. China protestiert scharf und wirft den USA Protektionismus vor.",
    "sprache": "de"
   },
   {
@@ -181,17 +225,6 @@
    "maerkte": [],
    "text": "2026 war für Kanzler Merz ein schlimmes Jahr: Die AfD hat seine CDU längst überholt, stellt erstmals einen Ministerpräsidenten. 2027 warten weitere Wahlen - und erneut viel Streit in der Koalitionsregierung mit der SPD.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
-   "titel": "New year ceasefire between Russia and Ukraine appears to be holding",
-   "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-31T06:49:42.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/ausland/amerika/kuba-usa-gespraeche-100.html",
@@ -392,7 +425,7 @@
    "zeit": "2026-12-30T17:11:00.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "US-Botschaft rät Amerikanern zur Ausreise aus Kuba +++ Trump informiert Kongress offiziell über Militärschlag gegen Kuba +++ Trump: Kubas Waffentechnologie könnte teils aus dem Iran stammen +++ Der Newsblog.",
+   "text": "Medien: Kubas Drohnen hätten USA laut CIA nicht erreicht +++ US-Botschaft rät Amerikanern zur Ausreise aus Kuba +++ Trump informiert Kongress offiziell über Militärschlag gegen Kuba +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -991,47 +1024,14 @@
    "maerkte": [],
    "text": "For months before Monday’s military strike, Cubans endured blackouts, food lines and soaring prices. Those hardships also represent a threat to the Cuban government’s survival.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-104.html",
-   "titel": "Erfolgreicher Außeneinsatz: ISS-Astronauten reparieren Kühlpumpe",
-   "link": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-104.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-29T20:35:10.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Kurz vor Weihnachten war an der internationalen Raumstation ISS einer der Kühlkreisläufe ausgefallen. Zur Reparatur mussten sich zwei Astronauten dreimal nach draußen wagen. Jetzt ist der Schaden behoben.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-104.html",
-   "titel": "Angriff auf Kuba bringt USA im UN-Sicherheitsrat scharfe Kritik ein",
-   "link": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-104.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-29T20:24:21.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die USA bleiben auch bei einer Sondersitzung im UN-Sicherheitsrat bei ihrer Darstellung: Kuba habe ein für die USA gefährliches Arsenal aufgebaut. Insbesondere China und Russland üben scharfe Kritik am Vorgehen der Trump-Regierung.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/kobalt-aus-kuba-und-kongo-wie-die-usa-china-den-rang-ablaufen-wollen-201813058.html",
-   "titel": "Wertvoller Rohstoff: Das Interesse der Amerikaner am kubanischen Kobalt",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/kobalt-aus-kuba-und-kongo-wie-die-usa-china-den-rang-ablaufen-wollen-201813058.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-29T19:53:16.000Z",
-   "kategorie": "energie",
-   "maerkte": [],
-   "text": "Kobalt steckt in Smartphones und in E-Autos, ist schwer zu gewinnen und zu raffinieren. Das Metall liegt auch im Boden von Kuba und Kongo – und Amerika weiß, was es will.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 17,
-  "DW": 10,
+  "tagesschau": 15,
+  "DW": 12,
   "Spiegel Wirtschaft": 2,
   "FAZ Wirtschaft": 5,
-  "Handelsblatt": 9,
+  "Handelsblatt": 8,
   "BBC World": 13,
   "NYT World": 22,
   "EIA Today in Energy": 1
