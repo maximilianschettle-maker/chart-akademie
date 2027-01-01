@@ -1,7 +1,62 @@
 {
  "version": 1,
- "lastUpdated": "2027-01-01T09:24:14.572Z",
+ "lastUpdated": "2027-01-01T10:24:27.412Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
+   "titel": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
+   "quelle": "NYT World",
+   "zeit": "2027-01-01T10:08:46.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Missile and drone attacks by the Houthi militia of Yemen have killed and wounded dozens of people in Riyadh, and left scars on towers. Life, by necessity, goes on.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html",
+   "titel": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon",
+   "link": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html",
+   "quelle": "NYT World",
+   "zeit": "2027-01-01T10:00:38.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Ukraine’s booming defense industry has been looking to recruit more women. Beauticians with their fine motor skills, it turns out, provide a great talent pool.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/world/middleeast/israel-settlers-protests-violence.html",
+   "titel": "How Israeli Settlers and Soccer ‘Ultras’ Are Stoking Violent Protests",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/israel-settlers-protests-violence.html",
+   "quelle": "NYT World",
+   "zeit": "2027-01-01T09:59:03.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "For three straight weeks, large demonstrations in Israel against the new government have descended into riots, with attacks on Arabs and clashes with the police.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.dw.com/de/litauens-eu-ratsvorsitz-europa-vor-schwierigen-aufgaben/a-80329876",
+   "titel": "Litauens EU-Ratsvorsitz: Europa vor schwierigen Aufgaben",
+   "link": "https://www.dw.com/de/litauens-eu-ratsvorsitz-europa-vor-schwierigen-aufgaben/a-80329876?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2027-01-01T09:49:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Sicherheit, Ukraine-Krieg und Streit um das Verbrenner-Aus: Litauen steht während seines EU-Ratsvorsitzes vor großen Herausforderungen. Besonders die Verteidigung Europas soll gestärkt werden.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/us-handel-peking-plant-gegenmassnahmen-zum-us-verbot-chinesischer-autos/100281370.html",
+   "titel": "Handelsstreit: Peking plant Gegenmaßnahmen zum US-Verbot chinesischer Autos",
+   "link": "https://www.handelsblatt.com/politik/international/us-handel-peking-plant-gegenmassnahmen-zum-us-verbot-chinesischer-autos/100281370.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2027-01-01T09:47:53.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "China kündigt Vergeltung gegen das US-Gesetz an, das chinesische Autos bis mindestens 2042 vom US-Markt ausschließt. Details nennt Peking nicht.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/wirtschaft/boerse/jahresausblick-100.html",
    "titel": "Börsenausblick 2027: Gute Wachstumsaussichten - Risiken bleiben",
@@ -237,7 +292,7 @@
    "zeit": "2026-12-31T16:49:39.000Z",
    "kategorie": "handel",
    "maerkte": [],
-   "text": "Weil diesmal ein Russe die Wiener Philharmoniker dirigiert, hat der ukrainische Sender die Übertragung des Neujahrskonzerts abgesagt. Mehrere baltische Länder schließen sich aus Solidarität an. Beim Orchester selbst reagiert man irritiert.",
+   "text": "Weil diesmal ein Russe die Wiener Philharmoniker dirigiert, hat der ukrainische Sender die Übertragung des Neujahrskonzerts abgesagt. Die baltischen Länder schließen sich an. Beim Orchester selbst reagiert man irritiert.",
    "sprache": "de"
   },
   {
@@ -962,75 +1017,16 @@
    "maerkte": [],
    "text": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/kuba-in-der-krise-forscher-bert-hoffmann-ueber-strom-oel-und-die-wirtschaft-accg-201814611.html",
-   "titel": "Kuba-Fachmann im Interview: „In den USA gibt es Online-Supermärkte, da kann man Schweinefleisch für Verwandte in Kuba bestellen“",
-   "link": "https://www.faz.net/aktuell/wirtschaft/kuba-in-der-krise-forscher-bert-hoffmann-ueber-strom-oel-und-die-wirtschaft-accg-201814611.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-30T13:02:30.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "Bert Hoffmann forscht seit vielen Jahren über Kuba und war vor einem Monat noch dort. Er sagt, wie knapp Öl, Strom und Wasser sind, wie die Menschen sich in der Not behelfen und wie die Regierung die Wirtschaft wirklich liberalisiert.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/unternehmen/energie/energie-viele-solaranlagen-verlieren-die-foerderung-was-jetzt-zu-tun-ist/100280657.html",
-   "titel": "Energie: Hunderttausende Solaranlagen verlieren ihre Förderung – was jetzt zu tun ist",
-   "link": "https://www.handelsblatt.com/unternehmen/energie/energie-viele-solaranlagen-verlieren-die-foerderung-was-jetzt-zu-tun-ist/100280657.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-30T12:55:47.000Z",
-   "kategorie": "politik",
-   "maerkte": [
-    "anleihen"
-   ],
-   "text": "Ende 2026 fallen die teuersten Solaranlagen nach 20 Jahren aus der EEG-Förderung. Für den Bundeshaushalt ist das eine Milliarden-Entlastung. Für den Eigentümer stellen sich ganz andere Fragen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
-   "titel": "What reasons are US leaders giving for Cuba strikes?",
-   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-30T11:43:44.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.dw.com/de/ukraine-bergleute-nach-russischen-angriffen-zeitweise-eingeschlossen/a-80319784",
-   "titel": "Ukraine: Bergleute nach russischen Angriffen zeitweise eingeschlossen",
-   "link": "https://www.dw.com/de/ukraine-bergleute-nach-russischen-angriffen-zeitweise-eingeschlossen/a-80319784?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-30T11:31:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Kurz vor der vereinbarten Waffenruhe zum Jahreswechsel hat Russland die Ukraine mit einer massiven Angriffswelle überzogen. In zahlreichen Regionen sind die Strom-, Wasser- und Wärmeversorgung beeinträchtigt.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/ukraine-bergleute-nach-russischen-angriffen-eingeschlossen/a-80319784",
-   "titel": "Ukraine: Bergleute nach russischen Angriffen eingeschlossen",
-   "link": "https://www.dw.com/de/ukraine-bergleute-nach-russischen-angriffen-eingeschlossen/a-80319784?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-30T11:31:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Kurz vor der vereinbarten Waffenruhe zum Jahreswechsel hat Russland die Ukraine mit einer massiven Angriffswelle überzogen. In zahlreichen Regionen sind die Strom-, Wasser- und Wärmeversorgung beeinträchtigt.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 16,
-  "DW": 9,
+  "DW": 8,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 3,
-  "Handelsblatt": 7,
+  "Handelsblatt": 6,
   "BBC World": 15,
-  "NYT World": 19,
+  "NYT World": 21,
   "EIA Today in Energy": 1
  }
 }
