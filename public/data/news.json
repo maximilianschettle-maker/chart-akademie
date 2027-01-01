@@ -1,7 +1,20 @@
 {
  "version": 1,
- "lastUpdated": "2027-01-01T06:24:29.683Z",
+ "lastUpdated": "2027-01-01T07:24:18.407Z",
  "eintraege": [
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-china-plant-gegenmassnahmen-gegen-us-verbot-chinesischer-autos-faz-200452404.html",
+   "titel": "Business-Ticker: China kündigt Gegenmaßnahmen gegen US-Verbot chinesischer Autos an",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-china-plant-gegenmassnahmen-gegen-us-verbot-chinesischer-autos-faz-200452404.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2027-01-01T06:55:27.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "eurusd"
+   ],
+   "text": "Trump verhängt Zölle auf Kupfer – Preise schnellen hoch +++ Snapchat zahlt bis zu 500 Millionen Dollar nach Ermittlungen +++ Arbeitgeber-Chef Dulger warnt vor Schwesig +++ alle Neuigkeiten im Unternehmen-Liveblog",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-kanada-zoelle-autos-100.html",
    "titel": "USA erhöhen im Handelsstreit mit Kanada die Zölle auf Autos und Autoteile",
@@ -1006,25 +1019,14 @@
    "maerkte": [],
    "text": "Die AfD-Minderheitsregierung in Sachsen-Anhalt birgt für die Merz-CDU ein hohes Risiko. Was im Landtag geschieht, könnte Wahlkämpfe, Koalitionen und die Parteispitze erschüttern - die fünf größten Probleme der CDU. Von Tina Handel.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/usa-melden-gespr%C3%A4che-mit-kuba-nach-milit%C3%A4rschlag/a-80318572",
-   "titel": "USA melden Gespräche mit Kuba nach Militärschlag",
-   "link": "https://www.dw.com/de/usa-melden-gespräche-mit-kuba-nach-militärschlag/a-80318572?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-30T09:23:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die US-Regierung strebt einen politischen Wandel auf der Karibikinsel an, will nach eigenen Angaben aber nicht die Kontrolle übernehmen. Kuba lehnt einen Dialog unter Druck ab. International sind die Reaktionen geteilt.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 19,
+  "tagesschau": 17,
   "DW": 9,
   "Spiegel Wirtschaft": 4,
-  "FAZ Wirtschaft": 4,
-  "Handelsblatt": 8,
+  "FAZ Wirtschaft": 3,
+  "Handelsblatt": 7,
   "BBC World": 15,
   "NYT World": 19,
   "EIA Today in Energy": 1
