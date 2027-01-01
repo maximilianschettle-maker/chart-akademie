@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2027-01-01T00:24:12.141Z",
+ "lastUpdated": "2027-01-01T02:24:18.838Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo",
+   "titel": "South Africans turn to drones to help tackle sky-high crime rate",
+   "link": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2027-01-01T00:38:44.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "South Africa has one of the world's crime rates - now security firms are taking to the skies to try and curb it.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
    "titel": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
@@ -1005,17 +1016,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Angriff auf Kuba, vertagte Reformen, fehlende Investitionen: Die Krisen scheinen jeden Fortschritt zu überdecken. Doch es gibt Beispiele, die Hoffnung machen – ohne die Lage schönzufärben.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-machtfrage-100.html",
-   "titel": "Extremisten oder Staat - wer hat die Macht im Libanon?",
-   "link": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-machtfrage-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-30T08:20:38.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Libanons Regierung steht unter internationalem Druck. Sie soll die Hisbollah entwaffnen. Doch Anhänger der schiitischen Miliz protestieren seit Wochen. Wer hat im Libanon das Gewaltmonopol? Von Sabina Matthay.",
    "sprache": "de"
   }
  ],
