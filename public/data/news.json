@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2027-01-01T12:24:28.321Z",
+ "lastUpdated": "2027-01-01T13:24:13.471Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+   "titel": "Israeli Strikes Kill 14 People in Gaza, Health Officials Say",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+   "quelle": "NYT World",
+   "zeit": "2027-01-01T13:16:33.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The death toll was one of the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had carried out attacks targeting militants.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html",
    "titel": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
@@ -45,7 +56,7 @@
    "zeit": "2027-01-01T11:25:19.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "2026 war ein Jahr, in dem die AfD so erfolgreich war wie nie - vor allem im Osten. Sie stellt zum ersten Mal eine Landesregierung. Was lernt die Partei daraus für die Wahlen im neuen Jahr, die alle im Westen stattfinden? Von G. Halasz.",
+   "text": "2026 war ein Jahr, in dem die AfD so erfolgreich war wie nie - vor allem im Osten. Sie stellt zum ersten Mal eine Landesregierung. Was lernt die Partei daraus für die Wahlen im neuen Jahr, die alle im Westen stattfinden? Von Gabor Halasz.",
    "sprache": "de"
   },
   {
@@ -1002,17 +1013,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Nach einem unverschuldeten Unfall wollte ein Tesla-Fahrer von der Versicherung ein neues Auto bezahlt bekommen. Sein bisheriges Modell war nicht lieferbar, er orderte ein teureres. Der BGH bremste den Mann nun.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/gefangenenaustausch-ukraine-russland-114.html",
-   "titel": "Weiterer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
-   "link": "https://www.tagesschau.de/ausland/gefangenenaustausch-ukraine-russland-114.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-30T14:29:43.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Bis morgen wollen die Ukraine und Russland 1.400 Kriegsgefangene freilassen - pünktlich zu Neujahr. Schon Anfang des Monats hatte es einen Austausch gegeben.",
    "sprache": "de"
   }
  ],
