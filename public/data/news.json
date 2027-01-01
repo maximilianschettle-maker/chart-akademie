@@ -1,7 +1,40 @@
 {
  "version": 1,
- "lastUpdated": "2027-01-01T07:24:18.407Z",
+ "lastUpdated": "2027-01-01T08:24:12.022Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/unternehmen/industrie/bayer-bill-anderson-war-nicht-immer-der-manager-den-wir-heute-kennen/100275605.html",
+   "titel": "Manager des Jahres: „Bill Anderson war nicht immer der Manager, als den wir ihn heute kennen“",
+   "link": "https://www.handelsblatt.com/unternehmen/industrie/bayer-bill-anderson-war-nicht-immer-der-manager-den-wir-heute-kennen/100275605.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2027-01-01T08:06:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Der Bayer-Chef hat während seiner Amtszeit nicht nur den Konzern umgebaut, sondern auch wieder erfolgreich gemacht – weil er den Menschen im Unternehmen wirklich etwas zutraut.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-sechs-tote-zivilisten-in-der-ukraine-verstoesse-gegen-die-waffenruhe/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Verstöße gegen die Waffenruhe: Sechs tote Zivilisten in der Ukraine",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-sechs-tote-zivilisten-in-der-ukraine-verstoesse-gegen-die-waffenruhe/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2027-01-01T08:03:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Ukraine bekommt schwedischen Kampfjet +++ US-Vermittler streben neue Ukraine-Gespräche an +++ Armeechef: Ukraine hat 2026 mehr Land zurückerobert als in Vorjahren +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-bmw-und-mercedes-rufen-in-china-hunderttausende-autos-zurueck-faz-200452404.html",
+   "titel": "Business-Ticker: BMW und Mercedes rufen in China Hunderttausende Autos zurück",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-bmw-und-mercedes-rufen-in-china-hunderttausende-autos-zurueck-faz-200452404.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2027-01-01T07:34:53.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "China kündigt Gegenmaßnahmen gegen US-Verbot chinesischer Autos an +++ Trump verhängt Zölle auf Kupfer – Preise schnellen hoch +++ alle Neuigkeiten im Unternehmen-Liveblog",
+   "sprache": "de"
+  },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-china-plant-gegenmassnahmen-gegen-us-verbot-chinesischer-autos-faz-200452404.html",
    "titel": "Business-Ticker: China kündigt Gegenmaßnahmen gegen US-Verbot chinesischer Autos an",
@@ -53,7 +86,7 @@
    "titel": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
    "link": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
    "quelle": "NYT World",
-   "zeit": "2027-01-01T00:21:33.000Z",
+   "zeit": "2027-01-01T00:21:34.000Z",
    "kategorie": "handel",
    "maerkte": [],
    "text": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.",
@@ -986,39 +1019,6 @@
    "maerkte": [],
    "text": "Portugal pioneered a novel approach to addiction, showing that decriminalization can work better than prosecution. Could it still work in the age of synthetics?",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html",
-   "titel": "A Far-Right Ascent in France Casts a Shadow Over the European Project",
-   "link": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-30T10:01:20.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "The election of Marine Le Pen, the far-right front-runner for the French presidency, would pose one of the biggest tests yet to the idea of an integrated Europe.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/elon-musk-fast-billionaer-wer-gewann-und-verlor-im-superreichen-ranking-accg-201814658.html",
-   "titel": "Neue Rangliste: Das sind die Gewinner und Verlierer unter den Milliardären",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/elon-musk-fast-billionaer-wer-gewann-und-verlor-im-superreichen-ranking-accg-201814658.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-30T09:32:17.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Amerikanische Technologieunternehmer führen die Rangliste der Superreichen an. Wer war in diesem Jahr besonders erfolgreich? Und wer ist der reichste Europäer?",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/innenpolitik/cdu-dilemma-ausbilck-2027-100.html",
-   "titel": "Folgen für Wahlkämpfe und Koalitionen: Wie die AfD die Merz-CDU verändert",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/cdu-dilemma-ausbilck-2027-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-30T09:23:36.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Die AfD-Minderheitsregierung in Sachsen-Anhalt birgt für die Merz-CDU ein hohes Risiko. Was im Landtag geschieht, könnte Wahlkämpfe, Koalitionen und die Parteispitze erschüttern - die fünf größten Probleme der CDU. Von Tina Handel.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1026,7 +1026,7 @@
   "DW": 9,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 3,
-  "Handelsblatt": 7,
+  "Handelsblatt": 8,
   "BBC World": 15,
   "NYT World": 19,
   "EIA Today in Energy": 1
