@@ -1,7 +1,51 @@
 {
  "version": 1,
- "lastUpdated": "2027-01-01T18:24:13.656Z",
+ "lastUpdated": "2027-01-01T19:24:13.900Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+   "titel": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+   "link": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+   "quelle": "NYT World",
+   "zeit": "2027-01-01T19:19:33.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html",
+   "titel": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland",
+   "link": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2027-01-01T19:00:49.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Ein schwerer Sturm hat Frankreich getroffen, 400.000 Haushalte waren zeitweise ohne Strom. Das Sturmtief zog weiter Richtung Süddeutschland. In den Alpen mussten Seilbahnen den Betrieb einstellen, auch die Vierschanzentournee war betroffen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
+   "titel": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
+   "quelle": "NYT World",
+   "zeit": "2027-01-01T18:40:55.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The Lebanese Army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo",
+   "titel": "Cuba says drones targeted in US strikes were for 'defensive' use",
+   "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2027-01-01T18:18:02.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
    "titel": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
@@ -36,14 +80,14 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
-   "titel": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
-   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
-   "quelle": "NYT World",
-   "zeit": "2027-01-01T16:39:28.000Z",
+   "id": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko",
+   "titel": "Inside Havana shipyard targeted by US strikes",
+   "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2027-01-01T17:12:38.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "The Lebanese army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.",
+   "text": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
    "sprache": "en"
   },
   {
@@ -968,50 +1012,6 @@
    "maerkte": [],
    "text": "Bundesagrarminister Rainer nimmt einige ungelöste Probleme mit ins neue Jahr. An manchen davon arbeitet die Agrarpolitik schon seit Jahrzehnten. Doch es sind auch uneingelöste Versprechen aus dem Koalitionsvertrag dabei. Von Lorenz Storch.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko",
-   "titel": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-   "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-30T16:12:12.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/kuba-fuehrung-uebersicht-100.html",
-   "titel": "Hintergrund: Wer hat welche Macht in Kuba?",
-   "link": "https://www.tagesschau.de/ausland/kuba-fuehrung-uebersicht-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-30T15:58:29.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Nach dem Militärschlag gegen Kuba beharren die USA mehr denn je auf einen Regimewechsel in dem seit 1959 kommunistisch geführten Karibikstaat. Doch wer hat dort überhaupt das Sagen? Wie groß ist der Einfluss der Castro-Familie? Ein Überblic",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-zweite-von-drei-kurzen-feuerpausen-im-ukraine-krieg-beginnt/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Zweite von drei kurzen Feuerpausen im Ukraine-Krieg beginnt",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-zweite-von-drei-kurzen-feuerpausen-im-ukraine-krieg-beginnt/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-30T15:45:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Flugzeuge mit ukrainischen Gefangenen in Belarus gelandet +++ Trump spricht mit Putin +++ Selenskyj: Russland setzt bei Angriff nordkoreanische Raketen ein +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-trump-spricht-mit-putin-ueber-ukraine-krieg/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Trump spricht mit Putin – Selenskyj: Russland setzt bei Angriff Raketen aus Nordkorea ein",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-trump-spricht-mit-putin-ueber-ukraine-krieg/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-30T15:45:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Ukraine: Weiterer Gefangenenaustausch für Anfang geplant +++ Selenskyj: Russland setzt bei Angriff nordkoreanische Raketen ein +++ Moskau: Je 350 Gefangene mit Kiew ausgetauscht +++ Der Newsblog.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1020,8 +1020,8 @@
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 1,
   "Handelsblatt": 6,
-  "BBC World": 17,
-  "NYT World": 21,
+  "BBC World": 19,
+  "NYT World": 22,
   "EIA Today in Energy": 1
  }
 }
