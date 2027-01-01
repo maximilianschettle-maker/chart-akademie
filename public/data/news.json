@@ -1,7 +1,31 @@
 {
  "version": 1,
- "lastUpdated": "2027-01-01T08:24:12.022Z",
+ "lastUpdated": "2027-01-01T09:24:14.572Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/wirtschaft/boerse/jahresausblick-100.html",
+   "titel": "Börsenausblick 2027: Gute Wachstumsaussichten - Risiken bleiben",
+   "link": "https://www.tagesschau.de/wirtschaft/boerse/jahresausblick-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2027-01-01T09:10:58.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "aktien"
+   ],
+   "text": "Wahlen in Frankreich, Iran-Krieg und die Finanzierung von KI : 2027 stehen viele Entscheidungen an, die die Wirtschaft und die Finanzmärkte prägen werden. Turbulenzen sind nicht ausgeschlossen. Von Claudia Wehrle.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/fluessiggas-eu-russland-100.html",
+   "titel": "Verbot in Kraft: EU verbietet Importe von russischem Flüssiggas",
+   "link": "https://www.tagesschau.de/ausland/fluessiggas-eu-russland-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2027-01-01T08:26:28.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die EU hat zum Jahreswechsel die Einfuhr von russischem Flüssiggas verboten. Damit will die EU ihre Energieabhängigkeit weiter reduzieren und Moskau Einnahmen zur Finanzierung seines Angriffskriegs gegen die Ukraine entziehen. .",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/unternehmen/industrie/bayer-bill-anderson-war-nicht-immer-der-manager-den-wir-heute-kennen/100275605.html",
    "titel": "Manager des Jahres: „Bill Anderson war nicht immer der Manager, als den wir ihn heute kennen“",
@@ -997,36 +1021,14 @@
    "maerkte": [],
    "text": "Kurz vor der vereinbarten Waffenruhe zum Jahreswechsel hat Russland die Ukraine mit einer massiven Angriffswelle überzogen. In zahlreichen Regionen sind die Strom-, Wasser- und Wärmeversorgung beeinträchtigt.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
-   "titel": "Google says cutting-edge AI code stolen in Christmas hack",
-   "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-30T10:47:35.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html",
-   "titel": "He Helped Beat Back Heroin but Worries About the Next Drug War",
-   "link": "https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-30T10:16:19.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Portugal pioneered a novel approach to addiction, showing that decriminalization can work better than prosecution. Could it still work in the age of synthetics?",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 17,
+  "tagesschau": 16,
   "DW": 9,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 3,
-  "Handelsblatt": 8,
+  "Handelsblatt": 7,
   "BBC World": 15,
   "NYT World": 19,
   "EIA Today in Energy": 1
