@@ -1,13 +1,24 @@
 {
  "version": 1,
- "lastUpdated": "2027-01-01T13:24:13.471Z",
+ "lastUpdated": "2027-01-01T14:24:26.111Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+   "titel": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+   "quelle": "NYT World",
+   "zeit": "2027-01-01T14:16:10.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
    "titel": "Israeli Strikes Kill 14 People in Gaza, Health Officials Say",
    "link": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
    "quelle": "NYT World",
-   "zeit": "2027-01-01T13:16:33.000Z",
+   "zeit": "2027-01-01T13:39:48.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The death toll was one of the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had carried out attacks targeting militants.",
@@ -36,17 +47,6 @@
    ],
    "text": "Künftig darf kein LNG aus Russland mehr in die Europäische Union importiert werden. Ein entsprechendes Verbot gilt seit dem Jahreswechsel. Hintergrund ist der Ukraine-Krieg.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
-   "titel": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
-   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
-   "quelle": "NYT World",
-   "zeit": "2027-01-01T11:31:28.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.",
-   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/inland/innenpolitik/afd-superwahljahr-landtagswahlen-100.html",
@@ -97,7 +97,7 @@
    "titel": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon",
    "link": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html",
    "quelle": "NYT World",
-   "zeit": "2027-01-01T10:00:38.000Z",
+   "zeit": "2027-01-01T10:00:39.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Ukraine’s booming defense industry has been looking to recruit more women. Beauticians with their fine motor skills, it turns out, provide a great talent pool.",
@@ -147,6 +147,17 @@
     "aktien"
    ],
    "text": "Wahlen in Frankreich, Iran-Krieg und die Finanzierung von KI : 2027 stehen viele Entscheidungen an, die die Wirtschaft und die Finanzmärkte prägen werden. Turbulenzen sind nicht ausgeschlossen. Von Claudia Wehrle.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/fluessiggas-eu-russland-100.html",
+   "titel": "Verbot in Kraft: EU verbietet Importe von russischem Flüssiggas",
+   "link": "https://www.tagesschau.de/ausland/europa/fluessiggas-eu-russland-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2027-01-01T08:26:28.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die EU hat zum Jahreswechsel die Einfuhr von russischem Flüssiggas verboten. Damit will die EU ihre Energieabhängigkeit weiter reduzieren und Moskau Einnahmen zur Finanzierung seines Angriffskriegs gegen die Ukraine entziehen.",
    "sprache": "de"
   },
   {
@@ -1002,17 +1013,6 @@
     "oel"
    ],
    "text": "Bei Öl und Gas blicken Anleger auf ein Krisenjahr zurück. Der Irankrieg hält an, doch Analysten rechnen nach einem turbulenten Jahr mit sinkenden Preisen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/service/bgh-tesla-fahrer-bekommt-nach-unfall-kein-extra-geld-fuer-teureres-modell-a-2b947498-0abc-4123-91e3-90a10500d76b",
-   "titel": "BGH: Tesla-Fahrer bekommt nach Unfall kein Extrageld für teureres Modell",
-   "link": "https://www.spiegel.de/wirtschaft/service/bgh-tesla-fahrer-bekommt-nach-unfall-kein-extra-geld-fuer-teureres-modell-a-2b947498-0abc-4123-91e3-90a10500d76b#ref=rss",
-   "quelle": "Spiegel Wirtschaft",
-   "zeit": "2026-12-30T14:52:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Nach einem unverschuldeten Unfall wollte ein Tesla-Fahrer von der Versicherung ein neues Auto bezahlt bekommen. Sein bisheriges Modell war nicht lieferbar, er orderte ein teureres. Der BGH bremste den Mann nun.",
    "sprache": "de"
   }
  ],
