@@ -1,7 +1,29 @@
 {
  "version": 1,
- "lastUpdated": "2027-01-01T10:24:27.412Z",
+ "lastUpdated": "2027-01-01T11:24:11.538Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
+   "titel": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+   "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2027-01-01T11:03:29.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/gazastreifen-angriffe-tote-100.html",
+   "titel": "Gazastreifen: Mindestens 14 Tote bei israelischen Angriffen",
+   "link": "https://www.tagesschau.de/ausland/asien/gazastreifen-angriffe-tote-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2027-01-01T11:00:49.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Seit Oktober 2025 gilt in Gaza eine Waffenruhe, doch immer wieder gibt es Angriffe. Nun sind dabei nach palästinensischen Angaben erneut mindestens 14 Menschen gestorben. Israel sagt, die Luftschläge hätten Terroristen gegolten.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
    "titel": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve",
@@ -995,37 +1017,15 @@
    "maerkte": [],
    "text": "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
-   "titel": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
-   "link": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-30T13:05:19.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat. Much of the world criticized the attack but offered Cuba little beyond words.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o",
-   "titel": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
-   "link": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-30T13:02:34.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 16,
+  "tagesschau": 17,
   "DW": 8,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 3,
   "Handelsblatt": 6,
-  "BBC World": 15,
+  "BBC World": 16,
   "NYT World": 21,
   "EIA Today in Energy": 1
  }
