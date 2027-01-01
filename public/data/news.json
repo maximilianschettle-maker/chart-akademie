@@ -1,7 +1,18 @@
 {
  "version": 1,
- "lastUpdated": "2027-01-01T20:24:13.570Z",
+ "lastUpdated": "2027-01-01T21:24:06.295Z",
  "eintraege": [
+  {
+   "id": "https://www.dw.com/de/afrika-2027-ein-kontinent-stellt-die-weichen/a-80260237",
+   "titel": "Afrika 2027: Ein Kontinent stellt die Weichen",
+   "link": "https://www.dw.com/de/afrika-2027-ein-kontinent-stellt-die-weichen/a-80260237?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2027-01-01T20:40:00.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "Wahlen in Nigeria, Kenia und Südsudan, mehrere Gipfeltreffen in Äthiopien, ein historischer Afrika-Cup in Ostafrika - 2027 stehen wichtige Entscheidungen an. Der Kontinent präsentiert sich selbstbewusst.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
    "titel": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
@@ -290,6 +301,17 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Der Bayer-Chef hat während seiner Amtszeit nicht nur den Konzern umgebaut, sondern auch wieder erfolgreich gemacht – weil er den Menschen im Unternehmen wirklich etwas zutraut.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/ukraine-ukraine-meldet-tausende-russische-angriffe-vor-ende-der-waffenruhe/27982126.html",
+   "titel": "+++ Ukraine-Krieg +++: Ukraine meldet tausende russische Angriffe vor Ende der Waffenruhe",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-ukraine-meldet-tausende-russische-angriffe-vor-ende-der-waffenruhe/27982126.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2027-01-01T08:03:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Sechs tote Zivilisten in der Ukraine – Verstöße gegen die Waffenruhe +++ Ukraine bekommt schwedischen Kampfjet +++ US-Vermittler streben neue Ukraine-Gespräche an +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -988,38 +1010,14 @@
    "maerkte": [],
    "text": "Medien: Kubas Drohnen hätten USA laut CIA nicht erreicht +++ US-Botschaft rät Amerikanern zur Ausreise aus Kuba +++ Trump informiert Kongress offiziell über Militärschlag gegen Kuba +++ Der Newsblog.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/deutschlands-au%C3%9Fenpolitische-herausforderungen-2027/a-80132972",
-   "titel": "Deutschlands außenpolitische Herausforderungen 2027",
-   "link": "https://www.dw.com/de/deutschlands-außenpolitische-herausforderungen-2027/a-80132972?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-30T16:56:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Neben wenigen Hoffnungsschimmern sieht die Bundesregierung außenpolitisch weiterhin viele dunkle Wolken. Und die eigene Bevölkerung ist kriegs- und krisenmüde geworden.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/ruestungsfirma-bundesanwaltschaft-vermutet-russland-hinter-geplantem-anschlag/100281156.html",
-   "titel": "Ermittlungen: Bundesanwaltschaft vermutet Russland hinter geplantem Anschlag auf Rüstungsunternehmen",
-   "link": "https://www.handelsblatt.com/politik/deutschland/ruestungsfirma-bundesanwaltschaft-vermutet-russland-hinter-geplantem-anschlag/100281156.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-30T16:38:10.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "Zwei Männer sollen in Südbaden einen Anschlag auf einen Drohnenzulieferer geplant haben. Die Bundesanwaltschaft ermittelt – und auch die Bundesregierung äußert sich.",
-   "sprache": "de"
   }
  ],
  "quellen": {
   "tagesschau": 17,
-  "DW": 6,
+  "DW": 7,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 1,
-  "Handelsblatt": 7,
+  "Handelsblatt": 6,
   "BBC World": 19,
   "NYT World": 22,
   "EIA Today in Energy": 1
