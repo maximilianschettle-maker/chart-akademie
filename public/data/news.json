@@ -1,7 +1,53 @@
 {
  "version": 1,
- "lastUpdated": "2027-01-01T11:24:11.538Z",
+ "lastUpdated": "2027-01-01T12:24:28.321Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html",
+   "titel": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2027-01-01T12:15:57.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Eine Waffenruhe über Neujahr sollte eine kurze Verschnaufpause im russisch-ukrainischen Krieg ermöglichen. Dennoch gab es neue Angriffe - nach Angaben Kiews wurden sechs Zivilisten in der Ukraine getötet.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/eu-importverbot-f%C3%BCr-russisches-fl%C3%BCssigerdgas-in-kraft/a-80330504",
+   "titel": "EU-Importverbot für russisches Flüssigerdgas in Kraft",
+   "link": "https://www.dw.com/de/eu-importverbot-für-russisches-flüssigerdgas-in-kraft/a-80330504?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2027-01-01T12:04:00.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "gas"
+   ],
+   "text": "Künftig darf kein LNG aus Russland mehr in die Europäische Union importiert werden. Ein entsprechendes Verbot gilt seit dem Jahreswechsel. Hintergrund ist der Ukraine-Krieg.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+   "titel": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+   "quelle": "NYT World",
+   "zeit": "2027-01-01T11:31:28.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/innenpolitik/afd-superwahljahr-landtagswahlen-100.html",
+   "titel": "Was die AfD im Westen vom Osten lernen will",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/afd-superwahljahr-landtagswahlen-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2027-01-01T11:25:19.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "2026 war ein Jahr, in dem die AfD so erfolgreich war wie nie - vor allem im Osten. Sie stellt zum ersten Mal eine Landesregierung. Was lernt die Partei daraus für die Wahlen im neuen Jahr, die alle im Westen stattfinden? Von G. Halasz.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
    "titel": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
@@ -100,7 +146,7 @@
    "zeit": "2027-01-01T08:26:28.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Die EU hat zum Jahreswechsel die Einfuhr von russischem Flüssiggas verboten. Damit will die EU ihre Energieabhängigkeit weiter reduzieren und Moskau Einnahmen zur Finanzierung seines Angriffskriegs gegen die Ukraine entziehen. .",
+   "text": "Die EU hat zum Jahreswechsel die Einfuhr von russischem Flüssiggas verboten. Damit will die EU ihre Energieabhängigkeit weiter reduzieren und Moskau Einnahmen zur Finanzierung seines Angriffskriegs gegen die Ukraine entziehen.",
    "sprache": "de"
   },
   {
@@ -968,63 +1014,14 @@
    "maerkte": [],
    "text": "Bis morgen wollen die Ukraine und Russland 1.400 Kriegsgefangene freilassen - pünktlich zu Neujahr. Schon Anfang des Monats hatte es einen Austausch gegeben.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/deutschland/verteidigung-bundesregierung-reserviert-flaechen-fuer-militaerische-nutzung/100281097.html",
-   "titel": "Verteidigung: Bundesregierung reserviert Flächen für das geplante Wachstum der Bundeswehr",
-   "link": "https://www.handelsblatt.com/politik/deutschland/verteidigung-bundesregierung-reserviert-flaechen-fuer-militaerische-nutzung/100281097.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-30T14:11:34.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "ruestung"
-   ],
-   "text": "115 ehemalige militärische Liegenschaften werden nicht wie ursprünglich geplant für die zivile Nutzung freigegeben. Was die Bundeswehr dort konkret plant, steht aber noch nicht fest.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.eia.gov/todayinenergy/detail.php",
-   "titel": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil",
-   "link": "https://www.eia.gov/todayinenergy/detail.php?id=68684",
-   "quelle": "EIA Today in Energy",
-   "zeit": "2026-12-30T14:00:00.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "oel",
-    "gas"
-   ],
-   "text": "Pipelines that move crude oil produced in Saudi Arabia, the United Arab Emirates (UAE), and Iraq while avoiding the Strait of Hormuz have served as vital outlets for transporting crude oil out of the Middle East since March 2026. Several pi",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/italien-meloni-bauamnestie-100.html",
-   "titel": "Melonis umstrittene Bauamnestie: Stimmenfang mit Schwarzbauten?",
-   "link": "https://www.tagesschau.de/ausland/europa/italien-meloni-bauamnestie-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-30T13:56:25.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "text": "Millionen Menschen in Italien leben in Schwarzbauten. Melonis Lösung: Eine Neuauflage der Bauamnestie, die illegal errichtete Häuser im Nachhinein legalisieren soll. Kritiker werten das als Stimmenfang für die Wahl 2027. Von A. Giordano.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
-   "titel": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
-   "link": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-30T13:33:52.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 17,
-  "DW": 8,
+  "tagesschau": 19,
+  "DW": 7,
   "Spiegel Wirtschaft": 4,
-  "FAZ Wirtschaft": 3,
-  "Handelsblatt": 6,
+  "FAZ Wirtschaft": 2,
+  "Handelsblatt": 5,
   "BBC World": 16,
   "NYT World": 21,
   "EIA Today in Energy": 1
