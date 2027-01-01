@@ -1,7 +1,40 @@
 {
  "version": 1,
- "lastUpdated": "2027-01-01T15:24:22.138Z",
+ "lastUpdated": "2027-01-01T16:24:13.096Z",
  "eintraege": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
+   "titel": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+   "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2027-01-01T16:22:45.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
+   "titel": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
+   "quelle": "NYT World",
+   "zeit": "2027-01-01T16:09:08.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The Lebanese army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/gazastreifen-angriffe-tote-100.html",
+   "titel": "Gazastreifen: Offenbar mindestens 15 Tote bei israelischen Angriffen",
+   "link": "https://www.tagesschau.de/ausland/asien/gazastreifen-angriffe-tote-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2027-01-01T15:46:07.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Seit Oktober 2025 gilt in Gaza eine Waffenruhe, doch immer wieder gibt es Angriffe. Nun sind dabei nach palästinensischen Angaben erneut mindestens 15 Menschen gestorben. Israel sagt, die Luftschläge hätten Terroristen gegolten.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.bbc.co.uk/news/videos/cwj0092nq370o",
    "titel": "As war drags on, what are Russians' hopes and fears for 2027?",
@@ -90,28 +123,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "2026 war ein Jahr, in dem die AfD so erfolgreich war wie nie - vor allem im Osten. Sie stellt zum ersten Mal eine Landesregierung. Was lernt die Partei daraus für die Wahlen im neuen Jahr, die alle im Westen stattfinden? Von Gabor Halasz.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
-   "titel": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-   "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2027-01-01T11:03:29.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/asien/gazastreifen-angriffe-tote-100.html",
-   "titel": "Gazastreifen: Mindestens 14 Tote bei israelischen Angriffen",
-   "link": "https://www.tagesschau.de/ausland/asien/gazastreifen-angriffe-tote-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2027-01-01T11:00:49.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Seit Oktober 2025 gilt in Gaza eine Waffenruhe, doch immer wieder gibt es Angriffe. Nun sind dabei nach palästinensischen Angaben erneut mindestens 14 Menschen gestorben. Israel sagt, die Luftschläge hätten Terroristen gegolten.",
    "sprache": "de"
   },
   {
@@ -1001,22 +1012,11 @@
    "maerkte": [],
    "text": "Unmittelbar nach dem US-Militärschlag gegen Kuba hatte die Bundesregierung ihre völkerrechtlichen Zweifel noch vorsichtig formuliert. Nun schärft sie ihre Position nach und geht deutlich auf Distanz zu Washington.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
-   "titel": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-30T15:37:06.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Wenige Stunden vor der geplanten Silvester-Waffenruhe hat Russland die Ukraine nochmals massiv mit Raketen und Drohnen attackiert. Auch Russland meldete Angriffe mit Toten und Verletzten.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 17,
-  "DW": 7,
+  "tagesschau": 16,
+  "DW": 6,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 3,
   "Handelsblatt": 5,
