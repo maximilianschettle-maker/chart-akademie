@@ -1,7 +1,90 @@
 {
  "version": 1,
- "lastUpdated": "2027-01-02T00:24:27.902Z",
+ "lastUpdated": "2027-01-02T01:16:40.005Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-iran-106.html",
+   "titel": "Liveblog: ++ Israel meldet Raketen aus Iran ++",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-iran-106.html",
+   "quelle": "tagesschau",
+   "zeit": "2027-01-02T01:11:45.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Das israelische Militär meldet Raketen, die aus Iran in Richtung Israel abgefeuert wurden. US-Medien berichten, dass bei den Angriffen auf Iran der oberste Führer Modschtaba Chamenei das Ziel gewesen sein soll.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-target-iran-top-leaders.html",
+   "titel": "Airstrikes on Tehran Target Iran’s Senior Leadership",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-target-iran-top-leaders.html",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T01:10:45.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Iran’s supreme leader, Mojtaba Khamenei, was believed to be sheltering with several other senior leaders in an area of Mashhad, Iran’s second-largest city, that was targeted by the strikes.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/coons-calls-strikes-reckless-escalation",
+   "titel": "Coons calls the Iran strikes a ‘reckless escalation.’",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/coons-calls-strikes-reckless-escalation",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T01:10:11.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/naher-osten-israel-und-die-usa-greifen-den-iran-erneut-an/100281432.html",
+   "titel": "Naher Osten: Israel und die USA greifen den Iran erneut an – Angriff galt offenbar Irans oberstem Führer",
+   "link": "https://www.handelsblatt.com/politik/international/naher-osten-israel-und-die-usa-greifen-den-iran-erneut-an/100281432.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2027-01-02T00:55:07.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Nach Explosionen in Teheran und Maschhad bestätigen Israel und die USA eine neue Angriffswelle auf den Iran. Der greift derweil in Tel Aviv an.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-israeli-military-announced-a-joint-us-operation-against-iran",
+   "titel": "The Israeli military announce a joint U.S. operation against Iran.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-israeli-military-announced-a-joint-us-operation-against-iran",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T00:41:15.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/irans-military-says-it-has-launched-a-crushing-response",
+   "titel": "Iran’s military says it has launched a ‘crushing’ response.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/irans-military-says-it-has-launched-a-crushing-response",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T00:36:35.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/tel-aviv-jerusalem-and-other-israeli-cities-are-under-fire-from-iranian-missiles",
+   "titel": "Tel Aviv, Jerusalem and other Israeli cities are under fire from Iranian missiles.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/tel-aviv-jerusalem-and-other-israeli-cities-are-under-fire-from-iranian-missiles",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T00:34:37.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khanna-calls-for-impeachment-articles-against-trump",
+   "titel": "Khanna calls for impeachment articles against Trump.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khanna-calls-for-impeachment-articles-against-trump",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T00:33:24.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "sprache": "en"
+  },
   {
    "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/airstrikes-on-tehran-targeted-irans-senior-leadership",
    "titel": "Airstrikes on Tehran targeted Iran’s senior leadership.",
@@ -42,16 +125,6 @@
    "maerkte": [],
    "text": "Die USA und Israel haben Ziele in Iran mit Drohnen und Raketen angegriffen. Aus mehreren Großstädten wurden Explosionen gemeldet. Iran reagierte mit Raketen auf Israel.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/tel-aviv-jerusalem-and-other-israeli-cities-are-under-fire-from-iranian-missiles",
-   "titel": "Tel Aviv, Jerusalem and other Israeli cities are under fire from Iranian missiles.",
-   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/tel-aviv-jerusalem-and-other-israeli-cities-are-under-fire-from-iranian-missiles",
-   "quelle": "NYT World",
-   "zeit": "2027-01-02T00:00:49.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "sprache": "en"
   },
   {
    "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/us-targets-include-irans-nuclear-sites-and-military-facilities",
@@ -95,16 +168,6 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-israeli-military-announced-a-joint-us-operation-against-iran",
-   "titel": "The Israeli military announced a joint U.S. operation against Iran.",
-   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-israeli-military-announced-a-joint-us-operation-against-iran",
-   "quelle": "NYT World",
-   "zeit": "2027-01-01T23:32:23.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "sprache": "en"
-  },
-  {
    "id": "https://www.nytimes.com/2027/01/01/world/americas/colombia-airstrike-kills-29-suspected-paramilitaries.html",
    "titel": "At Least 31 Killed in Colombia Airstrike Targeting Paramilitaries",
    "link": "https://www.nytimes.com/2027/01/01/world/americas/colombia-airstrike-kills-29-suspected-paramilitaries.html",
@@ -135,6 +198,17 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Ukraine meldet tausende russische Angriffe vor Ende der Waffenruhe +++ Sechs tote Zivilisten in der Ukraine – Verstöße gegen die Waffenruhe +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-iran-sperrt-den-luftraum-fuer-zivile-fluege/100136895.html",
+   "titel": "+++ Nahost-Konflikt +++: Iran sperrt den Luftraum für zivile Flüge – Demokraten wollen Amtsenthebungsverfahren gegen Trump",
+   "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-iran-sperrt-den-luftraum-fuer-zivile-fluege/100136895.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2027-01-01T21:57:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Vergeltungsangriffe auf Tel Aviv +++ Saudi-Arabien fordert Ende der Eskalation +++ Großbritannien rät von Reisen in mehrere Nahost-Länder ab +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -921,83 +995,6 @@
    "maerkte": [],
    "text": "Während sich viele auf ausgelassene Silvester-Feiern freuen, stehen Polizei und Rettungskräfte wohl vor einer arbeitsreichen Nacht. Die Polizei warnt vor gezielten Angriffen auf Einsatzkräfte.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/zoelle-trump-verhaengt-zoelle-auf-kupfer-preise-schnellen-hoch/100281231.html",
-   "titel": "Zölle: Trump verhängt Zölle auf Kupfer – Preise schnellen hoch",
-   "link": "https://www.handelsblatt.com/politik/international/zoelle-trump-verhaengt-zoelle-auf-kupfer-preise-schnellen-hoch/100281231.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-31T07:19:53.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Ab Januar 2027 werden 15 Prozent fällig, ein Jahr später soll der Satz auf 30 Prozent steigen. An den Rohstoffmärkten reagierten die Preise bereits deutlich.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/koalitionsstreit-wahlen-afd-2027-schicksalsjahr-f%C3%BCr-kanzler-merz/a-80186909",
-   "titel": "Koalitionsstreit, Wahlen, AfD - 2027 Schicksalsjahr für Kanzler Merz?",
-   "link": "https://www.dw.com/de/koalitionsstreit-wahlen-afd-2027-schicksalsjahr-für-kanzler-merz/a-80186909?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-31T07:01:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "2026 war für Kanzler Merz ein schlimmes Jahr: Die AfD hat seine CDU längst überholt, stellt erstmals einen Ministerpräsidenten. 2027 warten weitere Wahlen - und erneut viel Streit in der Koalitionsregierung mit der SPD.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/kuba-usa-gespraeche-100.html",
-   "titel": "Nach US-Angriff: Kubas mögliches Verhandlungskalkül mit dem Kapital",
-   "link": "https://www.tagesschau.de/ausland/amerika/kuba-usa-gespraeche-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-31T04:10:29.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Wie geht es weiter nach dem US-Angriff auf Kuba? Die wirtschaftliche Not im Land wächst, Reformen geraten ins Stocken. Doch die Führung in Havanna könnte Investitionen und Privatisierungen als Verhandlungsmasse einsetzen. Von Fabian Grieger",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
-   "titel": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-   "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-31T01:52:39.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o",
-   "titel": "Bishop says more than 30 Christians beheaded in Mozambique",
-   "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-31T01:16:09.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The latest attacks have drawn condemnation from countries around the world.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
-   "titel": "Tonnenweise illegale Pyrotechnik in mehreren Bundesländern beschlagnahmt",
-   "link": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-30T21:38:30.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Böller, Raketen und Kugelbomben: Polizisten haben in mehreren Bundesländern tonnenweise illegale Pyrotechnik beschlagnahmt. Besonders große Funde machten die Ermittler nahe Stuttgart, in Berlin und in Dortmund.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
-   "titel": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
-   "link": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-30T21:25:28.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The North Korean leader said the American attack on Cuba provided his country with a fresh incentive to defend his country with a nuclear arsenal against U.S. “savagery.”",
-   "sprache": "en"
   }
  ],
  "quellen": {
@@ -1005,7 +1002,7 @@
   "DW": 7,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 1,
-  "Handelsblatt": 5,
+  "Handelsblatt": 7,
   "BBC World": 19,
   "NYT World": 22,
   "EIA Today in Energy": 1
