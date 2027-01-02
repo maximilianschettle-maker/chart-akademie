@@ -1,7 +1,51 @@
 {
  "version": 1,
- "lastUpdated": "2027-01-02T15:24:10.277Z",
+ "lastUpdated": "2027-01-02T15:28:43.898Z",
  "eintraege": [
+  {
+   "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-jetzt-live-trump-aeussert-sich-nach-angriffen-auf-den-iran/100136895.html",
+   "titel": "+++ Nahost-Konflikt +++: Jetzt live: US-Präsident Trump über neue Angriffswelle – Krieg geht weiter bis zum „totalen Sieg“",
+   "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-jetzt-live-trump-aeussert-sich-nach-angriffen-auf-den-iran/100136895.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2027-01-02T15:26:24.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Trump attackiert US-Demokraten +++ Rubio nennt Irans Waffenprogramme als Grund für Luftangriffe +++ Hegseth: „Werden diesen Krieg mit einem Sieg beenden“ +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/02/world/europe/iran-war-us-israel-strikes.html",
+   "titel": "What to Know About the New U.S.-Israeli Attacks on Iran",
+   "link": "https://www.nytimes.com/2027/01/02/world/europe/iran-war-us-israel-strikes.html",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T15:25:03.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The strikes on Saturday came about 10 months after Israel and the United States began the war. Iran retaliated, attacking countries across the region.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
+   "titel": "From nuclear complexes to embassies, here’s a look at the sites targeted by the U.S., Israel and Iran.",
+   "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T15:24:08.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire, and at least two U.S. embassies came under attack.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.dw.com/de/europ%C3%A4ische-union-eskalation-in-nahost-bedroht-den-weltfrieden/a-80335322",
+   "titel": "Europäische Union: Eskalation in Nahost bedroht den Weltfrieden",
+   "link": "https://www.dw.com/de/europäische-union-eskalation-in-nahost-bedroht-den-weltfrieden/a-80335322?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2027-01-02T15:24:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "EU-Kommissionschefin von der Leyen und EU-Ratspräsident Costa rufen die Konfliktparteien auf, an den Verhandlungstisch zurückzukehren. Frankreichs Präsident Macron fürchtet negative Folgen für die gesamte Region.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/inland/innenpolitik/iran-usa-israel-deutschland-reaktionen-100.html",
    "titel": "Neue Angriffe gegen Iran - Bundesregierung sehr besorgt",
@@ -11,17 +55,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Nach den Angriffen der USA und Israels auf den Iran zeigt sich die Bundesregierung besorgt. Parteien kritisieren die Eskalation und warnen vor Folgen für Sicherheit und Energiepreise.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/europ%C3%A4ische-union-eskalation-in-nahost-bedroht-den-weltfrieden/a-80335322",
-   "titel": "Europäische Union: Eskalation in Nahost bedroht den Weltfrieden",
-   "link": "https://www.dw.com/de/europäische-union-eskalation-in-nahost-bedroht-den-weltfrieden/a-80335322?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2027-01-02T15:11:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "EU-Kommissionschefin von der Leyen und EU-Ratspräsident Costa rufen die Konfliktparteien auf, an den Verhandlungstisch zurückzukehren. Frankreichs Präsident Macron fürchtet negative Folgen für die gesamte Region.",
    "sprache": "de"
   },
   {
@@ -79,17 +112,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Der Nahost-Krieg eskaliert erneut: In der Nacht haben die USA und Israel Iran angegriffen - nach iranischen Angaben soll es fast 100 Tote gegeben haben. Das Regime reagierte mit Gegenschlägen. International gibt es Kritik.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-jetzt-live-trump-aeussert-sich-nach-angriffen-auf-den-iran/100136895.html",
-   "titel": "+++ Nahost-Konflikt +++: Jetzt live: US-Präsident Trump über neue Angriffswelle – „Iran wird niemals eine Atomwaffe haben“",
-   "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-jetzt-live-trump-aeussert-sich-nach-angriffen-auf-den-iran/100136895.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2027-01-02T14:27:45.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Merz zu Eisenkot – „Kampfhandlungen schnellstmöglich beenden“ +++ Iran: Öltanker sollen Terminals verlassen +++ Pakistan bietet Vermittlung im Iran-Krieg an +++ Der Newsblog.",
    "sprache": "de"
   },
   {
@@ -167,17 +189,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Iran’s leaders hope to make the conflict “so painful for everyone that the U.S. and Israel would not do this again,” one analyst said.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
-   "titel": "What sites have been targeted by the U.S., Israel and Iran?",
-   "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
-   "quelle": "NYT World",
-   "zeit": "2027-01-02T13:01:24.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire, and at least two U.S. embassies came under attack.",
    "sprache": "en"
   },
   {
@@ -979,17 +990,6 @@
    "maerkte": [],
    "text": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/usa-us-geheimdienste-sahen-vor-kuba-angriff-keine-unmittelbare-bedrohung/29669594.html",
-   "titel": "+++ Newsblog USA +++: US-Geheimdienste sahen vor Kuba-Angriff keine unmittelbare Bedrohung",
-   "link": "https://www.handelsblatt.com/politik/international/usa-us-geheimdienste-sahen-vor-kuba-angriff-keine-unmittelbare-bedrohung/29669594.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2027-01-01T16:19:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Kubas Präsident – Werden nicht „vor dem Imperium in die Knie gehen“ +++ Trump hält sich zu Kuba „alle Optionen offen“ +++ Kubas Drohnen hätten USA laut CIA nicht erreicht +++ Der Newsblog.",
-   "sprache": "de"
   }
  ],
  "quellen": {
