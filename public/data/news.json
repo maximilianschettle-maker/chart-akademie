@@ -1,7 +1,61 @@
 {
  "version": 1,
- "lastUpdated": "2027-01-02T04:24:08.652Z",
+ "lastUpdated": "2027-01-02T05:24:06.492Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html",
+   "titel": "Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T05:22:45.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "The president said he did not know yet whether the strikes had killed the supreme leader and that economic sanctions would take too long to sway Iran. “I’m more of a kinetic” person, he said.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
+   "titel": "Liveblog: ++ Israel meldet Raketenbeschuss aus Iran ++",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
+   "quelle": "tagesschau",
+   "zeit": "2027-01-02T05:21:15.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Das israelische Militär meldet Raketen, die aus Iran in Richtung Israel abgefeuert wurden. Bei den Angriffen auf Iran war auch der Oberste Führer Modschtaba Chamenei das Ziel.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran",
+   "titel": "Iraq’s military command reports attacks on sites belonging to a militia linked to Iran.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T05:08:25.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-164.html",
+   "titel": "Krieg gegen die Ukraine: Waffenruhe endet - Raketenalarm ausgelöst",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-164.html",
+   "quelle": "tagesschau",
+   "zeit": "2027-01-02T04:54:28.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Feuerpause war brüchig - seit heute Nacht ist die Waffenruhe zwischen Russland und der Ukraine auch offiziell beendet. Die ukrainische Flugabwehr löste umgehend Raketenalarm aus.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
+   "titel": "USA und Israel greifen Iran an",
+   "link": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
+   "quelle": "tagesschau",
+   "zeit": "2027-01-02T04:47:17.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die USA und Israel haben Ziele in Iran angegriffen. Aus mehreren Großstädten in dem Land wurden Explosionen gemeldet. Iran reagierte mit Raketenbeschuss auf Israel.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/video/world/americas/100000011375389/what-i-saw-at-the-cuban-site-bombed-by-the-us.html",
    "titel": "What I Saw at the Cuban Site Bombed by the U.S.",
@@ -79,17 +133,6 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
-   "titel": "USA und Israel greifen Iran an",
-   "link": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
-   "quelle": "tagesschau",
-   "zeit": "2027-01-02T01:58:28.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die USA und Israel haben Ziele in Iran angegriffen. Aus mehreren Großstädten in dem Land wurden Explosionen gemeldet. Iran reagierte mit Raketenbeschuss auf Israel.",
-   "sprache": "de"
-  },
-  {
    "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khanna-calls-for-impeachment-articles-against-trump",
    "titel": "Khanna calls for impeachment articles against Trump.",
    "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khanna-calls-for-impeachment-articles-against-trump",
@@ -165,16 +208,6 @@
    "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/coons-calls-strikes-reckless-escalation",
    "quelle": "NYT World",
    "zeit": "2027-01-02T01:35:29.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran",
-   "titel": "Iraq’s military command reports attacks on sites belonging to a militia linked to Iran.",
-   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran",
-   "quelle": "NYT World",
-   "zeit": "2027-01-02T01:20:19.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "sprache": "en"
@@ -951,41 +984,6 @@
    "maerkte": [],
    "text": "Der US-Präsident hatte lange offengelassen, ob er seine Zolldrohung für Kupfer wahr macht. Nun kündigt er ab 1. Januar 15 Prozent an.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/bus-unglueck-tuerkei-100.html",
-   "titel": "Silvester-Reise: Viele Opfer bei Busunglück in der Türkei",
-   "link": "https://www.tagesschau.de/ausland/europa/bus-unglueck-tuerkei-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-31T12:43:11.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Sie wollten in Georgien Silvester feiern und hatten sich mit dem Bus von Diyarbakir aus auf die Reise gemacht. Für mindestens 23 Menschen endete der Ausflug tödlich. Offenbar war der Bus bei Glätte zu schnell gefahren.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko",
-   "titel": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-   "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-31T12:33:17.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
-   "titel": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
-   "link": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-31T12:00:50.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Several airlines and industry groups said the proposed 10 percent tariff on aircraft from Brazil could disrupt operations and lead to higher fares.",
-   "sprache": "en"
   }
  ],
  "quellen": {
