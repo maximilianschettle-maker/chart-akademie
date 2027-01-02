@@ -1,16 +1,49 @@
 {
  "version": 1,
- "lastUpdated": "2027-01-02T09:24:15.025Z",
+ "lastUpdated": "2027-01-02T10:24:12.343Z",
  "eintraege": [
   {
-   "id": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
-   "titel": "Liveblog: ++ Offenbar US-Botschaft in Riad angegriffen ++",
-   "link": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
-   "quelle": "tagesschau",
-   "zeit": "2027-01-02T09:22:45.000Z",
+   "id": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
+   "titel": "Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes",
+   "link": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T10:23:01.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Die US-Botschaft in Riad ist laut Diplomaten von Drohnen getroffen worden. Demnach ist im Gebäude ein Brand ausgebrochen. Die US-Geheimdienste werfen Iran vor, die Entwicklung von Chemiewaffen zuletzt beschleunigt zu haben.",
+   "text": "The massive U.S.-Israeli assault plunged the region back into uncertainty without a clear end game. President Trump has yet to clearly define his war aims, other than telling The New York Times that he wanted “victory.”",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html",
+   "titel": "For Eisenkot, a War He Didn’t Want Has Political Advantages",
+   "link": "https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T10:18:34.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Without explicitly naming his predecessor, Prime Minister Gadi Eisenkot drew sharp contrasts between his own approach to Iran and that of Benjamin Netanyahu.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
+   "titel": "What sites have been targeted by the U.S., Israel and Iran?",
+   "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T10:15:37.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
+   "titel": "Liveblog: ++ Viele Flugausfälle wegen Lage im Nahen Osten ++",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
+   "quelle": "tagesschau",
+   "zeit": "2027-01-02T10:13:47.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Lufthansa und andere Airlines haben zahlreiche Flüge in die Region annulliert. Die US-Botschaft in Riad ist laut Diplomaten von Drohnen getroffen worden. Demnach ist im Gebäude ein Brand ausgebrochen.",
    "sprache": "de"
   },
   {
@@ -18,10 +51,87 @@
    "titel": "+++ Nahost-Konflikt +++: US-Militär setzt „Superbombe“ MOAB im Iran ein",
    "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-us-militaer-setzt-superbombe-moab-im-iran-ein/100136895.html",
    "quelle": "Handelsblatt",
-   "zeit": "2027-01-02T09:15:00.000Z",
+   "zeit": "2027-01-02T10:13:00.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "US-Botschaft in Riad offenbar getroffen +++ Angriffe auf US-Botschaften im Bagdad und Riad +++ Omanischer Hafen schickt Schiffe in internationale Gewässer +++ Der Newsblog.",
+   "text": "Katar setzt Betrieb wichtiger Energiehäfen aus +++ Bundesregierung ruft zu Verhandlungen auf +++ Lufthansa setzt Flüge in Krisenregion aus +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-angriffe-auf-iran-treiben-oelpreis-faz-200452404.html",
+   "titel": "Business-Ticker: Angriffe auf Iran treiben Ölpreis",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-angriffe-auf-iran-treiben-oelpreis-faz-200452404.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2027-01-02T10:08:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "Betrieb an Energiehäfen in Qatar gestoppt +++ Lufthansa setzt Flüge in Region aus +++ Auslandsgeschäft beschert BYD leichtes Absatzplus im Jahr 2026 +++ alle Neuigkeiten im Unternehmen-Liveblog",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/video/world/canada/100000011275779/canadas-new-oil-pipeline-worries-indigenous-groups.html",
+   "titel": "Canada’s New Oil Pipeline Worries Indigenous Groups",
+   "link": "https://www.nytimes.com/video/world/canada/100000011275779/canadas-new-oil-pipeline-worries-indigenous-groups.html",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T10:00:25.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "oel",
+    "gas"
+   ],
+   "text": "A decade ago, a small oil spill off Canada’s Pacific Coast devastated an Indigenous community. With a new pipeline in the works, coastal First Nations worry it was a cautionary tale of what’s to come. Our Canada bureau chief, Matina Stevis-",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/02/world/canada/carney-oil-pipeline-indigenous-opposition.html",
+   "titel": "Canada Pushes a Pacific Oil Pipeline. Coastal Communities Push Back.",
+   "link": "https://www.nytimes.com/2027/01/02/world/canada/carney-oil-pipeline-indigenous-opposition.html",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T10:00:18.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "oel",
+    "gas"
+   ],
+   "text": "Many Canadians back the prime minister’s plan to sell more oil to Asia via a pipeline to the Pacific coast. Environmental and Indigenous groups warn it courts disaster.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/video/world/canada/100000010947031/why-canada-wants-a-new-oil-pipeline.html",
+   "titel": "Why Canada Wants a New Oil Pipeline",
+   "link": "https://www.nytimes.com/video/world/canada/100000010947031/why-canada-wants-a-new-oil-pipeline.html",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T10:00:03.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "oel",
+    "gas"
+   ],
+   "text": "Canada, squeezed by the Trump administration and pressured by Alberta, its oil-rich province, is putting aside environmental concerns and planning a major pipeline to export more oil to Asia. Matina Stevis-Gridneff, The New York Times’s Can",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/naher-osten-israel-und-die-usa-starten-neue-angriffswelle-gegen-den-iran/100281432.html",
+   "titel": "Naher Osten: Israel und die USA greifen den Iran massiv an – Oberster religiöser Führer im Visier",
+   "link": "https://www.handelsblatt.com/politik/international/naher-osten-israel-und-die-usa-starten-neue-angriffswelle-gegen-den-iran/100281432.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2027-01-02T09:50:25.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Nach Explosionen in Teheran und Maschhad bestätigen Israel und die USA eine neue Angriffswelle auf den Iran. Die Demokraten wollen dem US-Präsidenten unterdessen Einhalt gebieten.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/irankrieg-flammt-wieder-auf-tote-zerst%C3%B6rungen-und-drohungen/a-80334707",
+   "titel": "Irankrieg flammt wieder auf: Tote, Zerstörungen und Drohungen",
+   "link": "https://www.dw.com/de/irankrieg-flammt-wieder-auf-tote-zerstörungen-und-drohungen/a-80334707?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2027-01-02T09:23:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Israel und die USA haben eine neue Großoffensive gegen den Iran gestartet. Die Führung in Teheran reagiert mit Raketenangriffen auf Israel und andere Länder der Region.",
    "sprache": "de"
   },
   {
@@ -44,19 +154,6 @@
    "kategorie": "politik",
    "maerkte": [],
    "text": "Der \"Tankrabatt\" ist Geschichte, stattdessen kommt am 6. Januar der Spritpreisdeckel. Aber Koalitionspolitiker warnen schon, Autofahrer sollten sich aber nicht zu viele Hoffnungen machen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-angriffe-auf-iran-treiben-oelpreis-faz-200452404.html",
-   "titel": "Business-Ticker: Angriffe auf Iran treiben Ölpreis",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-angriffe-auf-iran-treiben-oelpreis-faz-200452404.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2027-01-02T08:52:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "Auslandsgeschäft beschert BYD leichtes Absatzplus im Jahr 2026 +++ Großbritannien führt Generationen-Verkaufsverbot für Tabakwaren ein +++ alle Neuigkeiten im Unternehmen-Liveblog",
    "sprache": "de"
   },
   {
@@ -130,7 +227,7 @@
    "titel": "Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal",
    "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html",
    "quelle": "NYT World",
-   "zeit": "2027-01-02T06:14:05.000Z",
+   "zeit": "2027-01-02T06:14:06.000Z",
    "kategorie": "handel",
    "maerkte": [],
    "text": "The president said he did not know yet whether the strikes had killed the supreme leader and that economic sanctions would take too long to sway Iran. “I’m more of a kinetic” person, he said.",
@@ -245,17 +342,6 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.handelsblatt.com/politik/international/naher-osten-israel-und-die-usa-starten-neue-angriffswelle-gegen-den-iran/100281432.html",
-   "titel": "Naher Osten: Israel und die USA greifen den Iran massiv an – Oberster religiöser Führer im Visier",
-   "link": "https://www.handelsblatt.com/politik/international/naher-osten-israel-und-die-usa-starten-neue-angriffswelle-gegen-den-iran/100281432.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2027-01-02T02:20:15.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Nach Explosionen in Teheran und Maschhad bestätigen Israel und die USA eine neue Angriffswelle auf den Iran. Die Demokraten wollen dem US-Präsidenten unterdessen Einhalt gebieten.",
-   "sprache": "de"
-  },
-  {
    "id": "https://www.handelsblatt.com/politik/international/naher-osten-israel-und-die-usa-starten-massive-neue-angriffswelle-gegen-den-iran/100281432.html",
    "titel": "Naher Osten: Israel und die USA greifen den Iran massiv an – Angriff galt offenbar Irans oberstem Führer",
    "link": "https://www.handelsblatt.com/politik/international/naher-osten-israel-und-die-usa-starten-massive-neue-angriffswelle-gegen-den-iran/100281432.html",
@@ -271,7 +357,7 @@
    "titel": "Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran",
    "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-eisenkot-warning.html",
    "quelle": "NYT World",
-   "zeit": "2027-01-02T02:08:44.000Z",
+   "zeit": "2027-01-02T02:08:45.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The new prime minister said the attack aimed at “inflicting significant, long-term damage.” He also suggested that the campaign could be a “prolonged effort.”",
@@ -284,6 +370,16 @@
    "quelle": "NYT World",
    "zeit": "2027-01-02T01:54:29.000Z",
    "kategorie": "politik",
+   "maerkte": [],
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran",
+   "titel": "Kuwait says it is intercepting missile attacks from Iran.",
+   "link": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T01:52:21.000Z",
+   "kategorie": "konflikte",
    "maerkte": [],
    "sprache": "en"
   },
@@ -893,97 +989,6 @@
    "maerkte": [],
    "text": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo",
-   "titel": "South Africans turn to drones to help tackle sky-high crime rate",
-   "link": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2027-01-01T00:38:44.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "South Africa has one of the world's highest crime rates - now security firms are taking to the skies to try and curb it.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
-   "titel": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
-   "link": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
-   "quelle": "NYT World",
-   "zeit": "2027-01-01T00:21:34.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo",
-   "titel": "Fireworks, drones and bell tolling at new year celebrations across the world",
-   "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-31T22:01:34.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/zoelle-trump-erhoeht-zoelle-auf-autos-aus-kanada-auf-35-prozent/100281296.html",
-   "titel": "Zölle: Trump erhöht Zölle auf Autos aus Kanada auf 35 Prozent",
-   "link": "https://www.handelsblatt.com/politik/international/zoelle-trump-erhoeht-zoelle-auf-autos-aus-kanada-auf-35-prozent/100281296.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-31T21:56:29.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Kurz vorm Jahresende hat der US-Präsident den Handelsstreit mit Kanada neu entfacht. Der neue Zoll in Höhe von 35 Prozent soll auch für wichtige Autoteile gelten.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-beendet-2026-mit-verlusten/100281282.html",
-   "titel": "Dow, S&P 500, Nasdaq: Wall Street beendet 2026 mit Verlusten",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-beendet-2026-mit-verlusten/100281282.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-31T21:33:23.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "oel",
-    "aktien"
-   ],
-   "text": "Während die Ölpreise steigen, schrumpfen die Jahresgewinne der drei großen Indizes zusammen. Investoren verkaufen am letzten Handelstag des Jahres kräftig.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo",
-   "titel": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-   "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-31T21:12:28.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html",
-   "titel": "Islamic State Militants Behead 34 Catholics in Mozambique",
-   "link": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-31T21:10:22.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "An insurgent group in the country’s north has carried out several attacks on churches in recent weeks, according to church leaders.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
-   "titel": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
-   "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-31T20:51:03.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.",
-   "sprache": "en"
   }
  ],
  "quellen": {
@@ -991,9 +996,9 @@
   "DW": 8,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 2,
-  "Handelsblatt": 7,
+  "Handelsblatt": 6,
   "BBC World": 17,
-  "NYT World": 31,
+  "NYT World": 34,
   "EIA Today in Energy": 1
  }
 }
