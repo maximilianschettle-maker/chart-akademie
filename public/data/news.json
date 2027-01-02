@@ -1,7 +1,37 @@
 {
  "version": 1,
- "lastUpdated": "2027-01-02T01:16:40.005Z",
+ "lastUpdated": "2027-01-02T01:24:08.281Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran",
+   "titel": "Iraq’s military command reports attacks on sites belonging to a militia linked to Iran.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T01:20:19.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/renewed-strikes-follow-a-rushed-entry-into-war",
+   "titel": "Renewed strikes follow a rushed entry into war.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/renewed-strikes-follow-a-rushed-entry-into-war",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T01:18:57.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/saudi-arabia-urges-de-escalation",
+   "titel": "Saudi Arabia urges de-escalation.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/saudi-arabia-urges-de-escalation",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T01:14:19.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "sprache": "de"
+  },
   {
    "id": "https://www.tagesschau.de/newsticker/liveblog-iran-106.html",
    "titel": "Liveblog: ++ Israel meldet Raketen aus Iran ++",
@@ -960,41 +990,6 @@
    "maerkte": [],
    "text": "Mit US-Präsident Trumps Unterschrift tritt jetzt das im Dezember beschlossene Importverbot für chinesische Autos in Kraft. China protestiert scharf und wirft den USA Protektionismus vor.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-trump-verhaengt-zoelle-auf-kupfer-preise-schnellen-hoch-faz-200452404.html",
-   "titel": "Business-Ticker: Trump verhängt Zölle auf Kupfer – Preise schnellen hoch",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-trump-verhaengt-zoelle-auf-kupfer-preise-schnellen-hoch-faz-200452404.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-31T09:22:20.000Z",
-   "kategorie": "handel",
-   "maerkte": [
-    "eurusd"
-   ],
-   "text": "Snapchat zahlt bis zu 500 Millionen Dollar nach Ermittlungen +++ Arbeitgeber-Chef Dulger warnt vor Schwesig +++ China will mit Kaufprämien den Absatz von E-Autos ankurbeln +++ alle Neuigkeiten im Unternehmen-Liveblog",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/finanzen/banken-versicherungen/commerzbank-bettina-orlopp-ist-die-kaempferin-des-jahres/100275606.html",
-   "titel": "Menschen des Jahres: „Machtspiele sind ihr ein Gräuel“ – Dennoch ist Bettina Orlopp die Kämpferin des Jahres",
-   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/commerzbank-bettina-orlopp-ist-die-kaempferin-des-jahres/100275606.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-31T08:00:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Bettina Orlopp kämpft für die Sache, nicht für sich selbst. Die Aufsichtsrätin Clara Streit kennt sie seit 1995 und hat sie nie anders erlebt. Eine Würdigung.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/gesellschaft/silvester-vorbereitungen-100.html",
-   "titel": "Polizei: Sorge vor gezielten Angriffen auf Einsatzkräfte an Silvester",
-   "link": "https://www.tagesschau.de/inland/gesellschaft/silvester-vorbereitungen-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-31T07:46:08.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Während sich viele auf ausgelassene Silvester-Feiern freuen, stehen Polizei und Rettungskräfte wohl vor einer arbeitsreichen Nacht. Die Polizei warnt vor gezielten Angriffen auf Einsatzkräfte.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -1004,7 +999,7 @@
   "FAZ Wirtschaft": 1,
   "Handelsblatt": 7,
   "BBC World": 19,
-  "NYT World": 22,
+  "NYT World": 23,
   "EIA Today in Energy": 1
  }
 }
