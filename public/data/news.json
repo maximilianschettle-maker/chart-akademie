@@ -1,7 +1,141 @@
 {
  "version": 1,
- "lastUpdated": "2027-01-02T01:24:08.281Z",
+ "lastUpdated": "2027-01-02T02:24:27.221Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-iran-106.html",
+   "titel": "Liveblog: ++ Israel meldet Raketen aus Iran ++",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-iran-106.html",
+   "quelle": "tagesschau",
+   "zeit": "2027-01-02T02:22:50.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Das israelische Militär meldet Raketen, die aus Iran in Richtung Israel abgefeuert wurden. US-Medien berichten, dass bei den Angriffen auf Iran der oberste Führer Modschtaba Chamenei das Ziel gewesen sein soll.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/naher-osten-israel-und-die-usa-starten-massive-neue-angriffswelle-gegen-den-iran/100281432.html",
+   "titel": "Naher Osten: Israel und die USA greifen den Iran massiv an – Angriff galt offenbar Irans oberstem Führer",
+   "link": "https://www.handelsblatt.com/politik/international/naher-osten-israel-und-die-usa-starten-massive-neue-angriffswelle-gegen-den-iran/100281432.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2027-01-02T02:20:15.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Nach Explosionen in Teheran und Maschhad bestätigen Israel und die USA eine neue Angriffswelle auf den Iran. Die Demokraten wollen dem US-Präsidenten unterdessen Einhalt gebieten.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-eisenkot-warning.html",
+   "titel": "Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-eisenkot-warning.html",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T02:08:44.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The new prime minister said the attack aimed at “inflicting significant, long-term damage.” He also suggested that the campaign could be a “prolonged effort.”",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
+   "titel": "USA und Israel greifen Iran an",
+   "link": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
+   "quelle": "tagesschau",
+   "zeit": "2027-01-02T01:58:28.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die USA und Israel haben Ziele in Iran angegriffen. Aus mehreren Großstädten in dem Land wurden Explosionen gemeldet. Iran reagierte mit Raketenbeschuss auf Israel.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khanna-calls-for-impeachment-articles-against-trump",
+   "titel": "Khanna calls for impeachment articles against Trump.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khanna-calls-for-impeachment-articles-against-trump",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T01:54:29.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/two-top-senate-democrats-say-they-were-briefed-by-the-trump-administration",
+   "titel": "Congressional leaders were briefed before the attacks.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/two-top-senate-democrats-say-they-were-briefed-by-the-trump-administration",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T01:54:07.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran",
+   "titel": "Kuwait says it is intercepting missile attacks from Iran.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T01:52:20.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/saudi-arabia-urges-de-escalation",
+   "titel": "Saudi Arabia urges de-escalation.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/saudi-arabia-urges-de-escalation",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T01:50:24.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/renewed-strikes-follow-a-rushed-entry-into-war",
+   "titel": "Renewed strikes follow a rushed entry into war.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/renewed-strikes-follow-a-rushed-entry-into-war",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T01:50:07.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jordan-says-it-is-facing-a-missile-attack",
+   "titel": "Jordan says it is facing a missile attack.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jordan-says-it-is-facing-a-missile-attack",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T01:49:29.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/democrats-threaten-to-withhold-funding-over-war",
+   "titel": "Democrats threaten to withhold funding over war.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/democrats-threaten-to-withhold-funding-over-war",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T01:49:13.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/top-democrat-on-house-intelligence-committee-raises-concerns-over-escalation",
+   "titel": "The top Democrat on the House Intelligence Committee raises concerns over escalation.",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/top-democrat-on-house-intelligence-committee-raises-concerns-over-escalation",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T01:47:32.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/coons-calls-strikes-reckless-escalation",
+   "titel": "Coons calls the Iran strikes a ‘reckless escalation.’",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/coons-calls-strikes-reckless-escalation",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T01:35:29.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "sprache": "en"
+  },
   {
    "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran",
    "titel": "Iraq’s military command reports attacks on sites belonging to a militia linked to Iran.",
@@ -13,55 +147,14 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/renewed-strikes-follow-a-rushed-entry-into-war",
-   "titel": "Renewed strikes follow a rushed entry into war.",
-   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/renewed-strikes-follow-a-rushed-entry-into-war",
-   "quelle": "NYT World",
-   "zeit": "2027-01-02T01:18:57.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/saudi-arabia-urges-de-escalation",
-   "titel": "Saudi Arabia urges de-escalation.",
-   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/saudi-arabia-urges-de-escalation",
-   "quelle": "NYT World",
-   "zeit": "2027-01-02T01:14:19.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/newsticker/liveblog-iran-106.html",
-   "titel": "Liveblog: ++ Israel meldet Raketen aus Iran ++",
-   "link": "https://www.tagesschau.de/newsticker/liveblog-iran-106.html",
-   "quelle": "tagesschau",
-   "zeit": "2027-01-02T01:11:45.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Das israelische Militär meldet Raketen, die aus Iran in Richtung Israel abgefeuert wurden. US-Medien berichten, dass bei den Angriffen auf Iran der oberste Führer Modschtaba Chamenei das Ziel gewesen sein soll.",
-   "sprache": "de"
-  },
-  {
    "id": "https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-target-iran-top-leaders.html",
-   "titel": "Airstrikes on Tehran Target Iran’s Senior Leadership",
+   "titel": "Airstrikes on Iran Target Area Where Mojtaba Khamenei Was Believed to Be",
    "link": "https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-target-iran-top-leaders.html",
    "quelle": "NYT World",
    "zeit": "2027-01-02T01:10:45.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Iran’s supreme leader, Mojtaba Khamenei, was believed to be sheltering with several other senior leaders in an area of Mashhad, Iran’s second-largest city, that was targeted by the strikes.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/coons-calls-strikes-reckless-escalation",
-   "titel": "Coons calls the Iran strikes a ‘reckless escalation.’",
-   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/coons-calls-strikes-reckless-escalation",
-   "quelle": "NYT World",
-   "zeit": "2027-01-02T01:10:11.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
    "sprache": "en"
   },
   {
@@ -106,16 +199,6 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khanna-calls-for-impeachment-articles-against-trump",
-   "titel": "Khanna calls for impeachment articles against Trump.",
-   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khanna-calls-for-impeachment-articles-against-trump",
-   "quelle": "NYT World",
-   "zeit": "2027-01-02T00:33:24.000Z",
-   "kategorie": "politik",
-   "maerkte": [],
-   "sprache": "en"
-  },
-  {
    "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/airstrikes-on-tehran-targeted-irans-senior-leadership",
    "titel": "Airstrikes on Tehran targeted Iran’s senior leadership.",
    "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/airstrikes-on-tehran-targeted-irans-senior-leadership",
@@ -134,27 +217,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/two-top-senate-democrats-say-they-were-briefed-by-the-trump-administration",
-   "titel": "Congressional leaders were briefed before the attacks.",
-   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/two-top-senate-democrats-say-they-were-briefed-by-the-trump-administration",
-   "quelle": "NYT World",
-   "zeit": "2027-01-02T00:11:57.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
-   "titel": "USA und Israel greifen Iran an",
-   "link": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
-   "quelle": "tagesschau",
-   "zeit": "2027-01-02T00:02:49.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die USA und Israel haben Ziele in Iran mit Drohnen und Raketen angegriffen. Aus mehreren Großstädten wurden Explosionen gemeldet. Iran reagierte mit Raketen auf Israel.",
-   "sprache": "de"
   },
   {
    "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/us-targets-include-irans-nuclear-sites-and-military-facilities",
@@ -231,6 +293,17 @@
    "sprache": "de"
   },
   {
+   "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-usa-haben-offenbar-superbombe-moab-gegen-den-iran-eingesetzt/100136895.html",
+   "titel": "+++ Nahost-Konflikt +++: USA haben offenbar „Superbombe“ MOAB gegen den Iran eingesetzt",
+   "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-usa-haben-offenbar-superbombe-moab-gegen-den-iran-eingesetzt/100136895.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2027-01-01T21:57:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Trump kündigt Pressekonferenz an +++ Vergeltungsangriffe auf Tel Aviv +++ Saudi-Arabien fordert Ende der Eskalation +++ Großbritannien rät von Reisen in mehrere Nahost-Länder ab +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
    "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-iran-sperrt-den-luftraum-fuer-zivile-fluege/100136895.html",
    "titel": "+++ Nahost-Konflikt +++: Iran sperrt den Luftraum für zivile Flüge – Demokraten wollen Amtsenthebungsverfahren gegen Trump",
    "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-iran-sperrt-den-luftraum-fuer-zivile-fluege/100136895.html",
@@ -257,7 +330,7 @@
    "titel": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
    "link": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
    "quelle": "NYT World",
-   "zeit": "2027-01-01T21:28:26.000Z",
+   "zeit": "2027-01-01T21:28:27.000Z",
    "kategorie": "handel",
    "maerkte": [],
    "text": "The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.",
@@ -301,7 +374,7 @@
    "titel": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
    "link": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
    "quelle": "NYT World",
-   "zeit": "2027-01-01T18:40:55.000Z",
+   "zeit": "2027-01-01T18:40:56.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The Lebanese Army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.",
@@ -913,83 +986,6 @@
    "maerkte": [],
    "text": "Die Volksrepublik gibt sich verschnupft und erklärt ihre \"entschiedene Ablehnung\". Mit dem Verbot hätten die USA \"den Begriff der nationalen Sicherheit überdehnt\", so das Außenministerium in Peking.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html",
-   "titel": "Ukraine-Krieg: Größter Gefangenenaustausch abgeschlossen",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-31T11:11:31.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Der bislang größte Austausch von Soldaten aus Gefangenschaft im Verlauf des Ukraine-Kriegs ist abgeschlossen. Insgesamt kamen mehr als 3.400 ukrainische und russische Soldaten frei. Parallel dazu trat eine weitere Waffenruhe in Kraft.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html",
-   "titel": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
-   "link": "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-31T11:01:53.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o",
-   "titel": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-   "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2026-12-31T10:52:37.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-berichte-ueber-verstoesse-gegen-neujahrs-waffenruhe-im-ukraine-krieg/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Berichte über Verstöße gegen Neujahrs-Waffenruhe im Ukraine-Krieg",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-berichte-ueber-verstoesse-gegen-neujahrs-waffenruhe-im-ukraine-krieg/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-31T10:35:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "US-Vermittler streben offenbar neue Ukraine-Gespräche an +++ Armeechef: Ukraine hat 2026 mehr Land zurückerobert als in Vorjahren +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-us-vermittler-streben-offenbar-neue-ukraine-gespraeche-an/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Kreml: US-Vermittler streben neue Ukraine-Gespräche an",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-us-vermittler-streben-offenbar-neue-ukraine-gespraeche-an/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-31T10:35:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Armeechef: Ukraine hat 2026 mehr Land zurückerobert als in Vorjahren +++ Russland meldet einzelne Verstöße gegen Waffenruhe +++ Trump spricht mit Putin +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
-   "titel": "The Year When Ukraine Went Back on the Offensive",
-   "link": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-31T10:01:26.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Operation Whale, Ukraine’s largest counteroffensive in years, shows that momentum on the battlefield is no longer going Russia’s way.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html",
-   "titel": "Trump setzt Importverbot für chinesische Autos in Kraft",
-   "link": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-31T09:39:06.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Mit US-Präsident Trumps Unterschrift tritt jetzt das im Dezember beschlossene Importverbot für chinesische Autos in Kraft. China protestiert scharf und wirft den USA Protektionismus vor.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -999,7 +995,7 @@
   "FAZ Wirtschaft": 1,
   "Handelsblatt": 7,
   "BBC World": 19,
-  "NYT World": 23,
+  "NYT World": 27,
   "EIA Today in Energy": 1
  }
 }
