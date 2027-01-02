@@ -1,17 +1,50 @@
 {
  "version": 1,
- "lastUpdated": "2027-01-02T03:24:11.888Z",
+ "lastUpdated": "2027-01-02T04:24:08.652Z",
  "eintraege": [
   {
-   "id": "https://www.tagesschau.de/newsticker/liveblog-iran-106.html",
-   "titel": "Liveblog: ++ Israel meldet Raketenbeschuss aus Iran ++",
-   "link": "https://www.tagesschau.de/newsticker/liveblog-iran-106.html",
-   "quelle": "tagesschau",
-   "zeit": "2027-01-02T03:01:57.000Z",
+   "id": "https://www.nytimes.com/video/world/americas/100000011375389/what-i-saw-at-the-cuban-site-bombed-by-the-us.html",
+   "titel": "What I Saw at the Cuban Site Bombed by the U.S.",
+   "link": "https://www.nytimes.com/video/world/americas/100000011375389/what-i-saw-at-the-cuban-site-bombed-by-the-us.html",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T04:18:09.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Das israelische Militär meldet Raketen, die aus Iran in Richtung Israel abgefeuert wurden. US-Medien berichten, dass bei den Angriffen auf Iran der oberste Führer Modschtaba Chamenei das Ziel gewesen sein soll.",
+   "text": "Our reporter Jack Nicas visited the Cuban military complex hit by U.S. bombs. Here’s what he saw on the tour arranged by the Cuban military.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-iran-106.html",
+   "titel": "Liveblog: ++ Israel meldet Raketenbeschuss aus Iran",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-iran-106.html",
+   "quelle": "tagesschau",
+   "zeit": "2027-01-02T03:43:16.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Das israelische Militär meldet Raketen, die aus Iran in Richtung Israel abgefeuert wurden. Bei den Angriffen auf Iran war auch der Oberste Führer Modschtaba Chamenei das Ziel.",
    "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html",
+   "titel": "Congressional Democrats Vow to Curb Trump’s Use of Military Force",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T03:37:19.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "“The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in,” Senator Chuck Schumer said in a statement.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/01/world/middleeast/trump-in-interview-says-he-wants-victory-over-iran-not-a-deal.html",
+   "titel": "Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/trump-in-interview-says-he-wants-victory-over-iran-not-a-deal.html",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T03:34:51.000Z",
+   "kategorie": "handel",
+   "maerkte": [],
+   "text": "The president said he did not know yet whether the strikes had killed the supreme leader and that economic sanctions would take too long to sway Iran. “I’m more of a kinetic” person, he said.",
+   "sprache": "en"
   },
   {
    "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/two-top-senate-democrats-say-they-were-briefed-by-the-trump-administration",
@@ -953,39 +986,6 @@
    "maerkte": [],
    "text": "Several airlines and industry groups said the proposed 10 percent tariff on aircraft from Brazil could disrupt operations and lead to higher fares.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.dw.com/de/nach-dem-us-angriff-kuba-zwischen-angst-und-ungewissheit/a-80324120",
-   "titel": "Nach dem US-Angriff: Kuba zwischen Angst und Ungewissheit",
-   "link": "https://www.dw.com/de/nach-dem-us-angriff-kuba-zwischen-angst-und-ungewissheit/a-80324120?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-31T11:57:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Nach dem US-Luftangriff auf Havanna herrscht in Kubas Hauptstadt weitgehend Normalität. Den ersten Schock haben die Menschen überwunden, die Anspannung aber bleibt.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/usa-vs-china-droht-der-handelswaffenstillstand-zu-zerbrechen-accg-201762096.html",
-   "titel": "Autoverbote und Sanktionen: Eine fast unvermeidliche Kollision mit China",
-   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/usa-vs-china-droht-der-handelswaffenstillstand-zu-zerbrechen-accg-201762096.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2026-12-31T11:52:21.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Die EU und die USA überziehen China mit Sanktionen. Washington legt nun mit einem Verbot von chinesischen Autos auf dem US-Markt nach. Peking hält dagegen. Unternehmen bleibt die Wahl zwischen Pest und Cholera.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/china-protestiert-gegen-us-auto-importverbot/a-80324700",
-   "titel": "China protestiert gegen US-Auto-Importverbot",
-   "link": "https://www.dw.com/de/china-protestiert-gegen-us-auto-importverbot/a-80324700?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2026-12-31T11:47:00.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Die Volksrepublik gibt sich verschnupft und erklärt ihre \"entschiedene Ablehnung\". Mit dem Verbot hätten die USA \"den Begriff der nationalen Sicherheit überdehnt\", so das Außenministerium in Peking.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -995,7 +995,7 @@
   "FAZ Wirtschaft": 1,
   "Handelsblatt": 7,
   "BBC World": 19,
-  "NYT World": 27,
+  "NYT World": 30,
   "EIA Today in Energy": 1
  }
 }
