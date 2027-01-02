@@ -1,7 +1,131 @@
 {
  "version": 1,
- "lastUpdated": "2027-01-02T15:28:43.898Z",
+ "lastUpdated": "2027-01-02T16:24:11.410Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
+   "titel": "Live Updates: Trump Vows to Keep Up Large-Scale Strikes on Iran, Citing Increased Threats",
+   "link": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T16:19:59.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The president said the U.S.-Israeli campaign was “aimed at dismantling and demolishing” any Iranian threat, but it was unclear if the new round of fighting could achieve the sweeping objectives he set out.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/naher-osten-statt-auf-verhandlungen-setzt-trump-auf-krieg-gegen-den-iran/100281432.html",
+   "titel": "Naher Osten: Mehr Ziele, stärkere Waffen, größeres Risiko - Wie die USA und Israel Iran nun bezwingen wollen",
+   "link": "https://www.handelsblatt.com/politik/international/naher-osten-statt-auf-verhandlungen-setzt-trump-auf-krieg-gegen-den-iran/100281432.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2027-01-02T16:19:23.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die USA und Israel haben die bisher schwersten Bombenangriffe gegen den Iran geflogen. Doch der Iran ist auf den Krieg vorbereitet. Und die Demokraten wollen dem US-Präsidenten Einhalt gebieten.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/usa-iran-reaktionen-102.html",
+   "titel": "Angriff auf Iran: Trump will vollständigen Sieg über Teheran",
+   "link": "https://www.tagesschau.de/ausland/usa-iran-reaktionen-102.html",
+   "quelle": "tagesschau",
+   "zeit": "2027-01-02T16:16:43.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "US-Präsident Trump will den Krieg gegen Iran so lange fortsetzen, bis dieser niemals mehr Atomwaffen besitzen wird. Er bezeichnete die US-Demokraten als \"beste Waffe\" der Iraner und erhob schwere Vorwürfe gegen sie.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-trump-ueber-angriffswelle-krieg-geht-weiter-bis-zum-totalen-sieg/100136895.html",
+   "titel": "+++ Nahost-Konflikt +++: US-Präsident Trump über Angriffswelle im Iran – Krieg geht weiter bis zum „totalen Sieg“",
+   "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-trump-ueber-angriffswelle-krieg-geht-weiter-bis-zum-totalen-sieg/100136895.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2027-01-02T16:15:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Frankreich entsendet Kriegsschiff zum Schutz Zyperns +++ US-Militär kündigt Ausweitung von Angriffen an +++ Trump attackiert US-Demokraten +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-angriff-auf-iran-trump-will-sich-als-kriegspraesident-vollenden/100281471.html",
+   "titel": "Kommentar: Trump will sich als Kriegspräsident vollenden – auf Kosten der Weltwirtschaft",
+   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-angriff-auf-iran-trump-will-sich-als-kriegspraesident-vollenden/100281471.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2027-01-02T16:14:43.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Der Präsident befriedigt nach dem Machtwechsel im Kongress mit Kriegen seinen Geltungsdrang. Den USA droht im Iran erneut ein Fiasko – und enorme wirtschaftliche Schäden.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-angriffe-auf-iran-treiben-oelpreis-faz-200452404.html",
+   "titel": "Business-Ticker: Monika Schnitzer: „Entwicklung der Gaspreise besonders wichtig“",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-angriffe-auf-iran-treiben-oelpreis-faz-200452404.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2027-01-02T16:14:00.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "oel",
+    "gas"
+   ],
+   "text": "Betrieb an Energiehäfen in Qatar gestoppt +++ Lufthansa setzt Flüge in Region aus +++ Angriffe auf Iran treiben Ölpreis +++ Tesla meldet Auslieferungsplus +++ alle Neuigkeiten im Unternehmen-Liveblog",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/02/world/middleeast/trump-eisenkot-iran-strikes-mar-a-lago.html",
+   "titel": "Trump and Eisenkot Agreed Iran Strikes at Mar-a-Lago Talks, Israeli Official Says",
+   "link": "https://www.nytimes.com/2027/01/02/world/middleeast/trump-eisenkot-iran-strikes-mar-a-lago.html",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T16:10:05.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The leaders decided to launch the new joint military action last week during their first face-to-face meeting since Gadi Eisenkot became prime minister of Israel.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
+   "titel": "Liveblog zum Iran-Krieg: ++ Bundesregierung weitet Reisewarnungen aus ++",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
+   "quelle": "tagesschau",
+   "zeit": "2027-01-02T16:03:08.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Nach der Eskalation im Iran-Krieg hat die Bundesregierung neue Reisewarnungen für mehrere Länder der Region beschlossen. US-Präsident Trump hat die iranische Führung bei einer Pressekonferenz als \"Narco-Regime\" bezeichnet.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
+   "titel": "Targets of Recent Strikes Include Nuclear Complexes and Embassies",
+   "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T15:59:47.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire, and at least two U.S. embassies came under attack.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html",
+   "titel": "Iran War Gives Eisenkot a Chance to Draw Contrast With Netanyahu",
+   "link": "https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T15:43:54.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Without mentioning his predecessor, Prime Minister Gadi Eisenkot drew sharp contrasts between his approach to Iran and that of Benjamin Netanyahu.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.dw.com/de/europ%C3%A4ische-union-eskalation-in-nahost-bedroht-den-weltfrieden/a-80335322",
+   "titel": "Europäische Union: Eskalation in Nahost bedroht den Weltfrieden",
+   "link": "https://www.dw.com/de/europäische-union-eskalation-in-nahost-bedroht-den-weltfrieden/a-80335322?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2027-01-02T15:38:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "EU-Kommissionschefin von der Leyen und EU-Ratspräsident Costa rufen die Konfliktparteien auf, an den Verhandlungstisch zurückzukehren. Deutschland verschärft seine Reisewarnungen.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-jetzt-live-trump-aeussert-sich-nach-angriffen-auf-den-iran/100136895.html",
    "titel": "+++ Nahost-Konflikt +++: Jetzt live: US-Präsident Trump über neue Angriffswelle – Krieg geht weiter bis zum „totalen Sieg“",
@@ -25,28 +149,6 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
-   "titel": "From nuclear complexes to embassies, here’s a look at the sites targeted by the U.S., Israel and Iran.",
-   "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
-   "quelle": "NYT World",
-   "zeit": "2027-01-02T15:24:08.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire, and at least two U.S. embassies came under attack.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.dw.com/de/europ%C3%A4ische-union-eskalation-in-nahost-bedroht-den-weltfrieden/a-80335322",
-   "titel": "Europäische Union: Eskalation in Nahost bedroht den Weltfrieden",
-   "link": "https://www.dw.com/de/europäische-union-eskalation-in-nahost-bedroht-den-weltfrieden/a-80335322?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2027-01-02T15:24:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "EU-Kommissionschefin von der Leyen und EU-Ratspräsident Costa rufen die Konfliktparteien auf, an den Verhandlungstisch zurückzukehren. Frankreichs Präsident Macron fürchtet negative Folgen für die gesamte Region.",
-   "sprache": "de"
-  },
-  {
    "id": "https://www.tagesschau.de/inland/innenpolitik/iran-usa-israel-deutschland-reaktionen-100.html",
    "titel": "Neue Angriffe gegen Iran - Bundesregierung sehr besorgt",
    "link": "https://www.tagesschau.de/inland/innenpolitik/iran-usa-israel-deutschland-reaktionen-100.html",
@@ -66,19 +168,6 @@
    "kategorie": "energie",
    "maerkte": [],
    "text": "Nach den Angriffen auf Iran gibt es Warnungen vor einem erneuten Energiepreisschock und weiter steigenden Kraftstoffpreisen. Ministerin Reiche will sich schnell mit den EU-Partnern beraten.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
-   "titel": "Liveblog: ++ Trump spricht von \"Narco-Regime\" in Iran ++",
-   "link": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
-   "quelle": "tagesschau",
-   "zeit": "2027-01-02T15:05:17.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "US-Präsident Trump hat die iranische Führung als \"fanatisch, krank und blutrünstig\" bezeichnet. Er sprach von einem \"Narco-Regime\". Experten warnen vor Folgen der Eskalation für den Ölpreis und die Wirtschaft.",
    "sprache": "de"
   },
   {
@@ -214,31 +303,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
-   "titel": "Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes",
-   "link": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
-   "quelle": "NYT World",
-   "zeit": "2027-01-02T12:20:45.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The massive U.S.-Israeli assault plunged the region back into uncertainty without a clear end game. President Trump has yet to clearly define his war aims, other than telling The New York Times that he wanted “victory.”",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-angriffe-auf-iran-treiben-oelpreis-faz-200452404.html",
-   "titel": "Business-Ticker: Monika Schnitzer: „Entwicklung der Gaspreise besonders wichtig“",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-angriffe-auf-iran-treiben-oelpreis-faz-200452404.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2027-01-02T12:20:00.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "oel",
-    "gas"
-   ],
-   "text": "Betrieb an Energiehäfen in Qatar gestoppt +++ Lufthansa setzt Flüge in Region aus +++ Angriffe auf Iran treiben Ölpreis +++ alle Neuigkeiten im Wirtschaft-Liveblog",
-   "sprache": "de"
-  },
-  {
    "id": "https://www.spiegel.de/wirtschaft/irankrieg-gerade-gelangte-wieder-oel-durch-die-strasse-von-hormus-jetzt-stiftet-trump-erneut-chaos-a-1b255fe3-2c43-44fb-9fe9-8f3fbf71fee1",
    "titel": "Irankrieg: Gerade gelangte wieder Öl durch die Straße von Hormus. Jetzt stiftet Trump erneut Chaos",
    "link": "https://www.spiegel.de/wirtschaft/irankrieg-gerade-gelangte-wieder-oel-durch-die-strasse-von-hormus-jetzt-stiftet-trump-erneut-chaos-a-1b255fe3-2c43-44fb-9fe9-8f3fbf71fee1#ref=rss",
@@ -329,28 +393,6 @@
    ],
    "text": "Die neuen Exportregeln der USA für KI-Chips können nach Worten von US-Präsident Trump das Verhältnis zu Peking zerrütten. Er unterschrieb das Gesetz nicht, blockierte es aber auch nicht.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-angriff-auf-iran-trump-will-sich-als-kriegspraesident-vollenden/100281471.html",
-   "titel": "Kommentar: Trump will sich als Kriegspräsident vollenden – auf Kosten der Weltwirtschaft",
-   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-angriff-auf-iran-trump-will-sich-als-kriegspraesident-vollenden/100281471.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2027-01-02T10:26:37.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Der Präsident befriedigt nach dem Machtwechsel im Kongress mit Kriegen seinen Geltungsdrang. Den USA droht im Iran erneut ein Fiasko – und enorme wirtschaftliche Schäden.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html",
-   "titel": "Iran War Gives Eisenkot a Chance to Draw Contrast With Netanyahu",
-   "link": "https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html",
-   "quelle": "NYT World",
-   "zeit": "2027-01-02T10:18:35.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Without explicitly naming his predecessor, Prime Minister Gadi Eisenkot drew sharp contrasts between his own approach to Iran and that of Benjamin Netanyahu.",
-   "sprache": "en"
   },
   {
    "id": "https://www.nytimes.com/video/world/canada/100000011275779/canadas-new-oil-pipeline-worries-indigenous-groups.html",
@@ -946,60 +988,16 @@
    "maerkte": [],
    "text": "Ein schwerer Sturm hat Frankreich getroffen, Hunderttausende Haushalte waren ohne Strom. Das Sturmtief zog weiter Richtung Süddeutschland. In den Alpen mussten Seilbahnen den Betrieb einstellen, auch die Vierschanzentournee war betroffen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
-   "titel": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
-   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
-   "quelle": "NYT World",
-   "zeit": "2027-01-01T18:40:56.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The Lebanese Army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo",
-   "titel": "Cuba says drones targeted in US strikes were for defensive use",
-   "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2027-01-01T18:18:02.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/gesellschaft/silvester-feuerwerk-debatte-100.html",
-   "titel": "Debatte über Böllerverbot auch zu Neujahr",
-   "link": "https://www.tagesschau.de/inland/gesellschaft/silvester-feuerwerk-debatte-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2027-01-01T17:38:20.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Buntes Feuerwerk und friedliche Feiern, aber auch Verletzungen durch Böller und Angriffe auf Einsatzkräfte - die Silvester-Bilanz fällt gemischt aus. Und auch zu Neujahr wird weiter über ein Böllerverbot diskutiert, das andere Länder haben.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko",
-   "titel": "Inside Havana shipyard targeted by US strikes",
-   "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2027-01-01T17:12:38.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 18,
+  "tagesschau": 19,
   "DW": 10,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 2,
-  "Handelsblatt": 8,
+  "Handelsblatt": 7,
   "BBC World": 16,
-  "NYT World": 36,
+  "NYT World": 37,
   "EIA Today in Energy": 0
  }
 }
