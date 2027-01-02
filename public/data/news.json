@@ -1,16 +1,84 @@
 {
  "version": 1,
- "lastUpdated": "2027-01-02T13:24:10.489Z",
+ "lastUpdated": "2027-01-02T14:24:11.355Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
+   "titel": "Liveblog: ++ Wirtschaftsweise warnt vor neuem \"Energiepreisschock\" ++",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
+   "quelle": "tagesschau",
+   "zeit": "2027-01-02T14:18:17.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "oel"
+   ],
+   "text": "Experten warnen vor Folgen den Folgen der Eskalation für den Ölpreis und die Wirtschaft. Nach Angaben der iranischen Regierung starben mindestens 97 Menschen durch die Angriffe der USA und Israels.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-jetzt-live-trump-aeussert-sich-nach-angriffen-auf-den-iran/100136895.html",
+   "titel": "+++ Nahost-Konflikt +++: Jetzt live: US-Präsident Donald Trump äußert sich nach Angriffen auf den Iran",
+   "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-jetzt-live-trump-aeussert-sich-nach-angriffen-auf-den-iran/100136895.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2027-01-02T14:04:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Merz zu Eisenkot – „Kampfhandlungen schnellstmöglich beenden“ +++ Iran: Öltanker sollen Terminals verlassen +++ Pakistan bietet Vermittlung im Iran-Krieg an +++ Der Newsblog.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html",
    "titel": "In Iran, Airstrikes Bring a Familiar Sense of Fear and Dread",
    "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html",
    "quelle": "NYT World",
-   "zeit": "2027-01-02T13:20:23.000Z",
+   "zeit": "2027-01-02T14:03:39.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Iranians woke up to explosions in the early hours of Saturday, as sites across the country were attacked by the United States and Israel.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/bombe-gbu-43-superbombe-100.html",
+   "titel": "\"Mutter aller Bomben\": Wie \"GBU-43\" wirkt - und was ihr Einsatz bedeutet",
+   "link": "https://www.tagesschau.de/ausland/amerika/bombe-gbu-43-superbombe-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2027-01-02T13:56:17.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Das US-Militär hat bei den Angriffen gegen Iran auch den größten konventionellen Sprengkörper in seinem Arsenal eingesetzt: die Bombe vom Typ \"GBU-43\", die auch \"Mutter aller Bomben\" genannt wird. Wie funktioniert sie?",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/deutschland/irankrieg-afd-politiker-rechnen-nach-iran-angriff-mit-trump-ab/100281509.html",
+   "titel": "Irankrieg: AfD-Politiker rechnen nach Iran-Angriff mit Trump ab",
+   "link": "https://www.handelsblatt.com/politik/deutschland/irankrieg-afd-politiker-rechnen-nach-iran-angriff-mit-trump-ab/100281509.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2027-01-02T13:48:59.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Jahrelang suchte die AfD die Nähe zu den US-Republikanern und hoffte auf Schutz vor einem möglichen Verbot. Nun stellen selbst bisherige Unterstützer Trumps Außenpolitik infrage.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo",
+   "titel": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+   "link": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2027-01-02T13:33:15.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-trump-persian-gulf-allies.html",
+   "titel": "Gulf States Are Under Fire Again, Despite Efforts to Hold Trump Back",
+   "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-trump-persian-gulf-allies.html",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T13:28:38.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "America’s Arab allies spent months urging President Trump not to attack Iran again, only to find themselves bearing the brunt of Iranian retaliatory strikes.",
    "sprache": "en"
   },
   {
@@ -23,28 +91,6 @@
    "maerkte": [],
    "text": "Iran’s leaders hope to make the conflict “so painful for everyone that the U.S. and Israel would not do this again,” one analyst said.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
-   "titel": "Liveblog: ++ Iran meldet 97 Tote durch Angriffe der Nacht ++",
-   "link": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
-   "quelle": "tagesschau",
-   "zeit": "2027-01-02T13:12:50.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Nach Angaben der iranischen Regierung starben mindestens 97 Menschen durch die Angriffe der USA und Israels. Lufthansa und andere Airlines haben zahlreiche Flüge in die Region annulliert.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/bombe-gbu-43-superbombe-100.html",
-   "titel": "\"Mutter aller Bomben\": Wie \"GBU-43\" wirkt - und was ihr Einsatz bedeutet",
-   "link": "https://www.tagesschau.de/ausland/amerika/bombe-gbu-43-superbombe-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2027-01-02T13:09:13.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Das US-Militär hat bei den Angriffen gegen Iran auch den größten konventionellen Sprengkörper in seinem Arsenal eingesetzt: die Bombe vom Typ \"GBU-43\", die auch \"Mutter aller Bomben\" genannt wird. Wie funktioniert sie?",
-   "sprache": "de"
   },
   {
    "id": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
@@ -181,17 +227,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-trump-persian-gulf-allies.html",
-   "titel": "Gulf States Are Under Fire Again, Despite Efforts to Hold Trump Back",
-   "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-trump-persian-gulf-allies.html",
-   "quelle": "NYT World",
-   "zeit": "2027-01-02T11:09:06.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "America’s Arab allies spent months urging President Trump not to attack Iran again, only to find themselves bearing the brunt of Iranian retaliatory strikes.",
    "sprache": "en"
   },
   {
@@ -870,7 +905,7 @@
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo",
-   "titel": "Cuba says drones targeted in US strikes were for 'defensive' use",
+   "titel": "Cuba says drones targeted in US strikes were for defensive use",
    "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
    "quelle": "BBC World",
    "zeit": "2027-01-01T18:18:02.000Z",
@@ -955,51 +990,16 @@
    "maerkte": [],
    "text": "Ein neues Gesetz sperrt Automarken wie BYD bis 2042 vom amerikanischen Markt aus. Donald Trump verschärft auch den Handelskonflikt mit Kanada.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html",
-   "titel": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon",
-   "link": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html",
-   "quelle": "NYT World",
-   "zeit": "2027-01-01T14:22:17.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Ukraine’s booming defense industry has been looking to recruit more women. Beauticians with their fine motor skills, it turns out, provide a great talent pool.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html",
-   "titel": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2027-01-01T12:15:57.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Eine Waffenruhe über Neujahr sollte eine kurze Verschnaufpause im russisch-ukrainischen Krieg ermöglichen. Dennoch gab es neue Angriffe - nach Angaben Kiews wurden sechs Zivilisten in der Ukraine getötet.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/eu-importverbot-f%C3%BCr-russisches-fl%C3%BCssigerdgas-in-kraft/a-80330504",
-   "titel": "EU-Importverbot für russisches Flüssigerdgas in Kraft",
-   "link": "https://www.dw.com/de/eu-importverbot-für-russisches-flüssigerdgas-in-kraft/a-80330504?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2027-01-01T12:04:00.000Z",
-   "kategorie": "handel",
-   "maerkte": [
-    "gas"
-   ],
-   "text": "Künftig darf kein LNG aus Russland mehr in die Europäische Union importiert werden. Ein entsprechendes Verbot gilt seit dem Jahreswechsel. Hintergrund ist der Ukraine-Krieg.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 19,
+  "tagesschau": 18,
   "DW": 8,
   "Spiegel Wirtschaft": 4,
   "FAZ Wirtschaft": 2,
   "Handelsblatt": 8,
   "BBC World": 16,
   "NYT World": 36,
-  "EIA Today in Energy": 1
+  "EIA Today in Energy": 0
  }
 }
