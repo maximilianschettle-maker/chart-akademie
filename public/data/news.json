@@ -1,61 +1,141 @@
 {
  "version": 1,
- "lastUpdated": "2027-01-02T11:24:15.213Z",
+ "lastUpdated": "2027-01-02T12:24:14.780Z",
  "eintraege": [
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
+   "titel": "Liveblog: ++ Iran meldet 97 Tote durch Angriffe der Nacht ++",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
+   "quelle": "tagesschau",
+   "zeit": "2027-01-02T12:23:32.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Nach Angaben der iranischen Regierung starben mindestens 97 Menschen durch die Angriffe der USA und Israels. Lufthansa und andere Airlines haben zahlreiche Flüge in die Region annulliert.",
+   "sprache": "de"
+  },
   {
    "id": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
    "titel": "Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes",
    "link": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
    "quelle": "NYT World",
-   "zeit": "2027-01-02T11:18:53.000Z",
+   "zeit": "2027-01-02T12:20:45.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The massive U.S.-Israeli assault plunged the region back into uncertainty without a clear end game. President Trump has yet to clearly define his war aims, other than telling The New York Times that he wanted “victory.”",
    "sprache": "en"
   },
   {
-   "id": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html",
-   "titel": "In Iran, Airstrikes Bring a Familiar Sense of Fear and Dread",
-   "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html",
-   "quelle": "NYT World",
-   "zeit": "2027-01-02T11:17:52.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Iranians described confusion and alarm as dozens of sites across the country were attacked by the United States and Israel.",
-   "sprache": "en"
+   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-angriffe-auf-iran-treiben-oelpreis-faz-200452404.html",
+   "titel": "Business-Ticker: Monika Schnitzer: „Entwicklung der Gaspreise besonders wichtig“",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-angriffe-auf-iran-treiben-oelpreis-faz-200452404.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2027-01-02T12:20:00.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "oel",
+    "gas"
+   ],
+   "text": "Betrieb an Energiehäfen in Qatar gestoppt +++ Lufthansa setzt Flüge in Region aus +++ Angriffe auf Iran treiben Ölpreis +++ alle Neuigkeiten im Unternehmen-Liveblog",
+   "sprache": "de"
   },
   {
    "id": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
-   "titel": "What sites have been targeted by the U.S., Israel and Iran?",
+   "titel": "What Sites Have Been targeted by the U.S., Israel and Iran?",
    "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
    "quelle": "NYT World",
-   "zeit": "2027-01-02T11:16:41.000Z",
+   "zeit": "2027-01-02T12:14:08.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire.",
    "sprache": "en"
   },
   {
-   "id": "https://www.bbc.co.uk/news/videos/c699915z3329o",
-   "titel": "Why have the US and Israel launched fresh strikes on Iran?",
-   "link": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2027-01-02T11:15:04.000Z",
+   "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-israel-greift-unterirdische-atomanlagen-in-natanz-und-isfahan-an/100136895.html",
+   "titel": "+++ Nahost-Konflikt +++: Israel greift unterirdische Atomanlagen in Natanz und Isfahan an",
+   "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-israel-greift-unterirdische-atomanlagen-in-natanz-und-isfahan-an/100136895.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2027-01-02T12:14:00.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "New US-Israeli strikes on Iran have sparked a new wave of hostilities across the Gulf, as explosions have been in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait also say they are responding to missile threats",
-   "sprache": "en"
+   "text": "Iran meldet mindestens 97 Tote bei Luftangriffen +++ Sicherheitskabinett verabredet diplomatische Schritte +++ Angriffe auf US-Botschaften in Bagdad und Riad +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-164.html",
+   "titel": "Krieg gegen die Ukraine: Waffenruhe beendet - erneut Angriffe",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-164.html",
+   "quelle": "tagesschau",
+   "zeit": "2027-01-02T12:08:29.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die Waffenruhe zwischen Russland und der Ukraine war von Beginn an brüchig. Beide Seiten beklagten zahlreiche Verstöße. Seit vergangener Nacht ist die Feuerpause nun auch offiziell beendet, die Angriffe wurden wieder aufgenommen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/inland/innenpolitik/iran-usa-israel-deutschland-reaktionen-100.html",
+   "titel": "Neue Angriffe gegen Iran - Bundesregierung sehr besorgt",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/iran-usa-israel-deutschland-reaktionen-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2027-01-02T11:56:25.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Nach den Angriffen der USA und Israels auf den Iran zeigt sich die Bundesregierung besorgt. Parteien kritisieren die Eskalation und warnen vor Folgen für Sicherheit und Energiepreise.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.dw.com/de/irankrieg-flammt-wieder-auf-tote-zerst%C3%B6rungen-und-drohungen/a-80334707",
+   "titel": "Irankrieg flammt wieder auf: Tote, Zerstörungen und Drohungen",
+   "link": "https://www.dw.com/de/irankrieg-flammt-wieder-auf-tote-zerstörungen-und-drohungen/a-80334707?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2027-01-02T11:53:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Israel und die USA haben eine neue Großoffensive gegen den Iran gestartet. Die Führung in Teheran reagiert mit Raketenangriffen auf Israel und andere Länder der Region.",
+   "sprache": "de"
   },
   {
    "id": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-130.html",
    "titel": "Iran reagiert mit Gegenschlägen auf Angriffe der USA und Israels",
    "link": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-130.html",
    "quelle": "tagesschau",
-   "zeit": "2027-01-02T11:14:38.000Z",
+   "zeit": "2027-01-02T11:49:21.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Der Nahost-Krieg eskaliert erneut: In der Nacht haben die USA und Israel Iran angegriffen, das dortige Regime reagierte mit Gegenschlägen. US-Präsident Trump ist nicht mehr an Verhandlungen interessiert. International gibt es Kritik.",
    "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html",
+   "titel": "In Iran, Airstrikes Bring a Familiar Sense of Fear and Dread",
+   "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T11:39:05.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Iranians described confusion and alarm as dozens of sites across the country were attacked by the United States and Israel.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/02/briefing/renewed-strikes-on-iran.html",
+   "titel": "Return to War",
+   "link": "https://www.nytimes.com/2027/01/02/briefing/renewed-strikes-on-iran.html",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T11:38:20.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The U.S. and Israel launched a new round of strikes on Iran. Here’s what to know.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/videos/c699915z3329o",
+   "titel": "How fresh attacks on Iran by US and Israel have unfolded",
+   "link": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2027-01-02T11:15:04.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.",
+   "sprache": "en"
   },
   {
    "id": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-trump-persian-gulf-allies.html",
@@ -80,17 +160,6 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.dw.com/de/irankrieg-flammt-wieder-auf-tote-zerst%C3%B6rungen-und-drohungen/a-80334707",
-   "titel": "Irankrieg flammt wieder auf: Tote, Zerstörungen und Drohungen",
-   "link": "https://www.dw.com/de/irankrieg-flammt-wieder-auf-tote-zerstörungen-und-drohungen/a-80334707?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2027-01-02T10:59:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Israel und die USA haben eine neue Großoffensive gegen den Iran gestartet. Die Führung in Teheran reagiert mit Raketenangriffen auf Israel und andere Länder der Region.",
-   "sprache": "de"
-  },
-  {
    "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-us-militaer-setzt-superbombe-moab-im-iran-ein/100136895.html",
    "titel": "+++ Nahost-Konflikt +++: US-Militär setzt „Superbombe“ MOAB im Iran ein",
    "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-us-militaer-setzt-superbombe-moab-im-iran-ein/100136895.html",
@@ -110,17 +179,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Was politisch und strategisch mit den neuen Angriffen auf Iran erreicht werden soll, sei völlig unklar, sagt Nahost-Expertin Scheller. Zumal US-Präsident Trump und Israels Premier Eisenkot aus unterschiedlichen Motiven handelten.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
-   "titel": "Liveblog: ++ Viele Flugausfälle wegen Lage im Nahen Osten ++",
-   "link": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
-   "quelle": "tagesschau",
-   "zeit": "2027-01-02T10:49:48.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Lufthansa und andere Airlines haben zahlreiche Flüge in die Region annulliert. Die US-Botschaft in Riad ist laut Diplomaten von Drohnen getroffen worden. Demnach ist im Gebäude ein Brand ausgebrochen.",
    "sprache": "de"
   },
   {
@@ -144,7 +202,7 @@
    "zeit": "2027-01-02T10:26:37.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Der Präsident verschafft sich nach dem Machtwechsel im Kongress mit Kriegen Geltungsdrang. Den USA droht im Iran erneut ein Fiasko – und enorme wirtschaftliche Schäden.",
+   "text": "Der Präsident befriedigt nach dem Machtwechsel im Kongress mit Kriegen seinen Geltungsdrang. Den USA droht im Iran erneut ein Fiasko – und enorme wirtschaftliche Schäden.",
    "sprache": "de"
   },
   {
@@ -156,19 +214,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Without explicitly naming his predecessor, Prime Minister Gadi Eisenkot drew sharp contrasts between his own approach to Iran and that of Benjamin Netanyahu.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-angriffe-auf-iran-treiben-oelpreis-faz-200452404.html",
-   "titel": "Business-Ticker: Angriffe auf Iran treiben Ölpreis",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-angriffe-auf-iran-treiben-oelpreis-faz-200452404.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2027-01-02T10:08:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "Betrieb an Energiehäfen in Qatar gestoppt +++ Lufthansa setzt Flüge in Region aus +++ Auslandsgeschäft beschert BYD leichtes Absatzplus im Jahr 2026 +++ alle Neuigkeiten im Unternehmen-Liveblog",
    "sprache": "en"
   },
   {
@@ -333,17 +378,6 @@
    "maerkte": [],
    "text": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-164.html",
-   "titel": "Krieg gegen die Ukraine: Waffenruhe endet - Raketenalarm ausgelöst",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-164.html",
-   "quelle": "tagesschau",
-   "zeit": "2027-01-02T05:47:44.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die Feuerpause war brüchig - seit heute Nacht ist die Waffenruhe zwischen Russland und der Ukraine auch offiziell beendet. Die ukrainische Flugabwehr löste umgehend Raketenalarm aus.",
-   "sprache": "de"
   },
   {
    "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran",
@@ -954,51 +988,16 @@
    "maerkte": [],
    "text": "Sicherheit, Ukraine-Krieg und Streit um das Verbrenner-Aus: Litauen steht während seines EU-Ratsvorsitzes vor großen Herausforderungen. Besonders die Verteidigung Europas soll gestärkt werden.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/us-handel-peking-plant-gegenmassnahmen-zum-us-verbot-chinesischer-autos/100281370.html",
-   "titel": "Handelsstreit: Peking plant Gegenmaßnahmen zum US-Verbot chinesischer Autos",
-   "link": "https://www.handelsblatt.com/politik/international/us-handel-peking-plant-gegenmassnahmen-zum-us-verbot-chinesischer-autos/100281370.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2027-01-01T09:47:53.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "China kündigt Vergeltung gegen das US-Gesetz an, das chinesische Autos bis mindestens 2042 vom US-Markt ausschließt. Details nennt Peking nicht.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/wirtschaft/boerse/jahresausblick-100.html",
-   "titel": "Börsenausblick 2027: Gute Wachstumsaussichten - Risiken bleiben",
-   "link": "https://www.tagesschau.de/wirtschaft/boerse/jahresausblick-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2027-01-01T09:10:58.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [
-    "aktien"
-   ],
-   "text": "Wahlen in Frankreich, Iran-Krieg und die Finanzierung von KI : 2027 stehen viele Entscheidungen an, die die Wirtschaft und die Finanzmärkte prägen werden. Turbulenzen sind nicht ausgeschlossen. Von Claudia Wehrle.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/europa/fluessiggas-eu-russland-100.html",
-   "titel": "Verbot in Kraft: EU verbietet Importe von russischem Flüssiggas",
-   "link": "https://www.tagesschau.de/ausland/europa/fluessiggas-eu-russland-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2027-01-01T08:26:28.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die EU hat zum Jahreswechsel die Einfuhr von russischem Flüssiggas verboten. Damit will die EU ihre Energieabhängigkeit weiter reduzieren und Moskau Einnahmen zur Finanzierung seines Angriffskriegs gegen die Ukraine entziehen.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 19,
+  "tagesschau": 20,
   "DW": 8,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 2,
   "Handelsblatt": 7,
   "BBC World": 17,
-  "NYT World": 36,
+  "NYT World": 37,
   "EIA Today in Energy": 1
  }
 }
