@@ -1,17 +1,151 @@
 {
  "version": 1,
- "lastUpdated": "2027-01-02T10:24:12.343Z",
+ "lastUpdated": "2027-01-02T11:24:15.213Z",
  "eintraege": [
   {
    "id": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
    "titel": "Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes",
    "link": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
    "quelle": "NYT World",
-   "zeit": "2027-01-02T10:23:01.000Z",
+   "zeit": "2027-01-02T11:18:53.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The massive U.S.-Israeli assault plunged the region back into uncertainty without a clear end game. President Trump has yet to clearly define his war aims, other than telling The New York Times that he wanted “victory.”",
    "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html",
+   "titel": "In Iran, Airstrikes Bring a Familiar Sense of Fear and Dread",
+   "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T11:17:52.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Iranians described confusion and alarm as dozens of sites across the country were attacked by the United States and Israel.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
+   "titel": "What sites have been targeted by the U.S., Israel and Iran?",
+   "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T11:16:41.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/videos/c699915z3329o",
+   "titel": "Why have the US and Israel launched fresh strikes on Iran?",
+   "link": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2027-01-02T11:15:04.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "New US-Israeli strikes on Iran have sparked a new wave of hostilities across the Gulf, as explosions have been in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait also say they are responding to missile threats",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-130.html",
+   "titel": "Iran reagiert mit Gegenschlägen auf Angriffe der USA und Israels",
+   "link": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-130.html",
+   "quelle": "tagesschau",
+   "zeit": "2027-01-02T11:14:38.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Der Nahost-Krieg eskaliert erneut: In der Nacht haben die USA und Israel Iran angegriffen, das dortige Regime reagierte mit Gegenschlägen. US-Präsident Trump ist nicht mehr an Verhandlungen interessiert. International gibt es Kritik.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-trump-persian-gulf-allies.html",
+   "titel": "Gulf States Are Under Fire Again, Despite Efforts to Hold Trump Back",
+   "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-trump-persian-gulf-allies.html",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T11:09:06.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "America’s Arab allies spent months urging President Trump not to attack Iran again, only to find themselves bearing the brunt of Iranian retaliatory strikes.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/02/world/canada/cash-ai-hacks.html",
+   "titel": "A Comeback for Cash as A.I.-Assisted Hacking Attacks Multiply",
+   "link": "https://www.nytimes.com/2027/01/02/world/canada/cash-ai-hacks.html",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T11:00:10.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Some teller machines and bank branches were running out of bank notes as concerns grow over the safety and availability of banking in Canada.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.dw.com/de/irankrieg-flammt-wieder-auf-tote-zerst%C3%B6rungen-und-drohungen/a-80334707",
+   "titel": "Irankrieg flammt wieder auf: Tote, Zerstörungen und Drohungen",
+   "link": "https://www.dw.com/de/irankrieg-flammt-wieder-auf-tote-zerstörungen-und-drohungen/a-80334707?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2027-01-02T10:59:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Israel und die USA haben eine neue Großoffensive gegen den Iran gestartet. Die Führung in Teheran reagiert mit Raketenangriffen auf Israel und andere Länder der Region.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-us-militaer-setzt-superbombe-moab-im-iran-ein/100136895.html",
+   "titel": "+++ Nahost-Konflikt +++: US-Militär setzt „Superbombe“ MOAB im Iran ein",
+   "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-us-militaer-setzt-superbombe-moab-im-iran-ein/100136895.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2027-01-02T10:59:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Iran meldet Tote bei Angriffen auf Anlagen der Petrochemie +++ Kiesewetter warnt vor Anschlagsgefahr in Deutschland +++ China und Russland verurteilen Angriffe +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/angriffe-iran-interview-scheller-100.html",
+   "titel": "Nahost-Expertin Scheller zu Angriffen auf Iran: \"Keine klaren Ziele formuliert\"",
+   "link": "https://www.tagesschau.de/ausland/asien/angriffe-iran-interview-scheller-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2027-01-02T10:57:38.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Was politisch und strategisch mit den neuen Angriffen auf Iran erreicht werden soll, sei völlig unklar, sagt Nahost-Expertin Scheller. Zumal US-Präsident Trump und Israels Premier Eisenkot aus unterschiedlichen Motiven handelten.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
+   "titel": "Liveblog: ++ Viele Flugausfälle wegen Lage im Nahen Osten ++",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
+   "quelle": "tagesschau",
+   "zeit": "2027-01-02T10:49:48.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Lufthansa und andere Airlines haben zahlreiche Flüge in die Region annulliert. Die US-Botschaft in Riad ist laut Diplomaten von Drohnen getroffen worden. Demnach ist im Gebäude ein Brand ausgebrochen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/handelsstreit-us-chipgesetz-gegen-china-tritt-in-kraft/100281489.html",
+   "titel": "Handelsstreit: US-Chipgesetz gegen China tritt in Kraft – Peking droht mit Gegenmaßnahmen",
+   "link": "https://www.handelsblatt.com/politik/international/handelsstreit-us-chipgesetz-gegen-china-tritt-in-kraft/100281489.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2027-01-02T10:28:47.000Z",
+   "kategorie": "handel",
+   "maerkte": [
+    "halbleiter"
+   ],
+   "text": "Die neuen Exportregeln der USA für KI-Chips können nach Worten von US-Präsident Trump das Verhältnis zu Peking zerrütten. Er unterschrieb das Gesetz nicht, blockierte es aber auch nicht.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/meinung/kommentare/kommentar-angriff-auf-iran-trump-will-sich-als-kriegspraesident-vollenden/100281471.html",
+   "titel": "Kommentar: Trump will sich als Kriegspräsident vollenden – auf Kosten der Weltwirtschaft",
+   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-angriff-auf-iran-trump-will-sich-als-kriegspraesident-vollenden/100281471.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2027-01-02T10:26:37.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Der Präsident verschafft sich nach dem Machtwechsel im Kongress mit Kriegen Geltungsdrang. Den USA droht im Iran erneut ein Fiasko – und enorme wirtschaftliche Schäden.",
+   "sprache": "de"
   },
   {
    "id": "https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html",
@@ -23,39 +157,6 @@
    "maerkte": [],
    "text": "Without explicitly naming his predecessor, Prime Minister Gadi Eisenkot drew sharp contrasts between his own approach to Iran and that of Benjamin Netanyahu.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
-   "titel": "What sites have been targeted by the U.S., Israel and Iran?",
-   "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
-   "quelle": "NYT World",
-   "zeit": "2027-01-02T10:15:37.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
-   "titel": "Liveblog: ++ Viele Flugausfälle wegen Lage im Nahen Osten ++",
-   "link": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
-   "quelle": "tagesschau",
-   "zeit": "2027-01-02T10:13:47.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Lufthansa und andere Airlines haben zahlreiche Flüge in die Region annulliert. Die US-Botschaft in Riad ist laut Diplomaten von Drohnen getroffen worden. Demnach ist im Gebäude ein Brand ausgebrochen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-us-militaer-setzt-superbombe-moab-im-iran-ein/100136895.html",
-   "titel": "+++ Nahost-Konflikt +++: US-Militär setzt „Superbombe“ MOAB im Iran ein",
-   "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-us-militaer-setzt-superbombe-moab-im-iran-ein/100136895.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2027-01-02T10:13:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Katar setzt Betrieb wichtiger Energiehäfen aus +++ Bundesregierung ruft zu Verhandlungen auf +++ Lufthansa setzt Flüge in Krisenregion aus +++ Der Newsblog.",
-   "sprache": "de"
   },
   {
    "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-angriffe-auf-iran-treiben-oelpreis-faz-200452404.html",
@@ -121,17 +222,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Nach Explosionen in Teheran und Maschhad bestätigen Israel und die USA eine neue Angriffswelle auf den Iran. Die Demokraten wollen dem US-Präsidenten unterdessen Einhalt gebieten.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.dw.com/de/irankrieg-flammt-wieder-auf-tote-zerst%C3%B6rungen-und-drohungen/a-80334707",
-   "titel": "Irankrieg flammt wieder auf: Tote, Zerstörungen und Drohungen",
-   "link": "https://www.dw.com/de/irankrieg-flammt-wieder-auf-tote-zerstörungen-und-drohungen/a-80334707?maca=de-rss-de-all-1119-xml-mrss",
-   "quelle": "DW",
-   "zeit": "2027-01-02T09:23:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Israel und die USA haben eine neue Großoffensive gegen den Iran gestartet. Die Führung in Teheran reagiert mit Raketenangriffen auf Israel und andere Länder der Region.",
    "sprache": "de"
   },
   {
@@ -374,9 +464,9 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran",
+   "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran",
    "titel": "Kuwait says it is intercepting missile attacks from Iran.",
-   "link": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran",
    "quelle": "NYT World",
    "zeit": "2027-01-02T01:52:21.000Z",
    "kategorie": "konflikte",
@@ -384,11 +474,11 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran",
+   "id": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran",
    "titel": "Kuwait says it is intercepting missile attacks from Iran.",
-   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran",
+   "link": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran",
    "quelle": "NYT World",
-   "zeit": "2027-01-02T01:52:20.000Z",
+   "zeit": "2027-01-02T01:52:21.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
    "sprache": "en"
@@ -899,106 +989,16 @@
    "maerkte": [],
    "text": "Die EU hat zum Jahreswechsel die Einfuhr von russischem Flüssiggas verboten. Damit will die EU ihre Energieabhängigkeit weiter reduzieren und Moskau Einnahmen zur Finanzierung seines Angriffskriegs gegen die Ukraine entziehen.",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/fluessiggas-eu-russland-100.html",
-   "titel": "Verbot in Kraft: EU verbietet Importe von russischem Flüssiggas",
-   "link": "https://www.tagesschau.de/ausland/fluessiggas-eu-russland-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2027-01-01T08:26:28.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die EU hat zum Jahreswechsel die Einfuhr von russischem Flüssiggas verboten. Damit will die EU ihre Energieabhängigkeit weiter reduzieren und Moskau Einnahmen zur Finanzierung seines Angriffskriegs gegen die Ukraine entziehen.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/unternehmen/industrie/bayer-bill-anderson-war-nicht-immer-der-manager-den-wir-heute-kennen/100275605.html",
-   "titel": "Manager des Jahres: „Bill Anderson war nicht immer der Manager, als den wir ihn heute kennen“",
-   "link": "https://www.handelsblatt.com/unternehmen/industrie/bayer-bill-anderson-war-nicht-immer-der-manager-den-wir-heute-kennen/100275605.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2027-01-01T08:06:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Der Bayer-Chef hat während seiner Amtszeit nicht nur den Konzern umgebaut, sondern auch wieder erfolgreich gemacht – weil er den Menschen im Unternehmen wirklich etwas zutraut.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-ukraine-meldet-tausende-russische-angriffe-vor-ende-der-waffenruhe/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Ukraine meldet tausende russische Angriffe vor Ende der Waffenruhe",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-ukraine-meldet-tausende-russische-angriffe-vor-ende-der-waffenruhe/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2027-01-01T08:03:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Sechs tote Zivilisten in der Ukraine – Verstöße gegen die Waffenruhe +++ Ukraine bekommt schwedischen Kampfjet +++ US-Vermittler streben neue Ukraine-Gespräche an +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-sechs-tote-zivilisten-in-der-ukraine-verstoesse-gegen-die-waffenruhe/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Verstöße gegen die Waffenruhe: Sechs tote Zivilisten in der Ukraine",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-sechs-tote-zivilisten-in-der-ukraine-verstoesse-gegen-die-waffenruhe/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2027-01-01T08:03:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Ukraine bekommt schwedischen Kampfjet +++ US-Vermittler streben neue Ukraine-Gespräche an +++ Armeechef: Ukraine hat 2026 mehr Land zurückerobert als in Vorjahren +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-bmw-und-mercedes-rufen-in-china-hunderttausende-autos-zurueck-faz-200452404.html",
-   "titel": "Business-Ticker: BMW und Mercedes rufen in China Hunderttausende Autos zurück",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-bmw-und-mercedes-rufen-in-china-hunderttausende-autos-zurueck-faz-200452404.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2027-01-01T07:34:53.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "China kündigt Gegenmaßnahmen gegen US-Verbot chinesischer Autos an +++ Trump verhängt Zölle auf Kupfer – Preise schnellen hoch +++ alle Neuigkeiten im Unternehmen-Liveblog",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-china-plant-gegenmassnahmen-gegen-us-verbot-chinesischer-autos-faz-200452404.html",
-   "titel": "Business-Ticker: China kündigt Gegenmaßnahmen gegen US-Verbot chinesischer Autos an",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-china-plant-gegenmassnahmen-gegen-us-verbot-chinesischer-autos-faz-200452404.html",
-   "quelle": "FAZ Wirtschaft",
-   "zeit": "2027-01-01T06:55:27.000Z",
-   "kategorie": "handel",
-   "maerkte": [
-    "eurusd"
-   ],
-   "text": "Trump verhängt Zölle auf Kupfer – Preise schnellen hoch +++ Snapchat zahlt bis zu 500 Millionen Dollar nach Ermittlungen +++ Arbeitgeber-Chef Dulger warnt vor Schwesig +++ alle Neuigkeiten im Unternehmen-Liveblog",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-kanada-zoelle-autos-100.html",
-   "titel": "USA erhöhen im Handelsstreit mit Kanada die Zölle auf Autos und Autoteile",
-   "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-kanada-zoelle-autos-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2027-01-01T06:02:13.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Im Handelsstreit mit Kanada will die US-Regierung die Einfuhrzölle auf Autos und Autoteile von bisher 25 auf 35 Prozent erhöhen. Kanadas Premier Carney spricht von einemVerstoß gegen Handelsabkommen und droht Maßnahmen an.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
-   "titel": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2027-01-01T04:10:27.000Z",
-   "kategorie": "handel",
-   "maerkte": [],
-   "text": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-   "sprache": "en"
   }
  ],
  "quellen": {
-  "tagesschau": 18,
+  "tagesschau": 19,
   "DW": 8,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 2,
-  "Handelsblatt": 6,
+  "Handelsblatt": 7,
   "BBC World": 17,
-  "NYT World": 34,
+  "NYT World": 36,
   "EIA Today in Energy": 1
  }
 }
