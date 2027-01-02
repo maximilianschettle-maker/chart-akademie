@@ -1,7 +1,130 @@
 {
  "version": 1,
- "lastUpdated": "2027-01-02T17:24:11.195Z",
+ "lastUpdated": "2027-01-02T18:24:13.353Z",
  "eintraege": [
+  {
+   "id": "https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html",
+   "titel": "Iran War Gives Eisenkot a Chance to Draw Contrast With Netanyahu",
+   "link": "https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T18:17:54.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Without mentioning his predecessor, Prime Minister Gadi Eisenkot drew sharp contrasts between his approach to Iran and that of Benjamin Netanyahu.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/amerika/trump-meldet-tod-chamenei-100.html",
+   "titel": "USA und Israel melden Tod von Irans Oberstem Führer Chamenei",
+   "link": "https://www.tagesschau.de/ausland/amerika/trump-meldet-tod-chamenei-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2027-01-02T18:17:40.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Irans Oberster Führer ist offenbar nicht mehr am Leben. Modschtaba Chamenei sei bei Luftangriffen getötet worden, teilten US-Präsident Trump und der israelische Premier Eisenkot mit. Eine Stellungnahme aus Iran dazu gibt es noch nicht.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/02/world/middleeast/trump-iran-war-timing.html",
+   "titel": "Trump Says Little to Clarify Why He Restarted a War He Claims to Have Already Won",
+   "link": "https://www.nytimes.com/2027/01/02/world/middleeast/trump-iran-war-timing.html",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T18:16:41.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "In a news conference on Saturday, the president boasted about the new round of strikes and blamed Democrats for opposing the war.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-plot-intelligence.html",
+   "titel": "Trump Accuses Iran of Assassination Plots but Provides Few Specifics",
+   "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-plot-intelligence.html",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T18:13:12.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The president said Iran was “hellbent” on attacking U.S. officials, but much of the declassified intelligence he released on Friday was heavily redacted.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-130.html",
+   "titel": "Iran reagiert mit Gegenschlägen auf Angriffe der USA und Israels",
+   "link": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-130.html",
+   "quelle": "tagesschau",
+   "zeit": "2027-01-02T18:10:32.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Der Nahost-Krieg eskaliert erneut: In der Nacht haben die USA und Israel Iran angegriffen - nach iranischen Angaben soll es mehr als 100 Tote gegeben haben. Das Regime reagierte mit Gegenschlägen. International gibt es Kritik.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
+   "titel": "Liveblog zum Iran-Krieg: ++ Zypern bittet um Hilfe bei Flugabwehr ++",
+   "link": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
+   "quelle": "tagesschau",
+   "zeit": "2027-01-02T18:09:47.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Frankreich und Italien haben angekündigt, Kriegsschiffe zur Unterstützung Zyperns bei der Verteidigung gegen Luftangriffe zu entsenden. Die Bundesregierung hat neue Reisewarnungen für mehrere Länder im Nahen Osten beschlossen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo",
+   "titel": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+   "link": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2027-01-02T17:56:26.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-irans-oberster-fuehrer-chamenei-ist-laut-trump-tot/100136895.html",
+   "titel": "+++ Nahost-Konflikt +++: Trump: Irans Oberster Führer Chamenei ist tot",
+   "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-irans-oberster-fuehrer-chamenei-ist-laut-trump-tot/100136895.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2027-01-02T17:55:33.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Italien entsendet Fregatte nach Zypern +++ Israel bestätigt Tod von Irans Führer Chamenei +++ Streitkräfte: Chamenei befiehlt Fortsetzung der Angriffe +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-persian-gulf-death-toll.html",
+   "titel": "More Than 200 Killed Across Persian Gulf as War With Iran Resumes",
+   "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-persian-gulf-death-toll.html",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T17:55:11.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Nearly 1,000 others have been injured across Iran, Iraq and neighboring Gulf states.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-reiche-warnt-vor-engpaessen-bei-spritversorgung-faz-200452404.html",
+   "titel": "Business-Ticker: Reiche warnt vor Engpässen bei Spritversorgung",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-reiche-warnt-vor-engpaessen-bei-spritversorgung-faz-200452404.html",
+   "quelle": "FAZ Wirtschaft",
+   "zeit": "2027-01-02T17:54:23.000Z",
+   "kategorie": "energie",
+   "maerkte": [
+    "gas"
+   ],
+   "text": "Monika Schnitzer: „Entwicklung der Gaspreise besonders wichtig“ +++Betrieb an Energiehäfen in Qatar gestoppt +++ Lufthansa setzt Flüge in Region aus +++ alle Neuigkeiten im Unternehmen-Liveblog",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-likely-to-escalate-experts-say.html",
+   "titel": "Attacked Again, Iran Is Likely to Escalate, Not Back Down, Experts Say",
+   "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-likely-to-escalate-experts-say.html",
+   "quelle": "NYT World",
+   "zeit": "2027-01-02T17:26:54.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Iran’s leaders hope to make the conflict “so painful for everyone that the U.S. and Israel would not do this again,” one analyst said.",
+   "sprache": "en"
+  },
   {
    "id": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
    "titel": "Live Updates: Trump Vows to Keep Up Large-Scale Strikes on Iran, Citing Increased Threats",
@@ -11,17 +134,6 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "The president said the U.S.-Israeli campaign was “aimed at dismantling and demolishing” any Iranian threat, but it was unclear if the new round of fighting could achieve the sweeping objectives he set out.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-likely-to-escalate-experts-say.html",
-   "titel": "Attacked Again, Iran Is Likely to Escalate, Not Back Down, Experts Say",
-   "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-likely-to-escalate-experts-say.html",
-   "quelle": "NYT World",
-   "zeit": "2027-01-02T17:22:05.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Iran’s leaders hope to make the conflict “so painful for everyone that the U.S. and Israel would not do this again,” one analyst said.",
    "sprache": "en"
   },
   {
@@ -36,17 +148,6 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-plot-intelligence.html",
-   "titel": "Trump Accuses Iran of Assassination Plots but Provides Few Specifics",
-   "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-plot-intelligence.html",
-   "quelle": "NYT World",
-   "zeit": "2027-01-02T17:17:12.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The president said Iran was “hellbent” on attacking U.S. officials, but much of the declassified intelligence he released on Friday was heavily redacted.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
    "titel": "Targets of Recent Strikes Include Nuclear Complexes and Embassies",
    "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
@@ -56,17 +157,6 @@
    "maerkte": [],
    "text": "After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire, and at least two U.S. embassies came under attack.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
-   "titel": "Liveblog zum Iran-Krieg: ++ Zypern bittet um Hilfe bei Flugabwehr ++",
-   "link": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
-   "quelle": "tagesschau",
-   "zeit": "2027-01-02T17:12:21.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Frankreich und Italien haben angekündigt, Kriegsschiffe zur Unterstützung Zyperns bei der Verteidigung gegen Luftangriffe zu entsenden. Die Bundesregierung hat neue Reisewarnungen für mehrere Länder im Nahen Osten beschlossen.",
-   "sprache": "de"
   },
   {
    "id": "https://www.handelsblatt.com/politik/international/irankrieg-usa-angriffe-auf-den-iran-werden-fortgesetzt-und-ausgeweitet/100281530.html",
@@ -99,6 +189,17 @@
    "kategorie": "konflikte",
    "maerkte": [],
    "text": "Israel und die USA haben eine neue Großoffensive gegen den Iran gestartet. Die Führung in Teheran reagiert mit Raketenangriffen auf Israel und andere Länder der Region.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/meinung/gastbeitraege/gastkommentar-anpassungskrise-45-prozent-zweifeln-an-halt-der-koalition/100279770.html",
+   "titel": "Gastkommentar: Anpassungskrise – 45 Prozent zweifeln an Halt der Koalition",
+   "link": "https://www.handelsblatt.com/meinung/gastbeitraege/gastkommentar-anpassungskrise-45-prozent-zweifeln-an-halt-der-koalition/100279770.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2027-01-02T16:29:42.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "67 Prozent der Deutschen zählen sich zur politischen Mitte. Was das für die Landtagswahlen 2027 bedeutet, beschreibt Civey-Chefin Janina Mütze.",
    "sprache": "de"
   },
   {
@@ -174,17 +275,6 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html",
-   "titel": "Iran War Gives Eisenkot a Chance to Draw Contrast With Netanyahu",
-   "link": "https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html",
-   "quelle": "NYT World",
-   "zeit": "2027-01-02T15:43:54.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Without mentioning his predecessor, Prime Minister Gadi Eisenkot drew sharp contrasts between his approach to Iran and that of Benjamin Netanyahu.",
-   "sprache": "en"
-  },
-  {
    "id": "https://www.dw.com/de/europ%C3%A4ische-union-eskalation-in-nahost-bedroht-den-weltfrieden/a-80335322",
    "titel": "Europäische Union: Eskalation in Nahost bedroht den Weltfrieden",
    "link": "https://www.dw.com/de/europäische-union-eskalation-in-nahost-bedroht-den-weltfrieden/a-80335322?maca=de-rss-de-all-1119-xml-mrss",
@@ -251,17 +341,6 @@
    "sprache": "de"
   },
   {
-   "id": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-130.html",
-   "titel": "Iran reagiert mit Gegenschlägen auf Angriffe der USA und Israels",
-   "link": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-130.html",
-   "quelle": "tagesschau",
-   "zeit": "2027-01-02T14:50:50.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Der Nahost-Krieg eskaliert erneut: In der Nacht haben die USA und Israel Iran angegriffen - nach iranischen Angaben soll es fast 100 Tote gegeben haben. Das Regime reagierte mit Gegenschlägen. International gibt es Kritik.",
-   "sprache": "de"
-  },
-  {
    "id": "https://www.tagesschau.de/ausland/amerika/bombe-gbu-43-superbombe-100.html",
    "titel": "\"Mutter aller Bomben\": Wie \"GBU-43\" wirkt - und was ihr Einsatz bedeutet",
    "link": "https://www.tagesschau.de/ausland/amerika/bombe-gbu-43-superbombe-100.html",
@@ -293,17 +372,6 @@
    "maerkte": [],
    "text": "Die deutsche Wirtschaft ist eigentlich auf einem Erholungskurs. Die neuerliche Eskalation im Nahen Osten kann das gefährden. Steigen die Gas- und Spritpreise?",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo",
-   "titel": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
-   "link": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2027-01-02T13:33:15.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?",
-   "sprache": "en"
   },
   {
    "id": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-trump-persian-gulf-allies.html",
@@ -351,7 +419,7 @@
   },
   {
    "id": "https://www.spiegel.de/wirtschaft/irankrieg-gerade-gelangte-wieder-oel-durch-die-strasse-von-hormus-jetzt-stiftet-trump-erneut-chaos-a-1b255fe3-2c43-44fb-9fe9-8f3fbf71fee1",
-   "titel": "Irankrieg: Gerade gelangte wieder Öl durch die Straße von Hormus. Jetzt stiftet Trump erneut Chaos",
+   "titel": "Iran: Gerade gelangte wieder Öl durch die Straße von Hormus. Jetzt stiftet Trump erneut Chaos",
    "link": "https://www.spiegel.de/wirtschaft/irankrieg-gerade-gelangte-wieder-oel-durch-die-strasse-von-hormus-jetzt-stiftet-trump-erneut-chaos-a-1b255fe3-2c43-44fb-9fe9-8f3fbf71fee1#ref=rss",
    "quelle": "Spiegel Wirtschaft",
    "zeit": "2027-01-02T12:19:00.000Z",
@@ -925,72 +993,6 @@
    "maerkte": [],
    "text": "The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had killed a number of Palestinian militants.",
    "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2027/01/01/world/americas/colombia-airstrike-kills-29-suspected-paramilitaries.html",
-   "titel": "At Least 31 Killed in Colombia Airstrike Targeting Paramilitaries",
-   "link": "https://www.nytimes.com/2027/01/01/world/americas/colombia-airstrike-kills-29-suspected-paramilitaries.html",
-   "quelle": "NYT World",
-   "zeit": "2027-01-01T23:17:52.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The deadliest strike under Colombia’s new president came hours before an attack blamed on the armed group ELN killed two civilians near an army base.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
-   "titel": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
-   "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-   "quelle": "BBC World",
-   "zeit": "2027-01-01T22:20:53.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukraine-raketenalarm-in-kiew-kurz-nach-ende-der-neujahrs-waffenruhe/27982126.html",
-   "titel": "+++ Ukraine-Krieg +++: Raketenalarm in Kiew kurz nach Ende der Neujahrs-Waffenruhe",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-raketenalarm-in-kiew-kurz-nach-ende-der-neujahrs-waffenruhe/27982126.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2027-01-01T21:59:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Ukraine meldet tausende russische Angriffe vor Ende der Waffenruhe +++ Sechs tote Zivilisten in der Ukraine – Verstöße gegen die Waffenruhe +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-usa-haben-offenbar-superbombe-moab-gegen-den-iran-eingesetzt/100136895.html",
-   "titel": "+++ Nahost-Konflikt +++: USA haben offenbar „Superbombe“ MOAB gegen den Iran eingesetzt",
-   "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-usa-haben-offenbar-superbombe-moab-gegen-den-iran-eingesetzt/100136895.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2027-01-01T21:57:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Trump kündigt Pressekonferenz an +++ Vergeltungsangriffe auf Tel Aviv +++ Saudi-Arabien fordert Ende der Eskalation +++ Großbritannien rät von Reisen in mehrere Nahost-Länder ab +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-iran-sperrt-den-luftraum-fuer-zivile-fluege/100136895.html",
-   "titel": "+++ Nahost-Konflikt +++: Iran sperrt den Luftraum für zivile Flüge – Demokraten wollen Amtsenthebungsverfahren gegen Trump",
-   "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-iran-sperrt-den-luftraum-fuer-zivile-fluege/100136895.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2027-01-01T21:57:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Vergeltungsangriffe auf Tel Aviv +++ Saudi-Arabien fordert Ende der Eskalation +++ Großbritannien rät von Reisen in mehrere Nahost-Länder ab +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/usa-usa-bereiten-laut-medienbericht-moegliche-zweite-angriffswelle-gegen-kuba-vor/29669594.html",
-   "titel": "+++ Newsblog USA +++: USA bereiten laut Medienbericht mögliche zweite Angriffswelle gegen Kuba vor",
-   "link": "https://www.handelsblatt.com/politik/international/usa-usa-bereiten-laut-medienbericht-moegliche-zweite-angriffswelle-gegen-kuba-vor/29669594.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2027-01-01T21:51:00.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "US-Geheimdienste sahen vor Kuba-Angriff keine unmittelbare Bedrohung +++ Kubas Präsident – Werden nicht „vor dem Imperium in die Knie gehen“ +++ Der Newsblog.",
-   "sprache": "de"
   }
  ],
  "quellen": {
@@ -998,8 +1000,8 @@
   "DW": 9,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 2,
-  "Handelsblatt": 9,
-  "BBC World": 16,
+  "Handelsblatt": 10,
+  "BBC World": 11,
   "NYT World": 37,
   "EIA Today in Energy": 0
  }
