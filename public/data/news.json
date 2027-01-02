@@ -1,16 +1,60 @@
 {
  "version": 1,
- "lastUpdated": "2027-01-02T06:24:23.877Z",
+ "lastUpdated": "2027-01-02T07:24:11.627Z",
  "eintraege": [
   {
    "id": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
-   "titel": "Liveblog: ++ Israel startet neue Angriffswelle in Iran ++",
+   "titel": "Liveblog: ++ US-Geheimdienste: Iran forcierte Chemiewaffen-Programm ++",
    "link": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
    "quelle": "tagesschau",
-   "zeit": "2027-01-02T06:20:32.000Z",
+   "zeit": "2027-01-02T07:19:20.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Die israelische Armee hat nach eigenen Angaben eine neue Angriffswelle auf Ziele in Iran gestartet. Das Militär meldet zudem weitere Raketen aus Iran, die israelische Luftabwehr sei im Einsatz.",
+   "text": "Die US-Geheimdienste werfen Iran vor, die Entwicklung von Chemiewaffen zuletzt beschleunigt zu haben. Die IAEA bittet Iran um Informationen zur nuklearen Sicherheit nach Angriff auf Atomanlagen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-us-militaer-bestaetigt-einsatz-von-superbombe-moab-im-iran/100136895.html",
+   "titel": "+++ Nahost-Konflikt +++: US-Militär bestätigt Einsatz von „Superbombe“ MOAB im Iran",
+   "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-us-militaer-bestaetigt-einsatz-von-superbombe-moab-im-iran/100136895.html",
+   "quelle": "Handelsblatt",
+   "zeit": "2027-01-02T07:08:53.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Trump kündigt Pressekonferenz an +++ Vergeltungsangriffe auf Tel Aviv +++ Saudi-Arabien fordert Ende der Eskalation +++ Großbritannien rät von Reisen in mehrere Nahost-Länder ab +++ Der Newsblog.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.tagesschau.de/tagesschau-live-phoenix-livestream-100.html",
+   "titel": "Livestream: Aktuelle Informationen und Hintergründe zu den Angriffen",
+   "link": "https://www.tagesschau.de/tagesschau-live-phoenix-livestream-100.html",
+   "quelle": "tagesschau",
+   "zeit": "2027-01-02T07:00:19.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die USA und Israel haben erneut Iran angegriffen - das Land antwortet mit Gegenangriffen in der ganzen Region. Tagesschau live sendet bei Phoenix aktuelle Informationen, Hintergründe und Analysen.",
+   "sprache": "de"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o",
+   "titel": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+   "link": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2027-01-02T06:53:12.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
+   "titel": "USA und Israel greifen Iran an",
+   "link": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
+   "quelle": "tagesschau",
+   "zeit": "2027-01-02T06:49:03.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Die USA und Israel haben Ziele in Iran angegriffen. Aus mehreren Großstädten in dem Land wurden Explosionen gemeldet. Iran reagierte mit Raketenbeschuss auf Israel.",
    "sprache": "de"
   },
   {
@@ -25,15 +69,15 @@
    "sprache": "en"
   },
   {
-   "id": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
-   "titel": "USA und Israel greifen Iran an",
-   "link": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
-   "quelle": "tagesschau",
-   "zeit": "2027-01-02T06:02:59.000Z",
+   "id": "https://www.bbc.co.uk/news/articles/cr8661pglw9go",
+   "titel": "David Miliband says 2027 'shaping up to be year of living dangerously'",
+   "link": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2027-01-02T06:01:22.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
-   "text": "Die USA und Israel haben Ziele in Iran angegriffen. Aus mehreren Großstädten in dem Land wurden Explosionen gemeldet. Iran reagierte mit Raketenbeschuss auf Israel.",
-   "sprache": "de"
+   "text": "The former UK foreign secretary says \"no one is really in charge\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+   "sprache": "en"
   },
   {
    "id": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-164.html",
@@ -101,6 +145,17 @@
    "sprache": "en"
   },
   {
+   "id": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo",
+   "titel": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+   "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2027-01-02T03:28:53.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+   "sprache": "en"
+  },
+  {
    "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/two-top-senate-democrats-say-they-were-briefed-by-the-trump-administration",
    "titel": "Congressional leaders were briefed before the attacks.",
    "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/two-top-senate-democrats-say-they-were-briefed-by-the-trump-administration",
@@ -108,6 +163,17 @@
    "zeit": "2027-01-02T02:49:40.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo",
+   "titel": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+   "link": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+   "quelle": "BBC World",
+   "zeit": "2027-01-02T02:33:52.000Z",
+   "kategorie": "politik",
+   "maerkte": [],
+   "text": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
    "sprache": "en"
   },
   {
@@ -313,6 +379,17 @@
    "zeit": "2027-01-01T23:55:57.000Z",
    "kategorie": "konflikte",
    "maerkte": [],
+   "sprache": "en"
+  },
+  {
+   "id": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504",
+   "titel": "US, Israel launch new strikes on Iran",
+   "link": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=de-rss-de-all-1119-xml-mrss",
+   "quelle": "DW",
+   "zeit": "2027-01-01T23:52:00.000Z",
+   "kategorie": "konflikte",
+   "maerkte": [],
+   "text": "Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US. Iran has fired missiles at Israel and countries across the Gulf in retaliation. DW has more.",
    "sprache": "en"
   },
   {
@@ -905,94 +982,15 @@
    "maerkte": [],
    "text": "Viele sind gezeichnet von Gewalt und Mangel, doch jetzt überwiegt die Freude: Zum Jahreswechsel wurden weitere Kriegsgefangene ausgetauscht. In Kiew hoffen die Menschen auf eine Nacht ohne Angriffe. Doch die Waffenruhe hält nur bedingt. Von",
    "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/wirtschaft/unternehmen/autobranche-herausforderungen-china-konkurrenz-standort-innovation-100.html",
-   "titel": "Chinesische Anbieter setzen deutsche Autobauer weiter unter Druck",
-   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/autobranche-herausforderungen-china-konkurrenz-standort-innovation-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-31T15:47:30.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Für deutsche Autobauer war es kein gutes Jahr. Hohe Kosten, sinkende Umsätze, und chinesische Hersteller gewannen Marktanteile. Eigene Fehler verschärfen die Krise - bis 2030 droht weiterer Stellenabbau. Von Heidi Radvilas.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/inland/gesellschaft/trends-2026-jahresrueckblick-100.html",
-   "titel": "Diese positiven Trends brachte 2026",
-   "link": "https://www.tagesschau.de/inland/gesellschaft/trends-2026-jahresrueckblick-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-31T15:29:34.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Neben Krieg und Krisen in Deutschland und der Welt gibt es sie: die guten Nachrichten - und das in fast allen Bereichen unseres Lebens. Trendforscher Eike Wenzel ist sich sogar sicher: Einige positive Kipppunkte sind erreicht. Von Laura Bis",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
-   "titel": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
-   "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-31T15:08:32.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html",
-   "titel": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
-   "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html",
-   "quelle": "NYT World",
-   "zeit": "2026-12-31T15:08:31.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.",
-   "sprache": "en"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/nahost-konflikt-us-sicherheitsberater-besprechen-weitere-schritte-gegen-iran/100136895.html",
-   "titel": "+++ Nahost-Konflikt +++: US-Sicherheitsberater besprechen weitere Schritte gegen Iran – Ölpreise steigen deutlich",
-   "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-us-sicherheitsberater-besprechen-weitere-schritte-gegen-iran/100136895.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-31T14:24:33.000Z",
-   "kategorie": "energie",
-   "maerkte": [
-    "oel"
-   ],
-   "text": "Huthis legen Seeminen im Roten Meer +++ Irans Außenminister warnt USA: „Wir sind bereit für Krieg“ +++ Iran: Tötung zweier Chemiker außerhalb Teherans +++ Der Newsblog.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.handelsblatt.com/politik/international/ukrainekrieg-so-hilft-die-ukraine-zwei-millionen-veteranen-zurueck-ins-leben/100278351.html",
-   "titel": "Ukrainekrieg: So hilft die Ukraine zwei Millionen Veteranen zurück ins Leben",
-   "link": "https://www.handelsblatt.com/politik/international/ukrainekrieg-so-hilft-die-ukraine-zwei-millionen-veteranen-zurueck-ins-leben/100278351.html",
-   "quelle": "Handelsblatt",
-   "zeit": "2026-12-31T14:00:08.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Die wachsende Zahl der Kriegsversehrten ist eine Herausforderung für die Ukraine. Eine deutsche Firma spielt bei der Versorgung der Veteranen eine entscheidende Rolle.",
-   "sprache": "de"
-  },
-  {
-   "id": "https://www.tagesschau.de/ausland/amerika/kuba-usa-drohnen-100.html",
-   "titel": "CIA-Bericht widerspricht Trumps Gründen für Kuba-Angriff",
-   "link": "https://www.tagesschau.de/ausland/amerika/kuba-usa-drohnen-100.html",
-   "quelle": "tagesschau",
-   "zeit": "2026-12-31T13:55:17.000Z",
-   "kategorie": "konflikte",
-   "maerkte": [],
-   "text": "Ein Bericht der CIA widerlegt offenbar die Argumentation von US-Präsident Trump für den Angriff auf Kuba. Demnach habe keine unmittelbare Gefahr durch kubanische Drohnen bestanden, berichten US-Medien.",
-   "sprache": "de"
   }
  ],
  "quellen": {
-  "tagesschau": 17,
-  "DW": 7,
+  "tagesschau": 18,
+  "DW": 8,
   "Spiegel Wirtschaft": 3,
   "FAZ Wirtschaft": 1,
   "Handelsblatt": 7,
-  "BBC World": 18,
+  "BBC World": 20,
   "NYT World": 29,
   "EIA Today in Energy": 1
  }
